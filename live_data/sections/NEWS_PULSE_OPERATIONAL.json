@@ -1,7 +1,20 @@
 {
   "content_as_of": "2026-11-27",
-  "generated_at_utc": "2026-11-28T11:55:17.536523Z",
+  "generated_at_utc": "2026-11-28T15:29:59.014417Z",
   "items": [
+    {
+      "as_of": "2026-11-27",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 24129.50; confronto con chiusura 2026-11-25. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "HIGH",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-11-25",
+      "source": "Nasdaq, Inc. via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "title": "Nasdaq Composite: +2.31% nella chiusura del 2026-11-27"
+    },
     {
       "as_of": "2026-11-27",
       "category": "MARKET_FX_ECB_FIXING",
@@ -262,19 +275,6 @@
     },
     {
       "as_of": "2026-11-25",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 23585.80; confronto con chiusura 2026-11-24. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-11-24",
-      "source": "Nasdaq, Inc. via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "title": "Nasdaq Composite: -0.62% nella chiusura del 2026-11-25"
-    },
-    {
-      "as_of": "2026-11-25",
       "category": "FUTURES_IMPLIED_REPRICING",
       "ccy": "CAD",
       "confidence": "A",
@@ -285,7 +285,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-11-28T11:55:17.536523Z",
+  "last_checked_at_utc": "2026-11-28T15:29:59.014417Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1276,9 +1276,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 5,
+        "accepted_items": 4,
         "ccy": "ENERGY",
-        "entries_rejected": 28,
+        "entries_rejected": 29,
         "feed_entries_seen": 33,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
