@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-11-27",
-  "generated_at_utc": "2026-11-28T15:29:59.014417Z",
+  "generated_at_utc": "2026-11-28T20:12:23.255218Z",
   "items": [
     {
       "as_of": "2026-11-27",
@@ -285,7 +285,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-11-28T15:29:59.014417Z",
+  "last_checked_at_utc": "2026-11-28T20:12:23.255218Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1196,9 +1196,9 @@
     "source_failures": 0,
     "sources": [
       {
-        "accepted_items": 7,
+        "accepted_items": 6,
         "ccy": "USD",
-        "entries_rejected": 13,
+        "entries_rejected": 14,
         "feed_entries_seen": 20,
         "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "source": "Federal Reserve Board",
