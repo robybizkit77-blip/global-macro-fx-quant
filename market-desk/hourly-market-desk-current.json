@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-11-28T15:30:36.873632Z",
-  "edition_time_rome": "2026-11-28 16:30",
-  "material_digest": "5a57298dd2472ebbbc92b9536f2e52a47f425de9c68eadb1bb9bec00250ec8db",
+  "generated_at_utc": "2026-11-28T20:58:50.828968Z",
+  "edition_time_rome": "2026-11-28 21:58",
+  "material_digest": "e771e6bccc79ae19e2956901cc8614b866810a745e7a35733bcbcf6a8cb9d06c",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -57,7 +57,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +3,75% al 27 novembre. WTI −0,72% al 27 novembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +2,94% al 27 novembre. WTI −0,72% al 27 novembre."
     },
     {
       "headline": "Boris Vujčić: Interview with Kurier",
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-11-27",
-      "rss_checked_at_utc": "2026-11-28T15:30:36.873632Z",
+      "rss_checked_at_utc": "2026-11-28T20:58:50.828968Z",
       "commodities": "2026-11-27"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-11-28T15:30:36.873632Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "5a57298dd2472ebbbc92b9536f2e52a47f425de9c68eadb1bb9bec00250ec8db"
+    },
     {
       "generated_at_utc": "2026-11-28T11:57:12.981907Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-11-26T04:15:04.028827Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "93c58f2de66524963c60e78b6b5830c559f08d5819a5d2e7e3f3b86a69340269"
-    },
-    {
-      "generated_at_utc": "2026-11-25T23:41:08.767881Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "7cb657ceb39c5604833c41ab9898ca4e001b95784359c1dfd8ff5d432c9166de"
     }
   ]
 }

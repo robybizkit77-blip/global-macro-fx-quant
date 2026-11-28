@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_HOURLY_CHECK_V1",
   "status": "VERIFIED",
-  "checked_at_utc": "2026-11-28T20:14:30.992502Z",
-  "edition_generated_at_utc": "2026-11-28T15:30:36.873632Z",
-  "material_digest": "5a57298dd2472ebbbc92b9536f2e52a47f425de9c68eadb1bb9bec00250ec8db",
-  "edition_changed": false,
+  "checked_at_utc": "2026-11-28T20:58:50.828968Z",
+  "edition_generated_at_utc": "2026-11-28T20:58:50.828968Z",
+  "material_digest": "e771e6bccc79ae19e2956901cc8614b866810a745e7a35733bcbcf6a8cb9d06c",
+  "edition_changed": true,
   "meaning": "Successful source-build verification; not a claim that every source published new data"
 }
