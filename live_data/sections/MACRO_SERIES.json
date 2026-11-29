@@ -8979,7 +8979,7 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10-01"
+        "2026-10"
       ],
       "values": [
         1.0,
@@ -9005,7 +9005,7 @@
         2.2,
         3.0,
         3.4,
-        4.0,
+        4.1,
         4.9,
         5.0,
         5.1,
@@ -9013,17 +9013,17 @@
         7.4,
         7.5,
         8.1,
-        8.7,
+        8.6,
         8.9,
-        9.2,
+        9.1,
         9.9,
         10.6,
         10.1,
         9.2,
-        8.7,
+        8.6,
         8.5,
         6.9,
-        7.0,
+        6.9,
         6.1,
         5.5,
         5.3,
@@ -9062,7 +9062,7 @@
         3.0,
         3.2,
         2.8,
-        3.0,
+        2.9,
         3.2,
         3.8,
         4.0
@@ -9070,8 +9070,26 @@
       "unit": "% YoY",
       "frequency": "M",
       "source_file": "EA_HICP_HEADLINE_YOY_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 4.0
+      "last_date": "2026-10",
+      "last_value": 4.0,
+      "current_vintage_provenance": {
+        "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
+        "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=RCH_A&coicop18=TOTAL&geo=EA&sinceTimePeriod=2019-10",
+        "definition": {
+          "dataset": "prc_hicp_minr",
+          "filters": {
+            "freq": "M",
+            "unit": "RCH_A",
+            "coicop18": "TOTAL",
+            "geo": "EA"
+          },
+          "geography": "EA changing composition"
+        },
+        "source_json_sha256": "fb7da37c9d5061fdfc7681d5f0919933facc3bc6e0e06cbf93f2cacb016d8c84",
+        "runner_first_seen_utc": "2026-11-29T22:58:08.170742+00:00",
+        "source_series_first_release_PIT_certified": false,
+        "historical_levels_may_be_revised_again": true
+      }
     },
     {
       "id": "EA_HICP_SERVICES_YOY_history_value",
