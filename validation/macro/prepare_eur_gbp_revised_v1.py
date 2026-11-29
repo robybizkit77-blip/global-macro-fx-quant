@@ -16,6 +16,7 @@ CONFIG={
  ("EUR","EA_HICP_HEADLINE_YOY_history_value"):("EA_HICP_HEADLINE_YOY_history.csv","% YoY","TOTAL"),
  ("EUR","EA_HICP_CORE_YOY_history_value"):("EA_HICP_CORE_YOY_history.csv","Percent YoY","TOT_X_NRG_FOOD"),
  ("EUR","EA_HICP_SERVICES_YOY_history_value"):("EA_HICP_SERVICES_YOY_history.csv","Percent YoY","SERV"),
+ ("GBP","UK_UNEMP_RATE_history_value"):("UK_UNEMP_RATE_history.csv","%","/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms"),
  ("GBP","UK_CPI_CORE_YOY_history_value"):("UK_CPI_CORE_YOY_history.csv","Percent","/economy/inflationandpriceindices/timeseries/dko8/mm23"),
  ("GBP","UK_PRODUCTION_history_value"):("UK_PRODUCTION_history.csv","Index","/economy/economicoutputandproductivity/output/timeseries/k222/diop"),
  ("GBP","UK_EMPLOYMENT_RATE_history_value"):("UK_EMPLOYMENT_RATE_history.csv","Percent","/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf24/lms"),
@@ -108,12 +109,23 @@ def prepare_row(currency,ident,row,now,fetcher):
             require("12mth" in title and all(x in title for x in ("excluding","energy","food","alcohol","tobacco")),"ONS core CPI title mismatch")
         elif expected_id=="K222":
             require(all(x in title for x in ("iop","b-e","production","cvmsa")) and "index" in str(desc.get("unit","")).casefold(),"ONS production identity mismatch")
+        elif expected_id=="MGSX":
+            require(title.startswith("unemployment rate") and all(x in title for x in ("aged 16 and over","seasonally adjusted")),"ONS unemployment identity mismatch")
         elif expected_id=="LF24":
             require(all(x in title for x in ("employment rate","16 to 64","seasonally adjusted")),"ONS employment identity mismatch")
         else:
             require(all(x in title for x in ("volume","seasonally adjusted","all retailers","inc fuel","index")),"ONS retail identity mismatch")
         observations=extract_months(payload)
         definition={"cdid":expected_id,"dataset":code.split("/")[-1].upper(),"official_uri":code,"title":desc.get("title"),"publisher_unit":desc.get("unit")}
+    if ident=="UK_UNEMP_RATE_history_value":
+        # MGSX is reported by centre month. Core release replay uses window end.
+        # Rebuild from ONS, never shift a mixed legacy archive in place.
+        centre={d[:7]:v for d,v in observations}
+        end={month_shift(d,1)[:7]:v for d,v in observations}
+        errors=[min(abs(float(v)-lookup[str(d)[:7]]) for lookup in (centre,end) if str(d)[:7] in lookup) for d,v in zip(row["dates"],row["values"]) if str(d)[:7] in centre or str(d)[:7] in end]
+        require(len(errors)>=36 and statistics.median(errors)<=0.15 and max(errors)<=0.5,"MGSX legacy history incompatible")
+        observations=[(month_shift(d,1),v) for d,v in observations]
+        definition.update(legacy_period_shift_months=1,period_semantics="ROLLING_3_MONTH_END")
     if ident=="UK_EMPLOYMENT_RATE_history_value":
         # LF24 month labels are the centre of rolling three-month windows.
         # Identify the legacy convention empirically before replacing any history.
@@ -148,8 +160,8 @@ def prepare_row(currency,ident,row,now,fetcher):
         require(len(ratios)>=36,"insufficient production overlap")
         scale=statistics.median(ratios)
         require(0.8<=scale<=1.2 and max(abs(r/scale-1) for r in ratios)<=0.08,"production source overlap incompatible")
-    if ident=="UK_EMPLOYMENT_RATE_history_value":
-        require(all(0<v<100 for v in vs),"invalid employment percentage")
+    if ident in ("UK_EMPLOYMENT_RATE_history_value","UK_UNEMP_RATE_history_value"):
+        require(all(0<v<100 for v in vs),"invalid labour percentage")
     before=str(row["last_date"])[:7]
     old=row.get("current_vintage_provenance",{})
     changed=row["dates"]!=ds or row["values"]!=vs or old.get("definition")!=definition
