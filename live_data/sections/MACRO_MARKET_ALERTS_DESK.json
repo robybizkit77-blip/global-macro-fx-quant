@@ -1,8 +1,21 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-11-29T08:53:13Z",
+  "generated_at_utc": "2026-11-29T17:55:53Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-8abb31c9031e61d19d00",
+      "observed_at_utc": "2026-11-29T17:26:56Z",
+      "headline": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+      "summary": "Reuters riporta: OPEC+ fails to make progress on key 2027 decisions as rifts emerge. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "COMMODITIES",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-af2e043ffb3f903d4d95",
       "observed_at_utc": "2026-11-29T08:28:33Z",
@@ -1409,21 +1422,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHV4RlhiVXFpbFpja2FSOFFacmR2QzF2NlZCblU4dGY1SGZSbENpd2ROTHAwSEJIMzUyOE5wX19RV0puS2lueTFVcFBDUW1RMUxFaU1qQlhuTzhydFhqT3FGaGg4WVN1U3czMEV4YkFuZ1UycGQzVEFNVHNxUUtlNkF4bERSTkV0cWFtMDgwd2NTcTNHRUIyS3RadmNjX2I4SnJTWHRGR2U?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-7b8d1c001ed5ede12df6",
-      "observed_at_utc": "2026-11-16T13:39:01Z",
-      "headline": "Canada's annual inflation rate held steady at 3.1% in October",
-      "summary": "Reuters riporta: Canada's annual inflation rate held steady at 3.1% in October. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "MACRO",
-      "currencies": [
-        "CAD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVY4ZGtuZ09kdEFJUHJfTXhxTC1lY3pqNjdqQnVXUEcxdHNDRUxtXzJqbk5BWE9LSDB0OElZdGJReWtfYjdCRGFKSkU3TkktX0hDTVNhWUt0dFIzWDhkdGJLbUxZeE1hOC1QVllSZy1pZl9FajJuWjVBRlBZZFBDd3FIQ09DdF8weHBXZGFkMU1PbDVfZHA2M2pZbTBzYkpNdlE0ZDhB?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
