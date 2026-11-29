@@ -4005,7 +4005,7 @@
         "current_rate": 3.71,
         "change_bp": -19.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261030ZFT.htm",
-        "source_sha256": "e8c56ffdb08206c39ad57b9bf7ecb7f41752615a9451edc699a1cba56b22fdff",
+        "source_sha256": "f9f0a9360861aebfad07a30f6b4737b9f191ee9c1d32f4ddc113c3f66cafec44",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
