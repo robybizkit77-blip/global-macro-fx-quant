@@ -93,7 +93,7 @@ def prepare(current,*,now,html_fetch=fetch_text,book_fetch=fetch_bytes):
                 need(abs(vs[-1]-headline)<=.05000001,"ABS headline and workbook mismatch")
             prior=row.get("current_vintage_provenance",{}).get("source_series_id")
             need(prior in (None,sid),"official series id changed")
-            before=row["last_date"];changed=ds!=ds0 or vs!=vs0 or prior!=sid
+            before=str(row["last_date"])[:7] if kind=="unemployment" else row["last_date"];changed=ds!=ds0 or vs!=vs0 or prior!=sid
             if changed:row.update(dates=ds,values=vs,last_date=ds[-1],last_value=vs[-1],current_vintage_provenance={"status":"ABS_CURRENT_REVISED_HISTORY_NOT_PIT","source_url":link,"source_series_id":sid,"source_title":title,"source_unit":srcunit,"source_xlsx_sha256":sha256(raw).hexdigest(),"median_overlap_relative_error":med,"max_overlap_relative_error":mx,"source_series_first_release_PIT_certified":False,"historical_levels_may_be_revised_again":True,"runner_first_seen_utc":now.isoformat()})
             receipts.append({"id":ident,"source_series_id":sid,"source_title":title,"source_unit":srcunit,"status":"READY" if changed else "NO_CHANGE","before":before,"after":ds[-1],"latest":vs[-1],"median_error":med,"max_error":mx})
         except (OSError,ValueError,KeyError,TypeError) as exc:receipts.append({"id":ident,"status":"WITHHELD","reason":str(exc)})
