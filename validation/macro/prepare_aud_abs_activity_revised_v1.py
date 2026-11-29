@@ -6,10 +6,11 @@ from pathlib import Path
 from urllib.parse import urljoin,urlparse
 from bs4 import BeautifulSoup
 from openpyxl import load_workbook
-from validation.sources.aud_abs_core import fetch_bytes,fetch_text,parse_reference_period,text_from_html,LABOUR_LATEST_URL
+from validation.sources.aud_abs_core import fetch_bytes,fetch_text,parse_reference_period,text_from_html,LABOUR_LATEST_URL,parse_labour_unemployment
 SOURCE=Path(__file__).resolve().parents[2]/"live_data/sections/MACRO_SERIES.json"
 CONFIG={
  "AU_HOUSEHOLD_SPENDING_history_value":("https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release","Table 1: Estimates of Household Spending, Australia","AUD million SA current price","spending"),
+ "AU_UNEMP_RATE_history_value":(LABOUR_LATEST_URL,"Table 001. Labour force status by Sex, Australia - Trend, Seasonally adjusted and Original","%","unemployment"),
  "AU_EMPLOYMENT_history_value":(LABOUR_LATEST_URL,"Table 001. Labour force status by Sex, Australia - Trend, Seasonally adjusted and Original","thousand persons SA","employment"),
 }
 def need(ok,why):
@@ -46,6 +47,9 @@ def parse_book(raw,kind,old,latest):
                 if kind=="employment":
                     if not re.search(r"\bemploy(?:ed|ment)\b",title,re.I) or not re.search(r"\bpersons\b",title,re.I) or unit not in ("'000","000","thousand","thousands","'000 persons"):continue
                     if re.search(r"unemploy|underemploy|part.time|full.time|rate|ratio|change|percentage",title,re.I):continue
+                elif kind=="unemployment":
+                    if not re.search(r"\bunemployment rate\b",title,re.I) or not re.search(r"\bpersons\b|\btotal\b",title,re.I) or unit not in ("%","percent","per cent","percentage"):continue
+                    if re.search(r"male|female|youth|age|change|part.time|full.time",title,re.I):continue
                 else:
                     if not re.search(r"household spending|total spending|total",title,re.I) or not ("million" in unit or unit=="$m"):continue
                     if re.search(r"chain volume|percentage|change|index|quarter",title+" "+unit,re.I):continue
@@ -60,7 +64,12 @@ def parse_book(raw,kind,old,latest):
                 errors=[abs(obs[d]-v)/max(abs(v),1) for d,v in old.items()]
                 med=statistics.median(errors);mx=max(errors)
                 diagnostics.append((ident,title,unit,med,mx))
-                if med<=.005 and mx<=.025:candidates.append((ident,title,unit,obs,med,mx))
+                if kind=="unemployment":
+                    if any(not 0<v<100 for v in obs.values()):continue
+                    absolute=[abs(obs[d]-v) for d,v in old.items()]
+                    accepted=len(absolute)>=24 and statistics.median(absolute)<=.15 and max(absolute)<=.5
+                else:accepted=med<=.005 and mx<=.025
+                if accepted:candidates.append((ident,title,unit,obs,med,mx))
     finally:book.close()
     need(len(candidates)==1,"ABS exact history column not uniquely identified: "+str(diagnostics[:20]))
     ident,title,unit,obs,med,mx=candidates[0]
@@ -75,10 +84,13 @@ def prepare(current,*,now,html_fetch=fetch_text,book_fetch=fetch_bytes):
             hits=[r for r in out["AUD"] if r["id"]==ident];need(len(hits)==1,"unique local row required");row=hits[0]
             need(row["source_file"]==ident.removesuffix("_value")+".csv" and row["unit"]==unit and row["frequency"]=="M","local identity mismatch")
             ds0=row["dates"];vs0=row["values"];need(len(ds0)==len(vs0) and ds0[-1]==row["last_date"] and vs0[-1]==row["last_value"],"local terminal mismatch")
-            old=dict(zip(ds0,vs0));html=html_fetch(url);y,m=parse_reference_period(text_from_html(html));latest=f"{y:04d}-{m:02d}"
+            old=dict(zip([str(d)[:7] for d in ds0] if kind=="unemployment" else ds0,vs0));need(len(old)==len(ds0),"duplicate local periods");html=html_fetch(url);y,m=parse_reference_period(text_from_html(html));latest=f"{y:04d}-{m:02d}"
             need(latest<now.strftime("%Y-%m") and latest>=max(old),"unclosed or regressed source month")
             link=locate(html,url,heading);raw=book_fetch(link);need(0<len(raw)<=10_000_000,"unexpected workbook size")
             sid,title,srcunit,ds,vs,med,mx=parse_book(raw,kind,old,latest)
+            if kind=="unemployment":
+                headline=parse_labour_unemployment(text_from_html(html),y,m)
+                need(abs(vs[-1]-headline)<=.05000001,"ABS headline and workbook mismatch")
             prior=row.get("current_vintage_provenance",{}).get("source_series_id")
             need(prior in (None,sid),"official series id changed")
             before=row["last_date"];changed=ds!=ds0 or vs!=vs0 or prior!=sid
