@@ -107,4 +107,28 @@ class RevisedTests(unittest.TestCase):
         payload["dimension"]["coicop18"]["category"]["index"]={"TOTAL":0}
         payload["value"]=[2.8,None,3.2,3.8,4.0]
         with self.assertRaises(ValueError):prepare_row(*k,x,NOW,source)
+    def test_mgsx_mixed_legacy_rebuilt_to_window_end(self):
+        import calendar
+        from validation.sources.gbp_ons_core import month_shift
+        k=("GBP","UK_UNEMP_RATE_history_value")
+        x=row(k)
+        months=[(f"{2022+n//12}-{n%12+1:02d}-01",4+(n%5)*0.1) for n in range(48)]
+        dates=[d[:7] for d,v in months[1:-1]]
+        values=[v for d,v in months[1:-1]]
+        values[-2:]=[months[-4][1],months[-3][1]]
+        x.update(dates=dates,values=values,last_date=dates[-1],last_value=values[-1])
+        payload={"description":{"cdid":"MGSX","title":"Unemployment rate (aged 16 and over, seasonally adjusted): %","unit":"%"},
+            "months":[{"year":d[:4],"month":calendar.month_abbr[int(d[5:7])],"value":str(v)} for d,v in months]}
+        source=lambda url:json.dumps(payload).encode()
+        self.assertEqual(prepare_row(*k,x,NOW,source)["status"],"READY")
+        self.assertEqual(x["dates"][0],month_shift(months[0][0],1)[:7])
+        self.assertEqual(x["last_date"],"2026-01")
+        self.assertEqual(x["values"],[v for d,v in months])
+        self.assertEqual(x["current_vintage_provenance"]["definition"]["period_semantics"],"ROLLING_3_MONTH_END")
+        self.assertEqual(prepare_row(*k,x,NOW,source)["status"],"NO_CHANGE")
+        payload["description"]["title"]="Male unemployment rate (aged 16 and over, seasonally adjusted): %"
+        with self.assertRaises(ValueError):prepare_row(*k,x,NOW,source)
+        payload["description"]["title"]="Unemployment rate (aged 16 and over, seasonally adjusted): %"
+        payload["months"].pop(15)
+        with self.assertRaises(ValueError):prepare_row(*k,x,NOW,source)
 if __name__=="__main__":unittest.main()
