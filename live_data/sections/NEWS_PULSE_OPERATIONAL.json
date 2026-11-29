@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-11-27",
-  "generated_at_utc": "2026-11-29T08:53:52.422464Z",
+  "generated_at_utc": "2026-11-29T15:31:42.567819Z",
   "items": [
     {
       "as_of": "2026-11-27",
@@ -285,7 +285,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-11-29T08:53:52.422464Z",
+  "last_checked_at_utc": "2026-11-29T15:31:42.567819Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1290,9 +1290,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 4,
+        "accepted_items": 3,
         "ccy": "ENERGY",
-        "entries_rejected": 29,
+        "entries_rejected": 30,
         "feed_entries_seen": 33,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
