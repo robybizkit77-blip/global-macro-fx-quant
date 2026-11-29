@@ -13,6 +13,7 @@ SOURCE=Path(__file__).resolve().parents[2]/"live_data/sections/MACRO_SERIES.json
 CONFIG={
  ("EUR","EA_UNEMP_history_value"):("EA_UNEMP_history.csv","%","UNEMP_EA21"),
  ("EUR","EA_EMPLOYMENT_history_value"):("EA_EMPLOYMENT_history.csv","Thousands of persons","EMP_DC_EA21"),
+ ("EUR","EA_HICP_HEADLINE_YOY_history_value"):("EA_HICP_HEADLINE_YOY_history.csv","% YoY","TOTAL"),
  ("EUR","EA_HICP_CORE_YOY_history_value"):("EA_HICP_CORE_YOY_history.csv","Percent YoY","TOT_X_NRG_FOOD"),
  ("EUR","EA_HICP_SERVICES_YOY_history_value"):("EA_HICP_SERVICES_YOY_history.csv","Percent YoY","SERV"),
  ("GBP","UK_CPI_CORE_YOY_history_value"):("UK_CPI_CORE_YOY_history.csv","Percent","/economy/inflationandpriceindices/timeseries/dko8/mm23"),
