@@ -150,7 +150,7 @@ def prepare_row(currency,ident,row,now,fetcher):
         require(0.8<=scale<=1.2 and max(abs(r/scale-1) for r in ratios)<=0.08,"production source overlap incompatible")
     if ident=="UK_EMPLOYMENT_RATE_history_value":
         require(all(0<v<100 for v in vs),"invalid employment percentage")
-    before=row["last_date"]
+    before=str(row["last_date"])[:7]
     old=row.get("current_vintage_provenance",{})
     changed=row["dates"]!=ds or row["values"]!=vs or old.get("definition")!=definition
     if changed:
