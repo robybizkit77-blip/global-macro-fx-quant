@@ -87,4 +87,24 @@ class RevisedTests(unittest.TestCase):
         self.assertEqual(prepare_row(*k,x,NOW,source)["status"],"NO_CHANGE")
         payload["value"]=[v*1.1 for v in values]
         with self.assertRaises(ValueError):prepare_row(*k,x,NOW,source)
+    def test_ea_headline_full_revision_and_identity(self):
+        k=("EUR","EA_HICP_HEADLINE_YOY_history_value")
+        x=row(k)
+        x.update(dates=["2026-06","2026-07","2026-08"],values=[2.8,3.0,3.2],last_date="2026-08",last_value=3.2)
+        filters={"freq":"M","unit":"RCH_A","coicop18":"TOTAL","geo":"EA"}
+        payload={"id":[*filters,"time"],"size":[*[1 for _ in filters],5],
+            "dimension":{**{k:{"category":{"index":{v:0}}} for k,v in filters.items()},
+              "time":{"category":{"index":{f"2026-{m:02d}":i for i,m in enumerate(range(6,11))}}}},
+            "value":[2.8,2.9,3.2,3.8,4.0]}
+        def source(url):
+            self.assertIn("coicop18=TOTAL",url)
+            return json.dumps(payload).encode()
+        self.assertEqual(prepare_row(*k,x,NOW,source)["status"],"READY")
+        self.assertEqual(x["values"],[2.8,2.9,3.2,3.8,4.0])
+        self.assertEqual(prepare_row(*k,x,NOW,source)["status"],"NO_CHANGE")
+        payload["dimension"]["coicop18"]["category"]["index"]={"SERV":0}
+        with self.assertRaises(ValueError):prepare_row(*k,x,NOW,source)
+        payload["dimension"]["coicop18"]["category"]["index"]={"TOTAL":0}
+        payload["value"]=[2.8,None,3.2,3.8,4.0]
+        with self.assertRaises(ValueError):prepare_row(*k,x,NOW,source)
 if __name__=="__main__":unittest.main()
