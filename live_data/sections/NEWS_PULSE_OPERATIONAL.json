@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-11-27",
-  "generated_at_utc": "2026-11-29T01:22:01.935838Z",
+  "generated_at_utc": "2026-11-29T08:53:52.422464Z",
   "items": [
     {
       "as_of": "2026-11-27",
@@ -285,7 +285,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-11-29T01:22:01.935838Z",
+  "last_checked_at_utc": "2026-11-29T08:53:52.422464Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1230,9 +1230,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 8,
+        "accepted_items": 6,
         "ccy": "GBP",
-        "entries_rejected": 42,
+        "entries_rejected": 44,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
@@ -1240,9 +1240,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 11,
+        "accepted_items": 10,
         "ccy": "JPY",
-        "entries_rejected": 36,
+        "entries_rejected": 37,
         "feed_entries_seen": 47,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
