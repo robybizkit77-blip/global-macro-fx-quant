@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-11-27",
-  "generated_at_utc": "2026-11-29T15:31:42.567819Z",
+  "generated_at_utc": "2026-11-29T17:56:36.814186Z",
   "items": [
     {
       "as_of": "2026-11-27",
@@ -285,7 +285,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-11-29T15:31:42.567819Z",
+  "last_checked_at_utc": "2026-11-29T17:56:36.814186Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1210,9 +1210,9 @@
     "source_failures": 0,
     "sources": [
       {
-        "accepted_items": 6,
+        "accepted_items": 5,
         "ccy": "USD",
-        "entries_rejected": 14,
+        "entries_rejected": 15,
         "feed_entries_seen": 20,
         "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "source": "Federal Reserve Board",
@@ -1260,9 +1260,9 @@
         "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
-        "accepted_items": 10,
+        "accepted_items": 9,
         "ccy": "CAD",
-        "entries_rejected": 0,
+        "entries_rejected": 1,
         "feed_entries_seen": 10,
         "feed_url": "https://www.bankofcanada.ca/content_type/press/feed/",
         "source": "Bank of Canada",
