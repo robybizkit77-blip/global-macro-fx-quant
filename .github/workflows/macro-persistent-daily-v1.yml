@@ -1396,7 +1396,7 @@ jobs:
           if-no-files-found: warn
 
   eur-gbp-source-proof:
-    if: github.event_name == 'pull_request' && (github.head_ref == 'fix/eur-gbp-inflation-retail-batch-20261126' || github.head_ref == 'fix/gbp-production-employment-revised-20261126' || github.head_ref == 'fix/ea-labour-period-age-20261127')
+    if: github.event_name == 'pull_request' && (github.head_ref == 'fix/eur-gbp-inflation-retail-batch-20261126' || github.head_ref == 'fix/gbp-production-employment-revised-20261126' || github.head_ref == 'fix/ea-labour-period-age-20261127' || github.head_ref == 'fix/reconcile-hicp-headline-revised-20261129')
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     permissions:
