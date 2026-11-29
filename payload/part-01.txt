@@ -14844,11 +14844,12 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-04",
         "2026-05",
         "2026-06",
-        "2026-07-01",
-        "2026-08-01",
-        "2026-09-01"
+        "2026-07",
+        "2026-08",
+        "2026-09"
       ],
       "values": [
+        3.9,
         3.8,
         3.8,
         3.7,
@@ -14931,15 +14932,31 @@ window.__GMFQ_DATA.MACRO_SERIES={
         4.9,
         4.9,
         4.9,
-        4.9,
         4.7,
         4.6
       ],
       "unit": "%",
       "frequency": "M",
       "source_file": "UK_UNEMP_RATE_history.csv",
-      "last_date": "2026-09-01",
-      "last_value": 4.6
+      "last_date": "2026-09",
+      "last_value": 4.6,
+      "current_vintage_provenance": {
+        "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
+        "source_url": "https://api.beta.ons.gov.uk/v1/data?uri=%2Femploymentandlabourmarket%2Fpeoplenotinwork%2Funemployment%2Ftimeseries%2Fmgsx%2Flms",
+        "definition": {
+          "cdid": "MGSX",
+          "dataset": "LMS",
+          "official_uri": "/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+          "title": "Unemployment rate (aged 16 and over, seasonally adjusted): %",
+          "publisher_unit": "%",
+          "legacy_period_shift_months": 1,
+          "period_semantics": "ROLLING_3_MONTH_END"
+        },
+        "source_json_sha256": "17dc5bae919c94f0cf44232766a9baecfef00db5ab9f58d1b4c52b62e14053ee",
+        "runner_first_seen_utc": "2026-11-29T23:08:44.518052+00:00",
+        "source_series_first_release_PIT_certified": false,
+        "historical_levels_may_be_revised_again": true
+      }
     },
     {
       "id": "UK_PAYE_PAYROLLED_EMPLOYEES_SA_history_value",
