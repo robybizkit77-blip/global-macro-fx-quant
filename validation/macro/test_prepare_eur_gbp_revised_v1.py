@@ -128,4 +128,7 @@ class RevisedTests(unittest.TestCase):
         self.assertEqual(prepare_row(*k,x,NOW,source)["status"],"NO_CHANGE")
         payload["description"]["title"]="Male unemployment rate (aged 16 and over, seasonally adjusted): %"
         with self.assertRaises(ValueError):prepare_row(*k,x,NOW,source)
+        payload["description"]["title"]="Unemployment rate (aged 16 and over, seasonally adjusted): %"
+        payload["months"].pop(15)
+        with self.assertRaises(ValueError):prepare_row(*k,x,NOW,source)
 if __name__=="__main__":unittest.main()
