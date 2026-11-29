@@ -1,26 +1,26 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
   "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-11-29T00:29:01.450Z",
+  "checkedAtUtc": "2026-11-29T01:24:48.889Z",
   "checkedDay": "2026-11-29",
-  "sourceCommit": "c5a5ee78922e2fa6028f15776cbd53ea1f5b064a",
+  "sourceCommit": "456e5951b3669230397fe5e8a063ddad59ca1cd7",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
-    "observed": "24f1b20269017d313be9cc0a28516e4664299edb28f67f39c5bbeee0c0869ece",
+    "observed": "baca1a8c9af3257d29ebc65745fbf0af21a43308eaca75a7efa2afdede287815",
     "prices": "7d5eb5160c7ed6f9c284f26260a686db28f747b2740be53d5cddcb33357b1e47",
     "ois": "d1928cc5e384688ba93110a6a53d582eba8b1c6b885468ff7eb17c777edffc6d",
     "rates": "60df0ad5e7c7784893c0cee4a288f09573dacd90805534db7fa302fbc8f64da3",
     "model": "836d738d5bfe5ffc23ef70c0f430c624c5550e0bcca309d34581e2cbd0813204"
   },
   "inputChanges": [
-    "ois"
+    "observed"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
   "previousFixingAsOf": "2026-11-27",
   "previousMacroAsOf": "2026-11-28",
   "fixingAsOf": "2026-11-27",
-  "macroAsOf": "2026-11-28",
+  "macroAsOf": "2026-11-29",
   "legacyMacroAsOf": "2026-09-25",
   "coverage": {
     "currencies": 8,
