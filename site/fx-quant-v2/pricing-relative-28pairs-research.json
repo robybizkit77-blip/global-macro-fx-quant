@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_FXV2_RELATIVE_PRICING_28PAIR_RESEARCH_V1",
   "pricing_source_schema": "GMFQ_FXV2_PRICING_SNAPSHOT_V1",
-  "pricing_source_content_sha256": "15e5192d2d5332f4bd391c03717f27f7dd3fbe78ca5356536d9a11640145a402",
+  "pricing_source_content_sha256": "d1928cc5e384688ba93110a6a53d582eba8b1c6b885468ff7eb17c777edffc6d",
   "pricing_source_snapshot_date": "2026-11-28",
   "calculation": "100 * (base rate percent - quote rate percent) per labeled 3m/6m/12m bucket",
   "comparability": "ARITHMETIC_ONLY_MIXED_OVERNIGHT_FUTURES_BANK_BILL_BASIS_AND_EXPIRIES",
@@ -19,8 +19,8 @@
     "currencies": 8,
     "pairs": 28,
     "horizon_comparisons": 84,
-    "same_date_comparisons": 31,
-    "mixed_date_comparisons": 53,
+    "same_date_comparisons": 33,
+    "mixed_date_comparisons": 51,
     "estimated_comparisons": 54,
     "proxy_comparisons": 21,
     "generated_fx_signals": 0,
@@ -121,9 +121,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 444.5,
+          "spread_bp": 445.0,
           "base_rate_pct": 4.83,
-          "quote_rate_pct": 0.385,
+          "quote_rate_pct": 0.38,
           "base_as_of": "2026-11-26",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 1,
@@ -141,9 +141,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 402.0,
+          "spread_bp": 401.5,
           "base_rate_pct": 4.55,
-          "quote_rate_pct": 0.53,
+          "quote_rate_pct": 0.535,
           "base_as_of": "2026-11-26",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 1,
@@ -397,9 +397,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 260.0,
+          "spread_bp": 260.5,
           "base_rate_pct": 2.985,
-          "quote_rate_pct": 0.385,
+          "quote_rate_pct": 0.38,
           "base_as_of": "2026-11-25",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 2,
@@ -417,9 +417,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 265.0,
+          "spread_bp": 264.5,
           "base_rate_pct": 3.18,
-          "quote_rate_pct": 0.53,
+          "quote_rate_pct": 0.535,
           "base_as_of": "2026-11-25",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 2,
@@ -535,8 +535,8 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": -120.0,
-          "base_rate_pct": 0.385,
+          "spread_bp": -120.5,
+          "base_rate_pct": 0.38,
           "quote_rate_pct": 1.585,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
@@ -555,8 +555,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -129.2,
-          "base_rate_pct": 0.53,
+          "spread_bp": -128.7,
+          "base_rate_pct": 0.535,
           "quote_rate_pct": 1.822,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
@@ -584,13 +584,13 @@
       "quote": "AUD",
       "horizons": {
         "3m": {
-          "spread_bp": -224.5,
-          "base_rate_pct": 2.6,
+          "spread_bp": -224.25,
+          "base_rate_pct": 2.6025,
           "quote_rate_pct": 4.845,
-          "base_as_of": "2026-11-26",
+          "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-26",
-          "date_gap_days": 0,
-          "same_date": true,
+          "date_gap_days": 1,
+          "same_date": false,
           "base_kind": "FUTURES SECONDARI",
           "quote_kind": "FUTURES",
           "base_quality": "STIMA INDICATIVA",
@@ -624,8 +624,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -151.75,
-          "base_rate_pct": 3.0325,
+          "spread_bp": -152.25,
+          "base_rate_pct": 3.0275,
           "quote_rate_pct": 4.55,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-26",
@@ -653,12 +653,12 @@
       "quote": "CAD",
       "horizons": {
         "3m": {
-          "spread_bp": -21.5,
-          "base_rate_pct": 2.6,
+          "spread_bp": -21.25,
+          "base_rate_pct": 2.6025,
           "quote_rate_pct": 2.815,
-          "base_as_of": "2026-11-26",
+          "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-25",
-          "date_gap_days": 1,
+          "date_gap_days": 2,
           "same_date": false,
           "base_kind": "FUTURES SECONDARI",
           "quote_kind": "FUTURES",
@@ -693,8 +693,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -14.75,
-          "base_rate_pct": 3.0325,
+          "spread_bp": -15.25,
+          "base_rate_pct": 3.0275,
           "quote_rate_pct": 3.18,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-25",
@@ -722,13 +722,13 @@
       "quote": "CHF",
       "horizons": {
         "3m": {
-          "spread_bp": 239.0,
-          "base_rate_pct": 2.6,
+          "spread_bp": 239.25,
+          "base_rate_pct": 2.6025,
           "quote_rate_pct": 0.21,
-          "base_as_of": "2026-11-26",
+          "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
-          "date_gap_days": 1,
-          "same_date": false,
+          "date_gap_days": 0,
+          "same_date": true,
           "base_kind": "FUTURES SECONDARI",
           "quote_kind": "FUTURES SECONDARI",
           "base_quality": "STIMA INDICATIVA",
@@ -742,9 +742,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 244.25,
+          "spread_bp": 244.75,
           "base_rate_pct": 2.8275,
-          "quote_rate_pct": 0.385,
+          "quote_rate_pct": 0.38,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 0,
@@ -762,9 +762,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 250.25,
-          "base_rate_pct": 3.0325,
-          "quote_rate_pct": 0.53,
+          "spread_bp": 249.25,
+          "base_rate_pct": 3.0275,
+          "quote_rate_pct": 0.535,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 0,
@@ -791,13 +791,13 @@
       "quote": "GBP",
       "horizons": {
         "3m": {
-          "spread_bp": -176.54,
-          "base_rate_pct": 2.6,
+          "spread_bp": -176.29,
+          "base_rate_pct": 2.6025,
           "quote_rate_pct": 4.3654,
-          "base_as_of": "2026-11-26",
+          "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-26",
-          "date_gap_days": 0,
-          "same_date": true,
+          "date_gap_days": 1,
+          "same_date": false,
           "base_kind": "FUTURES SECONDARI",
           "quote_kind": "OIS",
           "base_quality": "STIMA INDICATIVA",
@@ -831,8 +831,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -178.94,
-          "base_rate_pct": 3.0325,
+          "spread_bp": -179.44,
+          "base_rate_pct": 3.0275,
           "quote_rate_pct": 4.8219,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-26",
@@ -860,13 +860,13 @@
       "quote": "JPY",
       "horizons": {
         "3m": {
-          "spread_bp": 116.0,
-          "base_rate_pct": 2.6,
+          "spread_bp": 116.25,
+          "base_rate_pct": 2.6025,
           "quote_rate_pct": 1.44,
-          "base_as_of": "2026-11-26",
+          "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
-          "date_gap_days": 1,
-          "same_date": false,
+          "date_gap_days": 0,
+          "same_date": true,
           "base_kind": "FUTURES SECONDARI",
           "quote_kind": "FUTURES",
           "base_quality": "STIMA INDICATIVA",
@@ -900,8 +900,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 121.05,
-          "base_rate_pct": 3.0325,
+          "spread_bp": 120.55,
+          "base_rate_pct": 3.0275,
           "quote_rate_pct": 1.822,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
@@ -929,13 +929,13 @@
       "quote": "NZD",
       "horizons": {
         "3m": {
-          "spread_bp": -92.0,
-          "base_rate_pct": 2.6,
+          "spread_bp": -91.75,
+          "base_rate_pct": 2.6025,
           "quote_rate_pct": 3.52,
-          "base_as_of": "2026-11-26",
+          "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
-          "date_gap_days": 1,
-          "same_date": false,
+          "date_gap_days": 0,
+          "same_date": true,
           "base_kind": "FUTURES SECONDARI",
           "quote_kind": "PROXY FUTURES",
           "base_quality": "STIMA INDICATIVA",
@@ -969,8 +969,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -82.75,
-          "base_rate_pct": 3.0325,
+          "spread_bp": -83.25,
+          "base_rate_pct": 3.0275,
           "quote_rate_pct": 3.86,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
@@ -998,13 +998,13 @@
       "quote": "USD",
       "horizons": {
         "3m": {
-          "spread_bp": -169.0,
-          "base_rate_pct": 2.6,
+          "spread_bp": -168.75,
+          "base_rate_pct": 2.6025,
           "quote_rate_pct": 4.29,
-          "base_as_of": "2026-11-26",
+          "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
-          "date_gap_days": 1,
-          "same_date": false,
+          "date_gap_days": 0,
+          "same_date": true,
           "base_kind": "FUTURES SECONDARI",
           "quote_kind": "FUTURES SECONDARI",
           "base_quality": "STIMA INDICATIVA",
@@ -1038,8 +1038,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -154.75,
-          "base_rate_pct": 3.0325,
+          "spread_bp": -155.25,
+          "base_rate_pct": 3.0275,
           "quote_rate_pct": 4.58,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
@@ -1225,9 +1225,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 424.41,
+          "spread_bp": 424.91,
           "base_rate_pct": 4.6291,
-          "quote_rate_pct": 0.385,
+          "quote_rate_pct": 0.38,
           "base_as_of": "2026-11-26",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 1,
@@ -1245,9 +1245,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 429.19,
+          "spread_bp": 428.69,
           "base_rate_pct": 4.8219,
-          "quote_rate_pct": 0.53,
+          "quote_rate_pct": 0.535,
           "base_as_of": "2026-11-26",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 1,
@@ -1570,9 +1570,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 332.5,
+          "spread_bp": 333.0,
           "base_rate_pct": 3.71,
-          "quote_rate_pct": 0.385,
+          "quote_rate_pct": 0.38,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 0,
@@ -1590,9 +1590,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 333.0,
+          "spread_bp": 332.5,
           "base_rate_pct": 3.86,
-          "quote_rate_pct": 0.53,
+          "quote_rate_pct": 0.535,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 0,
@@ -1846,9 +1846,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 413.0,
+          "spread_bp": 413.5,
           "base_rate_pct": 4.515,
-          "quote_rate_pct": 0.385,
+          "quote_rate_pct": 0.38,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 0,
@@ -1866,9 +1866,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 405.0,
+          "spread_bp": 404.5,
           "base_rate_pct": 4.58,
-          "quote_rate_pct": 0.53,
+          "quote_rate_pct": 0.535,
           "base_as_of": "2026-11-27",
           "quote_as_of": "2026-11-27",
           "date_gap_days": 0,
