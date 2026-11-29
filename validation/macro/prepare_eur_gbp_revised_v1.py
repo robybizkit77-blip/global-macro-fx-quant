@@ -13,6 +13,7 @@ SOURCE=Path(__file__).resolve().parents[2]/"live_data/sections/MACRO_SERIES.json
 CONFIG={
  ("EUR","EA_UNEMP_history_value"):("EA_UNEMP_history.csv","%","UNEMP_EA21"),
  ("EUR","EA_EMPLOYMENT_history_value"):("EA_EMPLOYMENT_history.csv","Thousands of persons","EMP_DC_EA21"),
+ ("EUR","EA_HICP_HEADLINE_YOY_history_value"):("EA_HICP_HEADLINE_YOY_history.csv","% YoY","TOTAL"),
  ("EUR","EA_HICP_CORE_YOY_history_value"):("EA_HICP_CORE_YOY_history.csv","Percent YoY","TOT_X_NRG_FOOD"),
  ("EUR","EA_HICP_SERVICES_YOY_history_value"):("EA_HICP_SERVICES_YOY_history.csv","Percent YoY","SERV"),
  ("GBP","UK_CPI_CORE_YOY_history_value"):("UK_CPI_CORE_YOY_history.csv","Percent","/economy/inflationandpriceindices/timeseries/dko8/mm23"),
@@ -149,7 +150,7 @@ def prepare_row(currency,ident,row,now,fetcher):
         require(0.8<=scale<=1.2 and max(abs(r/scale-1) for r in ratios)<=0.08,"production source overlap incompatible")
     if ident=="UK_EMPLOYMENT_RATE_history_value":
         require(all(0<v<100 for v in vs),"invalid employment percentage")
-    before=row["last_date"]
+    before=str(row["last_date"])[:7]
     old=row.get("current_vintage_provenance",{})
     changed=row["dates"]!=ds or row["values"]!=vs or old.get("definition")!=definition
     if changed:
