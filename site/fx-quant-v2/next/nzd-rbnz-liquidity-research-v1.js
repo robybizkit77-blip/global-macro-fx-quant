@@ -1,8 +1,18 @@
 window.FXQuantNZDRBNZLiquidity = {
-  "period": "2026-09",
-  "released": "2026-10-30",
-  "next": "2026-11-30",
+  "period": "2026-10",
+  "released": "2026-11-30",
+  "next": "2026-12-23",
   "history": {
+    "2026-08": {
+      "liquidity": 26460,
+      "money": 454671,
+      "credit": 624663
+    },
+    "2026-09": {
+      "liquidity": 27036,
+      "money": 459840,
+      "credit": 630847
+    },
     "2023-10": {
       "liquidity": 53138,
       "money": 405884,
@@ -173,15 +183,10 @@ window.FXQuantNZDRBNZLiquidity = {
       "money": 458490,
       "credit": 621266
     },
-    "2026-08": {
-      "liquidity": 26460,
-      "money": 454671,
-      "credit": 624663
-    },
-    "2026-09": {
-      "liquidity": 27036,
-      "money": 459840,
-      "credit": 630847
+    "2026-10": {
+      "liquidity": 29622,
+      "money": 461497,
+      "credit": 633434
     }
   },
   "history_backfill": {
