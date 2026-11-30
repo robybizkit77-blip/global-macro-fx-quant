@@ -1,7 +1,7 @@
 {
   "currencies": {
     "AUD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-11-27",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -9,20 +9,20 @@
       "direction_vs_policy": "DOWN",
       "horizons": {
         "12m": {
-          "change_1d_bp": 1.0,
-          "change_1w_bp": -6.5,
+          "change_1d_bp": 0.0,
+          "change_1w_bp": -4.5,
           "policy_delta_bp": -30.0,
           "rate": 4.55
         },
         "3m": {
           "change_1d_bp": 0.0,
-          "change_1w_bp": 0.0,
+          "change_1w_bp": 0.5,
           "policy_delta_bp": -0.5,
           "rate": 4.845
         },
         "6m": {
-          "change_1d_bp": 1.0,
-          "change_1w_bp": 0.0,
+          "change_1d_bp": 0.0,
+          "change_1w_bp": 2.0,
           "policy_delta_bp": -2.0,
           "rate": 4.83
         }
