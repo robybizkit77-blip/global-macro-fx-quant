@@ -23,16 +23,12 @@
   "source_errors": {},
   "streams": {
     "SP500": {
-      "date": "2026-11-25",
-      "previous_date": "2026-11-24",
-      "value": 7182.78,
-      "previous": 7201.09,
-      "change_1d_pct": -0.2543,
+      "date": "2026-11-27",
+      "previous_date": "2026-11-25",
+      "value": 7297.49,
+      "previous": 7182.78,
+      "change_1d_pct": 1.597,
       "history": [
-        [
-          "2026-07-08",
-          7482.71
-        ],
         [
           "2026-07-09",
           7543.64
@@ -428,6 +424,10 @@
         [
           "2026-11-25",
           7182.78
+        ],
+        [
+          "2026-11-27",
+          7297.49
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -436,7 +436,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 5,
+      "source_age_calendar_days": 3,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
