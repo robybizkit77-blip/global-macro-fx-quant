@@ -1,19 +1,19 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
   "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-11-30T19:09:33.383Z",
+  "checkedAtUtc": "2026-11-30T19:31:01.177Z",
   "checkedDay": "2026-11-30",
-  "sourceCommit": "e9c30e3e56a6e9337d29d19d17587298ee042203",
+  "sourceCommit": "65354a9da90788e78024db7bcc3a736397e3399a",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
     "observed": "bed25e0df75f6e93283551c51dda2ca1b517f7031f2bee655eb34e5c0219c3f5",
     "prices": "80ca306f9b8b43252a94c3887d1f0488074f7ab50eaf17074ed2a82466fc86dd",
     "ois": "a68edc7ae291cfa76b1eed09f53c2b18686b20b54fcc3e536f4de5e271a1fcde",
-    "rates": "47cb9e840d5c969b3a060517deaab6d2da30ffa1f24158f16aac7fbcb4cb6a29",
+    "rates": "39353ec4cb284c237b380e170e16b3db778c8ffac8b354798851991549e1c894",
     "model": "6e3c47407233806a595c37432ee9d3cdc171e46563149babca6f0e8715a8fba9"
   },
   "inputChanges": [
-    "ois"
+    "rates"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
@@ -30,7 +30,41 @@
   },
   "changedPairs": [],
   "changedRanks": [],
-  "factorChanges": [],
+  "factorChanges": [
+    {
+      "ccy": "EUR",
+      "rank": {
+        "previous": 7,
+        "current": 7
+      },
+      "changes": {
+        "score": {
+          "previous": -0.535714,
+          "current": -0.385714,
+          "delta": 0.15
+        },
+        "macroScore": {
+          "previous": -0.6,
+          "current": -0.6,
+          "delta": 0
+        },
+        "policyScore": {
+          "previous": -0.5,
+          "current": 0,
+          "delta": 0.5
+        },
+        "priceScore": {
+          "previous": -0.428571,
+          "current": -0.428571,
+          "delta": 0
+        }
+      },
+      "monetaryQuality": {
+        "previous": "PROXY",
+        "current": "PROXY"
+      }
+    }
+  ],
   "currencies": [
     {
       "ccy": "AUD",
@@ -68,12 +102,12 @@
     {
       "ccy": "EUR",
       "rank": 7,
-      "score": -0.535714,
+      "score": -0.385714,
       "macroScore": -0.6,
-      "policyScore": -0.5,
+      "policyScore": 0,
       "priceScore": -0.428571,
       "monetaryQuality": "PROXY",
-      "monetaryAsOf": "2026-11-26",
+      "monetaryAsOf": "2026-11-27",
       "partial": true
     },
     {
