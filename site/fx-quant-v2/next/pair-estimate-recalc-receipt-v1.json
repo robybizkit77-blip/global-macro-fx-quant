@@ -1,20 +1,20 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
   "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-11-30T07:59:04.146Z",
+  "checkedAtUtc": "2026-11-30T11:45:34.574Z",
   "checkedDay": "2026-11-30",
-  "sourceCommit": "87ca5334339cf7e4361715db83fc1684dbf3ffab",
+  "sourceCommit": "431a8ac4044f6102e3df36d3c174a1a01f8149d4",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
     "observed": "bed25e0df75f6e93283551c51dda2ca1b517f7031f2bee655eb34e5c0219c3f5",
     "prices": "7d5eb5160c7ed6f9c284f26260a686db28f747b2740be53d5cddcb33357b1e47",
-    "ois": "7917c98ae5d53a6bf0ec444567195ac983089f337ca17a4893a8a0d6d9f771a9",
+    "ois": "50134e75716c7d8b3184e9b0e327737b15ecc346545e20bd09a4e09b57c09370",
     "rates": "47cb9e840d5c969b3a060517deaab6d2da30ffa1f24158f16aac7fbcb4cb6a29",
-    "model": "836d738d5bfe5ffc23ef70c0f430c624c5550e0bcca309d34581e2cbd0813204"
+    "model": "362bbca73f04fbaaa9b569991062c0b3100ba880ffad1f1a2ba12fed9ce51699"
   },
   "inputChanges": [
     "ois",
-    "rates"
+    "model"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
