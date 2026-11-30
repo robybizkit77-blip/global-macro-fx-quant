@@ -1,14 +1,14 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
   "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-11-30T18:44:32.749Z",
+  "checkedAtUtc": "2026-11-30T19:09:33.383Z",
   "checkedDay": "2026-11-30",
-  "sourceCommit": "d14deddfdea1202aad72cff47950dde2a0ec30b0",
+  "sourceCommit": "e9c30e3e56a6e9337d29d19d17587298ee042203",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
     "observed": "bed25e0df75f6e93283551c51dda2ca1b517f7031f2bee655eb34e5c0219c3f5",
     "prices": "80ca306f9b8b43252a94c3887d1f0488074f7ab50eaf17074ed2a82466fc86dd",
-    "ois": "0a1f21f8611bd9e436a135c978d14a829dc3f3496c08e13e3120edad50802c98",
+    "ois": "a68edc7ae291cfa76b1eed09f53c2b18686b20b54fcc3e536f4de5e271a1fcde",
     "rates": "47cb9e840d5c969b3a060517deaab6d2da30ffa1f24158f16aac7fbcb4cb6a29",
     "model": "6e3c47407233806a595c37432ee9d3cdc171e46563149babca6f0e8715a8fba9"
   },
@@ -40,7 +40,7 @@
       "policyScore": 0,
       "priceScore": -1,
       "monetaryQuality": "UFFICIALE",
-      "monetaryAsOf": "2026-11-27",
+      "monetaryAsOf": "2026-11-30",
       "partial": false
     },
     {
