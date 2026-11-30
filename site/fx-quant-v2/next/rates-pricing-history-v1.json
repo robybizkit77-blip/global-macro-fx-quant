@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_NEXT_G8_PRICING_HISTORY_V1",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "eligible_for_fx_engine": false,
   "eligible_for_backtests_as_official_ois": false,
   "official_ois_created": false,
@@ -222,6 +222,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-27T09:55:05.426624Z"
+          },
+          {
+            "date": "2026-11-30",
+            "rate": 4.3,
+            "contract": "ZQG2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-11-30T11:45:22.225159Z"
           }
         ],
         "6m": [
@@ -416,6 +424,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-27T10:47:35.280498Z"
+          },
+          {
+            "date": "2026-11-30",
+            "rate": 4.525,
+            "contract": "ZQK2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-11-30T11:45:22.225159Z"
           }
         ],
         "12m": [
@@ -637,9 +653,31 @@
           }
         ]
       },
-      "latest_date": "2026-11-27",
-      "observed_dates": 27,
-      "derived_reference_points": 0
+      "latest_date": "2026-11-30",
+      "observed_dates": 28,
+      "derived_reference_points": 0,
+      "estimated_roll_momentum": {
+        "20": {
+          "from": "2026-11-02",
+          "to": "2026-11-30",
+          "roll_date": "2026-11-18",
+          "old_contract": "ZQJ2027",
+          "new_contract": "ZQK2027",
+          "start_rate": 4.28,
+          "old_roll_rate": 4.495,
+          "new_roll_rate": 4.55,
+          "end_rate": 4.525,
+          "old_move_bp": 21.5,
+          "new_move_bp": -2.5,
+          "change_bp": 19.0,
+          "capture_gap_hours": 4.804,
+          "old_capture_utc": "2026-11-18T21:50:30.443447Z",
+          "new_capture_utc": "2026-11-19T02:38:45.888047Z",
+          "basis": "ESTIMATED_SINGLE_ROLL_SAME_SOURCE_NOT_SYNCHRONIZED",
+          "official_ois_created": false,
+          "fx_engine_effect": "NONE"
+        }
+      }
     },
     "EUR": {
       "kind": "FUTURES SECONDARI",
@@ -4026,7 +4064,7 @@
         "current_rate": 3.71,
         "change_bp": -19.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261030ZFT.htm",
-        "source_sha256": "29a82f7018801a2c0d84b211e782e667c9d0e2edcf547817098b182b17b25739",
+        "source_sha256": "2817dcde1e7bda1aba27eb80cb2ddddf9f856c546584df7af0bc5d53fcaa9800",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
