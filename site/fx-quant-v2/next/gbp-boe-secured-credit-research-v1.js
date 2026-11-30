@@ -20,9 +20,8 @@
  "first_release_pit_verified": false,
  "eligible_for_fx_core": false,
  "eligible_for_backtest": false,
- "last_checked_rome": "2026-11-24",
+ "last_checked_rome": "2026-11-30",
  "dates": [
-  "2022-10",
   "2022-11",
   "2022-12",
   "2023-01",
@@ -69,10 +68,10 @@
   "2026-06",
   "2026-07",
   "2026-08",
-  "2026-09"
+  "2026-09",
+  "2026-10"
  ],
  "values": [
-  3.9,
   3.8,
   3.7,
   3.4,
@@ -119,9 +118,10 @@
   3.6,
   3.6,
   3.6,
+  3.4,
   3.4
  ],
- "last_observation": "2026-09",
+ "last_observation": "2026-10",
  "official_july_overlap_revision_pp": 0.0,
  "official_september_overlap_revision_pp": 0.0,
  "inference": "Tasso annuo crescita prestiti garantiti alle famiglie; variazioni = punti percentuali. Non nuovi prestiti, riserve BoE, credito alle imprese né trade GBP.",
