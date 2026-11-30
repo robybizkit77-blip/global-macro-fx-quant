@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-11-30",
-  "generated_at_utc": "2026-11-30T19:09:41.042767Z",
+  "generated_at_utc": "2026-11-30T21:22:21.160893Z",
   "items": [
     {
       "as_of": "2026-11-30",
@@ -26,6 +26,18 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "USD/JPY: +0.06% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-11-30",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "USD",
+      "confidence": "A",
+      "detail": "Fra 2026-11-27 e 2026-11-30; 2Y 4.740%, 10Y 4.930%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-11-27",
+      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-11-30",
+      "title": "USD: governativo 2Y +5.0 pb, 10Y -1.0 pb"
     },
     {
       "as_of": "2026-11-30",
@@ -71,6 +83,19 @@
       "category": "MARKET_EQUITY_CLOSE",
       "ccy": "",
       "confidence": "B",
+      "detail": "Livello 7297.49; confronto con chiusura 2026-11-25. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "HIGH",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-11-25",
+      "source": "S&P Dow Jones Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "title": "S&P 500: +1.60% nella chiusura del 2026-11-27"
+    },
+    {
+      "as_of": "2026-11-27",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
       "detail": "Livello 24129.50; confronto con chiusura 2026-11-25. Dato di mercato storico, non prova di un evento causale o di flussi.",
       "importance": "HIGH",
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -89,18 +114,6 @@
       "quality": "OFFICIAL_CERTIFIED",
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
       "title": "GBP: repricing OIS più hawkish (+3.4 bp 12M in 1D)"
-    },
-    {
-      "as_of": "2026-11-27",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "USD",
-      "confidence": "A",
-      "detail": "Fra 2026-11-25 e 2026-11-27; 2Y 4.690%, 10Y 4.940%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-11-25",
-      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-11-27",
-      "title": "USD: governativo 2Y +8.0 pb, 10Y +9.0 pb"
     },
     {
       "as_of": "2026-11-27",
@@ -144,6 +157,18 @@
     {
       "as_of": "2026-11-27",
       "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "EUR",
+      "confidence": "A",
+      "detail": "Fra 2026-11-26 e 2026-11-27; 2Y 3.016%, 10Y 3.305%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-11-26",
+      "source": "European Central Bank · AAA Svensson spot curve · 2026-11-27",
+      "title": "EUR: governativo 2Y -1.5 pb, 10Y -0.0 pb"
+    },
+    {
+      "as_of": "2026-11-27",
+      "category": "MARKET_GOVERNMENT_RATES",
       "ccy": "JPY",
       "confidence": "A",
       "detail": "Fra 2026-11-26 e 2026-11-27; 2Y 1.761%, 10Y 2.709%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
@@ -152,18 +177,6 @@
       "reference_previous_date": "2026-11-26",
       "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-11-27",
       "title": "JPY: governativo 2Y +1.4 pb, 10Y +0.5 pb"
-    },
-    {
-      "as_of": "2026-11-26",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "EUR",
-      "confidence": "A",
-      "detail": "Fra 2026-11-25 e 2026-11-26; 2Y 3.031%, 10Y 3.305%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-11-25",
-      "source": "European Central Bank · AAA Svensson spot curve · 2026-11-26",
-      "title": "EUR: governativo 2Y +6.2 pb, 10Y +4.6 pb"
     },
     {
       "as_of": "2026-11-25",
@@ -262,19 +275,6 @@
     },
     {
       "as_of": "2026-11-25",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 7182.78; confronto con chiusura 2026-11-24. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-11-24",
-      "source": "S&P Dow Jones Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "title": "S&P 500: -0.25% nella chiusura del 2026-11-25"
-    },
-    {
-      "as_of": "2026-11-25",
       "category": "FUTURES_IMPLIED_REPRICING",
       "ccy": "CAD",
       "confidence": "A",
@@ -285,7 +285,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-11-30T19:09:41.042767Z",
+  "last_checked_at_utc": "2026-11-30T21:22:21.160893Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -502,13 +502,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-11-26",
+            "date": "2026-11-27",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-11-26",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-11-27",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.0307478957
+            "yield_2y_pct": 3.0156630567
           }
         },
         "source": "Banca centrale europea",
@@ -590,13 +590,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-11-26",
+            "date": "2026-11-27",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-11-26",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-11-27",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.0307478957
+            "yield_2y_pct": 3.0156630567
           }
         },
         "source": "Banca centrale europea",
@@ -645,13 +645,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-11-26",
+            "date": "2026-11-27",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-11-26",
+            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-11-27",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.6605063283938675
+            "yield_2y_pct": 4.666633765206702
           }
         },
         "source": "Bank of England",
@@ -850,13 +850,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-11-26",
+            "date": "2026-11-27",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-11-26",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-11-27",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.6605063283938675
+            "yield_2y_pct": 4.666633765206702
           }
         },
         "source": "Bank of England",
@@ -905,13 +905,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-11-26",
+            "date": "2026-11-27",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-11-26",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-11-27",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.23
+            "yield_2y_pct": 3.27
           }
         },
         "source": "Bank of Canada",
@@ -953,13 +953,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-11-27",
+            "date": "2026-11-30",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-11-27",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-11-30",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.69
+            "yield_2y_pct": 4.74
           }
         },
         "source": "Federal Reserve Board",
@@ -1001,13 +1001,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-11-27",
+            "date": "2026-11-30",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-11-27",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-11-30",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.69
+            "yield_2y_pct": 4.74
           }
         },
         "source": "Federal Reserve Board",
@@ -1056,13 +1056,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-11-26",
+            "date": "2026-11-27",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-11-26",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-11-27",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.23
+            "yield_2y_pct": 3.27
           }
         },
         "source": "Bank of Canada",
@@ -1182,9 +1182,9 @@
     "source_failures": 0,
     "sources": [
       {
-        "accepted_items": 4,
+        "accepted_items": 3,
         "ccy": "USD",
-        "entries_rejected": 16,
+        "entries_rejected": 17,
         "feed_entries_seen": 20,
         "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "source": "Federal Reserve Board",
