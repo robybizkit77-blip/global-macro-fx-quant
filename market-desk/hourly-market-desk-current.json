@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-11-30T19:10:22.028598Z",
-  "edition_time_rome": "2026-11-30 20:10",
-  "material_digest": "12ff85820c1f0e3cb2c094f254e738c7592c855e75eb0f6105a5521c1395ea82",
+  "generated_at_utc": "2026-11-30T23:28:05.598655Z",
+  "edition_time_rome": "2026-12-01 00:28",
+  "material_digest": "1add77ceaaacd71fc3705ffadef6cc176c9572b28fa2f3a1dd2bee768dbeaf69",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -63,7 +63,7 @@
     {
       "headline": "California is a large and changing fuel market",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-11-30",
       "event_date": "2026-11-30",
       "market_area": "ENERGIA",
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-11-30",
-      "rss_checked_at_utc": "2026-11-30T19:10:22.028598Z",
+      "rss_checked_at_utc": "2026-11-30T23:28:05.598655Z",
       "commodities": "2026-11-27"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-11-30T19:10:22.028598Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "12ff85820c1f0e3cb2c094f254e738c7592c855e75eb0f6105a5521c1395ea82"
+    },
     {
       "generated_at_utc": "2026-11-30T15:38:37.126945Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-11-26T22:39:07.191877Z",
       "headline": "Dollaro in calo",
       "material_digest": "101fb33016e7336a52b409f33d2e63fbe9c8743f7e7827754d426f8155454cb7"
-    },
-    {
-      "generated_at_utc": "2026-11-26T19:06:39.450143Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "4b6f6581acd0e43d0f51ff28bfa006ffc2ee70b6974f08a16bfee57f0226cfc4"
     }
   ]
 }
