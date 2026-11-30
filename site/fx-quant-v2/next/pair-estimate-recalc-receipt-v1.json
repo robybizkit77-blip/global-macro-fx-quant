@@ -1,24 +1,25 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
   "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-11-29T23:02:47.660Z",
+  "checkedAtUtc": "2026-11-30T07:59:04.146Z",
   "checkedDay": "2026-11-30",
-  "sourceCommit": "9350331e10868d6c730f68a380aba99d257aa080",
+  "sourceCommit": "87ca5334339cf7e4361715db83fc1684dbf3ffab",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
     "observed": "bed25e0df75f6e93283551c51dda2ca1b517f7031f2bee655eb34e5c0219c3f5",
     "prices": "7d5eb5160c7ed6f9c284f26260a686db28f747b2740be53d5cddcb33357b1e47",
-    "ois": "d1928cc5e384688ba93110a6a53d582eba8b1c6b885468ff7eb17c777edffc6d",
-    "rates": "60df0ad5e7c7784893c0cee4a288f09573dacd90805534db7fa302fbc8f64da3",
+    "ois": "7917c98ae5d53a6bf0ec444567195ac983089f337ca17a4893a8a0d6d9f771a9",
+    "rates": "47cb9e840d5c969b3a060517deaab6d2da30ffa1f24158f16aac7fbcb4cb6a29",
     "model": "836d738d5bfe5ffc23ef70c0f430c624c5550e0bcca309d34581e2cbd0813204"
   },
   "inputChanges": [
-    "observed"
+    "ois",
+    "rates"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
   "previousFixingAsOf": "2026-11-27",
-  "previousMacroAsOf": "2026-11-29",
+  "previousMacroAsOf": "2026-11-30",
   "fixingAsOf": "2026-11-27",
   "macroAsOf": "2026-11-30",
   "legacyMacroAsOf": "2026-09-25",
@@ -40,7 +41,7 @@
       "policyScore": 0,
       "priceScore": -1,
       "monetaryQuality": "UFFICIALE",
-      "monetaryAsOf": "2026-11-26",
+      "monetaryAsOf": "2026-11-27",
       "partial": false
     },
     {
