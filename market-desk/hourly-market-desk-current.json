@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-11-30T08:50:40.713135Z",
-  "edition_time_rome": "2026-11-30 09:50",
-  "material_digest": "46fd34e0880744464730b5f8fa3eee9b55ae78c3dbfffbe4067be99dc2d66e85",
+  "generated_at_utc": "2026-11-30T10:15:51.869146Z",
+  "edition_time_rome": "2026-11-30 11:15",
+  "material_digest": "6057eb1cc07183b9b8fb4041e8317d1f87c62388eb9703b60c3831abb93554be",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -60,6 +60,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +2,94% al 27 novembre. WTI −0,72% al 27 novembre."
     },
     {
+      "headline": "Piero Cipollone: Interview with The Asian Banker",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "NEWS",
+      "published_date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "Boris Vujčić: Interview with Kurier",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
       "kind": "FOLLOW_UP",
@@ -68,18 +80,6 @@
       "market_area": "BANCHE CENTRALI",
       "sources": [
         "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
-      ],
-      "evidence": ""
-    },
-    {
-      "headline": "Global electricity generation more than doubled from 2000 to 2025",
-      "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-11-27",
-      "event_date": "2026-11-27",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68525"
       ],
       "evidence": ""
     }
@@ -97,13 +97,13 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68525"
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-11-27",
-      "rss_checked_at_utc": "2026-11-30T08:50:40.713135Z",
+      "rss_checked_at_utc": "2026-11-30T10:15:51.869146Z",
       "commodities": "2026-11-27"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-11-30T08:50:40.713135Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "46fd34e0880744464730b5f8fa3eee9b55ae78c3dbfffbe4067be99dc2d66e85"
+    },
     {
       "generated_at_utc": "2026-11-30T01:57:48.761658Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-11-26T08:29:41.467850Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "b81e8d7e708ea72725592fffe6155a57a9abb2dcf4b3d27fb416008ea6575480"
-    },
-    {
-      "generated_at_utc": "2026-11-26T05:58:59.327872Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "e0f6f9b5bffbf47274a396bc61c05a05483a1100f9ac3bf0dc76019e02cabb45"
     }
   ]
 }
