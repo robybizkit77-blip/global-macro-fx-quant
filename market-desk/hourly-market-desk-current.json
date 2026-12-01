@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-01T06:52:02.899010Z",
-  "edition_time_rome": "2026-12-01 07:52",
-  "material_digest": "aaee466b763598d085ecbc19fcd03394a1e874707c05a86a3afe3ba980ef99fc",
+  "generated_at_utc": "2026-12-01T11:01:15.832424Z",
+  "edition_time_rome": "2026-12-01 12:01",
+  "material_digest": "92d71cbbba5fff03504cb17e56f35d0b2fac80d6e653b7a2ffacf20d1ca94b4c",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -60,6 +60,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro −0,56% al 1 dicembre. WTI −0,72% al 27 novembre."
     },
     {
+      "headline": "Piero Cipollone: Interview with The Banker",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "NEWS",
+      "published_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "California is a large and changing fuel market",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
       "kind": "FOLLOW_UP",
@@ -68,18 +80,6 @@
       "market_area": "ENERGIA",
       "sources": [
         "https://www.eia.gov/todayinenergy/detail.php?id=68544"
-      ],
-      "evidence": ""
-    },
-    {
-      "headline": "Piero Cipollone: Interview with The Asian Banker",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-11-30",
-      "event_date": "2026-11-30",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
       ],
       "evidence": ""
     }
@@ -96,14 +96,14 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www.eia.gov/todayinenergy/detail.php?id=68544"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-11-30",
-      "rss_checked_at_utc": "2026-12-01T06:52:02.899010Z",
+      "rss_checked_at_utc": "2026-12-01T11:01:15.832424Z",
       "commodities": "2026-12-01"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-01T06:52:02.899010Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "aaee466b763598d085ecbc19fcd03394a1e874707c05a86a3afe3ba980ef99fc"
+    },
     {
       "generated_at_utc": "2026-11-30T23:28:05.598655Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-11-27T02:15:55.333089Z",
       "headline": "Dollaro in calo",
       "material_digest": "fad8632d9cffe08b625f5f0d16e876416ddb2041512823894d44501ace50f048"
-    },
-    {
-      "generated_at_utc": "2026-11-26T23:06:03.782748Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "893c29b527d05ea5b7a4b8247d5560f491c3d34dce02966c81d9959ec0766337"
     }
   ]
 }
