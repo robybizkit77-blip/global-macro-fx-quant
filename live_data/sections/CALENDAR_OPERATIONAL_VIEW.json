@@ -5,8 +5,8 @@
     "g8_total": 8,
     "macro_ccy_coverage": 8,
     "previous_only_events": 0,
-    "upcoming_macro_events": 64,
-    "upcoming_total_events": 72
+    "upcoming_macro_events": 65,
+    "upcoming_total_events": 73
   },
   "events": [
     {
@@ -407,6 +407,22 @@
       "time_local": "09:00",
       "timezone": "Europe/Zurich",
       "title": "Swiss GDP flash"
+    },
+    {
+      "ccy": "GBP",
+      "consensus_status": "NOT_PRESENT",
+      "date": "2027-02-17",
+      "event_type": "INFLATION",
+      "importance": "HIGH",
+      "quality": "OFFICIAL_CALENDAR",
+      "reference_period": "January 2027",
+      "source_family": "ONS",
+      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
+      "source_url": "https://www.ons.gov.uk/releases/consumerpriceinflationukjanuary2027",
+      "status": "UPCOMING",
+      "time_local": "07:00",
+      "timezone": "Europe/London",
+      "title": "Consumer price inflation, UK"
     },
     {
       "ccy": "JPY",
@@ -1145,8 +1161,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-11-30T23:27:14.757807Z",
-  "last_checked_at_utc": "2026-11-30T23:27:14.757807Z",
+  "generated_at_utc": "2026-12-01T07:52:22.477944Z",
+  "last_checked_at_utc": "2026-12-01T07:52:22.477944Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",

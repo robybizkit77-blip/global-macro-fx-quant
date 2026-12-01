@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_MACRO_RELEASE_OFFICIAL_SEED_V1",
   "status": "ACTIVE_VERIFIED_SEED",
-  "as_of": "2026-11-25",
+  "as_of": "2026-12-01",
   "consensus": "NOT_INCLUDED",
   "events": [
     {
@@ -1242,6 +1242,19 @@
       "quality": "OFFICIAL_CONFIRMED",
       "source_family": "Statistics Bureau of Japan",
       "source_url": "https://www.stat.go.jp/english/data/cpi/1582.html"
+    },
+    {
+      "ccy": "GBP",
+      "date": "2027-02-17",
+      "time_local": "07:00",
+      "timezone": "Europe/London",
+      "event_type": "INFLATION",
+      "title": "Consumer price inflation, UK",
+      "reference_period": "January 2027",
+      "importance": "HIGH",
+      "quality": "OFFICIAL_CALENDAR",
+      "source_family": "ONS",
+      "source_url": "https://www.ons.gov.uk/releases/consumerpriceinflationukjanuary2027"
     }
   ]
 }
