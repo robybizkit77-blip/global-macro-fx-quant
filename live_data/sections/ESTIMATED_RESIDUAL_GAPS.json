@@ -459,10 +459,10 @@
     "GOLD.market_proxy": {
       "status": "MARKET_PROXY_ACTIVE_SECONDARY",
       "confidence": "B_FOR_DIRECTION_ONLY",
-      "proxy_as_of": "2026-11-27",
-      "value": 3639.6001,
-      "change_1d_pct": 2.9357,
-      "change_1w_pct": -1.2454,
+      "proxy_as_of": "2026-12-01",
+      "value": 3645.3999,
+      "change_1d_pct": -0.5565,
+      "change_1w_pct": -0.1643,
       "source": "Yahoo Finance public chart JSON · COMEX Gold Futures (GC=F)",
       "source_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "vendor_symbol": "GC=F",
@@ -471,7 +471,7 @@
       "exchange_name": "CMX",
       "instrument_type": "FUTURE",
       "observation_count_1mo": 22,
-      "fetched_at_utc": "2026-11-28T20:37:43.802820Z",
+      "fetched_at_utc": "2026-12-01T03:16:29.755601Z",
       "official_canonical_untouched": true,
       "interpretation": "Informational delayed futures market proxy, not LBMA Gold Price, not physical spot, not certified exchange settlement, and not eligible for canonical Gold history, core, signals, sizing or official backtests."
     },
