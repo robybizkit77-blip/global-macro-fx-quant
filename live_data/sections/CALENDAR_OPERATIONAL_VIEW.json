@@ -908,22 +908,6 @@
       "ccy": "CHF",
       "consensus_status": "NOT_PRESENT",
       "date": "2027-09-02",
-      "event_type": "INFLATION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CALENDAR",
-      "reference_period": "August 2027",
-      "source_family": "FSO",
-      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
-      "source_url": "https://statistik.admin.ch/en/agenda/2027-645",
-      "status": "UPCOMING",
-      "time_local": "08:30",
-      "timezone": "Europe/Zurich",
-      "title": "Swiss Consumer Price Index"
-    },
-    {
-      "ccy": "CHF",
-      "consensus_status": "NOT_PRESENT",
-      "date": "2027-09-06",
       "event_type": "GROWTH",
       "importance": "HIGH",
       "quality": "OFFICIAL_PROVISIONAL",
@@ -935,6 +919,22 @@
       "time_local": "09:00",
       "timezone": "Europe/Zurich",
       "title": "Swiss quarterly GDP"
+    },
+    {
+      "ccy": "CHF",
+      "consensus_status": "NOT_PRESENT",
+      "date": "2027-09-02",
+      "event_type": "INFLATION",
+      "importance": "HIGH",
+      "quality": "OFFICIAL_CALENDAR",
+      "reference_period": "August 2027",
+      "source_family": "FSO",
+      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
+      "source_url": "https://statistik.admin.ch/en/agenda/2027-645",
+      "status": "UPCOMING",
+      "time_local": "08:30",
+      "timezone": "Europe/Zurich",
+      "title": "Swiss Consumer Price Index"
     },
     {
       "ccy": "USD",
@@ -1161,8 +1161,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-01T07:52:22.477944Z",
-  "last_checked_at_utc": "2026-12-01T07:52:22.477944Z",
+  "generated_at_utc": "2026-12-01T16:12:32.071271Z",
+  "last_checked_at_utc": "2026-12-01T16:12:32.071271Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
