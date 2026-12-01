@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-01T11:01:15.832424Z",
-  "edition_time_rome": "2026-12-01 12:01",
-  "material_digest": "92d71cbbba5fff03504cb17e56f35d0b2fac80d6e653b7a2ffacf20d1ca94b4c",
+  "generated_at_utc": "2026-12-01T13:02:05.617438Z",
+  "edition_time_rome": "2026-12-01 14:02",
+  "material_digest": "e3a39d880b8af75fac8333148b497a0a1be276ecb3009d1c8690f8ae9a95026b",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -47,8 +47,8 @@
       "evidence": "Alla chiusura del 30 novembre, S&P 500 +0,65% e VIX −1,85 punti."
     },
     {
-      "headline": "L’oro scende",
-      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
+      "headline": "Oro e petrolio in rialzo",
+      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-01",
       "event_date": "2026-12-01",
@@ -57,12 +57,12 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −0,56% al 1 dicembre. WTI −0,72% al 27 novembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,48% al 1 dicembre. WTI +1,17% al 1 dicembre."
     },
     {
       "headline": "Piero Cipollone: Interview with The Banker",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-01",
       "event_date": "2026-12-01",
       "market_area": "BANCHE CENTRALI",
@@ -86,7 +86,7 @@
   ],
   "desk_judgment": "Il 30 novembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 30 novembre, Wall Street ha guadagnato terreno.",
   "fx_implications": "Il 2 dicembre alle 08:30 italiane escono i prezzi al consumo in Svizzera. Per CHF conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 1 dicembre l’oro scende.",
+  "what_changed": "Nei proxy futures del 1 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-11-30",
-      "rss_checked_at_utc": "2026-12-01T11:01:15.832424Z",
+      "rss_checked_at_utc": "2026-12-01T13:02:05.617438Z",
       "commodities": "2026-12-01"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-01T11:01:15.832424Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "92d71cbbba5fff03504cb17e56f35d0b2fac80d6e653b7a2ffacf20d1ca94b4c"
+    },
     {
       "generated_at_utc": "2026-12-01T06:52:02.899010Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-11-27T04:23:05.428389Z",
       "headline": "Dollaro in calo",
       "material_digest": "35fd4c11d4259e6c0bbb20058908d86cf05ae5905631a836f45d81fe78a65049"
-    },
-    {
-      "generated_at_utc": "2026-11-27T02:15:55.333089Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "fad8632d9cffe08b625f5f0d16e876416ddb2041512823894d44501ace50f048"
     }
   ]
 }
