@@ -217,16 +217,16 @@
       "status": "MARKET_PROXY_ACTIVE_SECONDARY",
       "confidence": "B_FOR_DIRECTION_ONLY",
       "proxy_as_of": "2026-12-01",
-      "value": 89.4,
-      "change_1d_pct": -6.544,
-      "change_1w_pct": 0.0336,
+      "value": 89.76,
+      "change_1d_pct": -6.1677,
+      "change_1w_pct": 0.4364,
       "source": "Yahoo Finance public chart JSON · Brent Crude Oil Last Day Financial Futures (BZ=F)",
       "source_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F",
       "vendor_symbol": "BZ=F",
       "currency": "USD",
       "exchange_name": "NYM",
       "instrument_type": "FUTURE",
-      "fetched_at_utc": "2026-12-01T10:57:35.899907Z",
+      "fetched_at_utc": "2026-12-01T12:21:04.551557Z",
       "official_canonical_untouched": true,
       "same_date_source_vintages": [
         {
@@ -451,9 +451,22 @@
           "prior_change_1w_pct": -1.2394,
           "new_change_1w_pct": 3.7617,
           "interpretation": "Vendor snapshot changed; not a new market session or official settlement revision."
+        },
+        {
+          "kind": "SECONDARY_SAME_DATE_SNAPSHOT_DIFFERENCE",
+          "market_date": "2026-12-01",
+          "prior_fetched_at_utc": "2026-12-01T10:57:35.899907Z",
+          "new_fetched_at_utc": "2026-12-01T12:21:04.551557Z",
+          "prior_value": 89.4,
+          "new_value": 89.76,
+          "prior_change_1d_pct": -6.544,
+          "new_change_1d_pct": -6.1677,
+          "prior_change_1w_pct": 0.0336,
+          "new_change_1w_pct": 0.4364,
+          "interpretation": "Vendor snapshot changed; not a new market session or official settlement revision."
         }
       ],
-      "vintage_audit_count": 17,
+      "vintage_audit_count": 18,
       "interpretation": "Secondary futures market proxy for live Brent level/direction only. It does not replace canonical EIA Brent spot, does not certify ICE history, and has no Core/backtest effect."
     },
     "GOLD.market_proxy": {
