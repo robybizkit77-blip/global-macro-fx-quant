@@ -4,11 +4,11 @@
   "quality": "SNB_OFFICIAL_OBSERVED_HISTORICAL_RESEARCH",
   "source": "Swiss National Bank, Confederation spot yields, 2J / 10J",
   "source_url": "https://data.snb.ch/api/cube/rendeiduebd/data/json/en",
-  "source_response_sha256": "ee9769099355e55277be5456ae565c037f7d029051afd7dad69a40e5f10db0de",
+  "source_response_sha256": "f7847f56634b5fb6795d594049a6f04fe53752445ad6bad0738e5fd7dfedd198",
   "source_latest_vintage_not_point_in_time": true,
   "anchor_date": "2026-09-30",
-  "last_observation_date": "2026-10-30",
-  "observation_count": 23,
+  "last_observation_date": "2026-11-30",
+  "observation_count": 44,
   "observations": [
     {
       "date": "2026-09-30",
@@ -147,6 +147,132 @@
       "2Y": 0.238,
       "10Y": 0.505,
       "curve_bp": 26.7
+    },
+    {
+      "date": "2026-11-02",
+      "2Y": 0.235,
+      "10Y": 0.492,
+      "curve_bp": 25.7
+    },
+    {
+      "date": "2026-11-03",
+      "2Y": 0.255,
+      "10Y": 0.509,
+      "curve_bp": 25.4
+    },
+    {
+      "date": "2026-11-04",
+      "2Y": 0.263,
+      "10Y": 0.525,
+      "curve_bp": 26.2
+    },
+    {
+      "date": "2026-11-05",
+      "2Y": 0.236,
+      "10Y": 0.475,
+      "curve_bp": 23.9
+    },
+    {
+      "date": "2026-11-06",
+      "2Y": 0.178,
+      "10Y": 0.45,
+      "curve_bp": 27.2
+    },
+    {
+      "date": "2026-11-09",
+      "2Y": 0.185,
+      "10Y": 0.459,
+      "curve_bp": 27.4
+    },
+    {
+      "date": "2026-11-10",
+      "2Y": 0.224,
+      "10Y": 0.47,
+      "curve_bp": 24.6
+    },
+    {
+      "date": "2026-11-11",
+      "2Y": 0.277,
+      "10Y": 0.529,
+      "curve_bp": 25.2
+    },
+    {
+      "date": "2026-11-12",
+      "2Y": 0.308,
+      "10Y": 0.524,
+      "curve_bp": 21.6
+    },
+    {
+      "date": "2026-11-13",
+      "2Y": 0.351,
+      "10Y": 0.593,
+      "curve_bp": 24.2
+    },
+    {
+      "date": "2026-11-16",
+      "2Y": 0.335,
+      "10Y": 0.595,
+      "curve_bp": 26.0
+    },
+    {
+      "date": "2026-11-17",
+      "2Y": 0.314,
+      "10Y": 0.567,
+      "curve_bp": 25.3
+    },
+    {
+      "date": "2026-11-18",
+      "2Y": 0.352,
+      "10Y": 0.609,
+      "curve_bp": 25.7
+    },
+    {
+      "date": "2026-11-19",
+      "2Y": 0.366,
+      "10Y": 0.614,
+      "curve_bp": 24.8
+    },
+    {
+      "date": "2026-11-20",
+      "2Y": 0.317,
+      "10Y": 0.555,
+      "curve_bp": 23.8
+    },
+    {
+      "date": "2026-11-23",
+      "2Y": 0.345,
+      "10Y": 0.583,
+      "curve_bp": 23.8
+    },
+    {
+      "date": "2026-11-24",
+      "2Y": 0.338,
+      "10Y": 0.563,
+      "curve_bp": 22.5
+    },
+    {
+      "date": "2026-11-25",
+      "2Y": 0.351,
+      "10Y": 0.556,
+      "curve_bp": 20.5
+    },
+    {
+      "date": "2026-11-26",
+      "2Y": 0.377,
+      "10Y": 0.575,
+      "curve_bp": 19.8
+    },
+    {
+      "date": "2026-11-27",
+      "2Y": 0.395,
+      "10Y": 0.589,
+      "curve_bp": 19.4
+    },
+    {
+      "date": "2026-11-30",
+      "2Y": 0.376,
+      "10Y": 0.583,
+      "curve_bp": 20.7
     }
   ],
   "meaning": "Same-date SNB 2Y and 10Y observations; dated history, not current market levels",
