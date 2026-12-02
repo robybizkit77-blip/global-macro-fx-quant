@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-01T10:43:15Z",
-  "evaluation_date_europe_rome": "2026-12-01",
+  "generated_at_utc": "2026-12-02T08:48:37Z",
+  "evaluation_date_europe_rome": "2026-12-02",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,7 +26,7 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-11-27",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
@@ -62,7 +62,7 @@
       "CAD": {
         "state": "STALE",
         "as_of": "2026-11-25",
-        "reason": "Age 6d exceeds the 3d alert limit."
+        "reason": "Age 7d exceeds the 3d alert limit."
       },
       "AUD": {
         "state": "AVAILABLE_CERTIFIED",
@@ -110,36 +110,36 @@
       "EUR": {
         "state": "STALE",
         "as_of": "2026-11-27",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "GBP": {
         "state": "STALE",
         "as_of": "2026-11-27",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-11-27",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 62d exceeds the 3d alert limit."
+        "reason": "Age 63d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "STALE",
         "as_of": "2026-11-27",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-11-25",
-        "reason": "Age 6d exceeds the 3d alert limit."
+        "reason": "Age 7d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-01",
         "reason": "No certified source contract for this lane."
       }
     },
@@ -234,123 +234,123 @@
     },
     "fx_ecb_fixing": {
       "state": "AVAILABLE_CERTIFIED",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "source": "ECB euro foreign exchange reference rates",
       "kind": "ECB_EUR_BASED_REFERENCE_FIXINGS_NOT_INTRADAY_SPOT_OR_CLOSE",
-      "prior_fixing_as_of": "2026-11-27",
+      "prior_fixing_as_of": "2026-11-30",
       "note": "Pair quote is units of second currency per one of first; crosses derived from ECB EUR fixing. Invert explicitly if discussing reverse ticker.",
       "pairs": {
         "AUDCAD": {
-          "fixing": 0.94387,
-          "change_since_prior_fixing_pct": -0.636
+          "fixing": 0.948,
+          "change_since_prior_fixing_pct": 0.437
         },
         "AUDCHF": {
-          "fixing": 0.55543,
-          "change_since_prior_fixing_pct": -0.335
+          "fixing": 0.56045,
+          "change_since_prior_fixing_pct": 0.902
         },
         "AUDJPY": {
-          "fixing": 105.53432,
-          "change_since_prior_fixing_pct": -0.805
+          "fixing": 106.30372,
+          "change_since_prior_fixing_pct": 0.729
         },
         "AUDNZD": {
-          "fixing": 1.21791,
-          "change_since_prior_fixing_pct": 0.108
+          "fixing": 1.22154,
+          "change_since_prior_fixing_pct": 0.298
         },
         "AUDUSD": {
-          "fixing": 0.66108,
-          "change_since_prior_fixing_pct": -0.865
+          "fixing": 0.66494,
+          "change_since_prior_fixing_pct": 0.583
         },
         "CADCHF": {
-          "fixing": 0.58847,
-          "change_since_prior_fixing_pct": 0.303
+          "fixing": 0.59119,
+          "change_since_prior_fixing_pct": 0.463
         },
         "CADJPY": {
-          "fixing": 111.81047,
-          "change_since_prior_fixing_pct": -0.169
+          "fixing": 112.13505,
+          "change_since_prior_fixing_pct": 0.29
         },
         "CHFJPY": {
-          "fixing": 190.00328,
-          "change_since_prior_fixing_pct": -0.471
+          "fixing": 189.67693,
+          "change_since_prior_fixing_pct": -0.172
         },
         "EURAUD": {
-          "fixing": 1.6479,
-          "change_since_prior_fixing_pct": 0.292
+          "fixing": 1.6403,
+          "change_since_prior_fixing_pct": -0.461
         },
         "EURCAD": {
-          "fixing": 1.5554,
-          "change_since_prior_fixing_pct": -0.346
+          "fixing": 1.555,
+          "change_since_prior_fixing_pct": -0.026
         },
         "EURCHF": {
-          "fixing": 0.9153,
-          "change_since_prior_fixing_pct": -0.044
+          "fixing": 0.9193,
+          "change_since_prior_fixing_pct": 0.437
         },
         "EURGBP": {
-          "fixing": 0.8349,
-          "change_since_prior_fixing_pct": -0.017
+          "fixing": 0.83543,
+          "change_since_prior_fixing_pct": 0.063
         },
         "EURJPY": {
-          "fixing": 173.91,
-          "change_since_prior_fixing_pct": -0.515
+          "fixing": 174.37,
+          "change_since_prior_fixing_pct": 0.265
         },
         "EURNZD": {
-          "fixing": 2.007,
-          "change_since_prior_fixing_pct": 0.4
+          "fixing": 2.0037,
+          "change_since_prior_fixing_pct": -0.164
         },
         "EURUSD": {
-          "fixing": 1.0894,
-          "change_since_prior_fixing_pct": -0.575
+          "fixing": 1.0907,
+          "change_since_prior_fixing_pct": 0.119
         },
         "GBPAUD": {
-          "fixing": 1.97377,
-          "change_since_prior_fixing_pct": 0.309
+          "fixing": 1.96342,
+          "change_since_prior_fixing_pct": -0.524
         },
         "GBPCAD": {
-          "fixing": 1.86298,
-          "change_since_prior_fixing_pct": -0.329
+          "fixing": 1.86132,
+          "change_since_prior_fixing_pct": -0.089
         },
         "GBPCHF": {
-          "fixing": 1.0963,
-          "change_since_prior_fixing_pct": -0.027
+          "fixing": 1.10039,
+          "change_since_prior_fixing_pct": 0.373
         },
         "GBPJPY": {
-          "fixing": 208.3004,
-          "change_since_prior_fixing_pct": -0.498
+          "fixing": 208.71886,
+          "change_since_prior_fixing_pct": 0.201
         },
         "GBPNZD": {
-          "fixing": 2.40388,
-          "change_since_prior_fixing_pct": 0.417
+          "fixing": 2.39841,
+          "change_since_prior_fixing_pct": -0.228
         },
         "GBPUSD": {
-          "fixing": 1.30483,
-          "change_since_prior_fixing_pct": -0.558
+          "fixing": 1.30556,
+          "change_since_prior_fixing_pct": 0.056
         },
         "NZDCAD": {
-          "fixing": 0.77499,
-          "change_since_prior_fixing_pct": -0.743
+          "fixing": 0.77606,
+          "change_since_prior_fixing_pct": 0.139
         },
         "NZDCHF": {
-          "fixing": 0.45605,
-          "change_since_prior_fixing_pct": -0.442
+          "fixing": 0.4588,
+          "change_since_prior_fixing_pct": 0.602
         },
         "NZDJPY": {
-          "fixing": 86.65172,
-          "change_since_prior_fixing_pct": -0.911
+          "fixing": 87.02401,
+          "change_since_prior_fixing_pct": 0.43
         },
         "NZDUSD": {
-          "fixing": 0.5428,
-          "change_since_prior_fixing_pct": -0.971
+          "fixing": 0.54434,
+          "change_since_prior_fixing_pct": 0.284
         },
         "USDCAD": {
-          "fixing": 1.42776,
-          "change_since_prior_fixing_pct": 0.23
+          "fixing": 1.42569,
+          "change_since_prior_fixing_pct": -0.145
         },
         "USDCHF": {
-          "fixing": 0.84019,
-          "change_since_prior_fixing_pct": 0.534
+          "fixing": 0.84285,
+          "change_since_prior_fixing_pct": 0.317
         },
         "USDJPY": {
-          "fixing": 159.63833,
-          "change_since_prior_fixing_pct": 0.06
+          "fixing": 159.86981,
+          "change_since_prior_fixing_pct": 0.145
         }
       }
     }
