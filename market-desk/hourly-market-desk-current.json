@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-02T13:52:00.144882Z",
-  "edition_time_rome": "2026-12-02 14:52",
-  "material_digest": "5545166062e937f35666ab4d3847c20809485020377117e29364110082c6e03c",
+  "generated_at_utc": "2026-12-02T17:29:08.008202Z",
+  "edition_time_rome": "2026-12-02 18:29",
+  "material_digest": "64c3bc84448465f21db2b3105b1bd96e994548d2fd2f5565acd8ff3799eeb964",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro misto",
-  "lead": "Il 1 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "headline": "Dollaro in rialzo",
+  "lead": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "news": [
     {
-      "headline": "Dollaro misto",
-      "analysis": "Il 1 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "headline": "Dollaro in rialzo",
+      "analysis": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-01",
-      "event_date": "2026-12-01",
+      "published_date": "2026-12-02",
+      "event_date": "2026-12-02",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 1 dicembre, EUR/USD ha segnato +0,12% e USD/JPY +0,14%."
+      "evidence": "Al fixing BCE del 2 dicembre, EUR/USD ha segnato −0,47% e USD/JPY +0,93%."
     },
     {
       "headline": "Aggiornamento macro negli Stati Uniti",
@@ -60,34 +60,34 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +0,70% al 2 dicembre. WTI +1,17% al 1 dicembre."
     },
     {
-      "headline": "Hawaii imports fuel to supplement its lone oil refinery",
-      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-01",
-      "event_date": "2026-12-01",
-      "market_area": "ENERGIA",
+      "headline": "Philip R. Lane: Interview with Die Zeit",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "NEWS",
+      "published_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "market_area": "BANCHE CENTRALI",
       "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68545"
+        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
       ],
       "evidence": ""
     },
     {
-      "headline": "California is a large and changing fuel market",
+      "headline": "Nevada relies on neighboring states for its transport fuels",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-11-30",
-      "event_date": "2026-11-30",
+      "kind": "NEWS",
+      "published_date": "2026-12-02",
+      "event_date": "2026-12-02",
       "market_area": "ENERGIA",
       "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68544"
+        "https://www.eia.gov/todayinenergy/detail.php?id=68546"
       ],
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 1 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "desk_judgment": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 2 dicembre l’oro sale.",
-  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
+  "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
@@ -96,14 +96,14 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68544",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68545"
+      "https://www.eia.gov/todayinenergy/detail.php?id=68546"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-01",
-      "rss_checked_at_utc": "2026-12-02T13:52:00.144882Z",
+      "rss_checked_at_utc": "2026-12-02T17:29:08.008202Z",
       "commodities": "2026-12-02"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-02T13:52:00.144882Z",
+      "headline": "Dollaro misto",
+      "material_digest": "5545166062e937f35666ab4d3847c20809485020377117e29364110082c6e03c"
+    },
     {
       "generated_at_utc": "2026-12-02T05:01:06.420914Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-11-27T20:01:41.209708Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "f62d9b7ba6103e1f0b04853abb52f896e4cd8bc6707869834f66a27fd8630c66"
-    },
-    {
-      "generated_at_utc": "2026-11-27T16:39:41.846214Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "839be969a039a059499a23b4d1732ca97c58a1ec85ebcbd53e07ee501a68cbc1"
     }
   ]
 }
