@@ -216,17 +216,17 @@
     "BRENT.market_proxy": {
       "status": "MARKET_PROXY_ACTIVE_SECONDARY",
       "confidence": "B_FOR_DIRECTION_ONLY",
-      "proxy_as_of": "2026-12-01",
-      "value": 89.76,
-      "change_1d_pct": -6.1677,
-      "change_1w_pct": 0.4364,
+      "proxy_as_of": "2026-12-02",
+      "value": 92.21,
+      "change_1d_pct": -2.7218,
+      "change_1w_pct": 0.8862,
       "source": "Yahoo Finance public chart JSON · Brent Crude Oil Last Day Financial Futures (BZ=F)",
       "source_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F",
       "vendor_symbol": "BZ=F",
       "currency": "USD",
       "exchange_name": "NYM",
       "instrument_type": "FUTURE",
-      "fetched_at_utc": "2026-12-01T12:21:04.551557Z",
+      "fetched_at_utc": "2026-12-02T17:32:37.394634Z",
       "official_canonical_untouched": true,
       "same_date_source_vintages": [
         {
