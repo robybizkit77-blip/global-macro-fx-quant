@@ -4,15 +4,14 @@
   "source": "Reserve Bank of New Zealand B2 · NZFMA indicative government bond closing yields",
   "source_url": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/wholesale-interest-rates",
   "xlsx_url": "https://www.rbnz.govt.nz/-/media/project/sites/rbnz/files/statistics/series/b/b2/hb2-daily-close.xlsx",
-  "html_sha256": "d195d9429be8d6dae664ecbcaab2ea0167aba6efcb77c1f69ee18ee2226817d3",
-  "xlsx_sha256": "efa52171fbfd279140a6b3a4cdce987e92a971872502a3b817d56e8d793fff6a",
-  "publication_date": "2026-12-01",
-  "last_observation_date": "2026-11-30",
+  "html_sha256": "b1e127bab8be79a4a85594c654158b0c4f8f1a4e5a5282e8ec9fa9241248a7d0",
+  "xlsx_sha256": "a25d1c819a51fccc51c12d78898963be83b2b45d4bb8d024b69d9c7f027ad2c8",
+  "publication_date": "2026-12-02",
+  "last_observation_date": "2026-12-01",
   "benchmark_roll_date": "2026-10-30",
   "benchmark_2Y": "April 2029",
   "benchmark_10Y": "April 2037",
   "html_xlsx_matched_dates": [
-    "2026-11-17",
     "2026-11-18",
     "2026-11-19",
     "2026-11-20",
@@ -21,7 +20,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "observations": [
     {
@@ -133,6 +133,11 @@
       "date": "2026-11-30",
       "2Y": 3.86,
       "10Y": 4.75
+    },
+    {
+      "date": "2026-12-01",
+      "2Y": 3.87,
+      "10Y": 4.74
     }
   ],
   "research_only": true,
