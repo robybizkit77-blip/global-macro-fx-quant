@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-02T05:01:06.420914Z",
-  "edition_time_rome": "2026-12-02 06:01",
-  "material_digest": "e8a4ec442f28aee9cb710e8f64df944dde1bddb746bb8aa2a2c66d3ae2057179",
+  "generated_at_utc": "2026-12-02T13:52:00.144882Z",
+  "edition_time_rome": "2026-12-02 14:52",
+  "material_digest": "5545166062e937f35666ab4d3847c20809485020377117e29364110082c6e03c",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -47,17 +47,17 @@
       "evidence": "Alla chiusura del 1 dicembre, Nasdaq Composite +1,31% e VIX −2,70 punti."
     },
     {
-      "headline": "Oro e petrolio in rialzo",
-      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
+      "headline": "L’oro sale",
+      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-01",
-      "event_date": "2026-12-01",
+      "published_date": "2026-12-02",
+      "event_date": "2026-12-02",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,48% al 1 dicembre. WTI +1,17% al 1 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,70% al 2 dicembre. WTI +1,17% al 1 dicembre."
     },
     {
       "headline": "Hawaii imports fuel to supplement its lone oil refinery",
@@ -72,23 +72,23 @@
       "evidence": ""
     },
     {
-      "headline": "Piero Cipollone: Interview with The Banker",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "headline": "California is a large and changing fuel market",
+      "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-01",
-      "event_date": "2026-12-01",
-      "market_area": "BANCHE CENTRALI",
+      "published_date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "market_area": "ENERGIA",
       "sources": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+        "https://www.eia.gov/todayinenergy/detail.php?id=68544"
       ],
       "evidence": ""
     }
   ],
   "desk_judgment": "Il 1 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
-  "fx_implications": "Il 2 dicembre alle 08:30 italiane escono i prezzi al consumo in Svizzera. Per CHF conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 1 dicembre l’oro sale e il WTI sale.",
+  "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
+  "what_changed": "Nei proxy futures del 2 dicembre l’oro sale.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
-  "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
+  "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
@@ -96,21 +96,26 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68544",
       "https://www.eia.gov/todayinenergy/detail.php?id=68545"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-01",
-      "rss_checked_at_utc": "2026-12-02T05:01:06.420914Z",
-      "commodities": "2026-12-01"
+      "rss_checked_at_utc": "2026-12-02T13:52:00.144882Z",
+      "commodities": "2026-12-02"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-02T05:01:06.420914Z",
+      "headline": "Dollaro misto",
+      "material_digest": "e8a4ec442f28aee9cb710e8f64df944dde1bddb746bb8aa2a2c66d3ae2057179"
+    },
     {
       "generated_at_utc": "2026-12-01T22:47:00.102418Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-11-27T16:39:41.846214Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "839be969a039a059499a23b4d1732ca97c58a1ec85ebcbd53e07ee501a68cbc1"
-    },
-    {
-      "generated_at_utc": "2026-11-27T16:29:43.252122Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "da5a0b480e09fc6e6313921a927bc6768d68a535ea7301ac4f0a91b5c3d59803"
     }
   ]
 }
