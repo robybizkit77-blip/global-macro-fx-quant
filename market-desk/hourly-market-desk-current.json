@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-02T17:29:08.008202Z",
-  "edition_time_rome": "2026-12-02 18:29",
-  "material_digest": "64c3bc84448465f21db2b3105b1bd96e994548d2fd2f5565acd8ff3799eeb964",
+  "generated_at_utc": "2026-12-02T19:18:07.596280Z",
+  "edition_time_rome": "2026-12-02 20:18",
+  "material_digest": "79e199192220f01b81a9ca1dd4aa1e2f662e6c91f87d2ddd566c2c6e8b40b789",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "lead": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 1 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -34,21 +34,22 @@
       "evidence": "PIL reale USA annualizzato: 4,3% (periodo precedente 2,2%)"
     },
     {
-      "headline": "Il Nasdaq Composite sale",
-      "analysis": "Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Si riduce il premio sul debito più rischioso",
+      "analysis": "Alla chiusura del 1 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-01",
       "event_date": "2026-12-01",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       ],
-      "evidence": "Alla chiusura del 1 dicembre, Nasdaq Composite +1,31% e VIX −2,70 punti."
+      "evidence": "Alla chiusura del 1 dicembre, S&P 500 +0,81%, VIX −2,70 punti e spread high yield −9 pb."
     },
     {
-      "headline": "L’oro sale",
-      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
+      "headline": "Oro e petrolio in rialzo",
+      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-02",
       "event_date": "2026-12-02",
@@ -57,12 +58,12 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,70% al 2 dicembre. WTI +1,17% al 1 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +1,38% al 2 dicembre. WTI +0,23% al 2 dicembre."
     },
     {
       "headline": "Philip R. Lane: Interview with Die Zeit",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-02",
       "event_date": "2026-12-02",
       "market_area": "BANCHE CENTRALI",
@@ -74,7 +75,7 @@
     {
       "headline": "Nevada relies on neighboring states for its transport fuels",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-02",
       "event_date": "2026-12-02",
       "market_area": "ENERGIA",
@@ -84,15 +85,16 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "desk_judgment": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 1 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 2 dicembre l’oro sale.",
+  "what_changed": "Nei proxy futures del 2 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
@@ -102,8 +104,8 @@
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-01",
-      "rss_checked_at_utc": "2026-12-02T17:29:08.008202Z",
+      "news": "2026-12-02",
+      "rss_checked_at_utc": "2026-12-02T19:18:07.596280Z",
       "commodities": "2026-12-02"
     },
     "no_paid_api": true,
@@ -111,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-02T17:29:08.008202Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "64c3bc84448465f21db2b3105b1bd96e994548d2fd2f5565acd8ff3799eeb964"
+    },
     {
       "generated_at_utc": "2026-12-02T13:52:00.144882Z",
       "headline": "Dollaro misto",
@@ -225,11 +232,6 @@
       "generated_at_utc": "2026-11-27T22:01:51.561366Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "462fdb5bb7d4802a1348e8b71a4cfe181cc02c090d8b23ff82b7170acaf33595"
-    },
-    {
-      "generated_at_utc": "2026-11-27T20:01:41.209708Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "f62d9b7ba6103e1f0b04853abb52f896e4cd8bc6707869834f66a27fd8630c66"
     }
   ]
 }
