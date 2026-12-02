@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-02",
-  "generated_at_utc": "2026-12-02T18:39:10.196401Z",
+  "generated_at_utc": "2026-12-02T23:03:30.617036Z",
   "items": [
     {
       "as_of": "2026-12-02",
@@ -180,101 +180,6 @@
     },
     {
       "as_of": "2026-11-25",
-      "category": "MACRO_OFFICIAL_ACTUAL",
-      "ccy": "USD",
-      "confidence": "A",
-      "detail": "PIL reale USA annualizzato: 4,3% (periodo precedente 2,2%). Periodo: 3rd quarter 2026. Nessuna sorpresa senza consenso pre-evento; reazione FX non misurata.",
-      "event_key": "USD|2026-11-25|GROWTH|GDP (Second Estimate) and Corporate Profits",
-      "event_type": "GROWTH",
-      "first_runner_observed_at_utc": "2026-11-25T16:20:59.473142Z",
-      "importance": "HIGH",
-      "issuer_html_sha256": "7c89a761bd78a144520f67dcb2ef2f89d2258ddc23c29fb4d9d36b9e9495bf4a",
-      "metrics": [
-        {
-          "id": "US_REAL_GDP_SAAR",
-          "previous_period_percent": 2.2,
-          "value_percent": 4.3
-        }
-      ],
-      "publication_stage": "second",
-      "quality": "OFFICIAL_RECURRING_RELEASE_OBSERVED_NOT_EVENT_REACTION",
-      "reference_period": "Q3 2026",
-      "source": "BEA",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "title": "PIL reale USA annualizzato: 4,3% (periodo precedente 2,2%)"
-    },
-    {
-      "as_of": "2026-11-25",
-      "category": "MACRO_OFFICIAL_ACTUAL",
-      "ccy": "USD",
-      "confidence": "A",
-      "detail": "PCE USA m/m: 0,3%; Core PCE USA m/m: 0,3%; PCE USA a/a: 3,8%; Core PCE USA a/a: 3,3%. Periodo: October 2026. Nessuna sorpresa senza consenso pre-evento; reazione FX non misurata.",
-      "event_key": "USD|2026-11-25|INFLATION|Personal Income and Outlays",
-      "event_type": "INFLATION",
-      "first_runner_observed_at_utc": "2026-11-25T16:20:59.921365Z",
-      "importance": "HIGH",
-      "issuer_html_sha256": "0ee89334eb29d29528cca95fdcdd513c581872b896d2df37c18d9592eb301419",
-      "metrics": [
-        {
-          "id": "US_PCE_MOM",
-          "previous_period_percent": null,
-          "value_percent": 0.3
-        },
-        {
-          "id": "US_CORE_PCE_MOM",
-          "previous_period_percent": null,
-          "value_percent": 0.3
-        },
-        {
-          "id": "US_PCE_YOY",
-          "previous_period_percent": null,
-          "value_percent": 3.8
-        },
-        {
-          "id": "US_CORE_PCE_YOY",
-          "previous_period_percent": null,
-          "value_percent": 3.3
-        }
-      ],
-      "publication_stage": null,
-      "quality": "OFFICIAL_RECURRING_RELEASE_OBSERVED_NOT_EVENT_REACTION",
-      "reference_period": "October 2026",
-      "source": "BEA",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "title": "PCE USA m/m: 0,3%"
-    },
-    {
-      "as_of": "2026-11-25",
-      "category": "MACRO_OFFICIAL_ACTUAL",
-      "ccy": "AUD",
-      "confidence": "A",
-      "detail": "CPI Australia a/a: 4,9% (periodo precedente 4,3%); Trimmed mean Australia a/a: 3,8% (periodo precedente 3,6%). Periodo: October 2026. Nessuna sorpresa senza consenso pre-evento; reazione FX non misurata.",
-      "event_key": "AUD|2026-11-25|INFLATION|Consumer Price Index, Australia",
-      "event_type": "INFLATION",
-      "first_runner_observed_at_utc": "2026-11-25T16:20:59.001398Z",
-      "importance": "HIGH",
-      "issuer_html_sha256": "1b0f41e805d60ec46772277467df6ff90b21001d55d8fb74b36afcce9dfbac0d",
-      "metrics": [
-        {
-          "id": "AU_CPI_HEADLINE_YOY",
-          "previous_period_percent": 4.3,
-          "value_percent": 4.9
-        },
-        {
-          "id": "AU_CPI_TRIMMED_MEAN_YOY",
-          "previous_period_percent": 3.6,
-          "value_percent": 3.8
-        }
-      ],
-      "publication_stage": null,
-      "quality": "OFFICIAL_RECURRING_RELEASE_OBSERVED_NOT_EVENT_REACTION",
-      "reference_period": "October 2026",
-      "source": "ABS",
-      "source_url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/oct-2026",
-      "title": "CPI Australia a/a: 4,9% (periodo precedente 4,3%)"
-    },
-    {
-      "as_of": "2026-11-25",
       "category": "FUTURES_IMPLIED_REPRICING",
       "ccy": "CAD",
       "confidence": "A",
@@ -285,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-02T18:39:10.196401Z",
+  "last_checked_at_utc": "2026-12-02T23:03:30.617036Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1167,7 +1072,7 @@
         "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought"
       }
     ],
-    "last_attempt_day_rome": "2026-12-02",
+    "last_attempt_day_rome": "2026-12-03",
     "latest_published_at_utc": "2026-12-02T17:30:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -1371,23 +1276,7 @@
       "title": "PCE USA m/m: 0,3%"
     }
   ],
-  "recurring_release_checks": [
-    {
-      "event_key": "AUD|2026-11-25|INFLATION|Consumer Price Index, Australia",
-      "source_url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/oct-2026",
-      "status": "VERIFIED"
-    },
-    {
-      "event_key": "USD|2026-11-25|GROWTH|GDP (Second Estimate) and Corporate Profits",
-      "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "status": "VERIFIED"
-    },
-    {
-      "event_key": "USD|2026-11-25|INFLATION|Personal Income and Outlays",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "status": "VERIFIED"
-    }
-  ],
+  "recurring_release_checks": [],
   "schema": "GMFQ_NEWS_PULSE_OPERATIONAL_V1",
   "scope": {
     "claim": "LATEST_VALIDATED_SIGNALS_NOT_GENERIC_HEADLINES",

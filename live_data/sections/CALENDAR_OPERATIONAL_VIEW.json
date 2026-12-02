@@ -5,26 +5,10 @@
     "g8_total": 8,
     "macro_ccy_coverage": 7,
     "previous_only_events": 0,
-    "upcoming_macro_events": 63,
-    "upcoming_total_events": 71
+    "upcoming_macro_events": 62,
+    "upcoming_total_events": 70
   },
   "events": [
-    {
-      "ccy": "CHF",
-      "consensus_status": "NOT_PRESENT",
-      "date": "2026-12-02",
-      "event_type": "INFLATION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CALENDAR",
-      "reference_period": "November 2026",
-      "source_family": "FSO",
-      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
-      "source_url": "https://statistik.admin.ch/en/agenda/2026-0060",
-      "status": "UPCOMING",
-      "time_local": "08:30",
-      "timezone": "Europe/Zurich",
-      "title": "Swiss Consumer Price Index"
-    },
     {
       "bank": "Reserve Bank of Australia",
       "ccy": "AUD",
@@ -1129,8 +1113,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-02T02:23:59.178161Z",
-  "last_checked_at_utc": "2026-12-02T02:23:59.178161Z",
+  "generated_at_utc": "2026-12-02T23:03:30.564280Z",
+  "last_checked_at_utc": "2026-12-02T23:03:30.564280Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
