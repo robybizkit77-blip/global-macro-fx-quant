@@ -11,10 +11,10 @@
     "NZD"
   ],
   "first_as_of": "2024-09-23",
-  "last_as_of": "2026-12-01",
+  "last_as_of": "2026-12-02",
   "pair_count": 28,
   "retention_calendar_days": 800,
-  "row_count": 560,
+  "row_count": 561,
   "rows": [
     {
       "AUD": 1.6274,
@@ -6175,6 +6175,17 @@
       "JPY": 174.37,
       "NZD": 2.0037,
       "USD": 1.0907
+    },
+    {
+      "AUD": 1.6386,
+      "CAD": 1.5477,
+      "CHF": 0.9223,
+      "Date": "2026-12-02",
+      "EUR": 1.0,
+      "GBP": 0.83385,
+      "JPY": 175.17,
+      "NZD": 2.0022,
+      "USD": 1.0856
     }
   ],
   "schema": "GMFQ_ECB_G8_PRICE_HISTORY_V1",
