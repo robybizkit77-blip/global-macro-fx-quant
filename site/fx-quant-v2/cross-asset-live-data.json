@@ -23,16 +23,12 @@
   "source_errors": {},
   "streams": {
     "SP500": {
-      "date": "2026-11-30",
-      "previous_date": "2026-11-27",
-      "value": 7344.73,
-      "previous": 7297.49,
-      "change_1d_pct": 0.6473,
+      "date": "2026-12-01",
+      "previous_date": "2026-11-30",
+      "value": 7404.2,
+      "previous": 7344.73,
+      "change_1d_pct": 0.8097,
       "history": [
-        [
-          "2026-07-10",
-          7575.39
-        ],
         [
           "2026-07-13",
           7515.34
@@ -428,6 +424,10 @@
         [
           "2026-11-30",
           7344.73
+        ],
+        [
+          "2026-12-01",
+          7404.2
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -436,7 +436,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -859,16 +859,12 @@
       "no_core_or_backtest_effect": true
     },
     "IG_OAS": {
-      "date": "2026-11-30",
-      "previous_date": "2026-11-27",
-      "value": 0.96,
-      "previous": 0.97,
-      "change_1d_pct": -1.0309,
+      "date": "2026-12-01",
+      "previous_date": "2026-11-30",
+      "value": 0.95,
+      "previous": 0.96,
+      "change_1d_pct": -1.0417,
       "history": [
-        [
-          "2026-07-14",
-          0.79
-        ],
         [
           "2026-07-15",
           0.79
@@ -1264,6 +1260,10 @@
         [
           "2026-11-30",
           0.96
+        ],
+        [
+          "2026-12-01",
+          0.95
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -1272,21 +1272,17 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "HY_OAS": {
-      "date": "2026-11-30",
-      "previous_date": "2026-11-27",
-      "value": 3.6,
-      "previous": 3.68,
-      "change_1d_pct": -2.1739,
+      "date": "2026-12-01",
+      "previous_date": "2026-11-30",
+      "value": 3.51,
+      "previous": 3.6,
+      "change_1d_pct": -2.5,
       "history": [
-        [
-          "2026-07-14",
-          2.72
-        ],
         [
           "2026-07-15",
           2.71
@@ -1682,6 +1678,10 @@
         [
           "2026-11-30",
           3.6
+        ],
+        [
+          "2026-12-01",
+          3.51
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -1690,7 +1690,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
