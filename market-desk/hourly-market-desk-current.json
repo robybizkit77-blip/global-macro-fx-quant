@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-01T22:47:00.102418Z",
-  "edition_time_rome": "2026-12-01 23:47",
-  "material_digest": "f5fd6cf298c22921312abbe0ce26e9f054870ed31de137ed427cd49106b5b437",
+  "generated_at_utc": "2026-12-02T05:01:06.420914Z",
+  "edition_time_rome": "2026-12-02 06:01",
+  "material_digest": "e8a4ec442f28aee9cb710e8f64df944dde1bddb746bb8aa2a2c66d3ae2057179",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 1 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 30 novembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "lead": "Il 1 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -34,18 +34,17 @@
       "evidence": "PIL reale USA annualizzato: 4,3% (periodo precedente 2,2%)"
     },
     {
-      "headline": "Si riduce il premio sul debito più rischioso",
-      "analysis": "Alla chiusura del 30 novembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il Nasdaq Composite sale",
+      "analysis": "Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-11-30",
-      "event_date": "2026-11-30",
+      "published_date": "2026-12-01",
+      "event_date": "2026-12-01",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 30 novembre, S&P 500 +0,65%, VIX −1,85 punti e spread high yield −8 pb."
+      "evidence": "Alla chiusura del 1 dicembre, Nasdaq Composite +1,31% e VIX −2,70 punti."
     },
     {
       "headline": "Oro e petrolio in rialzo",
@@ -85,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 1 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 30 novembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "desk_judgment": "Il 1 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 1 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "fx_implications": "Il 2 dicembre alle 08:30 italiane escono i prezzi al consumo in Svizzera. Per CHF conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 1 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
@@ -93,8 +92,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
@@ -105,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-01",
-      "rss_checked_at_utc": "2026-12-01T22:47:00.102418Z",
+      "rss_checked_at_utc": "2026-12-02T05:01:06.420914Z",
       "commodities": "2026-12-01"
     },
     "no_paid_api": true,
@@ -113,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-01T22:47:00.102418Z",
+      "headline": "Dollaro misto",
+      "material_digest": "f5fd6cf298c22921312abbe0ce26e9f054870ed31de137ed427cd49106b5b437"
+    },
     {
       "generated_at_utc": "2026-12-01T17:49:46.983778Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +230,6 @@
       "generated_at_utc": "2026-11-27T16:29:43.252122Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "da5a0b480e09fc6e6313921a927bc6768d68a535ea7301ac4f0a91b5c3d59803"
-    },
-    {
-      "generated_at_utc": "2026-11-27T13:58:06.960881Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "e953df88286c52e5bf6b6b86bd078085beabe039086c2ff0ba3cd66af4f0629a"
     }
   ]
 }
