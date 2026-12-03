@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-03T16:39:44.908368Z",
-  "edition_time_rome": "2026-12-03 17:39",
-  "material_digest": "1d5527a8b6be501b4f82ffa81aed99acbdaa02bc1416f3ea7320bc9883444899",
+  "generated_at_utc": "2026-12-03T18:09:20.303214Z",
+  "edition_time_rome": "2026-12-03 19:09",
+  "material_digest": "3204718087ccc50df72fab197522aff02e56a6e2349c5ec99bc4ad74b8256e0a",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro in rialzo",
-  "lead": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
+  "headline": "Dollaro misto",
+  "lead": "Il 3 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
   "news": [
     {
-      "headline": "Dollaro in rialzo",
-      "analysis": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "headline": "Dollaro misto",
+      "analysis": "Il 3 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-02",
-      "event_date": "2026-12-02",
+      "published_date": "2026-12-03",
+      "event_date": "2026-12-03",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 2 dicembre, EUR/USD ha segnato −0,47% e USD/JPY +0,93%."
+      "evidence": "Al fixing BCE del 3 dicembre, EUR/USD ha segnato −0,27% e USD/JPY −0,63%."
     },
     {
       "headline": "Si riduce il premio sul debito più rischioso",
@@ -51,7 +51,7 @@
     {
       "headline": "Natural gas generation set summer record as renewables gained market share",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-03",
       "event_date": "2026-12-03",
       "market_area": "ENERGIA",
@@ -85,10 +85,10 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
+  "desk_judgment": "Il 3 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 3 dicembre l’oro sale.",
-  "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
+  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-02",
-      "rss_checked_at_utc": "2026-12-03T16:39:44.908368Z",
+      "rss_checked_at_utc": "2026-12-03T18:09:20.303214Z",
       "commodities": "2026-12-03"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-03T16:39:44.908368Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "1d5527a8b6be501b4f82ffa81aed99acbdaa02bc1416f3ea7320bc9883444899"
+    },
     {
       "generated_at_utc": "2026-12-03T07:16:06.870052Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-11-28T11:57:12.981907Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "44d24456eeabfe8a170a53bdc0ec86baadc44501ea5cb827006e02623f7c26af"
-    },
-    {
-      "generated_at_utc": "2026-11-28T09:48:34.516877Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "8aa2eaf28af0f42cd06896df447e989285afcb191dbd6334b461469b800eca4a"
     }
   ]
 }
