@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-03T07:16:06.870052Z",
-  "edition_time_rome": "2026-12-03 08:16",
-  "material_digest": "b4fae9c6d4e44a4a4e1c750dee99f5b40c6eb5278ee449f1684e79ebeb359a8d",
+  "generated_at_utc": "2026-12-03T16:39:44.908368Z",
+  "edition_time_rome": "2026-12-03 17:39",
+  "material_digest": "1d5527a8b6be501b4f82ffa81aed99acbdaa02bc1416f3ea7320bc9883444899",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 2 dicembre, Wall Street ha perso terreno.",
+  "lead": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -22,30 +22,43 @@
       "evidence": "Al fixing BCE del 2 dicembre, EUR/USD ha segnato −0,47% e USD/JPY +0,93%."
     },
     {
-      "headline": "Wall Street scende",
-      "analysis": "Alla chiusura del 2 dicembre, Wall Street ha perso terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Si riduce il premio sul debito più rischioso",
+      "analysis": "Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-02",
       "event_date": "2026-12-02",
       "market_area": "RISCHIO",
       "sources": [
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       ],
-      "evidence": "Alla chiusura del 2 dicembre, S&P 500 −0,04% e VIX −0,88 punti."
+      "evidence": "Alla chiusura del 2 dicembre, S&P 500 −0,04%, VIX −0,88 punti e spread high yield −3 pb."
     },
     {
-      "headline": "Oro e petrolio in rialzo",
-      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
+      "headline": "L’oro sale",
+      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-02",
-      "event_date": "2026-12-02",
+      "published_date": "2026-12-03",
+      "event_date": "2026-12-03",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +1,38% al 2 dicembre. WTI +0,23% al 2 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +3,10% al 3 dicembre. WTI +0,23% al 2 dicembre."
+    },
+    {
+      "headline": "Natural gas generation set summer record as renewables gained market share",
+      "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
+      "kind": "NEWS",
+      "published_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "market_area": "ENERGIA",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68564"
+      ],
+      "evidence": ""
     },
     {
       "headline": "Philip R. Lane: Interview with Die Zeit",
@@ -70,47 +83,41 @@
         "https://www.eia.gov/todayinenergy/detail.php?id=68546"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "Hawaii imports fuel to supplement its lone oil refinery",
-      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-01",
-      "event_date": "2026-12-01",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68545"
-      ],
-      "evidence": ""
     }
   ],
-  "desk_judgment": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 2 dicembre, Wall Street ha perso terreno.",
+  "desk_judgment": "Il 2 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 2 dicembre l’oro sale e il WTI sale.",
+  "what_changed": "Nei proxy futures del 3 dicembre l’oro sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68545",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68546"
+      "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68564"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-02",
-      "rss_checked_at_utc": "2026-12-03T07:16:06.870052Z",
-      "commodities": "2026-12-02"
+      "rss_checked_at_utc": "2026-12-03T16:39:44.908368Z",
+      "commodities": "2026-12-03"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-03T07:16:06.870052Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "b4fae9c6d4e44a4a4e1c750dee99f5b40c6eb5278ee449f1684e79ebeb359a8d"
+    },
     {
       "generated_at_utc": "2026-12-03T03:56:54.970968Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +232,6 @@
       "generated_at_utc": "2026-11-28T09:48:34.516877Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "8aa2eaf28af0f42cd06896df447e989285afcb191dbd6334b461469b800eca4a"
-    },
-    {
-      "generated_at_utc": "2026-11-28T04:03:00.215958Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "1e6adb31b0907c0616d5a6b8744c2f9c1dd53464d5335796a3789f1e4a81a38e"
     }
   ]
 }
