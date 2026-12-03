@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-02",
-  "generated_at_utc": "2026-12-03T05:06:29.459981Z",
+  "generated_at_utc": "2026-12-03T10:13:20.158774Z",
   "items": [
     {
       "as_of": "2026-12-02",
@@ -28,6 +28,19 @@
       "source": "S&P Dow Jones Indices via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "title": "S&P 500: -0.04% nella chiusura del 2026-12-02"
+    },
+    {
+      "as_of": "2026-12-02",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 24689.01; confronto con chiusura 2026-12-01. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-01",
+      "source": "Nasdaq, Inc. via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "title": "Nasdaq Composite: -0.45% nella chiusura del 2026-12-02"
     },
     {
       "as_of": "2026-12-02",
@@ -69,19 +82,6 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "AUD/CAD: -0.37% fra due fixing BCE"
-    },
-    {
-      "as_of": "2026-12-01",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 24800.05; confronto con chiusura 2026-11-30. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-11-30",
-      "source": "Nasdaq, Inc. via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "title": "Nasdaq Composite: +1.31% nella chiusura del 2026-12-01"
     },
     {
       "as_of": "2026-12-01",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-03T05:06:29.459981Z",
+  "last_checked_at_utc": "2026-12-03T10:13:20.158774Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1107,9 +1107,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 8,
+        "accepted_items": 7,
         "ccy": "GBP",
-        "entries_rejected": 42,
+        "entries_rejected": 43,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
