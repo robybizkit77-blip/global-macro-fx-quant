@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-03T21:40:10.538210Z",
-  "edition_time_rome": "2026-12-03 22:40",
-  "material_digest": "fc447f4ca9ab5566feced67b5d158fe352057501585263eaf3de0f3253d580ff",
+  "generated_at_utc": "2026-12-03T22:50:24.722035Z",
+  "edition_time_rome": "2026-12-03 23:50",
+  "material_digest": "f94099dedda8e529aa622353688b4a715c4ac77b44c8df75388a65f9e9b2a5b1",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -36,8 +36,8 @@
       "evidence": "Alla chiusura del 2 dicembre, S&P 500 −0,04%, VIX −0,88 punti e spread high yield −3 pb."
     },
     {
-      "headline": "L’oro sale",
-      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
+      "headline": "L’oro sale, il petrolio scende",
+      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-03",
       "event_date": "2026-12-03",
@@ -46,7 +46,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +3,10% al 3 dicembre. WTI +0,23% al 2 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +2,08% al 3 dicembre. WTI −3,06% al 3 dicembre."
     },
     {
       "headline": "Natural gas generation set summer record as renewables gained market share",
@@ -87,7 +87,7 @@
   ],
   "desk_judgment": "Il 3 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 3 dicembre l’oro sale.",
+  "what_changed": "Nei proxy futures del 3 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-03",
-      "rss_checked_at_utc": "2026-12-03T21:40:10.538210Z",
+      "rss_checked_at_utc": "2026-12-03T22:50:24.722035Z",
       "commodities": "2026-12-03"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-03T21:40:10.538210Z",
+      "headline": "Dollaro misto",
+      "material_digest": "fc447f4ca9ab5566feced67b5d158fe352057501585263eaf3de0f3253d580ff"
+    },
     {
       "generated_at_utc": "2026-12-03T19:33:25.200942Z",
       "headline": "Dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-11-30T01:57:48.761658Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "0283828925617526c775c8a2e95e723cc4b56ee27d32aa72a533e62cd9e8b6fc"
-    },
-    {
-      "generated_at_utc": "2026-11-28T20:58:50.828968Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "e771e6bccc79ae19e2956901cc8614b866810a745e7a35733bcbcf6a8cb9d06c"
     }
   ]
 }
