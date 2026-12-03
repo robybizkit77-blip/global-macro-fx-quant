@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-02",
-  "generated_at_utc": "2026-12-03T03:07:25.222598Z",
+  "generated_at_utc": "2026-12-03T05:06:29.459981Z",
   "items": [
     {
       "as_of": "2026-12-02",
@@ -15,6 +15,32 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "USD/JPY: +0.93% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-02",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 7401.26; confronto con chiusura 2026-12-01. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-01",
+      "source": "S&P Dow Jones Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "title": "S&P 500: -0.04% nella chiusura del 2026-12-02"
+    },
+    {
+      "as_of": "2026-12-02",
+      "category": "MARKET_VOLATILITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 18.38; confronto con chiusura 2026-12-01. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-01",
+      "source": "Cboe Global Markets, VIX daily close",
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "title": "VIX: -0.88 punti nella chiusura del 2026-12-02"
     },
     {
       "as_of": "2026-12-02",
@@ -49,19 +75,6 @@
       "category": "MARKET_EQUITY_CLOSE",
       "ccy": "",
       "confidence": "B",
-      "detail": "Livello 7404.20; confronto con chiusura 2026-11-30. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-11-30",
-      "source": "S&P Dow Jones Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "title": "S&P 500: +0.81% nella chiusura del 2026-12-01"
-    },
-    {
-      "as_of": "2026-12-01",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
       "detail": "Livello 24800.05; confronto con chiusura 2026-11-30. Dato di mercato storico, non prova di un evento causale o di flussi.",
       "importance": "MEDIUM",
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -69,19 +82,6 @@
       "source": "Nasdaq, Inc. via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "title": "Nasdaq Composite: +1.31% nella chiusura del 2026-12-01"
-    },
-    {
-      "as_of": "2026-12-01",
-      "category": "MARKET_VOLATILITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 19.26; confronto con chiusura 2026-11-30. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-11-30",
-      "source": "Cboe Global Markets, VIX daily close",
-      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "title": "VIX: -2.70 punti nella chiusura del 2026-12-01"
     },
     {
       "as_of": "2026-12-01",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-03T03:07:25.222598Z",
+  "last_checked_at_utc": "2026-12-03T05:06:29.459981Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1117,10 +1117,10 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 20,
+        "accepted_items": 19,
         "ccy": "JPY",
         "entries_rejected": 28,
-        "feed_entries_seen": 48,
+        "feed_entries_seen": 47,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
