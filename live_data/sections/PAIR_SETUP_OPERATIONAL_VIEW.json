@@ -108,7 +108,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 122.80000000000003,
+              "bp": 121.8,
               "material": true,
               "side": "AUD"
             }
@@ -138,7 +138,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 122.80000000000003,
+            "bp": 121.8,
             "material": true,
             "side": "AUD"
           }
@@ -831,7 +831,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 315.3,
+              "bp": 316.3,
               "material": true,
               "side": "CAD"
             }
@@ -861,7 +861,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 315.3,
+            "bp": 316.3,
             "material": true,
             "side": "CAD"
           }
@@ -947,7 +947,7 @@
               "side": "B"
             },
             "ratesGap": {
-              "bp": 157.79999999999998,
+              "bp": 158.8,
               "material": true,
               "side": "CAD"
             }
@@ -977,7 +977,7 @@
             "side": "B"
           },
           "ratesGap": {
-            "bp": 157.79999999999998,
+            "bp": 158.8,
             "material": true,
             "side": "CAD"
           }
@@ -1251,7 +1251,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -157.90875406000004,
+              "bp": -162.38522717,
               "material": true,
               "side": "AUD"
             }
@@ -1281,7 +1281,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -157.90875406000004,
+            "bp": -162.38522717,
             "material": true,
             "side": "AUD"
           }
@@ -1370,7 +1370,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": -35.10875406,
+              "bp": -40.58522717000002,
               "material": false,
               "side": "—"
             }
@@ -1400,7 +1400,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": -35.10875406,
+            "bp": -40.58522717000002,
             "material": false,
             "side": "—"
           }
@@ -1521,7 +1521,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 280.19124594,
+              "bp": 275.71477283,
               "material": true,
               "side": "EUR"
             }
@@ -1551,7 +1551,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 280.19124594,
+            "bp": 275.71477283,
             "material": true,
             "side": "EUR"
           }
@@ -1621,7 +1621,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è -152 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è -157 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · GBP: NESSUN TURNING RECENTE",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1639,7 +1639,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -152.35698233048063,
+              "bp": -156.8334554404806,
               "material": true,
               "side": "GBP"
             }
@@ -1651,7 +1651,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è -152 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è -157 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · GBP: NESSUN TURNING RECENTE",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1669,7 +1669,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -152.35698233048063,
+            "bp": -156.8334554404806,
             "material": true,
             "side": "GBP"
           }
@@ -1739,7 +1739,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è +123 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è +118 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · JPY: TURNING RECENTE",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1757,7 +1757,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 122.69124593999999,
+              "bp": 118.21477282999999,
               "material": true,
               "side": "EUR"
             }
@@ -1769,7 +1769,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è +123 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è +118 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · JPY: TURNING RECENTE",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1787,7 +1787,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 122.69124593999999,
+            "bp": 118.21477282999999,
             "material": true,
             "side": "EUR"
           }
@@ -1860,7 +1860,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è -78 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è -83 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · NZD: RATES AVANTI",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1878,7 +1878,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -78.10875406000002,
+              "bp": -82.58522717000001,
               "material": true,
               "side": "NZD"
             }
@@ -1890,7 +1890,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è -78 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è -83 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · NZD: RATES AVANTI",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1908,7 +1908,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -78.10875406000002,
+            "bp": -82.58522717000001,
             "material": true,
             "side": "NZD"
           }
@@ -2031,7 +2031,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -177.10875406000005,
+              "bp": -181.58522717000002,
               "material": true,
               "side": "USD"
             }
@@ -2061,7 +2061,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -177.10875406000005,
+            "bp": -181.58522717000002,
             "material": true,
             "side": "USD"
           }
@@ -2300,7 +2300,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 117.24822827048062,
+              "bp": 116.24822827048061,
               "material": true,
               "side": "GBP"
             }
@@ -2330,7 +2330,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 117.24822827048062,
+            "bp": 116.24822827048061,
             "material": true,
             "side": "GBP"
           }
@@ -2952,7 +2952,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 43.000000000000014,
+              "bp": 41.99999999999999,
               "material": false,
               "side": "—"
             }
@@ -2982,7 +2982,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 43.000000000000014,
+            "bp": 41.99999999999999,
             "material": false,
             "side": "—"
           }
@@ -3527,7 +3527,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 142.00000000000003,
+              "bp": 141,
               "material": true,
               "side": "USD"
             }
@@ -3557,7 +3557,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 142.00000000000003,
+            "bp": 141,
             "material": true,
             "side": "USD"
           }
