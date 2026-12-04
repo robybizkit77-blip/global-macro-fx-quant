@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-03",
-  "generated_at_utc": "2026-12-04T04:24:43.213943Z",
+  "generated_at_utc": "2026-12-04T05:18:17.978755Z",
   "items": [
     {
       "as_of": "2026-12-03",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-04T04:24:43.213943Z",
+  "last_checked_at_utc": "2026-12-04T05:18:17.978755Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1071,8 +1071,8 @@
       {
         "accepted_items": 18,
         "ccy": "JPY",
-        "entries_rejected": 28,
-        "feed_entries_seen": 46,
+        "entries_rejected": 27,
+        "feed_entries_seen": 45,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
