@@ -1,20 +1,48 @@
 {
-  "content_as_of": "2026-12-03",
-  "generated_at_utc": "2026-12-04T14:48:59.328140Z",
+  "content_as_of": "2026-12-04",
+  "generated_at_utc": "2026-12-04T16:59:48.049330Z",
   "items": [
     {
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "category": "MARKET_FX_ECB_FIXING",
       "ccy": "USD",
       "confidence": "A",
-      "detail": "1 USD = 160.34913 JPY al fixing 2026-12-03; variazione vs 2026-12-02. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "detail": "1 USD = 161.04990 JPY al fixing 2026-12-04; variazione vs 2026-12-03. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
       "importance": "MEDIUM",
       "pair": "USDJPY",
       "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
-      "reference_previous_date": "2026-12-02",
+      "reference_previous_date": "2026-12-03",
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "USD/JPY: -0.63% fra due fixing BCE"
+      "title": "USD/JPY: +0.44% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-04",
+      "category": "MARKET_FX_ECB_FIXING",
+      "ccy": "EUR",
+      "confidence": "A",
+      "detail": "1 EUR = 1.08010 USD al fixing 2026-12-04; variazione vs 2026-12-03. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "importance": "MEDIUM",
+      "pair": "EURUSD",
+      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "reference_previous_date": "2026-12-03",
+      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
+      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "title": "EUR/USD: -0.24% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-04",
+      "category": "MARKET_FX_ECB_FIXING",
+      "ccy": "AUD",
+      "confidence": "A",
+      "detail": "1 AUD = 0.93724 CAD al fixing 2026-12-04; variazione vs 2026-12-03. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "importance": "MEDIUM",
+      "pair": "AUDCAD",
+      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "reference_previous_date": "2026-12-03",
+      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
+      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "title": "AUD/CAD: -0.67% fra due fixing BCE"
     },
     {
       "as_of": "2026-12-03",
@@ -27,6 +55,19 @@
       "reference_previous_date": "2026-11-30",
       "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-03",
       "title": "USD: governativo 2Y +12.0 pb, 10Y +15.0 pb"
+    },
+    {
+      "as_of": "2026-12-03",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 7405.98; confronto con chiusura 2026-12-02. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-02",
+      "source": "S&P Dow Jones Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "title": "S&P 500: +0.06% nella chiusura del 2026-12-03"
     },
     {
       "as_of": "2026-12-03",
@@ -56,17 +97,41 @@
     },
     {
       "as_of": "2026-12-03",
-      "category": "MARKET_FX_ECB_FIXING",
+      "category": "MARKET_CREDIT_OAS",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 3.48%; confronto con chiusura 2026-12-02. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-02",
+      "source": "ICE Data Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "title": "Credito HY OAS: +0.0 pb nella chiusura del 2026-12-03"
+    },
+    {
+      "as_of": "2026-12-03",
+      "category": "MARKET_CREDIT_OAS",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 0.93%; confronto con chiusura 2026-12-02. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-02",
+      "source": "ICE Data Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
+      "title": "Credito IG OAS: -1.0 pb nella chiusura del 2026-12-03"
+    },
+    {
+      "as_of": "2026-12-03",
+      "category": "MARKET_GOVERNMENT_RATES",
       "ccy": "EUR",
       "confidence": "A",
-      "detail": "1 EUR = 1.08270 USD al fixing 2026-12-03; variazione vs 2026-12-02. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "detail": "Fra 2026-12-02 e 2026-12-03; 2Y 3.044%, 10Y 3.309%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
       "importance": "MEDIUM",
-      "pair": "EURUSD",
-      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "quality": "FULL_CURRENT_OFFICIAL",
       "reference_previous_date": "2026-12-02",
-      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
-      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "EUR/USD: -0.27% fra due fixing BCE"
+      "source": "European Central Bank · AAA Svensson spot curve · 2026-12-03",
+      "title": "EUR: governativo 2Y -4.5 pb, 10Y -3.9 pb"
     },
     {
       "as_of": "2026-12-03",
@@ -79,71 +144,6 @@
       "reference_previous_date": "2026-11-27",
       "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-03",
       "title": "JPY: governativo 2Y +10.1 pb, 10Y +10.1 pb"
-    },
-    {
-      "as_of": "2026-12-03",
-      "category": "MARKET_FX_ECB_FIXING",
-      "ccy": "AUD",
-      "confidence": "A",
-      "detail": "1 AUD = 0.94353 CAD al fixing 2026-12-03; variazione vs 2026-12-02. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
-      "importance": "MEDIUM",
-      "pair": "AUDCAD",
-      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
-      "reference_previous_date": "2026-12-02",
-      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
-      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "AUD/CAD: -0.11% fra due fixing BCE"
-    },
-    {
-      "as_of": "2026-12-02",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 7401.26; confronto con chiusura 2026-12-01. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-01",
-      "source": "S&P Dow Jones Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "title": "S&P 500: -0.04% nella chiusura del 2026-12-02"
-    },
-    {
-      "as_of": "2026-12-02",
-      "category": "MARKET_CREDIT_OAS",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 3.48%; confronto con chiusura 2026-12-01. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-01",
-      "source": "ICE Data Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "title": "Credito HY OAS: -3.0 pb nella chiusura del 2026-12-02"
-    },
-    {
-      "as_of": "2026-12-02",
-      "category": "MARKET_CREDIT_OAS",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 0.94%; confronto con chiusura 2026-12-01. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-01",
-      "source": "ICE Data Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
-      "title": "Credito IG OAS: -1.0 pb nella chiusura del 2026-12-02"
-    },
-    {
-      "as_of": "2026-12-02",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "EUR",
-      "confidence": "A",
-      "detail": "Fra 2026-11-27 e 2026-12-02; 2Y 3.089%, 10Y 3.348%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-11-27",
-      "source": "European Central Bank · AAA Svensson spot curve · 2026-12-02",
-      "title": "EUR: governativo 2Y +7.3 pb, 10Y +4.3 pb"
     },
     {
       "as_of": "2026-11-30",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-04T14:48:59.328140Z",
+  "last_checked_at_utc": "2026-12-04T16:59:48.049330Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -407,13 +407,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-02",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-03",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.0889124594
+            "yield_2y_pct": 3.0441477283
           }
         },
         "source": "Banca centrale europea",
@@ -462,13 +462,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-02",
+            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-03",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.720819236275857
+            "yield_2y_pct": 4.72742115414394
           }
         },
         "source": "Bank of England",
@@ -510,13 +510,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-02",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-03",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.0889124594
+            "yield_2y_pct": 3.0441477283
           }
         },
         "source": "Banca centrale europea",
@@ -803,13 +803,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-02",
+            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-03",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.720819236275857
+            "yield_2y_pct": 4.72742115414394
           }
         },
         "source": "Bank of England",
@@ -858,13 +858,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-02",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-03",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.44
+            "yield_2y_pct": 3.45
           }
         },
         "source": "Bank of Canada",
@@ -913,13 +913,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-02",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-03",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.44
+            "yield_2y_pct": 3.45
           }
         },
         "source": "Bank of Canada",
@@ -1011,9 +1011,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 8,
+        "accepted_items": 7,
         "ccy": "GBP",
-        "entries_rejected": 42,
+        "entries_rejected": 43,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
@@ -1041,9 +1041,9 @@
         "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
-        "accepted_items": 5,
+        "accepted_items": 4,
         "ccy": "CAD",
-        "entries_rejected": 5,
+        "entries_rejected": 6,
         "feed_entries_seen": 10,
         "feed_url": "https://www.bankofcanada.ca/content_type/press/feed/",
         "source": "Bank of Canada",
