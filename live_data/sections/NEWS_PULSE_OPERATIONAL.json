@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-03",
-  "generated_at_utc": "2026-12-04T09:12:12.122179Z",
+  "generated_at_utc": "2026-12-04T11:44:08.407226Z",
   "items": [
     {
       "as_of": "2026-12-03",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-04T09:12:12.122179Z",
+  "last_checked_at_utc": "2026-12-04T11:44:08.407226Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -974,54 +974,6 @@
         "source_id": "FED_PRESS",
         "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
-      },
-      {
-        "category": "OFFICIAL_INSTITUTION_RELEASE",
-        "ccy": "NZD",
-        "desk_context": {
-          "analysis_basis": "SOURCE_HEADLINE_ONLY",
-          "market_direction": "NOT_DETERMINED",
-          "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "CONTEXT",
-          "topic": "INSTITUTIONAL",
-          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
-          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
-        },
-        "id": "RBNZ_NEWS:https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection",
-        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-11-24T11:00:00Z",
-        "quality": "OFFICIAL_RSS_DATED_LINK",
-        "reaction_evidence": {
-          "causal_attribution": "NOT_ESTABLISHED",
-          "direction": "NOT_DETERMINED",
-          "fx": {
-            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
-            "status": "NO_CERTIFIED_EVENT_WINDOW"
-          },
-          "market_reaction": "NOT_MEASURED",
-          "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
-          },
-          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
-          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
-          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
-          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
-          "status": "NOT_VERIFIABLE_INTRADAY",
-          "valid_release_timestamp": true,
-          "yield_2y": {
-            "date": "2026-12-01",
-            "event_window_proof": false,
-            "quality": "FULL_CURRENT_OFFICIAL_POSTROLL_RECONCILED",
-            "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "Reserve Bank of New Zealand B2 · NZFMA indicative government bond closing yields · HTML/XLSX reconciled",
-            "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.87
-          }
-        },
-        "source": "Reserve Bank of New Zealand",
-        "source_id": "RBNZ_NEWS",
-        "title": "Payments system modernisation crucial for global connection",
-        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection"
       }
     ],
     "last_attempt_day_rome": "2026-12-04",
@@ -1109,14 +1061,14 @@
         "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
-        "accepted_items": 1,
+        "accepted_items": 0,
         "ccy": "NZD",
-        "entries_rejected": 199,
+        "entries_rejected": 200,
         "feed_entries_seen": 200,
         "feed_url": "https://www.rbnz.govt.nz/feeds/news",
         "source": "Reserve Bank of New Zealand",
         "source_id": "RBNZ_NEWS",
-        "status": "OK_RECENT_ITEMS"
+        "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
         "accepted_items": 7,
