@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-04T18:05:31.007688Z",
-  "edition_time_rome": "2026-12-04 19:05",
-  "material_digest": "b8b94ff13d3f11c473dbc826904466e155d79ffdf93b0ca10ac3d67ee63845ff",
+  "generated_at_utc": "2026-12-04T23:14:32.109354Z",
+  "edition_time_rome": "2026-12-05 00:14",
+  "material_digest": "c6f8e275a2ad5dfb44f5bd5c0a60b04a1ca21673752f8a296ce923d3ee73c382",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -36,7 +36,7 @@
       "evidence": "Alla chiusura del 3 dicembre, S&P 500 +0,06%, VIX +0,08 punti e spread high yield 0 pb."
     },
     {
-      "headline": "Oro e petrolio in calo",
+      "headline": "L’oro sale, il petrolio scende",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-04",
@@ -46,7 +46,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −2,61% al 4 dicembre. WTI −2,10% al 4 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,99% al 4 dicembre. WTI −2,10% al 4 dicembre."
     },
     {
       "headline": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
@@ -87,7 +87,7 @@
   ],
   "desk_judgment": "Il 4 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 3 dicembre, Wall Street ha guadagnato terreno. Nella seduta del 3 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 4 dicembre l’oro scende e il WTI scende. Nella seduta del 3 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
+  "what_changed": "Nei proxy futures del 4 dicembre l’oro sale e il WTI scende. Nella seduta del 3 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-04",
-      "rss_checked_at_utc": "2026-12-04T18:05:31.007688Z",
+      "rss_checked_at_utc": "2026-12-04T23:14:32.109354Z",
       "commodities": "2026-12-04"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-04T18:05:31.007688Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "b8b94ff13d3f11c473dbc826904466e155d79ffdf93b0ca10ac3d67ee63845ff"
+    },
     {
       "generated_at_utc": "2026-12-04T16:26:57.401715Z",
       "headline": "Dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-01T11:01:15.832424Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "92d71cbbba5fff03504cb17e56f35d0b2fac80d6e653b7a2ffacf20d1ca94b4c"
-    },
-    {
-      "generated_at_utc": "2026-12-01T06:52:02.899010Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "aaee466b763598d085ecbc19fcd03394a1e874707c05a86a3afe3ba980ef99fc"
     }
   ]
 }
