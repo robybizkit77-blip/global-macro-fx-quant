@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-04T16:53:04Z",
-  "evaluation_date_europe_rome": "2026-12-04",
+  "generated_at_utc": "2026-12-04T23:48:48Z",
+  "evaluation_date_europe_rome": "2026-12-05",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,12 +26,12 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-11-27",
-        "reason": "Age 7d exceeds the 3d alert limit."
+        "reason": "Age 8d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-11-30",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "UNAVAILABLE",
@@ -41,12 +41,12 @@
       "CAD": {
         "state": "STALE",
         "as_of": "2026-11-25",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "reason": "Age 10d exceeds the 3d alert limit."
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-11-30",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -98,7 +98,7 @@
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 65d exceeds the 3d alert limit."
+        "reason": "Age 66d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "AVAILABLE_CERTIFIED",
@@ -127,93 +127,9 @@
       }
     },
     "cot_weekly": {
-      "state": "AVAILABLE_CERTIFIED",
+      "state": "STALE",
       "as_of": "2026-11-24",
-      "source": "CFTC Legacy Commitments of Traders (weekly, Tuesday position date)",
-      "percentile_rule": "Display rounded integer; classify on rounded percentile: >=80 extreme long, <=20 extreme short.",
-      "net_oi_rule": "Display one decimal; alert inclusive if abs(displayed Net/OI)>=30.0%",
-      "currencies": {
-        "USD": {
-          "net_noncommercial": 13151,
-          "delta_net_1w": -194,
-          "long": 35336,
-          "short": 22185,
-          "net_oi_pct": 24.4,
-          "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 77,
-          "signal": "NEUTRAL"
-        },
-        "EUR": {
-          "net_noncommercial": -122904,
-          "delta_net_1w": 19806,
-          "long": 233159,
-          "short": 356063,
-          "net_oi_pct": -13.3,
-          "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 7,
-          "signal": "EXTREME_SHORT"
-        },
-        "GBP": {
-          "net_noncommercial": -36613,
-          "delta_net_1w": -4309,
-          "long": 66393,
-          "short": 103006,
-          "net_oi_pct": -14.2,
-          "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 47,
-          "signal": "NEUTRAL"
-        },
-        "JPY": {
-          "net_noncommercial": 139718,
-          "delta_net_1w": 23401,
-          "long": 272624,
-          "short": 132906,
-          "net_oi_pct": 29.3,
-          "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 90,
-          "signal": "EXTREME_LONG"
-        },
-        "CHF": {
-          "net_noncommercial": -4035,
-          "delta_net_1w": 4246,
-          "long": 36148,
-          "short": 40183,
-          "net_oi_pct": -2.8,
-          "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 100,
-          "signal": "EXTREME_LONG"
-        },
-        "CAD": {
-          "net_noncommercial": -34971,
-          "delta_net_1w": 10077,
-          "long": 111745,
-          "short": 146716,
-          "net_oi_pct": -8.8,
-          "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 87,
-          "signal": "EXTREME_LONG"
-        },
-        "AUD": {
-          "net_noncommercial": -184828,
-          "delta_net_1w": -2768,
-          "long": 76529,
-          "short": 261357,
-          "net_oi_pct": -37.6,
-          "net_oi_alert_abs_ge_30pct": true,
-          "percentile_104w_rounded": 1,
-          "signal": "EXTREME_SHORT"
-        },
-        "NZD": {
-          "net_noncommercial": -63214,
-          "delta_net_1w": 31,
-          "long": 19266,
-          "short": 82480,
-          "net_oi_pct": -37.2,
-          "net_oi_alert_abs_ge_30pct": true,
-          "percentile_104w_rounded": 4,
-          "signal": "EXTREME_SHORT"
-        }
-      }
+      "reason": "Age 11d exceeds the 10d alert limit."
     },
     "fx_ecb_fixing": {
       "state": "AVAILABLE_CERTIFIED",
