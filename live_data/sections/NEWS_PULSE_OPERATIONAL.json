@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-03",
-  "generated_at_utc": "2026-12-03T19:01:40.149417Z",
+  "generated_at_utc": "2026-12-04T01:26:49.171963Z",
   "items": [
     {
       "as_of": "2026-12-03",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-03T19:01:40.149417Z",
+  "last_checked_at_utc": "2026-12-04T01:26:49.171963Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1024,7 +1024,7 @@
         "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection"
       }
     ],
-    "last_attempt_day_rome": "2026-12-03",
+    "last_attempt_day_rome": "2026-12-04",
     "latest_published_at_utc": "2026-12-03T14:00:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -1069,9 +1069,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 19,
+        "accepted_items": 18,
         "ccy": "JPY",
-        "entries_rejected": 28,
+        "entries_rejected": 29,
         "feed_entries_seen": 47,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
