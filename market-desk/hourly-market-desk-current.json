@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-03T22:50:24.722035Z",
-  "edition_time_rome": "2026-12-03 23:50",
-  "material_digest": "f94099dedda8e529aa622353688b4a715c4ac77b44c8df75388a65f9e9b2a5b1",
+  "generated_at_utc": "2026-12-04T05:20:20.654049Z",
+  "edition_time_rome": "2026-12-04 06:20",
+  "material_digest": "90b84f13d00d915bdb4c8f75fa2946b744491b9c75427ad73c368f15704d3d39",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 3 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
+  "lead": "Il 3 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 3 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -22,18 +22,17 @@
       "evidence": "Al fixing BCE del 3 dicembre, EUR/USD ha segnato −0,27% e USD/JPY −0,63%."
     },
     {
-      "headline": "Si riduce il premio sul debito più rischioso",
-      "analysis": "Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il Nasdaq Composite sale",
+      "analysis": "Alla chiusura del 3 dicembre, il Nasdaq Composite ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-02",
-      "event_date": "2026-12-02",
+      "published_date": "2026-12-03",
+      "event_date": "2026-12-03",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 2 dicembre, S&P 500 −0,04%, VIX −0,88 punti e spread high yield −3 pb."
+      "evidence": "Alla chiusura del 3 dicembre, Nasdaq Composite +0,34% e VIX +0,08 punti."
     },
     {
       "headline": "L’oro sale, il petrolio scende",
@@ -85,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 3 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 2 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
+  "desk_judgment": "Il 3 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 3 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 3 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
@@ -93,8 +92,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
@@ -105,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-03",
-      "rss_checked_at_utc": "2026-12-03T22:50:24.722035Z",
+      "rss_checked_at_utc": "2026-12-04T05:20:20.654049Z",
       "commodities": "2026-12-03"
     },
     "no_paid_api": true,
@@ -113,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-03T22:50:24.722035Z",
+      "headline": "Dollaro misto",
+      "material_digest": "f94099dedda8e529aa622353688b4a715c4ac77b44c8df75388a65f9e9b2a5b1"
+    },
     {
       "generated_at_utc": "2026-12-03T21:40:10.538210Z",
       "headline": "Dollaro misto",
@@ -227,11 +230,6 @@
       "generated_at_utc": "2026-11-30T08:50:40.713135Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "46fd34e0880744464730b5f8fa3eee9b55ae78c3dbfffbe4067be99dc2d66e85"
-    },
-    {
-      "generated_at_utc": "2026-11-30T01:57:48.761658Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "0283828925617526c775c8a2e95e723cc4b56ee27d32aa72a533e62cd9e8b6fc"
     }
   ]
 }
