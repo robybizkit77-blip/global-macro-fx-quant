@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-04T05:20:20.654049Z",
-  "edition_time_rome": "2026-12-04 06:20",
-  "material_digest": "90b84f13d00d915bdb4c8f75fa2946b744491b9c75427ad73c368f15704d3d39",
+  "generated_at_utc": "2026-12-04T09:12:51.628125Z",
+  "edition_time_rome": "2026-12-04 10:12",
+  "material_digest": "f965352fc957ee5d6bae7482f55d83f31d2f2457557213c1ece352c7d122f8c3",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -48,6 +48,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +2,08% al 3 dicembre. WTI −3,06% al 3 dicembre."
     },
     {
+      "headline": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "analysis": "Da seguire se le prospettive per crescita e prezzi cambiano le attese sui tassi.",
+      "kind": "NEWS",
+      "published_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "Natural gas generation set summer record as renewables gained market share",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
       "kind": "FOLLOW_UP",
@@ -56,18 +68,6 @@
       "market_area": "ENERGIA",
       "sources": [
         "https://www.eia.gov/todayinenergy/detail.php?id=68564"
-      ],
-      "evidence": ""
-    },
-    {
-      "headline": "Philip R. Lane: Interview with Die Zeit",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-02",
-      "event_date": "2026-12-02",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
       ],
       "evidence": ""
     },
@@ -95,7 +95,7 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www.eia.gov/todayinenergy/detail.php?id=68546",
       "https://www.eia.gov/todayinenergy/detail.php?id=68564"
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-03",
-      "rss_checked_at_utc": "2026-12-04T05:20:20.654049Z",
+      "rss_checked_at_utc": "2026-12-04T09:12:51.628125Z",
       "commodities": "2026-12-03"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-04T05:20:20.654049Z",
+      "headline": "Dollaro misto",
+      "material_digest": "90b84f13d00d915bdb4c8f75fa2946b744491b9c75427ad73c368f15704d3d39"
+    },
     {
       "generated_at_utc": "2026-12-03T22:50:24.722035Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-11-30T10:15:51.869146Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "6057eb1cc07183b9b8fb4041e8317d1f87c62388eb9703b60c3831abb93554be"
-    },
-    {
-      "generated_at_utc": "2026-11-30T08:50:40.713135Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "46fd34e0880744464730b5f8fa3eee9b55ae78c3dbfffbe4067be99dc2d66e85"
     }
   ]
 }
