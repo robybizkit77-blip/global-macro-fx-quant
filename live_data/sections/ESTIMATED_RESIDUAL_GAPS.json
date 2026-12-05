@@ -544,16 +544,16 @@
       "status": "MARKET_PROXY_ACTIVE_SECONDARY",
       "confidence": "B_FOR_DIRECTION_ONLY",
       "proxy_as_of": "2026-12-04",
-      "value": 82.59,
-      "change_1d_pct": -2.0982,
-      "change_1w_pct": -0.5898,
+      "value": 83.07,
+      "change_1d_pct": -1.5292,
+      "change_1w_pct": -0.012,
       "source": "Yahoo Finance public chart JSON · WTI Crude Oil Last Day Financial Futures (CL=F)",
       "source_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "vendor_symbol": "CL=F",
       "currency": "USD",
       "exchange_name": "NYM",
       "instrument_type": "FUTURE",
-      "fetched_at_utc": "2026-12-04T11:13:51.236517Z",
+      "fetched_at_utc": "2026-12-05T03:47:38.575109Z",
       "official_canonical_untouched": true,
       "same_date_source_vintages": [
         {
@@ -620,9 +620,22 @@
           "prior_change_1w_pct": 3.0766,
           "new_change_1w_pct": -0.1562,
           "interpretation": "Vendor snapshot changed; not a new market session or official settlement revision."
+        },
+        {
+          "kind": "SECONDARY_SAME_DATE_SNAPSHOT_DIFFERENCE",
+          "market_date": "2026-12-04",
+          "prior_fetched_at_utc": "2026-12-04T11:13:51.236517Z",
+          "new_fetched_at_utc": "2026-12-05T03:47:38.575109Z",
+          "prior_value": 82.59,
+          "new_value": 83.07,
+          "prior_change_1d_pct": -2.0982,
+          "new_change_1d_pct": -1.5292,
+          "prior_change_1w_pct": -0.5898,
+          "new_change_1w_pct": -0.012,
+          "interpretation": "Vendor snapshot changed; not a new market session or official settlement revision."
         }
       ],
-      "vintage_audit_count": 5,
+      "vintage_audit_count": 6,
       "interpretation": "Secondary futures market proxy for live WTI level/direction only. It does not replace canonical EIA WTI spot, does not certify NYMEX history, and has no Core/backtest effect."
     }
   },
