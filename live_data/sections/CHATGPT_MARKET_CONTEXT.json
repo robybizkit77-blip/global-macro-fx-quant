@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-05T17:03:54Z",
-  "evaluation_date_europe_rome": "2026-12-05",
+  "generated_at_utc": "2026-12-05T23:08:37Z",
+  "evaluation_date_europe_rome": "2026-12-06",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,12 +26,12 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-11-27",
-        "reason": "Age 8d exceeds the 3d alert limit."
+        "reason": "Age 9d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-11-30",
-        "reason": "Age 5d exceeds the 3d alert limit."
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "UNAVAILABLE",
@@ -41,12 +41,12 @@
       "CAD": {
         "state": "STALE",
         "as_of": "2026-11-25",
-        "reason": "Age 10d exceeds the 3d alert limit."
+        "reason": "Age 11d exceeds the 3d alert limit."
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-11-30",
-        "reason": "Age 5d exceeds the 3d alert limit."
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -98,7 +98,7 @@
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 66d exceeds the 3d alert limit."
+        "reason": "Age 67d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "AVAILABLE_CERTIFIED",
@@ -111,14 +111,9 @@
         "change_10y_bp": 20.0
       },
       "AUD": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-02",
-        "source": "Reserve Bank of Australia · F2 Capital Market Yields – Government Bonds – Daily · 2026-12-02",
-        "government_2y_pct": 4.668,
-        "government_10y_pct": 4.917,
-        "10y_minus_2y_bp": 24.9,
-        "change_2y_bp": 8.2,
-        "change_10y_bp": 9.4
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
