@@ -1,7 +1,20 @@
 {
   "content_as_of": "2026-12-04",
-  "generated_at_utc": "2026-12-05T01:02:00.637492Z",
+  "generated_at_utc": "2026-12-05T04:47:35.775657Z",
   "items": [
+    {
+      "as_of": "2026-12-04",
+      "category": "MARKET_VOLATILITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 21.67; confronto con chiusura 2026-12-03. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "HIGH",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-03",
+      "source": "Cboe Global Markets, VIX daily close",
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "title": "VIX: +3.21 punti nella chiusura del 2026-12-04"
+    },
     {
       "as_of": "2026-12-04",
       "category": "MARKET_FX_ECB_FIXING",
@@ -81,19 +94,6 @@
       "source": "Nasdaq, Inc. via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "title": "Nasdaq Composite: +0.34% nella chiusura del 2026-12-03"
-    },
-    {
-      "as_of": "2026-12-03",
-      "category": "MARKET_VOLATILITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 18.46; confronto con chiusura 2026-12-02. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-02",
-      "source": "Cboe Global Markets, VIX daily close",
-      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "title": "VIX: +0.08 punti nella chiusura del 2026-12-03"
     },
     {
       "as_of": "2026-12-03",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-05T01:02:00.637492Z",
+  "last_checked_at_utc": "2026-12-05T04:47:35.775657Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
