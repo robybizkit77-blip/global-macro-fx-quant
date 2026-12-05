@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-04T23:48:48Z",
+  "generated_at_utc": "2026-12-05T07:28:54Z",
   "evaluation_date_europe_rome": "2026-12-05",
   "reference_only": true,
   "policy": {
@@ -127,9 +127,93 @@
       }
     },
     "cot_weekly": {
-      "state": "STALE",
-      "as_of": "2026-11-24",
-      "reason": "Age 11d exceeds the 10d alert limit."
+      "state": "AVAILABLE_CERTIFIED",
+      "as_of": "2026-12-01",
+      "source": "CFTC Legacy Commitments of Traders (weekly, Tuesday position date)",
+      "percentile_rule": "Display rounded integer; classify on rounded percentile: >=80 extreme long, <=20 extreme short.",
+      "net_oi_rule": "Display one decimal; alert inclusive if abs(displayed Net/OI)>=30.0%",
+      "currencies": {
+        "USD": {
+          "net_noncommercial": 12502,
+          "delta_net_1w": -649,
+          "long": 33421,
+          "short": 20919,
+          "net_oi_pct": 23.7,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 72,
+          "signal": "NEUTRAL"
+        },
+        "EUR": {
+          "net_noncommercial": -95094,
+          "delta_net_1w": 27810,
+          "long": 237157,
+          "short": 332251,
+          "net_oi_pct": -10.4,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 9,
+          "signal": "EXTREME_SHORT"
+        },
+        "GBP": {
+          "net_noncommercial": -36015,
+          "delta_net_1w": 598,
+          "long": 65930,
+          "short": 101945,
+          "net_oi_pct": -12.8,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 48,
+          "signal": "NEUTRAL"
+        },
+        "JPY": {
+          "net_noncommercial": 90615,
+          "delta_net_1w": -49103,
+          "long": 230603,
+          "short": 139988,
+          "net_oi_pct": 19.8,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 72,
+          "signal": "NEUTRAL"
+        },
+        "CHF": {
+          "net_noncommercial": -8252,
+          "delta_net_1w": -4217,
+          "long": 25171,
+          "short": 33423,
+          "net_oi_pct": -5.9,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 99,
+          "signal": "EXTREME_LONG"
+        },
+        "CAD": {
+          "net_noncommercial": -65095,
+          "delta_net_1w": -30124,
+          "long": 70597,
+          "short": 135692,
+          "net_oi_pct": -18.4,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 72,
+          "signal": "NEUTRAL"
+        },
+        "AUD": {
+          "net_noncommercial": -167381,
+          "delta_net_1w": 17447,
+          "long": 61477,
+          "short": 228858,
+          "net_oi_pct": -34.0,
+          "net_oi_alert_abs_ge_30pct": true,
+          "percentile_104w_rounded": 3,
+          "signal": "EXTREME_SHORT"
+        },
+        "NZD": {
+          "net_noncommercial": -58758,
+          "delta_net_1w": 4456,
+          "long": 17914,
+          "short": 76672,
+          "net_oi_pct": -34.8,
+          "net_oi_alert_abs_ge_30pct": true,
+          "percentile_104w_rounded": 7,
+          "signal": "EXTREME_SHORT"
+        }
+      }
     },
     "fx_ecb_fixing": {
       "state": "AVAILABLE_CERTIFIED",
