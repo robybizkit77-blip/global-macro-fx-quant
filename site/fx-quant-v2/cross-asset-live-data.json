@@ -441,16 +441,12 @@
       "no_core_or_backtest_effect": true
     },
     "NASDAQCOM": {
-      "date": "2026-12-03",
-      "previous_date": "2026-12-02",
-      "value": 24773.02,
-      "previous": 24689.01,
-      "change_1d_pct": 0.3403,
+      "date": "2026-12-04",
+      "previous_date": "2026-12-03",
+      "value": 24186.78,
+      "previous": 24773.02,
+      "change_1d_pct": -2.3664,
       "history": [
-        [
-          "2026-07-15",
-          26269.23
-        ],
         [
           "2026-07-16",
           25881.95
@@ -846,6 +842,10 @@
         [
           "2026-12-03",
           24773.02
+        ],
+        [
+          "2026-12-04",
+          24186.78
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -854,7 +854,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
