@@ -1,7 +1,20 @@
 {
   "content_as_of": "2026-12-04",
-  "generated_at_utc": "2026-12-05T09:10:06.102196Z",
+  "generated_at_utc": "2026-12-05T15:36:14.067026Z",
   "items": [
+    {
+      "as_of": "2026-12-04",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 24186.78; confronto con chiusura 2026-12-03. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "HIGH",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-03",
+      "source": "Nasdaq, Inc. via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "title": "Nasdaq Composite: -2.37% nella chiusura del 2026-12-04"
+    },
     {
       "as_of": "2026-12-04",
       "category": "MARKET_VOLATILITY_CLOSE",
@@ -81,19 +94,6 @@
       "source": "S&P Dow Jones Indices via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "title": "S&P 500: +0.06% nella chiusura del 2026-12-03"
-    },
-    {
-      "as_of": "2026-12-03",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 24773.02; confronto con chiusura 2026-12-02. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-02",
-      "source": "Nasdaq, Inc. via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "title": "Nasdaq Composite: +0.34% nella chiusura del 2026-12-03"
     },
     {
       "as_of": "2026-12-03",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-05T09:10:06.102196Z",
+  "last_checked_at_utc": "2026-12-05T15:36:14.067026Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1011,9 +1011,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 7,
+        "accepted_items": 6,
         "ccy": "GBP",
-        "entries_rejected": 43,
+        "entries_rejected": 44,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
@@ -1041,9 +1041,9 @@
         "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
-        "accepted_items": 4,
+        "accepted_items": 2,
         "ccy": "CAD",
-        "entries_rejected": 6,
+        "entries_rejected": 8,
         "feed_entries_seen": 10,
         "feed_url": "https://www.bankofcanada.ca/content_type/press/feed/",
         "source": "Bank of Canada",
@@ -1071,9 +1071,9 @@
         "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
-        "accepted_items": 6,
+        "accepted_items": 5,
         "ccy": "ENERGY",
-        "entries_rejected": 9,
+        "entries_rejected": 10,
         "feed_entries_seen": 15,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
