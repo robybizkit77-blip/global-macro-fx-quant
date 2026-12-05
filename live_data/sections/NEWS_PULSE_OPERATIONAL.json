@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-04",
-  "generated_at_utc": "2026-12-05T15:36:14.067026Z",
+  "generated_at_utc": "2026-12-05T18:05:57.354284Z",
   "items": [
     {
       "as_of": "2026-12-04",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-05T15:36:14.067026Z",
+  "last_checked_at_utc": "2026-12-05T18:05:57.354284Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1001,9 +1001,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 15,
+        "accepted_items": 14,
         "ccy": "EUR",
-        "entries_rejected": 0,
+        "entries_rejected": 1,
         "feed_entries_seen": 15,
         "feed_url": "https://www.ecb.europa.eu/rss/press.html",
         "source": "Banca centrale europea",
