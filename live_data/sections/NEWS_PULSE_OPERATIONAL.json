@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-04",
-  "generated_at_utc": "2026-12-06T15:38:45.657964Z",
+  "generated_at_utc": "2026-12-06T23:25:39.030188Z",
   "items": [
     {
       "as_of": "2026-12-04",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-06T15:38:45.657964Z",
+  "last_checked_at_utc": "2026-12-06T23:25:39.030188Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -921,7 +921,7 @@
         "url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/"
       }
     ],
-    "last_attempt_day_rome": "2026-12-06",
+    "last_attempt_day_rome": "2026-12-07",
     "latest_published_at_utc": "2026-12-04T21:30:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
