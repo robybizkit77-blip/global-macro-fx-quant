@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-04",
-  "generated_at_utc": "2026-12-05T18:05:57.354284Z",
+  "generated_at_utc": "2026-12-06T00:11:12.098425Z",
   "items": [
     {
       "as_of": "2026-12-04",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-05T18:05:57.354284Z",
+  "last_checked_at_utc": "2026-12-06T00:11:12.098425Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -976,7 +976,7 @@
         "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-announces-2026-27-scholarship-recipients/"
       }
     ],
-    "last_attempt_day_rome": "2026-12-05",
+    "last_attempt_day_rome": "2026-12-06",
     "latest_published_at_utc": "2026-12-04T21:30:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -991,9 +991,9 @@
     "source_failures": 0,
     "sources": [
       {
-        "accepted_items": 4,
+        "accepted_items": 2,
         "ccy": "USD",
-        "entries_rejected": 16,
+        "entries_rejected": 18,
         "feed_entries_seen": 20,
         "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "source": "Federal Reserve Board",
