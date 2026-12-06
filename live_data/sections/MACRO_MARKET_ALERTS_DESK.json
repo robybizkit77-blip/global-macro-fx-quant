@@ -1,8 +1,21 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-06T00:10:27Z",
+  "generated_at_utc": "2026-12-06T07:42:01Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-4ddf949421bca4723394",
+      "observed_at_utc": "2026-12-05T12:26:28Z",
+      "headline": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says",
+      "summary": "Reuters riporta: Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-131ff6e486bfbe772d8a",
       "observed_at_utc": "2026-12-05T20:41:00Z",
@@ -1396,21 +1409,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdDhJbUROT2pNZjBobFFBeFlGWU5HRS1PZFNydV9OdHpJbEttV2ZDVElPaGNhNnE3cGlnYUlZOTR3ZC1KZGNIX0pJbExiMzBWa3lxTHpZeUtBYjFtSXJwN3FpZWhjNnUwSklvVmZlRGdEQmNFSlFVcldhXzJsbk1hUlNUMXY0Q0Fjajc0c1ZlQTY0a0FFdUlyRzg4UWQ3M1d5WjFMTjhzRWtlS2VxMnc?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-4914fcf6b5efcee7e697",
-      "observed_at_utc": "2026-11-20T21:30:13Z",
-      "headline": "Instant view: Nasdaq plunges 5% a day after Anthropic debut, but investors still believe in AI",
-      "summary": "Reuters riporta: Instant view: Nasdaq plunges 5% a day after Anthropic debut, but investors still believe in AI. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "EQUITY",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSi1oZG9URHdnSVhJWWs1THZ6b1JBVWJHODR5ZE5fajVzaS1zZGhfdGlfajJkTUpmeUduODNlNTN0bTFSUEZCZHROd1IzSF9DeWxKUmYyT0IyVTh6Zy1ab1ZXd1BfSjFQcC1paFhiS3NTM1NSQUlMNmhDa1pUNl9WMW9xM3NTTzI5aF95NXNaVnI2WXV6TlhxZ3h3WHh2NldhZzhvekxPb1dQczVXcXZYT2tkWjAxNS1uYmhF?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
