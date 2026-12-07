@@ -29970,7 +29970,8 @@
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         117.12,
@@ -30056,13 +30057,14 @@
         111.11,
         111.87,
         111.39,
-        111.13
+        111.13,
+        111.36
       ],
       "unit": "Index",
       "frequency": "M",
       "source_file": "CA_CEER_BROAD_NOMINAL_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 111.13,
+      "last_date": "2026-11-01",
+      "last_value": 111.36,
       "current_vintage_provenance": {
         "status": "BOC_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.bankofcanada.ca/valet/observations/CEER_BROADNM/json?start_date=2019-11-01",
@@ -30080,12 +30082,12 @@
             "frequency": "Monthly"
           }
         },
-        "source_json_sha256": "1667df339e2b35ab8c7c211cea006432e2731a6301664983d0e3e1597cf5455b",
-        "historical_overlap_exact": 82,
+        "source_json_sha256": "140e35ae8daaaa78d47f00c9f47066efd54da63fe23bdddce724ef942b098f2f",
+        "historical_overlap_exact": 84,
         "period_semantics": "CALENDAR_MONTH_STORED_FIRST_DAY",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T15:00:11.003616+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:18:01.980646+00:00"
       }
     },
     {
