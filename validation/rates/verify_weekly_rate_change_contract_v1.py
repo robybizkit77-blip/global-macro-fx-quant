@@ -20,6 +20,10 @@ import json
 import math
 from datetime import date, timedelta
 from pathlib import Path
+if __package__:
+    from .secondary_tenors_v1 import secondary_only_change
+else:
+    from secondary_tenors_v1 import secondary_only_change
 
 ROOT=Path(__file__).resolve().parents[2]
 LIVE=ROOT/"live_data/sections/NATIVE_RATES_DATA.json"
@@ -162,9 +166,10 @@ def validate(rates,reference=None):
         ensure(set(changed) <= set(AUTOMATIC),
                "auto-update may change only approved six official daily rates")
         for c in changed:
-            ensure(iso(rates[c]["date"],c+".candidate")>
-                   iso(reference[c]["date"],c+".reference"),
-                   "candidate cannot move observation date backward or rename old point")
+            new_day=iso(rates[c]["date"],c+".candidate")
+            old_day=iso(reference[c]["date"],c+".reference")
+            ensure(new_day>old_day or (new_day==old_day and secondary_only_change(c,reference[c],rates[c])),
+                   "candidate cannot move observation date backward or rename old point; exact secondary-only exception")
     return {
         "schema":SCHEMA,"status":"PASS_WEEKLY_2Y10Y_REFERENCE_CONTRACT",
         "weekly_semantics_not_last_two_observations":True,

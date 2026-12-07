@@ -143,6 +143,22 @@ jobs:
       - name: Test JGB same-row secondary tenor guards
         run: python3 -m unittest validation.test_jpy_secondary_tenors_v1 -v
 
+      - name: Test Treasury secondary tenor source and same-date repair guards
+        run: python3 -m unittest validation.test_usd_secondary_tenors_v1 -v
+
+      - name: Verify actual official Treasury secondary tenor source on repair PR
+        if: github.event_name == 'pull_request' && github.head_ref == 'fix/usd-secondary-tenors-20261207'
+        run: |
+          python3 - <<'PY'
+          import json
+          from datetime import date
+          from validation.fetch_rates_usd_jpy import fetch,parse_treasury,TREASURY_URL
+          r=parse_treasury(fetch(TREASURY_URL))
+          print('USD_SECONDARY_TENOR_SOURCE_PROOF',json.dumps(r))
+          assert {'2Y','5Y','10Y','30Y'} <= set(r),r
+          assert 0 <= (date.today()-date.fromisoformat(r['date'])).days <= 5,r
+          PY
+
       - name: Verify actual official MOF secondary tenor source on consolidation PR
         if: github.event_name == 'pull_request' && github.head_ref == 'fix/jpy-secondary-tenor-recurring-20261127'
         run: |

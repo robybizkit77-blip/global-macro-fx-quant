@@ -2,6 +2,10 @@
 from __future__ import annotations
 import argparse, copy, hashlib, json, math, pathlib, sys
 from datetime import date, timedelta
+if __package__:
+    from .rates.secondary_tenors_v1 import apply_secondary
+else:
+    from rates.secondary_tenors_v1 import apply_secondary
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DEFAULT_CURRENT=ROOT/'live_data'/'sections'/'NATIVE_RATES_DATA.json'
@@ -173,6 +177,14 @@ def main():
         src=row.get('official') or {}
         dt=str(src.get('date')); y2=float(src['2Y']); y10=float(src['10Y'])
         old=cur[c]
+        if dt==str(old.get('date')) and row.get('update_scope')=='SECONDARY_TENORS_ONLY':
+            if c not in ('USD','JPY') or y2!=float(old['2Y']) or y10!=float(old['10Y']):
+                raise SystemExit(f'{c}: secondary-only source/core mismatch')
+            changes=apply_secondary(c,out[c],src)
+            if not changes: raise SystemExit(f'{c}: no advancing secondary tenor')
+            summary['changed_currencies'].append(c)
+            summary['currencies'][c]={'old_date':dt,'new_date':dt,'scope':'SECONDARY_TENORS_ONLY','secondary_tenors':changes}
+            continue
         if dt <= str(old.get('date')): raise SystemExit(f'{c}: non-advancing update {dt} <= {old.get("date")}')
         if c=='EUR':
             try:
@@ -197,10 +209,7 @@ def main():
         for t in obj.get('tenors',[]):
             if t.get('tenor')=='2Y': t['value']=y2; t['date']=dt
             if t.get('tenor')=='10Y': t['value']=y10; t['date']=dt
-            if c=='JPY' and t.get('tenor') in ('5Y','30Y') and t['tenor'] in src:
-                value=src[t['tenor']]
-                if type(value) in (int,float) and math.isfinite(value) and -5<=value<=25:
-                    t['value']=value; t['date']=dt
+        apply_secondary(c,obj,src)
         append_hist(obj,'history2',dt,y2); append_hist(obj,'history10',dt,y10)
         obj['freshness_status']='CURRENT_OFFICIAL_SAME_BASIS'
         obj['freshness_note']=f'Official same-basis 2Y/10Y updated through {dt}.'
