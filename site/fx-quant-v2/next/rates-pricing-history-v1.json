@@ -4155,6 +4155,14 @@
             "expiration": "2027-03-10",
             "source_class": "BANK_BILL_PROXY",
             "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 3.55,
+            "contract": "Mar 2027",
+            "expiration": "2027-03-10",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
           }
         ],
         "6m": [
@@ -4245,6 +4253,14 @@
             "expiration": "2027-06-16",
             "source_class": "BANK_BILL_PROXY",
             "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 3.77,
+            "contract": "Jun 2027",
+            "expiration": "2027-06-16",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
           }
         ],
         "12m": [
@@ -4329,15 +4345,16 @@
             "derived": false
           },
           {
-            "date": "2026-12-03",
-            "rate": 3.94,
-            "contract": "Dec 2027",
-            "source_class": "BANK_BILL_PROXY_DELTA_REFERENCE",
-            "derived": true
-          },
-          {
             "date": "2026-12-04",
             "rate": 3.95,
+            "contract": "Dec 2027",
+            "expiration": "2027-12-15",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 3.94,
             "contract": "Dec 2027",
             "expiration": "2027-12-15",
             "source_class": "BANK_BILL_PROXY",
@@ -4345,19 +4362,19 @@
           }
         ]
       },
-      "latest_date": "2026-12-04",
-      "observed_dates": 11,
-      "derived_reference_points": 1,
+      "latest_date": "2026-12-07",
+      "observed_dates": 12,
+      "derived_reference_points": 0,
       "fixed_contract_20d": {
-        "from": "2026-11-06",
-        "to": "2026-12-04",
+        "from": "2026-11-09",
+        "to": "2026-12-07",
         "contract": "Jun 2027",
         "expiration": "2027-06-16",
-        "reference_rate": 3.65,
+        "reference_rate": 3.68,
         "current_rate": 3.77,
-        "change_bp": 12.0,
-        "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261106ZFT.htm",
-        "source_sha256": "8a95b3306e8afafa595ad0c715de30cd0934f0ac2df253dda524c624e3a4a1c8",
+        "change_bp": 9.0,
+        "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261109ZFT.htm",
+        "source_sha256": "6ee3a6c887a6f1f61dd4104e77832d3f2f1bb0ef779b6a1bd6171c79b49f1707",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
