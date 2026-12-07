@@ -126,32 +126,49 @@ def prepare_row(currency,ident,row,now,fetcher):
         require(len(errors)>=36 and statistics.median(errors)<=0.15 and max(errors)<=0.5,"MGSX legacy history incompatible")
         observations=[(month_shift(d,1),v) for d,v in observations]
         definition.update(legacy_period_shift_months=1,period_semantics="ROLLING_3_MONTH_END")
+    lf24_migration=None
     if ident=="UK_EMPLOYMENT_RATE_history_value":
-        # LF24 month labels are the centre of rolling three-month windows.
-        # Identify the legacy convention empirically before replacing any history.
+        # LF24 publisher labels are centre months; align with MGSX window-end
+        # only after proving the complete previous canonical centre-month history.
         old_definition=row.get("current_vintage_provenance",{}).get("definition",{})
+        centre={d[:7]:v for d,v in observations}
+        end_lookup={month_shift(d,1)[:7]:v for d,v in observations}
+        old={str(d)[:7]:float(v) for d,v in zip(row["dates"],row["values"])}
+        require(len(old)==len(row["dates"]) and len(old)>=36,"invalid LF24 legacy coverage")
         if old_definition.get("cdid")=="LF24":
-            shift=old_definition["legacy_period_shift_months"]
+            shift=old_definition.get("legacy_period_shift_months")
             require(shift in (0,1),"invalid certified period convention")
         else:
             errors={}
-            for shift in (0,1):
-                lookup={month_shift(d,shift)[:7]:v for d,v in observations}
-                diffs=[abs(float(v)-lookup[str(d)[:7]]) for d,v in zip(row["dates"],row["values"]) if str(d)[:7] in lookup]
-                require(len(diffs)>=36,"insufficient employment overlap")
-                errors[shift]=statistics.mean(diffs)
+            for shift,lookup in ((0,centre),(1,end_lookup)):
+                require(set(old)<=set(lookup),"incomplete LF24 overlap")
+                errors[shift]=statistics.mean(abs(v-lookup[d]) for d,v in old.items())
             shift=min(errors,key=errors.get)
-            require(errors[shift]<=0.35 and errors[1-shift]-errors[shift]>=0.025,"ambiguous LFS centre/end month convention: "+str(errors))
-        observations=[(month_shift(d,shift),v) for d,v in observations]
-        definition.update(legacy_period_shift_months=shift,period_semantics="ROLLING_3_MONTH_CENTRE" if shift==0 else "ROLLING_3_MONTH_END")
+            require(errors[shift]<=.35 and errors[1-shift]-errors[shift]>=.025,"ambiguous LF24 legacy convention")
+        lookup=centre if shift==0 else end_lookup
+        require(set(old)<=set(lookup),"LF24 history coverage regression")
+        errs=[abs(v-lookup[d]) for d,v in old.items()]
+        require(statistics.median(errs)<=.15 and max(errs)<=.5,"LF24 historical identity mismatch")
+        if shift==0:
+            # One-time re-dating of all observations, not a new economic release.
+            # Preserve every old date/value and provenance in a reversible receipt.
+            require(all(e<=1e-8 for e in errs),"LF24 centre-month migration requires exact prior history")
+            lf24_migration={"status":"CENTRE_TO_WINDOW_END_REDATE_NOT_NEW_OBSERVATION",
+                "old_dates":list(row["dates"]),"old_values":list(row["values"]),
+                "old_provenance":copy.deepcopy(row.get("current_vintage_provenance",{})),
+                "exact_overlap":len(old),"month_shift":1,"official_json_sha256":sha256(raw).hexdigest()}
+        observations=[(month_shift(d,1),v) for d,v in observations]
+        definition.update(legacy_period_shift_months=1,period_semantics="ROLLING_3_MONTH_END")
     start=str(row["dates"][0])[:7]
+    if lf24_migration is not None:start=month_shift(start+"-01",1)[:7]
     pairs=[(d[:7],v) for d,v in observations if d[:7]>=start]
     require(bool(pairs),"empty history")
     ds,vs=map(list,zip(*pairs))
     def ordinal(d):return int(d[:4])*12+int(d[5:7])
     require(ds[0]==start and ds[-1]>=str(row["last_date"])[:7] and ds[-1]<now.date().isoformat()[:7],"source does not cover canonical period or is future")
     require(all(ordinal(b)-ordinal(a)==1 for a,b in zip(ds,ds[1:])) and all(math.isfinite(v) for v in vs),"incomplete revised source history")
-    require(set(str(x)[:7] for x in row["dates"])<=set(ds),"historical coverage regression")
+    expected_periods={month_shift(str(x)[:7]+"-01",1)[:7] if lf24_migration is not None else str(x)[:7] for x in row["dates"]}
+    require(expected_periods<=set(ds),"historical coverage regression")
     if ident=="UK_RETAIL_VOL_history_value":require(all(v>0 for v in vs),"nonpositive retail volume index")
     if ident=="UK_PRODUCTION_history_value":
         require(all(v>0 for v in vs),"nonpositive production index")
@@ -163,6 +180,9 @@ def prepare_row(currency,ident,row,now,fetcher):
     if ident in ("UK_EMPLOYMENT_RATE_history_value","UK_UNEMP_RATE_history_value"):
         require(all(0<v<100 for v in vs),"invalid labour percentage")
     before=str(row["last_date"])[:7]
+    if lf24_migration is not None:
+        require(len(ds)>=len(row["dates"]) and vs[:len(row["values"])]==row["values"],"LF24 migration loses original values")
+        row["lf24_period_migration"]=lf24_migration
     old=row.get("current_vintage_provenance",{})
     changed=row["dates"]!=ds or row["values"]!=vs or old.get("definition")!=definition
     if changed:

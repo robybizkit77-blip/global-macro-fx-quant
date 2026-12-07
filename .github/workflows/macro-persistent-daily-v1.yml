@@ -296,6 +296,46 @@ jobs:
           python validation/rebuild_live_data_runtime.py --verify-only
           git diff --exit-code -- live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
 
+  gbp-lf24-window-end-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'fix/gbp-lf24-window-end-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prove official LF24 window-end migration and unchanged values
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_eur_gbp_revised_v1 -v
+          python - <<'PY'
+          import json,copy
+          from datetime import datetime,timezone
+          from validation.macro.prepare_eur_gbp_revised_v1 import SOURCE,prepare_row,fetch
+          old=json.loads(SOURCE.read_text())
+          candidate=copy.deepcopy(old)
+          k='UK_EMPLOYMENT_RATE_history_value'
+          row=next(x for x in candidate['GBP'] if x['id']==k)
+          original=copy.deepcopy(row)
+          r=prepare_row('GBP',k,row,datetime.now(timezone.utc),fetch)
+          print(json.dumps(r))
+          assert r['status']=='READY' and r['after']=='2026-09',r
+          assert row['values'][:len(original['values'])]==original['values']
+          assert row['lf24_period_migration']['old_dates']==original['dates']
+          assert row['last_value']==75.4 and len(row['dates'])>=len(original['dates'])
+          assert row['current_vintage_provenance']['definition']['period_semantics']=='ROLLING_3_MONTH_END'
+          assert prepare_row('GBP',k,row,datetime.now(timezone.utc),fetch)['status']=='NO_CHANGE'
+          open('/tmp/lf24-candidate.json','w').write(json.dumps(candidate,ensure_ascii=False,indent=2)+'\n')
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/lf24-candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
+
   chf-fso-headline-parity-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'fix/chf-headline-fso-parity-20261207'
     runs-on: ubuntu-24.04
