@@ -1,5 +1,5 @@
 """Reuse official national core CPI sources for canonical revised monthly series."""
-import argparse,copy,json,math
+import argparse,copy,io,json,math
 from datetime import datetime,timezone
 from hashlib import sha256
 from pathlib import Path
@@ -8,10 +8,53 @@ from urllib.request import Request,urlopen
 from urllib.parse import urljoin,urlsplit
 from html.parser import HTMLParser
 from validation.macro.prepare_chf_snb_revised_v1 import SOURCE,need
-from validation.macro.collect_g8_semaphore_gaps_v1 import JP_CORE_URL,CH_CORE_URL,parse_jp_core,parse_ch_core,fetch_issuer
+from validation.macro.collect_g8_semaphore_gaps_v1 import JP_CORE_URL,CH_CORE_URL,parse_jp_core,parse_ch_core,fetch_issuer,period_end
+def parse_ch_headline(raw,now):
+    from openpyxl import load_workbook
+    book=load_workbook(io.BytesIO(raw),read_only=True,data_only=True)
+    try:
+        # Select the official annual-rate sheet by its semantic heading,
+        # not by a guessed sheet position or by calculating rounded indices.
+        matches=[]
+        for ws in book.worksheets:
+            top=list(ws.iter_rows(min_row=1,max_row=4,values_only=True))
+            if len(top)!=4 or str(top[1][0]).strip()!="Warenkorbstruktur 2025":continue
+            title=" ".join(str(v) for row in top[:3] for v in row if v is not None).casefold()
+            if not any(x in title for x in ("vorjahresmonat","même mois de l'année précédente","même mois de l’année précédente","stesso mese dell'anno precedente","stesso mese dell’anno precedente")):continue
+            matches.append((ws,top[3]))
+        if len(matches)!=1:raise ValueError("Swiss CPI annual-rate sheet not uniquely identified")
+        ws,header=matches[0]
+        if tuple(header[:2])!=("Code","PosNo"):raise ValueError("Swiss CPI header changed")
+        cols=[]
+        for i,v in enumerate(header):
+            if i<13:continue
+            if hasattr(v,"year") and hasattr(v,"month"):p=f"{v.year:04d}-{v.month:02d}"
+            else:
+                s=str(v).strip().lstrip("'")
+                m=re.fullmatch(r"(\d{4})[-./ ]?(0?[1-9]|1[0-2])(?:-01)?",s)
+                if not m:continue
+                p=f"{int(m[1]):04d}-{int(m[2]):02d}"
+            if period_end(p)<=now:cols.append((i,p))
+        if len(cols)<12 or len({p for _,p in cols})!=len(cols):raise ValueError("Swiss CPI date axis missing/ambiguous")
+        rows=[row for row in ws.iter_rows(min_row=5,values_only=True)
+              if str(row[0]).strip()=="100_100" and str(row[1]).strip()=="100" and str(row[12]).strip()=="Total" and str(row[4]).strip().lstrip("\'")=="00"]
+        if len(rows)!=2:raise ValueError("Swiss CPI total identity changed")
+        if any(rows[0][i]!=rows[1][i] for i,p in cols):raise ValueError("Swiss CPI total copies disagree")
+        out={}
+        for i,p in cols:
+            v=rows[0][i] if i<len(rows[0]) else None
+            if v is None or str(v).strip() in ("","..","-","..."):continue
+            v=float(v)
+            if not math.isfinite(v) or abs(v)>50:raise ValueError("Swiss CPI annual rate implausible")
+            out[p]=v
+        if len(out)<12:raise ValueError("Swiss CPI history missing")
+        return sorted(out.items())
+    finally:book.close()
+
 CONFIG={
  "JP_CPI_CORE_YOY_history_value":("JPY",JP_CORE_URL,parse_jp_core,"ESTAT_JP_2025_CORE_0161_YOY"),
  "CH_CPI_CORE1_YOY_history_value":("CHF",CH_CORE_URL,parse_ch_core,"FSO_LIK25B25_CORE1_YOY"),
+ "CH_CPI_HEADLINE_YOY_history_value":("CHF",CH_CORE_URL,parse_ch_headline,"FSO_LIK25B25_TOTAL_YOY"),
 }
 FSO_SEED="https://statistik.admin.ch/en/asset/36970583"
 FSO_TITLE="CPI (december 2025=100), detailed results since 1982, structure of basket 2025, including additional classifications. [LIK25B25]"
@@ -65,8 +108,9 @@ def prepare_row(row,ident,now,fetcher):
     ccy,url,parser,code=CONFIG[ident]
     need(row["id"]==ident and row["source_file"]==ident.removesuffix("_value")+".csv" and row["unit"]=="Percent YoY" and row["frequency"]=="M","wrong local identity")
     need(len(row["dates"])==len(row["values"])>=36 and row["last_date"]==row["dates"][-1] and row["last_value"]==row["values"][-1],"invalid local history")
-    old=dict(zip(row["dates"],row["values"]));need(len(old)==len(row["dates"]),"duplicate legacy month")
-    if ident=="CH_CPI_CORE1_YOY_history_value" and fetcher is fetch_issuer:
+    headline=ident=="CH_CPI_HEADLINE_YOY_history_value"
+    old=dict(zip([str(d)[:7] if headline else d for d in row["dates"]],row["values"]));need(len(old)==len(row["dates"]),"duplicate legacy month")
+    if ccy=="CHF" and fetcher is fetch_issuer:
         url,raw=discover_fso_core()
     else:
         raw=fetcher(url)
@@ -76,10 +120,13 @@ def prepare_row(row,ident,now,fetcher):
     need(all(ordinal(b)-ordinal(a)==1 for a,b in zip(ds,ds[1:])),"monthly gap")
     need(all(math.isfinite(obs[d]) and abs(obs[d])<=50 and d<now.strftime("%Y-%m") for d in ds),"invalid monthly value")
     errors=[abs(obs[d]-v) for d,v in old.items()];exact=sum(e<=1e-8 for e in errors)
-    need(max(errors)<=.05,"historical identity mismatch")
+    need(max(errors)<=(1e-8 if headline else .05),"historical identity mismatch")
     prior=row.get("current_vintage_provenance",{});need(not prior.get("source_series_id") or prior["source_series_id"]==code,"source identity changed")
-    vs=[obs[d] for d in ds];changed=ds!=row["dates"] or vs!=row["values"] or prior.get("source_series_id")!=code
-    if changed:row.update(dates=ds,values=vs,last_date=ds[-1],last_value=vs[-1],current_vintage_provenance={"status":"OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT","source_series_id":code,"source_url":url,"source_sha256":sha256(raw).hexdigest(),"historical_overlap":len(old),"exact_overlap":exact,"source_series_first_release_PIT_certified":False,"runner_first_seen_utc":now.isoformat()})
+    vs=[obs[d] for d in ds]
+    previous_dates=dict(zip(old,row["dates"]))
+    output_dates=[previous_dates.get(d,d+("-01" if headline and len(row["last_date"])==10 else "")) for d in ds]
+    changed=output_dates!=row["dates"] or vs!=row["values"] or prior.get("source_series_id")!=code
+    if changed:row.update(dates=output_dates,values=vs,last_date=output_dates[-1],last_value=vs[-1],current_vintage_provenance={"status":"OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT","source_series_id":code,"source_url":url,"source_sha256":sha256(raw).hexdigest(),"historical_overlap":len(old),"exact_overlap":exact,"source_series_first_release_PIT_certified":False,"runner_first_seen_utc":now.isoformat()})
     return {"id":ident,"status":"READY" if changed else "NO_CHANGE","before":max(old),"after":ds[-1],"latest":vs[-1],"exact_overlap":exact}
 def prepare(current,*,now,fetcher=fetch_issuer):
     need(now.utcoffset() is not None,"aware clock required");out=copy.deepcopy(current);receipts=[]
