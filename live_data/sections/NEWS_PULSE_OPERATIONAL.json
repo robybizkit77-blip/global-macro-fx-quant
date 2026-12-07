@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-04",
-  "generated_at_utc": "2026-12-07T05:10:40.497159Z",
+  "generated_at_utc": "2026-12-07T05:15:42.999233Z",
   "items": [
     {
       "as_of": "2026-12-04",
@@ -55,6 +55,18 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "EUR/USD: -0.24% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-04",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "JPY",
+      "confidence": "A",
+      "detail": "Fra 2026-12-03 e 2026-12-04; 2Y 1.852%, 10Y 2.783%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-03",
+      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-04",
+      "title": "JPY: governativo 2Y -1.0 pb, 10Y -2.7 pb"
     },
     {
       "as_of": "2026-12-04",
@@ -134,18 +146,6 @@
       "title": "EUR: governativo 2Y -4.5 pb, 10Y -3.9 pb"
     },
     {
-      "as_of": "2026-12-03",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "JPY",
-      "confidence": "A",
-      "detail": "Fra 2026-11-27 e 2026-12-03; 2Y 1.862%, 10Y 2.810%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-11-27",
-      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-03",
-      "title": "JPY: governativo 2Y +10.1 pb, 10Y +10.1 pb"
-    },
-    {
       "as_of": "2026-11-30",
       "category": "FUTURES_IMPLIED_REPRICING",
       "ccy": "JPY",
@@ -190,7 +190,7 @@
       "title": "CAD: repricing implicito da futures più dovish (-1.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-07T05:10:40.497159Z",
+  "last_checked_at_utc": "2026-12-07T05:15:42.999233Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -414,13 +414,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-03",
+            "date": "2026-12-04",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-03",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-04",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.862
+            "yield_2y_pct": 1.852
           }
         },
         "source": "Bank of Japan",
@@ -469,13 +469,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-03",
+            "date": "2026-12-04",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-03",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-04",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.862
+            "yield_2y_pct": 1.852
           }
         },
         "source": "Bank of Japan",
