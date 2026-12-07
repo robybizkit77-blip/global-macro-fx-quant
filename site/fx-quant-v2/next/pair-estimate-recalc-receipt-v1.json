@@ -1,19 +1,20 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
-  "status": "RECALCULATED_WITH_CHANGES",
-  "checkedAtUtc": "2026-12-07T17:37:13.125Z",
+  "status": "NO_MATERIAL_THESIS_CHANGE",
+  "checkedAtUtc": "2026-12-07T18:01:09.155Z",
   "checkedDay": "2026-12-07",
-  "sourceCommit": "7455f140c61f777318cbb104db1eed5aaf501458",
+  "sourceCommit": "b61157d15bfcd5ff0f77d44ff32071fcb4650def",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
-    "observed": "b9bd65239bddbabbc3671f2469188948b18fbe9fd4116a8d58e4750e955a162c",
+    "observed": "ccc9e5173b55dd15f2505e28d47de7fbb849826daa8d91720879db019d1f2975",
     "prices": "96d3a92a7a03aed3bb15ab393d76d251be1f3a60fe826cad0538f1f8fbe75e13",
     "ois": "425735463988a64ba5b1233502794951194789ae416e484dfc8b8a9b653c4db5",
     "rates": "133109fa674bacaaf9b1a87d72837db83d177a5745c48da495ce6a5cc664d820",
-    "model": "46c317ff2235bc7624b2034cdc445421457c9ae34b41f1065165a99492dce853"
+    "model": "d96db870354a51e4a6e08dc6e819c94a2c2951847dec60d6e512ab8ff4b4ad82"
   },
   "inputChanges": [
-    "observed"
+    "observed",
+    "model"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
@@ -28,178 +29,9 @@
     "official6M": 3,
     "withGDPAcceleration": 8
   },
-  "changedPairs": [
-    {
-      "key": "AUDCAD",
-      "previous": {
-        "favored": null,
-        "thesis": "NON DISTINTA",
-        "timing": "NON VALUTABILE"
-      },
-      "current": {
-        "favored": "CAD",
-        "thesis": "PARZIALE",
-        "timing": "DA VALIDARE"
-      }
-    },
-    {
-      "key": "AUDJPY",
-      "previous": {
-        "favored": null,
-        "thesis": "NON DISTINTA",
-        "timing": "NON VALUTABILE"
-      },
-      "current": {
-        "favored": "JPY",
-        "thesis": "COERENTE",
-        "timing": "BASSA ORA"
-      }
-    },
-    {
-      "key": "AUDNZD",
-      "previous": {
-        "favored": "AUD",
-        "thesis": "CONTRASTATA",
-        "timing": "NON SUPPORTATA"
-      },
-      "current": {
-        "favored": null,
-        "thesis": "NON DISTINTA",
-        "timing": "NON VALUTABILE"
-      }
-    },
-    {
-      "key": "EURAUD",
-      "previous": {
-        "favored": "AUD",
-        "thesis": "PARZIALE",
-        "timing": "BASSA ORA"
-      },
-      "current": {
-        "favored": null,
-        "thesis": "NON DISTINTA",
-        "timing": "NON VALUTABILE"
-      }
-    }
-  ],
-  "changedRanks": [
-    {
-      "ccy": "AUD",
-      "previous": 6,
-      "current": 8
-    },
-    {
-      "ccy": "CHF",
-      "previous": 7,
-      "current": 6
-    },
-    {
-      "ccy": "NZD",
-      "previous": 8,
-      "current": 7
-    }
-  ],
-  "factorChanges": [
-    {
-      "ccy": "AUD",
-      "rank": {
-        "previous": 6,
-        "current": 8
-      },
-      "changes": {
-        "score": {
-          "previous": -0.275,
-          "current": -0.5,
-          "delta": -0.225
-        },
-        "macroScore": {
-          "previous": -0.15,
-          "current": -0.6,
-          "delta": -0.45
-        },
-        "policyScore": {
-          "previous": 0,
-          "current": 0,
-          "delta": 0
-        },
-        "priceScore": {
-          "previous": -1,
-          "current": -1,
-          "delta": 0
-        }
-      },
-      "monetaryQuality": {
-        "previous": "UFFICIALE",
-        "current": "UFFICIALE"
-      }
-    },
-    {
-      "ccy": "CHF",
-      "rank": {
-        "previous": 7,
-        "current": 6
-      },
-      "changes": {
-        "score": {
-          "previous": -0.367857,
-          "current": -0.367857,
-          "delta": 0
-        },
-        "macroScore": {
-          "previous": -0.45,
-          "current": -0.45,
-          "delta": 0
-        },
-        "policyScore": {
-          "previous": 0,
-          "current": 0,
-          "delta": 0
-        },
-        "priceScore": {
-          "previous": -0.714286,
-          "current": -0.714286,
-          "delta": 0
-        }
-      },
-      "monetaryQuality": {
-        "previous": "ASSENTE",
-        "current": "ASSENTE"
-      }
-    },
-    {
-      "ccy": "NZD",
-      "rank": {
-        "previous": 8,
-        "current": 7
-      },
-      "changes": {
-        "score": {
-          "previous": -0.380714,
-          "current": -0.380714,
-          "delta": 0
-        },
-        "macroScore": {
-          "previous": -0.8,
-          "current": -0.8,
-          "delta": 0
-        },
-        "policyScore": {
-          "previous": 0.35,
-          "current": 0.35,
-          "delta": 0
-        },
-        "priceScore": {
-          "previous": -0.428571,
-          "current": -0.428571,
-          "delta": 0
-        }
-      },
-      "monetaryQuality": {
-        "previous": "PROXY",
-        "current": "PROXY"
-      }
-    }
-  ],
+  "changedPairs": [],
+  "changedRanks": [],
+  "factorChanges": [],
   "currencies": [
     {
       "ccy": "AUD",
