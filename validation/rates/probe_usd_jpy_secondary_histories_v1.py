@@ -42,8 +42,13 @@ def main():
                 history_sha=sha256(archive).hexdigest()
                 hist=extract(archive,c)
                 for t in src:
-                    shared=set(hist[t])&set(src[t]);assert shared,"no historical/current overlap"
+                    shared=set(hist[t])&set(src[t])
+                    print("MOF_ARCHIVE_BOUNDARY",json.dumps({"tenor":t,"archive_start":min(hist[t]),"archive_end":max(hist[t]),"current_start":min(src[t]),"current_end":max(src[t]),"overlap":len(shared),"archive_last":hist[t][max(hist[t])],"current_first":src[t][min(src[t])]}))
                     assert all(abs(hist[t][d]-src[t][d])<=1e-8 for d in shared),"MOF edition overlap conflict"
+                    if not shared:
+                        # Diagnostic only: a consecutive monthly rollover can have no
+                        # overlapping dates. Report the boundary, never promote here.
+                        assert max(hist[t])<min(src[t]),"disordered MOF archive/current editions"
                     src[t]={**hist[t],**src[t]}
             for t in (2,5,10,30):
                 ident=f"US_DGS{t}_history_DGS{t}" if c=="USD" else f"JPY_RATES_2016_2026_{t}Y"
