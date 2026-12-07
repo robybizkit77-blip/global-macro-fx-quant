@@ -29714,7 +29714,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         0.3,
@@ -29800,22 +29801,23 @@
         0.3,
         0.4,
         0.5,
-        0.5
+        0.5,
+        0.6
       ],
       "unit": "Percent YoY",
       "frequency": "M",
       "source_file": "CH_CPI_CORE1_YOY_history.csv",
-      "last_date": "2026-10",
-      "last_value": 0.5,
+      "last_date": "2026-11",
+      "last_value": 0.6,
       "current_vintage_provenance": {
         "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "FSO_LIK25B25_CORE1_YOY",
-        "source_url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36970583/master",
-        "source_sha256": "0add4b699967e71c609dee342bf9c6e5cd04fd0dc7f272026b775f7a43667004",
-        "historical_overlap": 82,
-        "exact_overlap": 82,
+        "source_url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/37071038/master",
+        "source_sha256": "e306d59648ccda3e74c037495a4ce7ed1a2bf38b80e29d1408473ceda596bc5e",
+        "historical_overlap": 84,
+        "exact_overlap": 84,
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-11-26T17:20:12.943285+00:00"
+        "runner_first_seen_utc": "2026-12-07T20:04:43.473942+00:00"
       }
     },
     {
