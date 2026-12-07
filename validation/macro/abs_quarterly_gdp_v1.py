@@ -54,13 +54,25 @@ def parse_bulletin(raw, quarter, today):
         year, n = quarter_parts(k)
         return MONTHS[n-1][:3] + "-" + str(year)[-2:]
     num = r"[+-]?\d+(?:\.\d+)?"
-    pair = re.findall(r"(?<!\w)" + re.escape(label(previous_quarter(quarter))) +
-                      r"\s+(" + num + r")\s+" + num + r"\s+" +
-                      re.escape(label(quarter)) + r"\s+(" + num + r")\s+" + num + r"(?![\d.])",
-                      tail, re.I)
-    if len(pair) != 1:
+    # Restrict extraction to the contiguous two-column chart table immediately
+    # after its exact real-GDP heading. Other charts later on the same bulletin
+    # can repeat the quarter labels with two numeric columns (not GDP).
+    row_pattern = re.compile(r"\s*((?:Mar|Jun|Sep|Dec)-\d{2})\s+(" +
+                             num + r"|-)\s+(" + num + r"|-)(?![\d.])", re.I)
+    rows = []
+    pos = 0
+    while True:
+        match = row_pattern.match(tail, pos)
+        if not match:
+            break
+        rows.append((match.group(1).lower(), match.group(2), match.group(3)))
+        pos = match.end()
+    expected = [label(previous_quarter(quarter)).lower(), label(quarter).lower()]
+    if (len(rows) < 2 or [r[0] for r in rows[-2:]] != expected
+            or len({r[0] for r in rows}) != len(rows)
+            or any(r[1] == "-" for r in rows[-2:])):
         raise Pending("ABS_GDP_CONTIGUOUS_QUARTERS_NOT_VERIFIED")
-    prior, current = map(float, pair[0])
+    prior, current = (float(r[1]) for r in rows[-2:])
     if not all(-30 < v < 30 for v in (prior, current)):
         raise Pending("ABS_GDP_QOQ_OUT_OF_RANGE")
     return dict(quarter=quarter, publisher_release_day=released.isoformat(),

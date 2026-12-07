@@ -169,6 +169,11 @@ jobs:
         run: |
           python -m validation.macro.abs_quarterly_gdp_v1 --verify-quarter 2026Q2 > /tmp/abs-q2-proof.json
           python -c "import json; d=json.load(open('/tmp/abs-q2-proof.json')); assert (d['reported_value'],d['prior_qoq']) == (0.4,0.3)"
+      - name: Verify actual ABS September 2026 GDP edition after chart-scope repair
+        if: github.event_name == 'pull_request' && github.head_ref == 'fix/abs-gdp-table-scope-20261207'
+        run: |
+          python -m validation.macro.abs_quarterly_gdp_v1 --verify-quarter 2026Q3 > /tmp/abs-q3-proof.json
+          python -c "import json; d=json.load(open('/tmp/abs-q3-proof.json')); assert (d['reported_value'],d['prior_qoq'],d['publisher_release_day']) == (0.3,0.5,'2026-12-02'),d; print(d)"
       - name: Collect and archive the next Australian ABS quarterly GDP edition
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
