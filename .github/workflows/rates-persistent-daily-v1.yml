@@ -105,6 +105,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  chf-snb-five-tenor-history-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'research/chf-snb-five-tenors-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit five official Swiss spot yields without runtime mutation
+        run: |
+          set -euo pipefail
+          python -m validation.rates.probe_chf_snb_five_tenors_v1
+          git diff --exit-code -- live_data payload
+
+
   usd-jpy-secondary-history-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'research/usd-jpy-secondary-history-20261207'
     runs-on: ubuntu-24.04
