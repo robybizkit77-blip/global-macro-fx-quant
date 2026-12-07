@@ -34334,7 +34334,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "31-Jul-2026",
         "31-Aug-2026",
         "30-Sep-2026",
-        "30-Oct-2026"
+        "30-Oct-2026",
+        "30-Nov-2026"
       ],
       "values": [
         59.0,
@@ -34420,13 +34421,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         65.5,
         66.2,
         64.7,
-        65.2
+        65.2,
+        61.9
       ],
       "unit": "Index",
       "frequency": "M",
       "source_file": "AU_AUD_TWI_history.csv",
-      "last_date": "30-Oct-2026",
-      "last_value": 65.2,
+      "last_date": "30-Nov-2026",
+      "last_value": 61.9,
       "current_vintage_provenance": {
         "status": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "FXRTWI",
@@ -34438,11 +34440,11 @@ window.__GMFQ_DATA.MACRO_SERIES={
           "units": "Index",
           "series id": "FXRTWI"
         },
-        "source_csv_sha256": "b27fce75b5197ada059a9ece17f128b70582b2a040340ae14ee5d5b428fe1cef",
-        "historical_overlap": 82,
-        "exact_overlap": 82,
+        "source_csv_sha256": "0f8e349dbce45ddd30d0a82e9e0da925f30cdf1830286b4e284599e50ea3c860",
+        "historical_overlap": 84,
+        "exact_overlap": 84,
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-11-26T15:54:08.741986+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:18:53.722162+00:00"
       }
     },
     {
