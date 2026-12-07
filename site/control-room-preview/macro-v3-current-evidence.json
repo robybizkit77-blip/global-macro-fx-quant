@@ -1128,19 +1128,19 @@
           "velocity_pp": 0.5
         },
         {
-          "acceleration_pp": -0.09999999999999998,
+          "acceleration_pp": 0.09999999999999998,
           "frequency": "M",
           "label": "CPI core",
-          "level": 0.5,
+          "level": 0.6,
           "measurement": "RATE",
           "pillar": "inflation",
           "previous_level": 0.5,
           "quality": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "CH_CPI_CORE1_YOY_history_value",
           "turning_point": "NONE",
           "unit": "% YoY",
-          "velocity_pp": 0.0
+          "velocity_pp": 0.09999999999999998
         }
       ],
       "EUR": [
@@ -3738,7 +3738,7 @@
     "writes_live_data": false
   },
   "sector_financial_status": "RESEARCH_ONLY",
-  "snapshot_content_sha256": "a18f5b8a04fc46bf904bd909ef5765dcf12c59b29aa6f1eeb6a21b9a6e4f9a62",
+  "snapshot_content_sha256": "35be73edc2b984c6a921e3925a138e2a669b45ab9758a08ef930dce350736f1a",
   "source_observation_periods_not_release_days": true,
   "source_receipt_sha256": "8bcbbd4eaa1f05dffb10cf81f8b93cf9b4353ff328cf46aad038742ac5e0ffd1",
   "source_value_quality": "OBSERVED_REVISED_SERIES_AND_PUBLISHER_WEB_GDP",
