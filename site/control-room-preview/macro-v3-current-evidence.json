@@ -1,6 +1,6 @@
 {
   "activity_momentum_research": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-07",
     "countries": {
       "AUD": [
         {
@@ -24,22 +24,22 @@
       ],
       "CAD": [
         {
-          "acceleration_pp": -0.17665701363200892,
+          "acceleration_pp": -0.4499049854034709,
           "change_interval": "MONTH",
           "concept": "REAL_GDP_BY_INDUSTRY",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "PIL reale mensile",
-          "level": 2371635.0,
-          "momentum_pct": 0.8054975027452116,
+          "level": 2383264.0,
+          "momentum_pct": 0.37623029492603877,
           "nominal_not_real": false,
-          "previous_momentum_pct": 0.9571965274844496,
-          "reference_period": "2026-08",
+          "previous_momentum_pct": 0.9693892713784402,
+          "reference_period": "2026-09",
           "revision_metadata_quality": "EXPLICIT_REVISION_FLAG",
           "series_id": "CA_REAL_GDP_M_history_value",
           "source_provenance": "STATCAN_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "turning_point": "UP_TO_DOWN",
+          "turning_point": "NONE",
           "unit": "million chained 2017 CAD SAAR",
-          "velocity_pp": -0.15169902473923802
+          "velocity_pp": -0.5931589764524015
         },
         {
           "acceleration_pp": -1.1229965560100696,
@@ -80,22 +80,22 @@
           "velocity_pp": -7.7450577463430985
         },
         {
-          "acceleration_pp": -0.39894506102979843,
+          "acceleration_pp": 0.31899308713394525,
           "change_interval": "MONTH",
           "concept": "REAL_RETAIL_VOLUME",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "Retail reale",
-          "level": 103.52781470314085,
-          "momentum_pct": 0.8628884364307865,
+          "level": 105.13077663548147,
+          "momentum_pct": 0.9334571019824933,
           "nominal_not_real": false,
-          "previous_momentum_pct": 1.3319223013401382,
-          "reference_period": "2026-09",
+          "previous_momentum_pct": 0.9734037153652286,
+          "reference_period": "2026-10",
           "revision_metadata_quality": "EXPLICIT_REVISION_FLAG",
           "series_id": "CH_RETAIL_REAL_history_value",
           "source_provenance": "FSO_CURRENT_REVISED_HISTORY_NOT_PIT",
           "turning_point": "NONE",
           "unit": "Index 2021=100",
-          "velocity_pp": -0.4690338649093517
+          "velocity_pp": -0.03994661338273531
         }
       ],
       "EUR": [
@@ -118,22 +118,22 @@
           "velocity_pp": -0.23755259467039824
         },
         {
-          "acceleration_pp": 0.0007923900608219903,
+          "acceleration_pp": 0.4770278045199916,
           "change_interval": "MONTH",
           "concept": "REAL_RETAIL_VOLUME",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "Vendite al dettaglio reali",
-          "level": 103.9,
-          "momentum_pct": -0.47740292807129103,
+          "level": 104.3,
+          "momentum_pct": -0.3504300732717347,
           "nominal_not_real": false,
-          "previous_momentum_pct": -0.12734797835085576,
-          "reference_period": "2026-09",
+          "previous_momentum_pct": -0.47740292807129103,
+          "reference_period": "2026-10",
           "revision_metadata_quality": "EXPLICIT_REVISION_FLAG",
           "series_id": "EA_RETAIL_VOL_history_value",
           "source_provenance": "EUROSTAT_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "turning_point": "NONE",
+          "turning_point": "DOWN_TO_UP",
           "unit": "Index 2021=100",
-          "velocity_pp": -0.35005494972043527
+          "velocity_pp": 0.12697285479955633
         }
       ],
       "GBP": [
@@ -348,10 +348,17 @@
         "observation_intervals_not_fixed_calendar_months": true,
         "observation_period": "2026-10",
         "observation_period_is_not_release_instant": true,
+        "observation_precision_receipt": {
+          "canonical_history_value": 4.8648326,
+          "official_display_value": 4.9,
+          "production_proof_run_id": 47864165381,
+          "research_statistics_use_canonical_precision": true,
+          "status": "VERIFIED_ABS_ROUNDED_DISPLAY_RETAIN_PRECISE_HISTORY"
+        },
         "observation_value": 4.9,
         "observed_history_revised_not_historic_PIT": true,
         "reported_unit": "PERCENT_OR_PERCENTAGE_POINTS",
-        "research_z_only_when_available": 2.5183826308509225,
+        "research_z_only_when_available": 2.2654266493208395,
         "research_z_was_not_imputed": false,
         "series_id": "AU_UNEMP_RATE",
         "source": "Australian Bureau of Statistics"
@@ -365,29 +372,32 @@
       "FX_strength": null,
       "country_relative_rank": null,
       "growth": {
+        "historical_pit_training_vintages_certified": false,
         "is_growth_strength_score": false,
         "later_revisions_not_identical_to_first_release": true,
         "national_definitions_are_not_fully_cross_country_equivalent": true,
-        "nonannualized_qoq_descriptive_pct": 0.8,
+        "nonannualized_qoq_descriptive_pct": 0.5,
         "prior_documented_quarter": {
           "historical_pit_training_vintages_certified": false,
           "is_growth_strength_score": false,
           "later_revisions_not_identical_to_first_release": true,
-          "nonannualized_qoq_descriptive_pct": 0.1,
-          "publication_stage": "PRIOR_QUARTER_AS_REPORTED_IN_Q2_EDITION",
-          "publisher_release_day": "2026-08-28",
-          "publisher_source": "https://www150.statcan.gc.ca/n1/daily-quotidien/260828/dq260828a-eng.htm",
-          "reference_quarter": "2026Q1",
+          "national_definitions_are_not_fully_cross_country_equivalent": true,
+          "nonannualized_qoq_descriptive_pct": 1.0,
+          "publisher_release_day": "2026-11-30",
+          "publisher_source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+          "reference_quarter": "2026Q2",
           "reported_unit": "PERCENT_QOQ_SA",
-          "reported_value": 0.1,
-          "source_locator": "Opening paragraph: Q1 revised from 0.0% to 0.1%; Q2 +0.8%."
+          "reported_value": 1.0
         },
         "prior_value_from_same_publisher_edition": true,
-        "publisher_release_day": "2026-08-28",
-        "publisher_source": "https://www150.statcan.gc.ca/n1/daily-quotidien/260828/dq260828a-eng.htm",
-        "reference_quarter": "2026Q2",
+        "publication_stage": "QUARTERLY_NATIONAL_ACCOUNTS",
+        "publisher_release_day": "2026-11-30",
+        "publisher_source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+        "publisher_table_source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/t002a-eng.htm",
+        "reference_quarter": "2026Q3",
         "reported_unit": "PERCENT_QOQ_SA",
-        "reported_value": 0.8
+        "reported_value": 0.5,
+        "source_first_observed_at_utc": "2026-12-07T17:24:21.321964+00:00"
       },
       "inflation": {
         "change_direction": "UP",
@@ -407,16 +417,16 @@
       "inflation_accelerating_yoy": true,
       "inflation_decelerating_yoy": false,
       "labour": {
-        "change_direction": "UP",
-        "change_over_three_observation_intervals_pp": 0.3,
+        "change_direction": "FLAT",
+        "change_over_three_observation_intervals_pp": 0.0,
         "normalization_not_required_for_observed_value": true,
         "observation_intervals_not_fixed_calendar_months": true,
-        "observation_period": "2026-10",
+        "observation_period": "2026-11",
         "observation_period_is_not_release_instant": true,
-        "observation_value": 6.7,
+        "observation_value": 6.4,
         "observed_history_revised_not_historic_PIT": true,
         "reported_unit": "PERCENT_OR_PERCENTAGE_POINTS",
-        "research_z_only_when_available": 0.0,
+        "research_z_only_when_available": -1.0117361392148914,
         "research_z_was_not_imputed": false,
         "series_id": "CA_UNEMP_RATE",
         "source": "Statistics Canada"
@@ -424,7 +434,7 @@
       "macro_score": null,
       "not_a_trade_or_policy_signal": true,
       "unemployment_falling": false,
-      "unemployment_rising": true
+      "unemployment_rising": false
     },
     "CHF": {
       "FX_strength": null,
@@ -527,12 +537,12 @@
       },
       "inflation": {
         "change_direction": "UP",
-        "change_over_three_observation_intervals_pp": 1.0,
+        "change_over_three_observation_intervals_pp": 0.5,
         "normalization_not_required_for_observed_value": true,
         "observation_intervals_not_fixed_calendar_months": true,
-        "observation_period": "2026-10",
+        "observation_period": "2026-11",
         "observation_period_is_not_release_instant": true,
-        "observation_value": 4.0,
+        "observation_value": 3.7,
         "observed_history_revised_not_historic_PIT": true,
         "reported_unit": "PERCENT_OR_PERCENTAGE_POINTS",
         "research_z_only_when_available": 3.0,
@@ -544,12 +554,12 @@
       "inflation_decelerating_yoy": false,
       "labour": {
         "change_direction": "UP",
-        "change_over_three_observation_intervals_pp": 0.1,
+        "change_over_three_observation_intervals_pp": 0.2,
         "normalization_not_required_for_observed_value": true,
         "observation_intervals_not_fixed_calendar_months": true,
-        "observation_period": "2026-09",
+        "observation_period": "2026-10",
         "observation_period_is_not_release_instant": true,
-        "observation_value": 6.5,
+        "observation_value": 6.6,
         "observed_history_revised_not_historic_PIT": true,
         "reported_unit": "PERCENT_OR_PERCENTAGE_POINTS",
         "research_z_only_when_available": null,
@@ -619,7 +629,7 @@
         "observation_value": 4.6,
         "observed_history_revised_not_historic_PIT": true,
         "reported_unit": "PERCENT_OR_PERCENTAGE_POINTS",
-        "research_z_only_when_available": -1.1241512657943227,
+        "research_z_only_when_available": -0.5058680696074472,
         "research_z_was_not_imputed": false,
         "series_id": "MGSX",
         "source": "Office for National Statistics"
@@ -678,11 +688,11 @@
       "inflation_accelerating_yoy": true,
       "inflation_decelerating_yoy": false,
       "labour": {
-        "change_direction": "DOWN",
-        "change_over_three_observation_intervals_pp": -0.1,
+        "change_direction": "FLAT",
+        "change_over_three_observation_intervals_pp": 0.0,
         "normalization_not_required_for_observed_value": true,
         "observation_intervals_not_fixed_calendar_months": true,
-        "observation_period": "2026-09",
+        "observation_period": "2026-10",
         "observation_period_is_not_release_instant": true,
         "observation_value": 2.4,
         "observed_history_revised_not_historic_PIT": true,
@@ -694,7 +704,7 @@
       },
       "macro_score": null,
       "not_a_trade_or_policy_signal": true,
-      "unemployment_falling": true,
+      "unemployment_falling": false,
       "unemployment_rising": false
     },
     "NZD": {
@@ -881,13 +891,13 @@
         }
       ],
       "labour": {
-        "change_direction": "FLAT",
-        "change_over_three_observation_intervals_pp": 0.0,
+        "change_direction": "DOWN",
+        "change_over_three_observation_intervals_pp": -0.1,
         "normalization_not_required_for_observed_value": true,
         "observation_intervals_not_fixed_calendar_months": true,
-        "observation_period": "2026-10",
+        "observation_period": "2026-11",
         "observation_period_is_not_release_instant": true,
-        "observation_value": 4.1,
+        "observation_value": 4.0,
         "observed_history_revised_not_historic_PIT": true,
         "reported_unit": "PERCENT_OR_PERCENTAGE_POINTS",
         "research_z_only_when_available": null,
@@ -897,33 +907,33 @@
       },
       "macro_score": null,
       "not_a_trade_or_policy_signal": true,
-      "unemployment_falling": false,
+      "unemployment_falling": true,
       "unemployment_rising": false
     }
   },
   "economic_data_coverage": "8/8_G8_THREE_PILLARS",
   "eligible_for_trading_or_forward_backtest": false,
-  "fx_price_as_of": "2026-11-27",
-  "generated_europe_rome_day": "2026-11-30",
+  "fx_price_as_of": "2026-12-07",
+  "generated_europe_rome_day": "2026-12-07",
   "historic_PIT_OOS_not_certified": true,
   "labour_inflation_dynamics": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-07",
     "countries": {
       "AUD": [
         {
-          "acceleration_pp": 0.09999999999999964,
+          "acceleration_pp": 0.05033089999999962,
           "frequency": "M",
           "label": "Disoccupazione",
-          "level": 4.9,
+          "level": 4.8648326,
           "measurement": "RATE",
           "pillar": "labour",
-          "previous_level": 4.7,
+          "previous_level": 4.7418882,
           "quality": "REGISTERED_CURRENT_REVISED_NOT_PIT",
           "reference_period": "2026-10",
           "series_id": "AU_UNEMP_RATE_history_value",
           "turning_point": "NONE",
           "unit": "%",
-          "velocity_pp": 0.20000000000000018
+          "velocity_pp": 0.12294439999999973
         },
         {
           "acceleration_pp": 0.19999999999999973,
@@ -1006,19 +1016,19 @@
       ],
       "CAD": [
         {
-          "acceleration_pp": 0.10000000000000053,
+          "acceleration_pp": -0.5,
           "frequency": "M",
           "label": "Disoccupazione",
-          "level": 6.7,
+          "level": 6.4,
           "measurement": "RATE",
           "pillar": "labour",
-          "previous_level": 6.5,
+          "previous_level": 6.7,
           "quality": "REGISTERED_CURRENT_REVISED_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "CA_UNEMP_RATE_history_value",
-          "turning_point": "NONE",
+          "turning_point": "UP_TO_DOWN",
           "unit": "%",
-          "velocity_pp": 0.20000000000000018
+          "velocity_pp": -0.2999999999999998
         },
         {
           "acceleration_pp": -0.06628697224957403,
@@ -1066,22 +1076,22 @@
           "velocity_pp": -0.09999999999999987
         },
         {
-          "acceleration_pp": -0.2715415657228548,
+          "acceleration_pp": 0.30850611332418065,
           "change_interval": "MONTH",
           "frequency": "M",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "Occupazione",
-          "level": 21100.1,
+          "level": 21124.0,
           "measurement": "COUNT_MOMENTUM",
-          "momentum_pct": -0.15438906043229172,
+          "momentum_pct": -0.3127774384676929,
           "pillar": "labour",
-          "previous_momentum_pct": 0.3125054309272901,
+          "previous_momentum_pct": -0.15438906043229172,
           "quality": "STATCAN_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "CA_EMPLOYMENT_history_value",
           "turning_point": "NONE",
           "unit": "thousand persons SA",
-          "velocity_pp": -0.46689449135958183
+          "velocity_pp": -0.15838837803540118
         }
       ],
       "CHF": [
@@ -1133,64 +1143,64 @@
       ],
       "EUR": [
         {
-          "acceleration_pp": 0.0,
+          "acceleration_pp": 0.09999999999999964,
           "frequency": "M",
           "label": "Disoccupazione",
-          "level": 6.5,
+          "level": 6.6,
           "measurement": "RATE",
           "pillar": "labour",
           "previous_level": 6.5,
           "quality": "REGISTERED_CURRENT_REVISED_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "EA_UNEMP_history_value",
           "turning_point": "NONE",
           "unit": "%",
-          "velocity_pp": 0.0
+          "velocity_pp": 0.09999999999999964
         },
         {
-          "acceleration_pp": -0.39999999999999947,
+          "acceleration_pp": -0.5,
           "frequency": "M",
           "label": "HICP headline",
-          "level": 4.0,
+          "level": 3.7,
           "measurement": "RATE",
           "pillar": "inflation",
-          "previous_level": 3.8,
+          "previous_level": 4.0,
           "quality": "REGISTERED_CURRENT_REVISED_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "EA_HICP_HEADLINE_YOY_history_value",
-          "turning_point": "NONE",
+          "turning_point": "UP_TO_DOWN",
           "unit": "% YoY",
-          "velocity_pp": 0.20000000000000018
+          "velocity_pp": -0.2999999999999998
         },
         {
-          "acceleration_pp": 0.0,
+          "acceleration_pp": -0.30000000000000027,
           "frequency": "M",
           "label": "HICP core",
-          "level": 2.6,
+          "level": 2.4,
           "measurement": "RATE",
           "pillar": "inflation",
-          "previous_level": 2.5,
+          "previous_level": 2.6,
           "quality": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "EA_HICP_CORE_YOY_history_value",
-          "turning_point": "NONE",
+          "turning_point": "UP_TO_DOWN",
           "unit": "% YoY",
-          "velocity_pp": 0.10000000000000009
+          "velocity_pp": -0.20000000000000018
         },
         {
-          "acceleration_pp": -0.10000000000000053,
+          "acceleration_pp": -0.2999999999999994,
           "frequency": "M",
           "label": "HICP servizi",
-          "level": 3.3,
+          "level": 3.1,
           "measurement": "RATE",
           "pillar": "inflation",
-          "previous_level": 3.2,
+          "previous_level": 3.3,
           "quality": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "EA_HICP_SERVICES_YOY_history_value",
-          "turning_point": "NONE",
+          "turning_point": "UP_TO_DOWN",
           "unit": "% YoY",
-          "velocity_pp": 0.09999999999999964
+          "velocity_pp": -0.19999999999999973
         }
       ],
       "GBP": [
@@ -1275,19 +1285,19 @@
       ],
       "JPY": [
         {
-          "acceleration_pp": -0.20000000000000018,
+          "acceleration_pp": 0.10000000000000009,
           "frequency": "M",
           "label": "Disoccupazione",
           "level": 2.4,
           "measurement": "RATE",
           "pillar": "labour",
-          "previous_level": 2.5,
+          "previous_level": 2.4,
           "quality": "REGISTERED_CURRENT_REVISED_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "JP_UNEMP_RATE_history_value",
-          "turning_point": "UP_TO_DOWN",
+          "turning_point": "NONE",
           "unit": "%",
-          "velocity_pp": -0.10000000000000009
+          "velocity_pp": 0.0
         },
         {
           "acceleration_pp": -4.440892098500626e-16,
@@ -1320,22 +1330,22 @@
           "velocity_pp": 0.10000000000000009
         },
         {
-          "acceleration_pp": 0.4579629972150556,
+          "acceleration_pp": 0.49482979360344626,
           "change_interval": "MONTH",
           "frequency": "M",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "Occupati",
-          "level": 6868.0,
+          "level": 6879.0,
           "measurement": "COUNT_MOMENTUM",
-          "momentum_pct": -0.34459328285769697,
+          "momentum_pct": 0.10700909577314732,
           "pillar": "labour",
-          "previous_momentum_pct": -0.301365867885095,
+          "previous_momentum_pct": -0.34459328285769697,
           "quality": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "JP_EMPLOYED_history_value",
-          "turning_point": "NONE",
+          "turning_point": "DOWN_TO_UP",
           "unit": "10k persons",
-          "velocity_pp": -0.04322741497260196
+          "velocity_pp": 0.4516023786308443
         }
       ],
       "NZD": [
@@ -1405,19 +1415,19 @@
       ],
       "USD": [
         {
-          "acceleration_pp": -0.20000000000000107,
+          "acceleration_pp": 8.881784197001252e-16,
           "frequency": "M",
           "label": "Disoccupazione",
-          "level": 4.1,
+          "level": 4.0,
           "measurement": "RATE",
           "pillar": "labour",
-          "previous_level": 4.2,
+          "previous_level": 4.1,
           "quality": "REGISTERED_CURRENT_REVISED_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "US_UNRATE_history_value",
-          "turning_point": "UP_TO_DOWN",
+          "turning_point": "NONE",
           "unit": "%",
-          "velocity_pp": -0.10000000000000053
+          "velocity_pp": -0.09999999999999964
         },
         {
           "acceleration_pp": 0.3150742494640202,
@@ -1474,85 +1484,85 @@
           "velocity_pp": 0.17533853747910833
         },
         {
-          "acceleration_pp": 4.440892098500626e-16,
+          "acceleration_pp": -0.10000000000000009,
           "frequency": "M",
           "label": "JOLTS — hires",
           "level": 3.4,
           "measurement": "RATE",
           "pillar": "labour",
-          "previous_level": 3.3,
+          "previous_level": 3.4,
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "US_JTSHIR_history_JTSHIR",
           "turning_point": "NONE",
           "unit": "%",
-          "velocity_pp": 0.10000000000000009
+          "velocity_pp": 0.0
         },
         {
-          "acceleration_pp": 4.681532776975317,
+          "acceleration_pp": 2.7191823679128535,
           "change_interval": "MONTH",
           "frequency": "M",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "JOLTS — job openings",
-          "level": 7523.0,
+          "level": 7739.0,
           "measurement": "COUNT_MOMENTUM",
-          "momentum_pct": -1.147776183644189,
+          "momentum_pct": 1.8137299356125958,
           "pillar": "labour",
-          "previous_momentum_pct": -1.372165932118674,
+          "previous_momentum_pct": -1.138809182209466,
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "US_JTSJOL_history_value",
-          "turning_point": "DOWN_TO_UP",
+          "turning_point": "NONE",
           "unit": "Thousands of job openings, seasonally adjusted",
-          "velocity_pp": 0.224389748474485
+          "velocity_pp": 2.9525391178220617
         },
         {
-          "acceleration_pp": 0.20000000000000018,
+          "acceleration_pp": -0.40000000000000036,
           "frequency": "M",
           "label": "JOLTS — quits",
           "level": 2.1,
           "measurement": "RATE",
           "pillar": "labour",
-          "previous_level": 1.9,
+          "previous_level": 2.2,
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "US_JTSQUR_history_JTSQUR",
-          "turning_point": "NONE",
+          "turning_point": "UP_TO_DOWN",
           "unit": "%",
-          "velocity_pp": 0.20000000000000018
+          "velocity_pp": -0.10000000000000009
         },
         {
-          "acceleration_pp": 0.06990233953838576,
+          "acceleration_pp": -0.06613039872791493,
           "change_interval": "MONTH",
           "frequency": "M",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "Payrolls",
-          "level": 159293.0,
+          "level": 159209.0,
           "measurement": "COUNT_MOMENTUM",
-          "momentum_pct": 0.17917274224510393,
+          "momentum_pct": 0.1369426350866787,
           "pillar": "labour",
-          "previous_momentum_pct": 0.11058627513109709,
+          "previous_momentum_pct": 0.15084918228833732,
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "US_PAYEMS_history_value",
-          "turning_point": "DOWN_TO_UP",
+          "turning_point": "UP_TO_DOWN",
           "unit": "Thousands of persons",
-          "velocity_pp": 0.06858646711400684
+          "velocity_pp": -0.013906547201658626
         },
         {
-          "acceleration_pp": -0.08771307186523636,
+          "acceleration_pp": -0.16183601404635706,
           "frequency": "M",
           "label": "Salari orari medi (AHE)",
-          "level": 3.1207598371777445,
+          "level": 2.972972972972987,
           "measurement": "RATE",
           "pillar": "labour",
-          "previous_level": 3.1607629427792716,
+          "previous_level": 3.1750339213025836,
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "US_AHE_TOTAL_PRIVATE_history_value",
-          "turning_point": "UP_TO_DOWN",
+          "turning_point": "NONE",
           "unit": "% YoY",
-          "velocity_pp": -0.04000310560152709
+          "velocity_pp": -0.20206094832959653
         }
       ]
     },
@@ -1570,12 +1580,12 @@
       "estimated_FX_expected_return": null,
       "growth": {
         "AUD": 0.4,
-        "CAD": 0.8
+        "CAD": 0.5
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
         "AUD": "2026Q2",
-        "CAD": "2026Q2"
+        "CAD": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
       "inflation_periods": {
@@ -1596,11 +1606,11 @@
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "AUD": 0.4,
-        "CAD": 0.3
+        "CAD": 0.0
       },
       "labour_periods": {
         "AUD": "2026-10",
-        "CAD": "2026-10"
+        "CAD": "2026-11"
       },
       "pair_trade_bias": null,
       "quote": "CAD",
@@ -1674,15 +1684,15 @@
         ],
         "JPY": []
       },
-      "labour_change_contrast": "BASE_UNEMPLOYMENT_RISING_QUOTE_FALLING",
+      "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "AUD": 0.4,
-        "JPY": -0.1
+        "JPY": 0.0
       },
       "labour_periods": {
         "AUD": "2026-10",
-        "JPY": "2026-09"
+        "JPY": "2026-10"
       },
       "pair_trade_bias": null,
       "quote": "JPY",
@@ -1759,15 +1769,15 @@
           "USD|2026-11-25|GROWTH|GDP (Second Estimate) and Corporate Profits"
         ]
       },
-      "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
+      "labour_change_contrast": "BASE_UNEMPLOYMENT_RISING_QUOTE_FALLING",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "AUD": 0.4,
-        "USD": 0.0
+        "USD": -0.1
       },
       "labour_periods": {
         "AUD": "2026-10",
-        "USD": "2026-10"
+        "USD": "2026-11"
       },
       "pair_trade_bias": null,
       "quote": "USD",
@@ -1777,12 +1787,12 @@
       "base": "CAD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "CAD": 0.8,
+        "CAD": 0.5,
         "CHF": 0.2
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "CAD": "2026Q2",
+        "CAD": "2026Q3",
         "CHF": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -1801,11 +1811,11 @@
       "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "CAD": 0.3,
+        "CAD": 0.0,
         "CHF": -0.041807
       },
       "labour_periods": {
-        "CAD": "2026-10",
+        "CAD": "2026-11",
         "CHF": "2026-10"
       },
       "pair_trade_bias": null,
@@ -1816,12 +1826,12 @@
       "base": "CAD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "CAD": 0.8,
+        "CAD": 0.5,
         "JPY": -0.0
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "CAD": "2026Q2",
+        "CAD": "2026Q3",
         "JPY": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -1837,15 +1847,15 @@
         "CAD": [],
         "JPY": []
       },
-      "labour_change_contrast": "BASE_UNEMPLOYMENT_RISING_QUOTE_FALLING",
+      "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "CAD": 0.3,
-        "JPY": -0.1
+        "CAD": 0.0,
+        "JPY": 0.0
       },
       "labour_periods": {
-        "CAD": "2026-10",
-        "JPY": "2026-09"
+        "CAD": "2026-11",
+        "JPY": "2026-10"
       },
       "pair_trade_bias": null,
       "quote": "JPY",
@@ -1880,11 +1890,11 @@
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "CHF": -0.041807,
-        "JPY": -0.1
+        "JPY": 0.0
       },
       "labour_periods": {
         "CHF": "2026-10",
-        "JPY": "2026-09"
+        "JPY": "2026-10"
       },
       "pair_trade_bias": null,
       "quote": "JPY",
@@ -1905,11 +1915,11 @@
       "inflation_change_does_not_imply_hawkish_policy": true,
       "inflation_periods": {
         "AUD": "2026Q3",
-        "EUR": "2026-10"
+        "EUR": "2026-11"
       },
       "inflation_yoy_changes_pp": {
         "AUD": 0.3,
-        "EUR": 1.0
+        "EUR": 0.5
       },
       "issuer_release_keys": {
         "AUD": [
@@ -1921,11 +1931,11 @@
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "AUD": 0.4,
-        "EUR": 0.1
+        "EUR": 0.2
       },
       "labour_periods": {
         "AUD": "2026-10",
-        "EUR": "2026-09"
+        "EUR": "2026-10"
       },
       "pair_trade_bias": null,
       "quote": "AUD",
@@ -1935,22 +1945,22 @@
       "base": "EUR",
       "estimated_FX_expected_return": null,
       "growth": {
-        "CAD": 0.8,
+        "CAD": 0.5,
         "EUR": 0.4
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "CAD": "2026Q2",
+        "CAD": "2026Q3",
         "EUR": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
       "inflation_periods": {
         "CAD": "2026-10",
-        "EUR": "2026-10"
+        "EUR": "2026-11"
       },
       "inflation_yoy_changes_pp": {
         "CAD": 0.053159,
-        "EUR": 1.0
+        "EUR": 0.5
       },
       "issuer_release_keys": {
         "CAD": [],
@@ -1959,12 +1969,12 @@
       "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "CAD": 0.3,
-        "EUR": 0.1
+        "CAD": 0.0,
+        "EUR": 0.2
       },
       "labour_periods": {
-        "CAD": "2026-10",
-        "EUR": "2026-09"
+        "CAD": "2026-11",
+        "EUR": "2026-10"
       },
       "pair_trade_bias": null,
       "quote": "CAD",
@@ -1985,11 +1995,11 @@
       "inflation_change_does_not_imply_hawkish_policy": true,
       "inflation_periods": {
         "CHF": "2026-10",
-        "EUR": "2026-10"
+        "EUR": "2026-11"
       },
       "inflation_yoy_changes_pp": {
         "CHF": 1.1,
-        "EUR": 1.0
+        "EUR": 0.5
       },
       "issuer_release_keys": {
         "CHF": [],
@@ -1999,11 +2009,11 @@
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "CHF": -0.041807,
-        "EUR": 0.1
+        "EUR": 0.2
       },
       "labour_periods": {
         "CHF": "2026-10",
-        "EUR": "2026-09"
+        "EUR": "2026-10"
       },
       "pair_trade_bias": null,
       "quote": "CHF",
@@ -2023,11 +2033,11 @@
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
       "inflation_periods": {
-        "EUR": "2026-10",
+        "EUR": "2026-11",
         "GBP": "2026-10"
       },
       "inflation_yoy_changes_pp": {
-        "EUR": 1.0,
+        "EUR": 0.5,
         "GBP": 0.7
       },
       "issuer_release_keys": {
@@ -2037,11 +2047,11 @@
       "labour_change_contrast": "BASE_UNEMPLOYMENT_RISING_QUOTE_FALLING",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "EUR": 0.1,
+        "EUR": 0.2,
         "GBP": -0.3
       },
       "labour_periods": {
-        "EUR": "2026-09",
+        "EUR": "2026-10",
         "GBP": "2026-09"
       },
       "pair_trade_bias": null,
@@ -2062,26 +2072,26 @@
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
       "inflation_periods": {
-        "EUR": "2026-10",
+        "EUR": "2026-11",
         "JPY": "2026-10"
       },
       "inflation_yoy_changes_pp": {
-        "EUR": 1.0,
+        "EUR": 0.5,
         "JPY": 0.4
       },
       "issuer_release_keys": {
         "EUR": [],
         "JPY": []
       },
-      "labour_change_contrast": "BASE_UNEMPLOYMENT_RISING_QUOTE_FALLING",
+      "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "EUR": 0.1,
-        "JPY": -0.1
+        "EUR": 0.2,
+        "JPY": 0.0
       },
       "labour_periods": {
-        "EUR": "2026-09",
-        "JPY": "2026-09"
+        "EUR": "2026-10",
+        "JPY": "2026-10"
       },
       "pair_trade_bias": null,
       "quote": "JPY",
@@ -2101,11 +2111,11 @@
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
       "inflation_periods": {
-        "EUR": "2026-10",
+        "EUR": "2026-11",
         "NZD": "2026Q3"
       },
       "inflation_yoy_changes_pp": {
-        "EUR": 1.0,
+        "EUR": 0.5,
         "NZD": 0.6
       },
       "issuer_release_keys": {
@@ -2115,11 +2125,11 @@
       "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "EUR": 0.1,
+        "EUR": 0.2,
         "NZD": 0.3
       },
       "labour_periods": {
-        "EUR": "2026-09",
+        "EUR": "2026-10",
         "NZD": "2026Q3"
       },
       "pair_trade_bias": null,
@@ -2140,11 +2150,11 @@
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
       "inflation_periods": {
-        "EUR": "2026-10",
+        "EUR": "2026-11",
         "USD": "2026-09"
       },
       "inflation_yoy_changes_pp": {
-        "EUR": 1.0,
+        "EUR": 0.5,
         "USD": 0.25372
       },
       "issuer_release_keys": {
@@ -2154,15 +2164,15 @@
           "USD|2026-11-25|GROWTH|GDP (Second Estimate) and Corporate Profits"
         ]
       },
-      "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
+      "labour_change_contrast": "BASE_UNEMPLOYMENT_RISING_QUOTE_FALLING",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "EUR": 0.1,
-        "USD": 0.0
+        "EUR": 0.2,
+        "USD": -0.1
       },
       "labour_periods": {
-        "EUR": "2026-09",
-        "USD": "2026-10"
+        "EUR": "2026-10",
+        "USD": "2026-11"
       },
       "pair_trade_bias": null,
       "quote": "USD",
@@ -2213,12 +2223,12 @@
       "base": "GBP",
       "estimated_FX_expected_return": null,
       "growth": {
-        "CAD": 0.8,
+        "CAD": 0.5,
         "GBP": 0.7
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "CAD": "2026Q2",
+        "CAD": "2026Q3",
         "GBP": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -2234,14 +2244,14 @@
         "CAD": [],
         "GBP": []
       },
-      "labour_change_contrast": "BASE_UNEMPLOYMENT_FALLING_QUOTE_RISING",
+      "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "CAD": 0.3,
+        "CAD": 0.0,
         "GBP": -0.3
       },
       "labour_periods": {
-        "CAD": "2026-10",
+        "CAD": "2026-11",
         "GBP": "2026-09"
       },
       "pair_trade_bias": null,
@@ -2316,11 +2326,11 @@
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "GBP": -0.3,
-        "JPY": -0.1
+        "JPY": 0.0
       },
       "labour_periods": {
         "GBP": "2026-09",
-        "JPY": "2026-09"
+        "JPY": "2026-10"
       },
       "pair_trade_bias": null,
       "quote": "JPY",
@@ -2397,11 +2407,11 @@
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "GBP": -0.3,
-        "USD": 0.0
+        "USD": -0.1
       },
       "labour_periods": {
         "GBP": "2026-09",
-        "USD": "2026-10"
+        "USD": "2026-11"
       },
       "pair_trade_bias": null,
       "quote": "USD",
@@ -2411,12 +2421,12 @@
       "base": "NZD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "CAD": 0.8,
+        "CAD": 0.5,
         "NZD": 0.2
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "CAD": "2026Q2",
+        "CAD": "2026Q3",
         "NZD": "2026Q2"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -2435,11 +2445,11 @@
       "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "CAD": 0.3,
+        "CAD": 0.0,
         "NZD": 0.3
       },
       "labour_periods": {
-        "CAD": "2026-10",
+        "CAD": "2026-11",
         "NZD": "2026Q3"
       },
       "pair_trade_bias": null,
@@ -2510,14 +2520,14 @@
         "JPY": [],
         "NZD": []
       },
-      "labour_change_contrast": "BASE_UNEMPLOYMENT_RISING_QUOTE_FALLING",
+      "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "JPY": -0.1,
+        "JPY": 0.0,
         "NZD": 0.3
       },
       "labour_periods": {
-        "JPY": "2026-09",
+        "JPY": "2026-10",
         "NZD": "2026Q3"
       },
       "pair_trade_bias": null,
@@ -2552,15 +2562,15 @@
           "USD|2026-11-25|GROWTH|GDP (Second Estimate) and Corporate Profits"
         ]
       },
-      "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
+      "labour_change_contrast": "BASE_UNEMPLOYMENT_RISING_QUOTE_FALLING",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "NZD": 0.3,
-        "USD": 0.0
+        "USD": -0.1
       },
       "labour_periods": {
         "NZD": "2026Q3",
-        "USD": "2026-10"
+        "USD": "2026-11"
       },
       "pair_trade_bias": null,
       "quote": "USD",
@@ -2570,12 +2580,12 @@
       "base": "USD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "CAD": 0.8,
+        "CAD": 0.5,
         "USD": 1.058088
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "CAD": "2026Q2",
+        "CAD": "2026Q3",
         "USD": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -2597,12 +2607,12 @@
       "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "CAD": 0.3,
-        "USD": 0.0
+        "CAD": 0.0,
+        "USD": -0.1
       },
       "labour_periods": {
-        "CAD": "2026-10",
-        "USD": "2026-10"
+        "CAD": "2026-11",
+        "USD": "2026-11"
       },
       "pair_trade_bias": null,
       "quote": "CAD",
@@ -2640,11 +2650,11 @@
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
         "CHF": -0.041807,
-        "USD": 0.0
+        "USD": -0.1
       },
       "labour_periods": {
         "CHF": "2026-10",
-        "USD": "2026-10"
+        "USD": "2026-11"
       },
       "pair_trade_bias": null,
       "quote": "CHF",
@@ -2681,12 +2691,12 @@
       "labour_change_contrast": "NO_OPPOSITE_LABOUR_CHANGE",
       "labour_change_does_not_prove_FX_appreciation": true,
       "labour_changes_pp": {
-        "JPY": -0.1,
-        "USD": 0.0
+        "JPY": 0.0,
+        "USD": -0.1
       },
       "labour_periods": {
-        "JPY": "2026-09",
-        "USD": "2026-10"
+        "JPY": "2026-10",
+        "USD": "2026-11"
       },
       "pair_trade_bias": null,
       "quote": "JPY",
@@ -2697,113 +2707,113 @@
   "safe_to_republish_D": false,
   "schema": "GMFQ_MACRO_V3_G8_28PAIR_PUBLIC_OBSERVED_CONTEXT_V1",
   "sector_financial_dynamics": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-07",
     "countries": {
       "AUD": [
         {
-          "acceleration_pp": 0.22257334675845897,
+          "acceleration_pp": 1.26951067241039,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "Credito housing investitori",
-          "level": 868.4,
+          "level": 876.3,
           "measurement": "STOCK",
-          "momentum_pct": 0.47437232442439914,
+          "momentum_pct": 0.9678534393363192,
           "pillar": "housing",
           "quality": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "AU_CREDIT_INVESTOR_HOUSING_SA_history_value",
           "unit": "AUD billions",
-          "velocity_pp": -0.7287581509873409
+          "velocity_pp": 0.49353599370929313
         },
         {
-          "acceleration_pp": 0.5684852749708647,
+          "acceleration_pp": 0.13562454869968654,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "Credito housing owner-occupier",
-          "level": 1771.6,
+          "level": 1783.6,
           "measurement": "STOCK",
-          "momentum_pct": 0.945868945868944,
+          "momentum_pct": 1.0767312705429077,
           "pillar": "housing",
           "quality": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "AU_CREDIT_OWNER_OCC_HOUSING_SA_history_value",
           "unit": "AUD billions",
-          "velocity_pp": 0.0355809742653479
+          "velocity_pp": 0.1366674601509299
         },
         {
-          "acceleration_pp": -1.7189418705004123,
+          "acceleration_pp": 1.5315245759047746,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "Credito personale",
-          "level": 168.5,
+          "level": 169.4,
           "measurement": "STOCK",
-          "momentum_pct": 1.2012012012011963,
+          "momentum_pct": 1.6196760647870567,
           "pillar": "credit",
           "quality": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "AU_CREDIT_OTHER_PERSONAL_SA_history_value",
           "unit": "AUD billions",
-          "velocity_pp": -1.1130497123189143
+          "velocity_pp": 0.4184748635858604
         },
         {
-          "acceleration_pp": -0.3731300194448117,
+          "acceleration_pp": 0.5648519497484017,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "Broad money",
-          "level": 3513.2,
+          "level": 3526.6,
           "measurement": "STOCK",
-          "momentum_pct": 0.6099831037543968,
+          "momentum_pct": 0.6334893277023079,
           "pillar": "liquidity",
           "quality": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "AU_BROAD_MONEY_SA_history_value",
           "unit": "AUD billions",
-          "velocity_pp": -0.5612946275441066
+          "velocity_pp": 0.009187371747110262
         },
         {
-          "acceleration_pp": -12.707139617656981,
+          "acceleration_pp": 22.70912943798985,
           "frequency": "W",
           "horizon": "EXACT_7_CALENDAR_DAYS",
           "label": "Exchange Settlement balances",
-          "level": 163941.0,
+          "level": 157367.0,
           "measurement": "STOCK",
-          "momentum_pct": -12.804297529452436,
+          "momentum_pct": -4.00997919983409,
           "pillar": "liquidity",
           "quality": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-25",
+          "reference_period": "2026-12-02",
           "series_id": "AU_EXCHANGE_SETTLEMENT_BALANCES_history_value",
           "unit": "AUD millions",
-          "velocity_pp": -13.914811108371506
+          "velocity_pp": 8.794318329618346
         },
         {
-          "acceleration_pp": 8.202394901902267,
+          "acceleration_pp": -8.490283205112071,
           "frequency": "W",
           "horizon": "EXACT_7_CALENDAR_DAYS",
           "label": "RBA — totale attivi",
-          "level": 353482.0,
+          "level": 347986.0,
           "measurement": "STOCK",
-          "momentum_pct": 2.471619568872563,
+          "momentum_pct": -1.5548175013154863,
           "pillar": "liquidity",
           "quality": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-25",
+          "reference_period": "2026-12-02",
           "series_id": "AU_RBA_TOTAL_ASSETS_history_value",
           "unit": "AUD millions",
-          "velocity_pp": 4.463846134924021
+          "velocity_pp": -4.026437070188049
         },
         {
-          "acceleration_pp": 0.012219999999999231,
+          "acceleration_pp": 0.023129999999994766,
           "frequency": "M",
           "label": "OECD CLI",
-          "level": 99.97236,
+          "level": 99.99302,
           "measurement": "INDEX",
           "pillar": "survey",
-          "previous_level": 99.98257,
+          "previous_level": 99.96016,
           "quality": "OECD_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "AU_OECD_CLI_LEAD_INDICATOR_history_OECD_CLI_AUS",
           "turning_point": "NONE",
           "unit": "index",
-          "velocity_pp": -0.010210000000000719
+          "velocity_pp": 0.032859999999999445
         }
       ],
       "CAD": [
@@ -2928,42 +2938,42 @@
           "velocity_pp": -0.1
         },
         {
-          "acceleration_pp": 0.26435957256911724,
+          "acceleration_pp": -0.9087149288604879,
           "change_interval": "MONTH",
           "frequency": "M",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "PIL reale manifattura",
-          "level": 202895.0,
+          "level": 203609.0,
           "measurement": "QUANTITY",
-          "momentum_pct": 1.4394712364590445,
+          "momentum_pct": 0.012058991281671538,
           "pillar": "manufacturing",
-          "previous_momentum_pct": 1.7269816955392647,
+          "previous_momentum_pct": 1.3271775445242495,
           "quality": "STATCAN_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-08",
+          "reference_period": "2026-09",
           "series_id": "CA_MANUFACTURING_REAL_GDP",
           "source_series_id": "v65201263",
           "turning_point": "NONE",
           "unit": "million chained 2017 CAD SAAR",
-          "velocity_pp": -0.2875104590802202
+          "velocity_pp": -1.315118553242578
         },
         {
-          "acceleration_pp": -0.1219602171314893,
+          "acceleration_pp": -0.36927582553492044,
           "change_interval": "MONTH",
           "frequency": "M",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "PIL reale servizi",
-          "level": 1778199.0,
+          "level": 1796022.0,
           "measurement": "QUANTITY",
-          "momentum_pct": 0.6967625473764061,
+          "momentum_pct": 0.4570079964750118,
           "pillar": "services",
-          "previous_momentum_pct": 0.7601789118827584,
+          "previous_momentum_pct": 0.8815998341116904,
           "quality": "STATCAN_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-08",
+          "reference_period": "2026-09",
           "series_id": "CA_SERVICES_REAL_GDP",
           "source_series_id": "v65201212",
-          "turning_point": "UP_TO_DOWN",
+          "turning_point": "NONE",
           "unit": "million chained 2017 CAD SAAR",
-          "velocity_pp": -0.06341636450635235
+          "velocity_pp": -0.4245918376366786
         }
       ],
       "CHF": [
@@ -3028,34 +3038,34 @@
           "velocity_pp": 0.4430318508235054
         },
         {
-          "acceleration_pp": 2.7973721388539046,
+          "acceleration_pp": -0.11998334558634971,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "SNB — sight deposits",
-          "level": 421377.79814890004,
+          "level": 426349.52409779996,
           "measurement": "STOCK",
-          "momentum_pct": -0.4640056825600758,
+          "momentum_pct": 1.3046065158990539,
           "pillar": "liquidity",
           "quality": "SNB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "CH_SNB_SIGHT_DEPOSITS_DOMESTIC_BANKS_history_value",
           "unit": "CHF millions",
-          "velocity_pp": 1.8885955440454794
+          "velocity_pp": 1.7686121984591296
         },
         {
-          "acceleration_pp": -8.935388314593217,
+          "acceleration_pp": 0.7262668772591301,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "SNB — totale attivi",
-          "level": 945829.0389919,
+          "level": 923212.4336403101,
           "measurement": "STOCK",
-          "momentum_pct": 3.5242276797440075,
+          "momentum_pct": -0.7292518752605504,
           "pillar": "liquidity",
           "quality": "SNB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "CH_SNB_TOTAL_ASSETS_history_value",
           "unit": "CHF millions",
-          "velocity_pp": -4.9797464322636875
+          "velocity_pp": -4.253479555004558
         }
       ],
       "EUR": [
@@ -3182,82 +3192,82 @@
       ],
       "GBP": [
         {
-          "acceleration_pp": -2.1438370647433036,
+          "acceleration_pp": 3.9300397710814945,
           "change_interval": "MONTH",
           "frequency": "M",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "Approvazioni mutui acquisto casa",
-          "level": 53443.0,
+          "level": 54419.0,
           "measurement": "QUANTITY",
-          "momentum_pct": -8.474510110078848,
+          "momentum_pct": -4.344586865338929,
           "pillar": "housing",
-          "previous_momentum_pct": -8.51395036014927,
+          "previous_momentum_pct": -8.29397085691368,
           "quality": "BOE_IADB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "UK_MORTGAGE_APPROVALS_HOUSE_PURCHASE_SA_history_value",
           "turning_point": "NONE",
           "unit": "Number",
-          "velocity_pp": 0.03944025007042207
+          "velocity_pp": 3.9493839915747504
         },
         {
-          "acceleration_pp": -0.20000000000000018,
+          "acceleration_pp": 0.20000000000000018,
           "frequency": "M",
           "label": "Credito garantito / secured lending YoY",
           "level": 3.4,
           "measurement": "RATE",
           "pillar": "housing",
-          "previous_level": 3.6,
+          "previous_level": 3.4,
           "quality": "BOE_IADB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "UK_SECURED_LENDING_YOY_history_value",
           "turning_point": "NONE",
           "unit": "Percent",
-          "velocity_pp": -0.20000000000000018
+          "velocity_pp": 0.0
         },
         {
-          "acceleration_pp": 0.04999999999999982,
+          "acceleration_pp": -0.34999999999999964,
           "frequency": "M",
           "label": "Tasso mutuo 2Y 75% LTV",
-          "level": 5.39,
+          "level": 5.3,
           "measurement": "RATE",
           "pillar": "housing",
-          "previous_level": 5.13,
+          "previous_level": 5.39,
           "quality": "BOE_IADB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "UK_MORTGAGE_RATE_2Y_75LTV_history_value",
-          "turning_point": "NONE",
+          "turning_point": "UP_TO_DOWN",
           "unit": "Percent",
-          "velocity_pp": 0.2599999999999998
+          "velocity_pp": -0.08999999999999986
         },
         {
-          "acceleration_pp": -0.8733437414541578,
+          "acceleration_pp": 1.1947548032332556,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "M4",
-          "level": 3310558.0,
+          "level": 3314919.0,
           "measurement": "STOCK",
-          "momentum_pct": 0.10967873233520553,
+          "momentum_pct": 0.4810172625452802,
           "pillar": "liquidity",
           "quality": "BOE_IADB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "UK_M4_SA_history_value",
           "unit": "GBP millions",
-          "velocity_pp": -0.7673650097831386
+          "velocity_pp": 0.40386778308501015
         },
         {
-          "acceleration_pp": -2.236727649752668,
+          "acceleration_pp": -0.04967497353034478,
           "frequency": "W",
           "horizon": "EXACT_7_CALENDAR_DAYS",
           "label": "BoE — reserve balances",
-          "level": 646914.0,
+          "level": 656074.0,
           "measurement": "STOCK",
-          "momentum_pct": 0.09809989478244407,
+          "momentum_pct": 0.8916214038346748,
           "pillar": "liquidity",
           "quality": "BOE_IADB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-18",
+          "reference_period": "2026-12-02",
           "series_id": "UK_BOE_RESERVE_BALANCES_history_value",
           "unit": "GBP millions",
-          "velocity_pp": -0.72482660345079
+          "velocity_pp": 0.371923267760943
         },
         {
           "acceleration_pp": 0.0,
@@ -3269,7 +3279,7 @@
           "momentum_pct": 0.0,
           "pillar": "liquidity",
           "quality": "BOE_IADB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-18",
+          "reference_period": "2026-12-02",
           "series_id": "UK_BOE_APF_LOAN_history_value",
           "unit": "GBP millions",
           "velocity_pp": 0.0
@@ -3296,34 +3306,34 @@
       ],
       "JPY": [
         {
-          "acceleration_pp": -0.2655382881916468,
+          "acceleration_pp": 0.700059775232309,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "Credito bancario",
-          "level": 6790944.0,
+          "level": 6812001.0,
           "measurement": "STOCK",
-          "momentum_pct": 0.6015700551794678,
+          "momentum_pct": 0.7050982022398067,
           "pillar": "credit",
           "quality": "BOJ_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "JP_BANK_CREDIT_DOMESTIC_BANKS_history_value",
           "unit": "100 million yen",
-          "velocity_pp": -0.5716439781350058
+          "velocity_pp": 0.11597197207882104
         },
         {
-          "acceleration_pp": 0.262,
+          "acceleration_pp": -0.43100000000000005,
           "frequency": "M",
           "label": "Tasso nuovi prestiti",
-          "level": 2.12,
+          "level": 2.027,
           "measurement": "RATE",
           "pillar": "credit",
-          "previous_level": 1.782,
+          "previous_level": 2.12,
           "quality": "BOJ_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
+          "reference_period": "2026-10",
           "series_id": "JP_NEW_LOANS_RATE_history_value",
-          "turning_point": "NONE",
+          "turning_point": "UP_TO_DOWN",
           "unit": "Percent per annum",
-          "velocity_pp": 0.3380000000000001
+          "velocity_pp": -0.09299999999999997
         },
         {
           "acceleration_pp": 0.0,
@@ -3386,19 +3396,19 @@
           "velocity_pp": -0.07311471822966098
         },
         {
-          "acceleration_pp": 0.21941289779877682,
+          "acceleration_pp": 0.28828612159351774,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "BoJ — reserve balances",
-          "level": 3821699.0,
+          "level": 3779899.0,
           "measurement": "STOCK",
-          "momentum_pct": -4.944848995412765,
+          "momentum_pct": -3.2239820452647394,
           "pillar": "liquidity",
           "quality": "BOJ_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-10",
+          "reference_period": "2026-11",
           "series_id": "JP_BOJ_RESERVE_BALANCES_history_value",
           "unit": "100 million yen",
-          "velocity_pp": 1.4325808285545083
+          "velocity_pp": 1.7208669501480256
         },
         {
           "acceleration_pp": -1.233392575319836,
@@ -3418,55 +3428,55 @@
       ],
       "NZD": [
         {
-          "acceleration_pp": -9.647847001497688,
-          "change_1m_pct": 2.176870748299309,
+          "acceleration_pp": 13.6442092459899,
+          "change_1m_pct": 9.56502441189524,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "Settlement cash medio",
-          "level": 27036,
+          "level": 29622,
           "measurement": "STOCK",
-          "momentum_pct": -4.032372568507736,
+          "momentum_pct": 4.660283362187756,
           "pillar": "liquidity",
           "quality": "OFFICIAL_RBNZ_PUBLISHED_RESEARCH_NOT_PIT",
-          "reference_period": "2026-09",
-          "released": "2026-10-30",
+          "reference_period": "2026-10",
+          "released": "2026-11-30",
           "series_id": "RBNZ_D10_SETTLEMENT_CASH",
           "unit": "NZD millions",
-          "velocity_pp": -4.95155331529441
+          "velocity_pp": 8.69265593069549
         },
         {
-          "acceleration_pp": 0.4144707770079137,
-          "change_1m_pct": 1.1368659976114692,
+          "acceleration_pp": -0.8026298188325676,
+          "change_1m_pct": 0.3603427279053495,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "Massa monetaria ampia",
-          "level": 459840,
+          "level": 461497,
           "measurement": "STOCK",
-          "momentum_pct": 1.1310828969621545,
+          "momentum_pct": 0.6558485463150854,
           "pillar": "liquidity",
           "quality": "OFFICIAL_RBNZ_PUBLISHED_RESEARCH_NOT_PIT",
-          "reference_period": "2026-09",
-          "released": "2026-10-30",
+          "reference_period": "2026-10",
+          "released": "2026-11-30",
           "series_id": "RBNZ_C50_BROAD_MONEY",
           "unit": "NZD millions",
-          "velocity_pp": 0.3273954681854985
+          "velocity_pp": -0.4752343506470691
         },
         {
-          "acceleration_pp": -0.11174016774173623,
-          "change_1m_pct": 0.9899737938696473,
+          "acceleration_pp": 0.4976682666796295,
+          "change_1m_pct": 0.4100835860359142,
           "frequency": "M",
           "horizon": "STOCK_3M_ENDPOINT",
           "label": "Credito settore privato",
-          "level": 630847,
+          "level": 633434,
           "measurement": "STOCK",
-          "momentum_pct": 1.481572042848156,
+          "momentum_pct": 1.9585813484079173,
           "pillar": "credit",
           "quality": "OFFICIAL_RBNZ_PUBLISHED_RESEARCH_NOT_PIT",
-          "reference_period": "2026-09",
-          "released": "2026-10-30",
+          "reference_period": "2026-10",
+          "released": "2026-11-30",
           "series_id": "RBNZ_C50_PRIVATE_SECTOR_CREDIT",
           "unit": "NZD millions",
-          "velocity_pp": -0.020658961119868202
+          "velocity_pp": 0.4770093055597613
         },
         {
           "acceleration_pp": -16.299999999999997,
@@ -3613,7 +3623,7 @@
           "velocity_pp": 2.756588072122046
         },
         {
-          "acceleration_pp": -0.2400000000000002,
+          "acceleration_pp": 0.07000000000000028,
           "frequency": "W",
           "horizon": "PMMS_WEEKLY_RELEASE",
           "label": "Mutuo 30Y",
@@ -3621,25 +3631,25 @@
           "measurement": "RATE",
           "pillar": "housing",
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-25",
+          "reference_period": "2026-12-03",
           "series_id": "US_MORTGAGE30US_history_MORTGAGE30US",
           "unit": "Percent",
-          "velocity_pp": -0.07000000000000028
+          "velocity_pp": 0.0
         },
         {
-          "acceleration_pp": -0.3066197575834595,
+          "acceleration_pp": 0.42515311074924345,
           "frequency": "W",
           "horizon": "EXACT_7_CALENDAR_DAYS",
           "label": "Credito bancario totale",
-          "level": 20147.3554,
+          "level": 20196.2528,
           "measurement": "STOCK",
-          "momentum_pct": 0.06299780115603948,
+          "momentum_pct": 0.240370879170837,
           "pillar": "credit",
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-18",
+          "reference_period": "2026-11-25",
           "series_id": "US_TOTBKCR_history_value",
           "unit": "Billions of U.S. Dollars",
-          "velocity_pp": -0.24707424193270988
+          "velocity_pp": 0.17779645673010602
         },
         {
           "acceleration_pp": 9.799999999999999,
@@ -3657,34 +3667,34 @@
           "velocity_pp": 1.7
         },
         {
-          "acceleration_pp": 0.5346566601465264,
+          "acceleration_pp": 0.10654793664384155,
           "frequency": "W",
           "horizon": "EXACT_7_CALENDAR_DAYS",
           "label": "Fed — totale attivi",
-          "level": 6732044.0,
+          "level": 6737773.0,
           "measurement": "STOCK",
-          "momentum_pct": -0.1395545054685532,
+          "momentum_pct": 0.08510045388889775,
           "pillar": "liquidity",
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-25",
+          "reference_period": "2026-12-02",
           "series_id": "US_WALCL_history_value",
           "unit": "Millions of U.S. Dollars",
-          "velocity_pp": 0.1181070227136094
+          "velocity_pp": 0.22465495935745095
         },
         {
-          "acceleration_pp": -0.7822719309129367,
+          "acceleration_pp": -0.2485393033607064,
           "frequency": "W",
           "horizon": "EXACT_7_CALENDAR_DAYS",
           "label": "Riserve bancarie",
-          "level": 2963667.0,
+          "level": 2905422.0,
           "measurement": "STOCK",
-          "momentum_pct": -0.5366055678910575,
+          "momentum_pct": -1.9653017697332409,
           "pillar": "liquidity",
           "quality": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-25",
+          "reference_period": "2026-12-02",
           "series_id": "US_WRESBAL_history_value",
           "unit": "Millions of U.S. Dollars",
-          "velocity_pp": -1.180156898481477
+          "velocity_pp": -1.4286962018421834
         },
         {
           "acceleration_pp": 0.008314040220191998,
@@ -3726,13 +3736,13 @@
     "writes_live_data": false
   },
   "sector_financial_status": "RESEARCH_ONLY",
-  "snapshot_content_sha256": "2622a3b3cdfbbbf09060d38ed4cf53d29c91915be881affc2cb3204a491c3657",
+  "snapshot_content_sha256": "090bf78f0d12ecdaa5b0237fa8bf8ad4ba6efdea88206e633408f6f80ffc9fdc",
   "source_observation_periods_not_release_days": true,
-  "source_receipt_sha256": "5c210ac66be19491819a42a6eacf5614405b23f6fdcf31a0db3d703c22d9fb07",
+  "source_receipt_sha256": "0610413d1a273b1fafef4c884aff3cf32924757fc7ebe7055fbf76ebaf409a24",
   "source_value_quality": "OBSERVED_REVISED_SERIES_AND_PUBLISHER_WEB_GDP",
   "status": "OBSERVED_ECONOMIC_CONTEXT_NOT_FX_SIGNAL",
   "summary": {
-    "GDP_later_quarter_official_releases": 5,
+    "GDP_later_quarter_official_releases": 6,
     "GDP_publishers_visible": 8,
     "currencies": 8,
     "economic_dimensions": 24,
