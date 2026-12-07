@@ -29966,7 +29966,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         -0.1,
@@ -30052,13 +30053,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         0.4,
         0.8,
         1.0,
-        1.5
+        1.5,
+        1.4
       ],
       "unit": "Percent YoY",
       "frequency": "M",
       "source_file": "CH_CPI_HEADLINE_YOY_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 1.5
+      "last_date": "2026-11-01",
+      "last_value": 1.4,
+      "current_vintage_provenance": {
+        "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
+        "source_series_id": "FSO_LIK25B25_TOTAL_YOY",
+        "source_url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/37071038/master",
+        "source_sha256": "e306d59648ccda3e74c037495a4ce7ed1a2bf38b80e29d1408473ceda596bc5e",
+        "historical_overlap": 84,
+        "exact_overlap": 84,
+        "source_series_first_release_PIT_certified": false,
+        "runner_first_seen_utc": "2026-12-07T20:21:31.550815+00:00"
+      }
     },
     {
       "id": "CH_UNEMP_RATE_history_value",
