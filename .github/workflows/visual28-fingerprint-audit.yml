@@ -255,4 +255,50 @@ jobs:
           bad=copy.deepcopy(updated);x=next(x for x in bad['macro'][c] if x['engine_series_id']==i);x.pop('staging_update_receipt');block(bad,keys);checks.append('receipt_block')
           bad=copy.deepcopy(updated);bad['macro'][c].pop();block(bad,keys);checks.append('inventory_block')
           print('VISUAL28_HTML_SHADOW '+json.dumps({'scope':'SCALE_MATCHED_SYNTHETIC_HTML_WITH_85_REAL_REPOSITORY_WINDOWS','real_window_observations':n_obs,'fixture_series':1240,'fixture_observations_before':565492,'simulated_appends':n,'fixture_observations_after':565577,'tests':checks,'production_html_uploaded':False,'publication':'DISABLED','actual_site_writes':0},sort_keys=True))
+          # Native producer acquisition: official BLS v1 public API; no key, no FRED calls.
+          import urllib.request,urllib.error
+          contracts={
+           'CUSR0000SA0':{'site_id':'US_CPIAUCSL_history_value','site_series_n':957,'checkpoint':'b59e6d051d18d14a5de123a6185a761d1120b4705f2d99818cca519ddf86279d'},
+           'CUSR0000SA0L1E':{'site_id':'US_CPILFESL_history_value','site_series_n':837,'checkpoint':'ec34d720fd87d8e29644d1d7709a805c74cae3b5d39ee71fb0ce441f1c12a9fb'}
+          }
+          source_url='https://api.bls.gov/publicAPI/v1/timeseries/data/'
+          license_url='https://www.bls.gov/opub/copyright-information.htm'
+          receipt={'source':'BLS','endpoint':source_url,'license_reference':license_url,'scope':'DIRECT_SOURCE_ACQUISITION_SHADOW_ONLY','site_sha256':'8bdddc35489f00d00e0d7e91bef7595acb866ee5ba610eb501973db249e9059c','retrieved_utc':dt.datetime.now(dt.timezone.utc).isoformat(),'results':[],'production_writes':0}
+          try:
+           req=urllib.request.Request(source_url,data=json.dumps({'seriesid':list(contracts),'startyear':'2024','endyear':'2026'}).encode(),headers={'Content-Type':'application/json','User-Agent':'FX-Quant-Research/1.0 (official statistical data audit)'},method='POST')
+           with urllib.request.urlopen(req,timeout=25) as response:
+            payload=response.read(5_000_000)
+           receipt['payload_sha256']=hashlib.sha256(payload).hexdigest()
+           official=json.loads(payload)
+           if official.get('status')!='REQUEST_SUCCEEDED':raise ValueError('BLS request not successful: '+str(official.get('message'))[:200])
+           found={}
+           for s in official.get('Results',{}).get('series',[]):
+            sid=s.get('seriesID')
+            if sid not in contracts or sid in found:raise ValueError('unexpected or duplicate BLS series')
+            z={}
+            for v in s.get('data',[]):
+             if not re.fullmatch(r'M(0[1-9]|1[0-2])',v.get('period','')):continue
+             k=int(v['year'])*100+int(v['period'][1:])
+             if k in z:raise ValueError('duplicate monthly observation')
+             if v.get('value') in ('-',''):continue
+             val=float(v['value'])
+             if not math.isfinite(val):raise ValueError('nonfinite observation')
+             if k>int(dt.datetime.now(dt.timezone.utc).strftime('%Y%m')):raise ValueError('future period')
+             z[k]=val
+            found[sid]=z
+           if set(found)!=set(contracts):raise ValueError('missing BLS series')
+           for sid,contract in contracts.items():
+            z=found[sid];x=next(x for x in d['USD'] if x['id']==contract['site_id'])
+            old={int(t[:4])*100+int(t[5:7]):v for t,v in zip(x['dates'],x['values']) if '2024-01'<=t[:7]<='2026-10'}
+            checkpoint=hashlib.sha256(b''.join(struct.pack('<Id',k,v) for k,v in sorted(old.items()))).hexdigest()
+            if len(old)!=33 or checkpoint!=contract['checkpoint']:raise ValueError('repository/site checkpoint disagreement')
+            overlap=old.keys()&z.keys();diff=[k for k in sorted(overlap) if old[k]!=z[k]]
+            missing=sorted(old.keys()-z.keys());interior=sorted(k for k in z if 202401<=k<=202610 and k not in old)
+            added=sorted(k for k in z if k>202610)
+            status='SOURCE_OVERLAP_MATCH' if not (diff or missing or interior) else 'BLOCKED_RECONCILIATION'
+            receipt['results'].append({'bls_series':sid,'site_id':contract['site_id'],'site_history_observations':contract['site_series_n'],'matched_overlap':len(overlap)-len(diff),'overlap_count':len(overlap),'conflicts':diff,'missing_periods':missing,'historical_insertions':interior,'new_periods':added,'status':status,'source_last_period':max(z) if z else None,'promotion_allowed':False})
+           receipt['acquisition']='SUCCESS'
+          except (urllib.error.URLError,TimeoutError,ValueError,KeyError,TypeError,OSError) as exc:
+           receipt['acquisition']='BLOCKED';receipt['reason']=str(exc)[:400]
+          print('VISUAL28_NATIVE_BLS '+json.dumps(receipt,sort_keys=True))
           PY
