@@ -54,7 +54,9 @@ class RevisedTests(unittest.TestCase):
             return json.dumps({"description":{"cdid":"LF24","title":"Employment rate (aged 16 to 64, seasonally adjusted): %","unit":"%"},
                 "months":[{"year":d[:4],"month":calendar.month_abbr[int(d[5:])],"value":str(v)} for d,v in months]}).encode()
         self.assertEqual(prepare_row(*k,x,NOW,source)["status"],"READY")
-        self.assertEqual(x["current_vintage_provenance"]["definition"]["legacy_period_shift_months"],0)
+        self.assertEqual(x["current_vintage_provenance"]["definition"]["legacy_period_shift_months"],1)
+        self.assertEqual(x["lf24_period_migration"]["exact_overlap"],46)
+        self.assertEqual(x["values"][:46],x["lf24_period_migration"]["old_values"])
         self.assertEqual(prepare_row(*k,x,NOW,source)["status"],"NO_CHANGE")
     def test_ea_labour_revisions(self):
         k=("EUR","EA_UNEMP_history_value")
