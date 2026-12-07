@@ -1,8 +1,51 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-06T23:24:55Z",
+  "generated_at_utc": "2026-12-07T08:24:02Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-b8f12e5d7b7745b07339",
+      "observed_at_utc": "2026-12-07T05:01:00Z",
+      "headline": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
+      "summary": "AP News riporta: FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "AP News · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkdwV0djN2ZSbEhET0RuRmFPV0p3ZzRucDlnd3Q1RWdkcnFMMDUxVWdjTjdCN0h3RlVPZi1hOGxENUhaOXk5aUxPNVdLYXNFTElKa1pxZ0JmRlBMU2NsUnpkVG50MzRtaFR0UFd2b1FvWXBPYVNpdElVX1hPUTd3U0xJeVdkS2E4aFpfS0JLeTJrZlJrUnRDd1oxZmdabURLXy12bFlINEd6dw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-23f9c2b0b79f89f5dcfa",
+      "observed_at_utc": "2026-12-07T07:25:53Z",
+      "headline": "Indian stocks set for modest 2027 gains as macro support fades, Nomura says",
+      "summary": "Reuters riporta: Indian stocks set for modest 2027 gains as macro support fades, Nomura says. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "EQUITY",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0xWVWZTaENHSDRidGpsQzFkbHdzWkViay1neGxBRkhMb2RDWG45WjVtYXBMRXF4YU1fUWlvekpOcEY0eUp0UWhxeFlZaVh6TjIyYTNVQmc2NV96NTc3Q1lqc3ZZUVBNM05ETTluSnFJMVpXQmpHbm1KOWJxdVBhSkFTcWZtNDNxbUJGM19HeVdtT3ctMXFoeEY4d2hOSnZpdDg4b2pIbWRBakpHRzR1VUlpVzNPa28?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-3ddd2fb3edb08722e0d7",
+      "observed_at_utc": "2026-12-07T07:23:04Z",
+      "headline": "Australian cyber stocks extend rally as investors bet on advanced encryption demand",
+      "summary": "Reuters riporta: Australian cyber stocks extend rally as investors bet on advanced encryption demand. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "EQUITY",
+      "currencies": [
+        "AUD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOG9WVXNSeldlbm9lWHppbEpzaHhZc215Z0Q2bnVmN2VjYVM5YTNZcVdZTkE0ajNsT04ydVRuclRLZUQ0TXZKMDNtajhoU3Z2a1R1SlN0OWV6TWtpaExPdUtRUFpJV28tSy1NcmFlZ2ptZzBtZ19BYnFyaWFZVVU3aXNITXhIVTRJYjc0TXc0c0J2UWc2Nk9BT2JNRFpSdkJuemdDZUE0Vkx5OW0xclFmQk00V2M3UVVqQ1BqejlSY0c?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-33e8df505c4b098cb47b",
       "observed_at_utc": "2026-12-06T21:40:04Z",
@@ -1366,49 +1409,6 @@
       "related_pairs": [],
       "source_label": "AP News · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0JtX0ptcWJJLXVuYkhxaG1uNTFXV0hEdzRSUDZIckpCQWVfVWZtMWU5b3AzYjhUcTdvdjNrQmNXMnVFSTdZWE9wTnhWQ2NBSnpBT0thUEdMQ1hKcGY0aURSMXFiM1UtUktHVEIzbzFCM2JYRGRvb01yOGhFSkNVSlJabk9fUUx1ekk0QWFNQzBOVDRvamdrRmZmcw?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-35e2aa173682fce46daa",
-      "observed_at_utc": "2026-11-21T07:41:44Z",
-      "headline": "Rupee climbs past 93/USD as investors seek shelter in Indian stocks, shorts unwind",
-      "summary": "Reuters riporta: Rupee climbs past 93/USD as investors seek shelter in Indian stocks, shorts unwind. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "EQUITY",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY2pFbUd4enR6VTI3UkVVSllkdl92SkJ3d2hNVkZkQTBlQW9FMnBEMHBmUkRkdkhUUFB2NHV0UHNaYUlKS05JaDJOaEswOXF5N0hlaEo3anZHRHdnSU43cEltdkJfM3lEM1VfSWZLTUwxa3MxM3VRZmlhMkxYRWJjVXRxMGh3TW9uZEJFMG1mXzR0MDZuVXo3ejRMQ1FjSXFZRHMwWHczSURscU56TUVFcDV1dHFMdWgxQ0tn?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-a755ae2de5cc584f68fa",
-      "observed_at_utc": "2026-11-20T15:46:32Z",
-      "headline": "Bessent advocates lower Fed rate hike, cites energy shock",
-      "summary": "Reuters riporta: Bessent advocates lower Fed rate hike, cites energy shock. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjI4X25lWl9SZF8xUWd1V2xoNndJbENSOFZHME5hX1o1ajZuUkpWZ2k2ZmlYd2E3cWt6UkV4OUVOZ1BCcXBycXhnYm9KUXJxcjJ2YXlfdF9idEkzdmNvNEVxNlV6QjN3QksxbGhVOFBhT0RncGREVUE5OUVZYWUtZFNOWW9TMG5LZXAtc3I4bHdMMHExYjh4ckZ3aFVoYWZZUjB3?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-933184214cfbdc3ca7fe",
-      "observed_at_utc": "2026-11-20T08:23:43Z",
-      "headline": "US AI chip curbs hit China tech stocks, spur self-sufficiency push",
-      "summary": "Reuters riporta: US AI chip curbs hit China tech stocks, spur self-sufficiency push. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "EQUITY",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM3JhZ1hpWlJqYlVISU9pcFFUS0N1Sk9MeEx5aU9jWmt5OVBxY2RkeWNCWDBITU5nYmdNdzFNQm4xTkZVbTM3T214cjhzSDBPWHFsaGt0Uk56c2F0TUFOOWl2ZlZHRGhjdXN5WDNPM3BiS3E1QW9lbHZ0NjZDUVNtaVZBbGUzNmxMR1o4c3REOGE3c3R4ZFk3d1VpR3diM0FmTnphSVdtR0M5MWpHRm9OeFJtaTQ5U1p6bnVRc3VnTW54cVVW?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
