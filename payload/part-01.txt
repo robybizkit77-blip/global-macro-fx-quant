@@ -25459,7 +25459,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
         492673.86304868,
@@ -25545,28 +25546,29 @@ window.__GMFQ_DATA.MACRO_SERIES={
         423342.12968732003,
         420858.97054532,
         419034.85387207003,
-        421377.79814890004
+        421377.79814890004,
+        426349.52409779996
       ],
       "unit": "CHF millions",
       "frequency": "M",
       "source_file": "CH_SNB_SIGHT_DEPOSITS_DOMESTIC_BANKS_history.csv",
-      "last_date": "2026-09",
-      "last_value": 421377.79814890004,
+      "last_date": "2026-10",
+      "last_value": 426349.52409779996,
       "current_vintage_provenance": {
         "status": "SNB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "EPB@SNB.snbbipo{GB}",
-        "source_url": "https://data.snb.ch/api/cube/snbbipo/data/json/en?dimSel=D0%28GB%29&fromDate=2019-10&toDate=2026-11",
+        "source_url": "https://data.snb.ch/api/cube/snbbipo/data/json/en?dimSel=D0%28GB%29&fromDate=2019-10&toDate=2026-12",
         "source_metadata": {
           "key": "EPB@SNB.snbbipo{GB}",
           "frequency": "P1M",
           "scale": "",
           "unit": "In CHF millions"
         },
-        "source_json_sha256": "85c47cf8fc16a1ab5b6a51ab293815cf8c011887d71145fcde22fdfe4adf8efb",
-        "historical_overlap": 82,
-        "exact_overlap": 82,
+        "source_json_sha256": "83466994e888ba982eaf7090565c101022405d89386d146587bde9454484e837",
+        "historical_overlap": 84,
+        "exact_overlap": 84,
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-11-26T16:54:02.591501+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:18:40.096737+00:00"
       }
     },
     {
@@ -25657,7 +25659,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
         861532.9040570699,
@@ -25743,28 +25746,29 @@ window.__GMFQ_DATA.MACRO_SERIES={
         913630.61593452,
         929994.43550102,
         950571.5321509399,
-        945829.0389919
+        945829.0389919,
+        923212.4336403101
       ],
       "unit": "CHF millions",
       "frequency": "M",
       "source_file": "CH_SNB_TOTAL_ASSETS_history.csv",
-      "last_date": "2026-09",
-      "last_value": 945829.0389919,
+      "last_date": "2026-10",
+      "last_value": 923212.4336403101,
       "current_vintage_provenance": {
         "status": "SNB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "EPB@SNB.snbbipo{T0}",
-        "source_url": "https://data.snb.ch/api/cube/snbbipo/data/json/en?dimSel=D0%28T0%29&fromDate=2019-10&toDate=2026-11",
+        "source_url": "https://data.snb.ch/api/cube/snbbipo/data/json/en?dimSel=D0%28T0%29&fromDate=2019-10&toDate=2026-12",
         "source_metadata": {
           "key": "EPB@SNB.snbbipo{T0}",
           "frequency": "P1M",
           "scale": "",
           "unit": "In CHF millions"
         },
-        "source_json_sha256": "375f23f3d713d6733cfaf45e160210ba447252c25ab677ff7cc7b0e66ba84354",
-        "historical_overlap": 82,
-        "exact_overlap": 82,
+        "source_json_sha256": "5c551c447a2f96d39f3b1f79a00f9fe4c2799e0bdacad5870a1575483919027d",
+        "historical_overlap": 84,
+        "exact_overlap": 84,
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-11-26T16:54:02.591501+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:18:40.096737+00:00"
       }
     },
     {
