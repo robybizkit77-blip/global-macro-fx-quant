@@ -259,6 +259,62 @@ env:
   PYTHONDONTWRITEBYTECODE: '1'
 
 jobs:
+  aud-rba-f2-reviewed-history-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'research/aud-cad-secondary-yields-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install openpyxl
+      - name: Prove reviewed RBA edition and exact append
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_aud_rba_f2_reviewed_history_v1 -v
+          python -m validation.macro.prepare_aud_rba_f2_reviewed_history_v1 --candidate /tmp/aud-f2/candidate.json --receipt /tmp/aud-f2/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/aud-f2/receipt.json'))
+          assert len(r['series'])==4 and all(s['status']=='READY' for s in r['series']),r
+          assert sum(s['appended'] for s in r['series'])==209 and sum(s['revised'] for s in r['series'])==48 and sum(s['backfilled'] for s in r['series'])==6,r
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/aud-f2/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- live_data/sections/NATIVE_RATES_DATA.json live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
+
+  chf-snb-spot-history-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'research/chf-snb-five-tenors-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prove exact official SNB spot history append
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_chf_snb_spot_history_v1 -v
+          python -m validation.macro.prepare_chf_snb_spot_history_v1 --candidate /tmp/chf-spot/candidate.json --receipt /tmp/chf-spot/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/chf-spot/receipt.json'))
+          assert len(r['series'])==4 and all(s['status']=='READY' and s['overlap']>=82 and s['appended']>=49 for s in r['series']),r
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/chf-spot/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- live_data/sections/NATIVE_RATES_DATA.json live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
+
   jpy-secondary-official-history-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'research/usd-jpy-secondary-history-20261207'
     runs-on: ubuntu-24.04
@@ -3454,6 +3510,43 @@ jobs:
           print(json.dumps(persist(managed=managed,commit_message='Synchronize verified MOF JPY 5Y 30Y histories'),sort_keys=True))
           PY
 
+      - name: Prepare exact official SNB spot macro histories
+        id: chf_spot_history
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_chf_snb_spot_history_v1 -v
+          python -m validation.macro.prepare_chf_snb_spot_history_v1 --candidate /tmp/chf-spot/candidate.json --receipt /tmp/chf-spot/receipt.json
+
+      - name: Persist verified SNB spot tenor histories
+        if: github.ref == 'refs/heads/main' && steps.chf_spot_history.outcome == 'success'
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          from validation.macro.prepare_chf_snb_spot_history_v1 import IDS
+          old=json.load(open('live_data/sections/MACRO_SERIES.json'))
+          new=json.load(open('/tmp/chf-spot/candidate.json'))
+          r=json.load(open('/tmp/chf-spot/receipt.json'))
+          changed={(c,a['id']) for c in old for a,b in zip(old[c],new[c]) if a!=b}
+          assert changed=={('CHF',s['id']) for s in r['series'] if s['status']=='READY'},changed
+          assert changed<={('CHF',i) for i in IDS.values()}
+          PY
+          status="$(python -c "import json;print(json.load(open('/tmp/chf-spot/receipt.json'))['status'])")"
+          if [ "$status" = NO_CHANGE_OR_WITHHELD ]; then exit 0; fi
+          test "$status" = READY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/chf-spot/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          python - <<'PY'
+          import json,subprocess
+          from validation.macro.persist_calendar_news_safe_v12 import persist
+          managed=('live_data/sections/MACRO_SERIES.json','live_data/manifest.v2.json','payload/part-00.txt','payload/part-01.txt')
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert changed and changed.issubset(set(managed)),changed
+          print(json.dumps(persist(managed=managed,commit_message='Synchronize verified SNB spot histories into Macro'),sort_keys=True))
+          PY
+
       - name: Prepare independent revised JPY CHF CORE histories
         id: jpy_chf_core
         shell: bash
@@ -4438,6 +4531,43 @@ jobs:
           print(json.dumps(persist(managed=managed,commit_message='Refresh verified EUR ECFIN BCS MONTHLY revised macro histories'),sort_keys=True))
           PY
 
+
+      - name: Prepare reviewed RBA F2 macro histories
+        id: aud_f2_history
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_aud_rba_f2_reviewed_history_v1 -v
+          python -m validation.macro.prepare_aud_rba_f2_reviewed_history_v1 --candidate /tmp/aud-f2/candidate.json --receipt /tmp/aud-f2/receipt.json
+
+      - name: Persist verified RBA F2 histories
+        if: github.ref == 'refs/heads/main' && steps.aud_f2_history.outcome == 'success'
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          from validation.macro.prepare_aud_rba_f2_reviewed_history_v1 import ANCHORS
+          old=json.load(open('live_data/sections/MACRO_SERIES.json'))
+          new=json.load(open('/tmp/aud-f2/candidate.json'))
+          r=json.load(open('/tmp/aud-f2/receipt.json'))
+          changed={(c,a['id']) for c in old for a,b in zip(old[c],new[c]) if a!=b}
+          assert changed=={('AUD',s['id']) for s in r['series'] if s['status']=='READY'},changed
+          assert changed<={('AUD',i) for i in ANCHORS}
+          PY
+          status="$(python -c "import json;print(json.load(open('/tmp/aud-f2/receipt.json'))['status'])")"
+          if [ "$status" = NO_CHANGE_OR_WITHHELD ]; then exit 0; fi
+          test "$status" = READY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/aud-f2/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          python - <<'PY'
+          import json,subprocess
+          from validation.macro.persist_calendar_news_safe_v12 import persist
+          managed=('live_data/sections/MACRO_SERIES.json','live_data/manifest.v2.json','payload/part-00.txt','payload/part-01.txt')
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert changed and changed.issubset(set(managed)),changed
+          print(json.dumps(persist(managed=managed,commit_message='Synchronize reviewed RBA F2 official histories into Macro'),sort_keys=True))
+          PY
 
       - name: Prepare independent revised AUD ABS ACTIVITY histories
         id: aud_abs_activity
