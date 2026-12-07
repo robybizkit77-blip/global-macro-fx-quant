@@ -1,1 +1,17 @@
-{"schema":"GMFQ_STATCAN_QUARTERLY_GDP_V1","editions":[]}
+{
+  "editions": [
+    {
+      "first_observed_at_utc": "2026-12-07T17:24:21.321964+00:00",
+      "next_release_day": "2027-03-01",
+      "prior_qoq": 1.0,
+      "publisher_release_day": "2026-11-30",
+      "quarter": "2026Q3",
+      "reported_value": 0.5,
+      "source_html_sha256": "c5412ab08e3eea3953b96825c208c0a4727c62d790ba24b5f543f3e787e99160",
+      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+      "table_sha256": "31fa5b00ecd92d7fc71a6f0fc7958a410d12c9e0f4fa2dc72a26d587c7933403",
+      "table_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/t002a-eng.htm"
+    }
+  ],
+  "schema": "GMFQ_STATCAN_QUARTERLY_GDP_V1"
+}
