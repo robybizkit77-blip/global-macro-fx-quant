@@ -27,6 +27,18 @@ class ABSTests(unittest.TestCase):
         with self.assertRaises(Pending):
             parse_bulletin(fixture(), "2026Q3", date(2026, 12, 1))
 
+    def test_other_two_column_chart_does_not_contaminate_gdp(self):
+        other = b"<h2>Unrelated price series</h2><table><tr><td>Jun-26</td><td>9.9</td><td>8.8</td></tr><tr><td>Sep-26</td><td>7.7</td><td>6.6</td></tr></table>"
+        raw = fixture().replace(b"</html>", other+b"</html>")
+        result = parse_bulletin(raw, "2026Q3", date(2026, 12, 2))
+        self.assertEqual((result["reported_value"], result["prior_qoq"]), (-0.2,0.4))
+        for bad in (
+            fixture(rows="<tr><td>Jun-26</td><td>0.4</td><td>2.1</td></tr><tr><td>Sep-26</td><td>-</td><td>1.5</td></tr>"),
+            fixture(rows="<tr><td>Jun-26</td><td>0.4</td><td>2.1</td></tr><tr><td>Dec-26</td><td>1.0</td><td>1.5</td></tr>"),
+        ):
+            with self.assertRaises(Pending):
+                parse_bulletin(bad,"2026Q3",date(2026,12,2))
+
     def test_append_only_and_date_guard(self):
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp)/"archive.json"
