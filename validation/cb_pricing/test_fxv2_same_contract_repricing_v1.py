@@ -78,54 +78,86 @@ class SameContractResearchTests(unittest.TestCase):
             if row["one_day"]:
                 self.assertNotEqual(row["one_day"]["from_date"], row["one_day"]["to_date"])
 
-    def clean_signed_contract(self, require_one_day=False):
-        # The latest USD 12M can legitimately be quarantined. Select an
-        # *actually verified* current contract rather than invent a move.
-        # Every negative test still exercises the real signed archive.
-        choices = [
-            (ccy, tenor, row)
-            for ccy, horizons in self.result["currencies"].items()
-            for tenor, row in horizons.items()
-            if row["status"] in (
-                "VERIFIED_CONTRACT_NO_MATCHED_REFERENCE",
-                "VERIFIED_SAME_CONTRACT_PRICE_CHANGE",
-            ) and (not require_one_day or row["one_day"] is not None)
-        ]
-        self.assertTrue(choices, "no uncontested signed contract available for adversarial check")
-        return choices[0]
+    def archived_clean_fixture(self):
+        # Fixed, previously signed REAL archive observations, never today's
+        # feed availability. The production archive and conflict journal are
+        # not altered. The replay cannot generate live data or signals.
+        code, tenor, contract = "EUR", "6m", "FST3G2027"
+        day, prior = "2026-10-19", "2026-10-16"
+        r = next(x for x in self.archive if
+                 (x["currency"], x["contract"], x["observation_date"]) ==
+                 (code, contract, day))
+        self.assertTrue(any((x["currency"], x["contract"], x["observation_date"]) ==
+                            (code, contract, prior) for x in self.archive))
+        disputed = {tuple(e["key"]) for e in self.conflicts}
+        self.assertNotIn((code, contract, day), disputed)
+        self.assertNotIn((code, contract, prior), disputed)
+        fed = copy.deepcopy(self.feed)
+        for entry in fed["currencies"].values():
+            entry["horizons"] = {}
+            entry["status"] = "LIVE_SECONDARY_INDICATIVE_ONLY"
+            entry.pop("source_conflict_keys", None)
+            entry.pop("source_conflict_status", None)
+        fed["generated_at_utc"] = r["first_seen_at_utc"]
+        fed["currencies"][code]["horizons"][tenor] = {
+            "contract": r["contract"], "symbol": r["symbol"],
+            "expiration": r["expiration"], "quote_as_of": r["observation_date"],
+            "futures_price": r["futures_price"], "rate": r["implied_rate"],
+            "quote_timestamp_source": r["source_timestamp_evidence"],
+            "quote_timestamp_verified": True,
+            "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
+        }
+        row = build(fed, self.archive, self.conflicts)["currencies"][code][tenor]
+        self.assertEqual(row["status"], "VERIFIED_SAME_CONTRACT_PRICE_CHANGE")
+        self.assertEqual(row["one_day"]["from_date"], prior)
+        return code, tenor, row, fed
 
     def test_missing_previous_session_is_null_not_older_rate(self):
-        ccy, tenor, source = self.clean_signed_contract(require_one_day=True)
-        data = copy.deepcopy(self.archive)
+        ccy, tenor, source, fed = self.archived_clean_fixture()
         reference = source["one_day"]["from_date"]
-        data = [r for r in data if not (r["currency"] == ccy and
+        data = [r for r in self.archive if not (r["currency"] == ccy and
                 r["contract"] == source["contract"] and
                 r["observation_date"] == reference)]
-        result = build(self.feed, data, self.conflicts)
-        row = result["currencies"][ccy][tenor]
+        row = build(fed, data, self.conflicts)["currencies"][ccy][tenor]
         self.assertIsNone(row["one_day"])
         self.assertIsNone(row["change_1d_bp"])
 
     def test_missing_current_archive_never_becomes_verified(self):
-        ccy, tenor, source = self.clean_signed_contract()
-        data = copy.deepcopy(self.archive)
-        data = [r for r in data if not (r["currency"] == ccy and
+        ccy, tenor, source, fed = self.archived_clean_fixture()
+        data = [r for r in self.archive if not (r["currency"] == ccy and
                 r["contract"] == source["contract"] and
                 r["observation_date"] == source["as_of"])]
-        result = build(self.feed, data, self.conflicts)
-        row = result["currencies"][ccy][tenor]
+        row = build(fed, data, self.conflicts)["currencies"][ccy][tenor]
         self.assertEqual(row["status"], "CURRENT_NOT_YET_ARCHIVED")
         self.assertIsNone(row["one_day"])
         self.assertIsNone(row["one_week"])
 
     def test_current_source_mutation_is_rejected(self):
-        ccy, tenor, _ = self.clean_signed_contract()
-        fed = copy.deepcopy(self.feed)
+        ccy, tenor, _, fed = self.archived_clean_fixture()
         q = fed["currencies"][ccy]["horizons"][tenor]
         q["rate"] += 0.01
         q["futures_price"] -= 0.01
         with self.assertRaisesRegex(ValueError, "immutable current quote changed"):
             build(fed, self.archive, self.conflicts)
+
+    def test_no_live_verified_quotes_is_valid_fail_closed(self):
+        fed = copy.deepcopy(self.feed)
+        for entry in fed["currencies"].values():
+            entry["horizons"] = {}
+            entry["status"] = "LIVE_SECONDARY_INDICATIVE_ONLY"
+            entry.pop("source_conflict_keys", None)
+            entry.pop("source_conflict_status", None)
+        result = build(fed, self.archive, self.conflicts)
+        self.assertEqual(result["summary"]["with_verified_1d"], 0)
+        self.assertEqual(result["summary"]["with_verified_1w"], 0)
+        self.assertEqual(result["summary"]["withheld_or_unmatched"], 9)
+        self.assertFalse(result["eligible_for_fx_engine"])
+        for rows in result["currencies"].values():
+            for row in rows.values():
+                self.assertIsNone(row["rate_pct"])
+                self.assertIsNone(row["change_1d_bp"])
+                self.assertIsNone(row["change_1w_bp"])
+                self.assertFalse(row["official_ois"])
 
     def test_disputed_previous_day_never_used_as_reference(self):
         # The signed EUR FST3U2027 30 Oct 2026 quote is disputed. Build a
