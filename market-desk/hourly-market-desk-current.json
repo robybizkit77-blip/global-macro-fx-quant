@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-07T21:02:27.872593Z",
-  "edition_time_rome": "2026-12-07 22:02",
-  "material_digest": "6b0822038cfbd0935841fef3ed7d50c42301a17a91af28675da97ed6dde978dd",
+  "generated_at_utc": "2026-12-07T22:58:28.007300Z",
+  "edition_time_rome": "2026-12-07 23:58",
+  "material_digest": "979a1a41eee88995842127739812aea4dc306aed7a149cb0e64259a3143039ad",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in calo",
@@ -91,8 +91,8 @@
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-04",
-      "rss_checked_at_utc": "2026-12-07T21:02:27.872593Z",
+      "news": "2026-12-07",
+      "rss_checked_at_utc": "2026-12-07T22:58:28.007300Z",
       "commodities": "2026-12-04"
     },
     "no_paid_api": true,
@@ -100,6 +100,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-07T21:02:27.872593Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "6b0822038cfbd0935841fef3ed7d50c42301a17a91af28675da97ed6dde978dd"
+    },
     {
       "generated_at_utc": "2026-12-07T15:38:01.905301Z",
       "headline": "Volatilità in rialzo, dollaro in rialzo",
@@ -214,11 +219,6 @@
       "generated_at_utc": "2026-12-02T19:18:07.596280Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "79e199192220f01b81a9ca1dd4aa1e2f662e6c91f87d2ddd566c2c6e8b40b789"
-    },
-    {
-      "generated_at_utc": "2026-12-02T17:29:08.008202Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "64c3bc84448465f21db2b3105b1bd96e994548d2fd2f5565acd8ff3799eeb964"
     }
   ]
 }
