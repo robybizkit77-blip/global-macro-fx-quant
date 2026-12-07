@@ -24,6 +24,14 @@ class Tests(unittest.TestCase):
         self.assertEqual(discover_fso_core(pages.__getitem__),(asset,b"PKfixture"))
         pages[successor]=(head+'<p>newer version</p>').encode()
         with self.assertRaises(ValueError):discover_fso_core(pages.__getitem__)
+    def test_headline_mixed_legacy_dates(self):
+        ident="CH_CPI_HEADLINE_YOY_history_value";row,spec=self.fixture(ident)
+        row["dates"][-1]+="-01";row["last_date"]=row["dates"][-1];previous=list(row["dates"])
+        with patch.dict(CONFIG,{ident:spec}):
+            self.assertEqual(prepare_row(row,ident,NOW,lambda _:b"fixture")["status"],"READY")
+            self.assertEqual(row["dates"][:len(previous)],previous)
+            self.assertEqual(row["last_date"],"2026-10-01")
+            self.assertEqual(prepare_row(row,ident,NOW,lambda _:b"fixture")["status"],"NO_CHANGE")
     def test_wrong_history(self):
         ident=next(iter(CONFIG));row,spec=self.fixture(ident);row["values"][0]+=1
         with patch.dict(CONFIG,{ident:spec}):

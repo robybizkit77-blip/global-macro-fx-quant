@@ -259,6 +259,39 @@ env:
   PYTHONDONTWRITEBYTECODE: '1'
 
 jobs:
+  chf-fso-headline-parity-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'fix/chf-headline-fso-parity-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install openpyxl requests
+      - name: Prove official headline CPI full overlap and scoped runtime update
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_core_jpy_chf_canonical_v1 -v
+          python -m validation.macro.prepare_core_jpy_chf_canonical_v1 --candidate /tmp/chf-headline/candidate.json --receipt /tmp/chf-headline/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/chf-headline/receipt.json'))
+          s=next(x for x in r['series'] if x['id']=='CH_CPI_HEADLINE_YOY_history_value')
+          assert s['status']=='READY' and s['after']=='2026-11' and s['latest']==1.4 and s['exact_overlap']==84,s
+          old=json.load(open('live_data/sections/MACRO_SERIES.json'))
+          new=json.load(open('/tmp/chf-headline/candidate.json'))
+          changed={(c,a['id']) for c in old for a,b in zip(old[c],new[c]) if a!=b}
+          assert changed=={('CHF','CH_CPI_HEADLINE_YOY_history_value')},changed
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/chf-headline/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
+
   chf-fso-rolling-cpi-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'fix/chf-cpi-fso-rolling-asset-20261207'
     runs-on: ubuntu-24.04
@@ -3225,7 +3258,7 @@ jobs:
           python - <<'PY'
           import json
           j=json.load(open('/tmp/macro-persistent/jpy-chf-core-revised-receipt.json'))
-          assert len(j['series'])==2 and j['first_release_PIT_certified'] is False and j['affects_fx_core'] is False
+          assert len(j['series'])==3 and j['first_release_PIT_certified'] is False and j['affects_fx_core'] is False
           for row in j['series']:
               if row['status']=='WITHHELD': print('::warning::JPY CHF CORE '+row['id']+' '+row['reason'])
           PY
