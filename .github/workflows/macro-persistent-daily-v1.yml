@@ -283,6 +283,8 @@ jobs:
           assert s['status'] in ('READY','NO_CHANGE') and s['after']>='2026-11' and s['exact_overlap']>=84,s
           assert s['latest']==0.6,s
           PY
+      - name: Read-only FSO headline CPI identity and overlap
+        run: python -m validation.macro.probe_chf_fso_headline_overlap_v1
 
   gbp-dmp-vintage-drift-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'research/dmp-november-vintage-20261207'
