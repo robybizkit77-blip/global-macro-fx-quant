@@ -272,7 +272,19 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install openpyxl
       - name: Audit BoE nominal spot 5Y and 25Y against native curve
-        run: python -m validation.macro.probe_boe_secondary_tenors_v1
+        run: |
+          set -euo pipefail
+          python -m validation.macro.prepare_boe_secondary_append_v1 --candidate /tmp/boe-secondary/candidate.json --receipt /tmp/boe-secondary/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/boe-secondary/receipt.json'))
+          assert len(r['series'])==2 and all(s['status']=='READY' and s['after']>=135 for s in r['series']),r
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/boe-secondary/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- live_data/sections/NATIVE_RATES_DATA.json live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
 
   eur-approved-curve-macro-parity-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'fix/eur-macro-approved-curve-parity-20261207'
@@ -3623,6 +3635,41 @@ jobs:
           changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
           assert changed and changed.issubset(set(managed)),changed
           print(json.dumps(persist(managed=managed,commit_message='Synchronize approved ECB AAA yield histories into Macro'),sort_keys=True))
+          PY
+
+      - name: Prepare official BoE secondary spot histories
+        id: boe_secondary
+        run: python -m validation.macro.prepare_boe_secondary_append_v1 --candidate /tmp/boe-secondary/candidate.json --receipt /tmp/boe-secondary/receipt.json
+
+      - name: Persist verified BoE secondary spot histories
+        if: github.ref == 'refs/heads/main' && steps.boe_secondary.outcome == 'success'
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          old=json.load(open('live_data/sections/MACRO_SERIES.json'))
+          new=json.load(open('/tmp/boe-secondary/candidate.json'))
+          r=json.load(open('/tmp/boe-secondary/receipt.json'))
+          assert set(old)==set(new) and all(len(old[c])==len(new[c]) for c in old)
+          assert all(a['id']==b['id'] for c in old for a,b in zip(old[c],new[c]))
+          changed={(c,a['id']) for c in old for a,b in zip(old[c],new[c]) if a!=b}
+          assert changed=={('GBP',s['id']) for s in r['series'] if s['status']=='READY'}
+          assert changed<={('GBP',f'GBP_RATES_2016_2026_{t}Y') for t in (5,25)}
+          PY
+          status="$(python -c "import json;print(json.load(open('/tmp/boe-secondary/receipt.json'))['status'])")"
+          if [ "$status" = NO_CHANGE_OR_WITHHELD ]; then exit 0; fi
+          test "$status" = READY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/boe-secondary/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          python - <<'PY'
+          import json,subprocess
+          from validation.macro.persist_calendar_news_safe_v12 import persist
+          managed=('live_data/sections/MACRO_SERIES.json','live_data/manifest.v2.json','payload/part-00.txt','payload/part-01.txt')
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert changed and changed.issubset(set(managed)),changed
+          print(json.dumps(persist(managed=managed,commit_message='Synchronize verified BoE secondary histories'),sort_keys=True))
           PY
 
       - name: Prepare independent revised JPY CHF CORE histories
