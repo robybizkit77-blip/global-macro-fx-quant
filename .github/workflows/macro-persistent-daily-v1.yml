@@ -259,6 +259,32 @@ env:
   PYTHONDONTWRITEBYTECODE: '1'
 
 jobs:
+  eur-secondary-tenor-source-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'research/ecb-secondary-tenors-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit official ECB AAA 5Y and 30Y histories without publishing
+        run: |
+          set -euo pipefail
+          python -m validation.macro.prepare_ecb_secondary_rebase_v1 --candidate /tmp/ecb-secondary/candidate.json --receipt /tmp/ecb-secondary/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/ecb-secondary/receipt.json'))
+          assert len(r['series'])==2 and all(s['status']=='READY' and s['after']>=236 for s in r['series']),r
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/ecb-secondary/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- live_data/sections/NATIVE_RATES_DATA.json live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
+
   eur-approved-curve-macro-parity-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'fix/eur-macro-approved-curve-parity-20261207'
     runs-on: ubuntu-24.04
@@ -3611,6 +3637,42 @@ jobs:
           changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
           assert changed and changed.issubset(set(managed)),changed
           print(json.dumps(persist(managed=managed,commit_message='Synchronize approved ECB AAA yield histories into Macro'),sort_keys=True))
+          PY
+
+      - name: Prepare reviewed ECB secondary spot tenors
+        id: ecb_secondary
+        run: python -m validation.macro.prepare_ecb_secondary_rebase_v1 --candidate /tmp/ecb-secondary/candidate.json --receipt /tmp/ecb-secondary/receipt.json
+
+      - name: Persist verified ECB secondary spot tenors
+        if: github.ref == 'refs/heads/main' && steps.ecb_secondary.outcome == 'success'
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          old=json.load(open('live_data/sections/MACRO_SERIES.json'))
+          new=json.load(open('/tmp/ecb-secondary/candidate.json'))
+          r=json.load(open('/tmp/ecb-secondary/receipt.json'))
+          assert set(old)==set(new)
+          assert all(len(old[c])==len(new[c]) for c in old)
+          assert all(a['id']==b['id'] for c in old for a,b in zip(old[c],new[c]))
+          changed={(c,a['id']) for c in old for a,b in zip(old[c],new[c]) if a!=b}
+          assert changed=={('EUR',s['id']) for s in r['series'] if s['status']=='READY'}
+          assert changed<={('EUR',f'EA_ZC_{t}Y_history_EA_ZC_{t}Y') for t in (5,30)}
+          PY
+          status="$(python -c "import json;print(json.load(open('/tmp/ecb-secondary/receipt.json'))['status'])")"
+          if [ "$status" = NO_CHANGE_OR_WITHHELD ]; then exit 0; fi
+          test "$status" = READY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/ecb-secondary/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          python - <<'PY'
+          import json,subprocess
+          from validation.macro.persist_calendar_news_safe_v12 import persist
+          managed=('live_data/sections/MACRO_SERIES.json','live_data/manifest.v2.json','payload/part-00.txt','payload/part-01.txt')
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert changed and changed.issubset(set(managed)),changed
+          print(json.dumps(persist(managed=managed,commit_message='Synchronize reviewed ECB secondary spot histories'),sort_keys=True))
           PY
 
       - name: Prepare independent revised JPY CHF CORE histories
