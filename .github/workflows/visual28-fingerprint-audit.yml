@@ -140,4 +140,39 @@ jobs:
           assert len(admitted)==85 and all(v==85 for v in tests.values())
           assert p is not None
           print('VISUAL28_INCREMENTAL_SHADOW '+json.dumps({'candidate_count':len(admitted),'checkpoint_observations':sum(z['checkpoint_observations'] for z in admitted),'checks':dict(tests),'actual_new_observations':0,'scope':'REPOSITORY_WINDOW_ONLY_SYNTHETIC_APPEND_NO_SITE_PROMOTION','publication':'DISABLED','candidates':admitted},sort_keys=True))
+          import subprocess
+          subprocess.run(['git','fetch','--no-tags','--depth=1','origin','refs/heads/main'],check=True,capture_output=True)
+          live_commit=subprocess.check_output(['git','rev-parse','FETCH_HEAD'],text=True).strip()
+          live_raw=subprocess.check_output(['git','show',live_commit+':live_data/sections/MACRO_SERIES.json'])
+          live_blob=hashlib.sha1(f'blob {len(live_raw)}\0'.encode()+live_raw).hexdigest()
+          live=json.loads(live_raw)
+          assert set(live)==set(d)
+          live_map={}
+          for c,ls in live.items():
+           for x in ls:
+            key=(c,x['id'])
+            if key in live_map:raise ValueError('duplicate current series identity')
+            live_map[key]=x
+          actual_rows=[];actual_counts=collections.Counter();append_total=0
+          today=dt.datetime.now(dt.timezone.utc).date().isoformat()
+          def source_hashes(x):
+           p=x.get('current_vintage_provenance') or {}
+           return {k:v for k,v in p.items() if 'sha256' in k and isinstance(v,str) and re.fullmatch('[a-fA-F0-9]{64}',v)}
+          for candidate in admitted:
+           c=candidate['currency'];i=candidate['id'];old=next(v for v in d[c] if v['id']==i)
+           new=live_map.get((c,i));f=expected[ident(c+':'+i)][0];added=0
+           try:
+            if new is None:raise ValueError('missing current series')
+            # Validate the repository window, not the complete Visual 28 history.
+            result=incremental(old,new,f,period(today,f))
+            added=len(result['dates'])-len(old['dates'])
+            if added and source_hashes(old)==source_hashes(new):raise ValueError('no changed source receipt for new observation')
+            status='APPEND_CANDIDATE_REVIEW_ONLY' if added else 'UNCHANGED'
+            if added:append_total+=added
+            reason=None
+           except (ValueError,KeyError,TypeError,OverflowError) as e:
+            status='BLOCKED';reason=str(e);added=0
+           actual_counts[status]+=1;actual_rows.append({'currency':c,'id':i,'status':status,'new_observations':added,'reason':reason})
+          assert len(actual_rows)==85
+          print('VISUAL28_LIVE_SHADOW '+json.dumps({'baseline_blob':'48d40ec9fe56c3a9a9b034d8a9d378d942eb967a','live_commit':live_commit,'live_blob':live_blob,'as_of_utc_date':today,'counts':dict(actual_counts),'candidate_new_observations':append_total,'site_writes':0,'scope':'LATEST_MAIN_REPO_WINDOW_COMPARISON_ONLY','rows':actual_rows},sort_keys=True))
           PY
