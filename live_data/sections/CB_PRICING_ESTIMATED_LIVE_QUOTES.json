@@ -115,22 +115,22 @@
       "status": "LIVE_SECONDARY_READY"
     },
     "USD": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "confidence_grade": "B",
       "freshness_status": "LIVE_OR_RECENT_SESSION",
       "horizons": {
         "12m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "contract": "ZQX2027",
           "contract_description": "Nov 2027",
           "expiration": "2027-12-01",
-          "futures_price": 95.325,
+          "futures_price": 95.335,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
-          "price_valid_until": "2026-12-04T21:58:58Z",
-          "quote_as_of": "2026-12-04",
+          "price_valid_until": "2026-12-07T21:47:18Z",
+          "quote_as_of": "2026-12-07",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 4.675,
+          "rate": 4.665,
           "symbol": "CBOT:ZQX2027"
         },
         "3m": {
@@ -170,7 +170,7 @@
       "status": "LIVE_SECONDARY_READY"
     }
   },
-  "generated_at_utc": "2026-12-07T21:55:28.887397Z",
+  "generated_at_utc": "2026-12-07T22:54:28.008007Z",
   "governance": {
     "backtest_eligible_as_official_ois": false,
     "bias_effect": "NONE",
