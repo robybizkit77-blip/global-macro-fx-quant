@@ -408,7 +408,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 280.6,
+              "bp": 281.59999999999997,
               "material": true,
               "side": "AUD"
             }
@@ -438,7 +438,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 280.6,
+            "bp": 281.59999999999997,
             "material": true,
             "side": "AUD"
           }
@@ -947,7 +947,7 @@
               "side": "B"
             },
             "ratesGap": {
-              "bp": 158.8,
+              "bp": 159.8,
               "material": true,
               "side": "CAD"
             }
@@ -977,7 +977,7 @@
             "side": "B"
           },
           "ratesGap": {
-            "bp": 158.8,
+            "bp": 159.8,
             "material": true,
             "side": "CAD"
           }
@@ -1099,7 +1099,7 @@
               "side": "B"
             },
             "ratesGap": {
-              "bp": -157.50000000000003,
+              "bp": -156.50000000000003,
               "material": true,
               "side": "JPY"
             }
@@ -1129,7 +1129,7 @@
             "side": "B"
           },
           "ratesGap": {
-            "bp": -157.50000000000003,
+            "bp": -156.50000000000003,
             "material": true,
             "side": "JPY"
           }
@@ -1739,7 +1739,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è +118 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è +119 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · JPY: TURNING RECENTE",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1757,7 +1757,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 118.21477282999999,
+              "bp": 119.21477282999999,
               "material": true,
               "side": "EUR"
             }
@@ -1769,7 +1769,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è +118 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è +119 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · JPY: TURNING RECENTE",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1787,7 +1787,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 118.21477282999999,
+            "bp": 119.21477282999999,
             "material": true,
             "side": "EUR"
           }
@@ -2547,7 +2547,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è +275 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è +276 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "GBP: NESSUN TURNING RECENTE · JPY: TURNING RECENTE",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -2565,7 +2565,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 275.0482282704806,
+              "bp": 276.0482282704806,
               "material": true,
               "side": "GBP"
             }
@@ -2577,7 +2577,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è +275 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è +276 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "GBP: NESSUN TURNING RECENTE · JPY: TURNING RECENTE",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -2595,7 +2595,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 275.0482282704806,
+            "bp": 276.0482282704806,
             "material": true,
             "side": "GBP"
           }
@@ -3203,7 +3203,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è +201 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è +202 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "NZD: RATES AVANTI · JPY: TURNING RECENTE",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -3221,7 +3221,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 200.8,
+              "bp": 201.79999999999998,
               "material": true,
               "side": "NZD"
             }
@@ -3233,7 +3233,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è +201 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è +202 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "NZD: RATES AVANTI · JPY: TURNING RECENTE",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -3251,7 +3251,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 200.8,
+            "bp": 201.79999999999998,
             "material": true,
             "side": "NZD"
           }
@@ -3827,7 +3827,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 299.8,
+              "bp": 300.8,
               "material": true,
               "side": "USD"
             }
@@ -3857,7 +3857,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 299.8,
+            "bp": 300.8,
             "material": true,
             "side": "USD"
           }
