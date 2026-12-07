@@ -175,4 +175,84 @@ jobs:
            actual_counts[status]+=1;actual_rows.append({'currency':c,'id':i,'status':status,'new_observations':added,'reason':reason})
           assert len(actual_rows)==85
           print('VISUAL28_LIVE_SHADOW '+json.dumps({'baseline_blob':'48d40ec9fe56c3a9a9b034d8a9d378d942eb967a','live_commit':live_commit,'live_blob':live_blob,'as_of_utc_date':today,'counts':dict(actual_counts),'candidate_new_observations':append_total,'site_writes':0,'scope':'LATEST_MAIN_REPO_WINDOW_COMPARISON_ONLY','rows':actual_rows},sort_keys=True))
+          # Assembly is deliberately shadow-only. No original site or third-party extended data uploaded.
+          PAT=re.compile(rb'<script id="snapshot" type="application/json">(.*?)</script>',re.S)
+          def load_snapshot(raw):
+           matches=list(PAT.finditer(raw))
+           if len(matches)!=1:raise ValueError('snapshot marker count')
+           return json.loads(matches[0].group(1))
+          def assemble(raw,updated,approved,baseline_sha):
+           if hashlib.sha256(raw).hexdigest()!=baseline_sha:raise ValueError('baseline mismatch')
+           original=load_snapshot(raw)
+           if set(original)!=set(updated) or any(original[k]!=updated[k] for k in original if k!='macro'):raise ValueError('nonmacro change')
+           if set(original['macro'])!=set(updated['macro']):raise ValueError('currency change')
+           changed=[];n=0
+           allowed={'dates','values','last_date','last_value','observation_count','staging_update_receipt'}
+           for c,ls in original['macro'].items():
+            us=updated['macro'][c]
+            if len(ls)!=len(us):raise ValueError('series inventory changed')
+            for x,y in zip(ls,us):
+             if x==y:continue
+             key=(c,x.get('engine_series_id'))
+             if key not in approved:raise ValueError('unapproved series')
+             m=len(x['dates']);ds=y['dates'];vs=y['values']
+             if len(ds)<=m or len(ds)!=len(vs) or ds[:m]!=x['dates'] or vs[:m]!=x['values']:raise ValueError('not append only')
+             if {k:v for k,v in x.items() if k not in allowed}!={k:v for k,v in y.items() if k not in allowed}:raise ValueError('metadata change')
+             if y.get('last_date')!=ds[-1] or y.get('last_value')!=vs[-1] or y.get('observation_count')!=len(ds):raise ValueError('stale summary')
+             if y.get('staging_update_receipt',{}).get('status')!='UNPUBLISHED_SHADOW':raise ValueError('missing shadow receipt')
+             if ds!=sorted(set(ds)) or any(type(v) not in (int,float) or not math.isfinite(v) for v in vs):raise ValueError('bad date or value')
+             changed.append(key);n+=len(ds)-m
+           if not changed:return raw,0
+           m=PAT.search(raw);payload=json.dumps(updated,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<','\\u003c').encode()
+           out=raw[:m.start(1)]+payload+raw[m.end(1):]
+           if PAT.sub(b'',out)!=PAT.sub(b'',raw) or load_snapshot(out)!=updated:raise ValueError('assembly validation failed')
+           return out,n
+          def canonical_date(k,f):
+           y=k//10000;m=k//100%100
+           if f==4:return dt.date.fromisocalendar(y,k%100,1).isoformat()
+           if f==3:return dt.date(y,m,k%100).isoformat()
+           if f==2:return f'{y}-Q{(m-1)//3+1}'
+           return f'{y}-{m:02d}'
+          fixture={'macro':{c:[] for c in d}}
+          for k in ['rates','dxy','fx','ois','liq','cross','banks','brief','cot','prices','land','fxResearchInputs']:fixture[k]={'sentinel':'UNCHANGED'}
+          keys=set();frequencies={}
+          for a in admitted:
+           c=a['currency'];i=a['id'];x=next(x for x in d[c] if x['id']==i);f=expected[ident(c+':'+i)][0];z=normalized(x,f)
+           dates=[canonical_date(k,f) for k in z];values=list(z.values())
+           fixture['macro'][c].append({'engine_series_id':i,'dates':dates,'values':values,'unit':metadata(x)[1],'frequency':f,'label':x.get('label',i),'last_date':dates[-1],'last_value':values[-1],'observation_count':len(dates)})
+           keys.add((c,i));frequencies[(c,i)]=f
+          # Background series are explicitly synthetic; match the site scale without copying its licensed history.
+          n_obs=sum(len(x['dates']) for ls in fixture['macro'].values() for x in ls)
+          dummy_count=1240-len(keys);q,r=divmod(565492-n_obs,dummy_count)
+          for i in range(dummy_count):
+           c=list(d)[i%len(d)];n=q+(i<r);ds=[(dt.date(2000,1,1)+dt.timedelta(days=j)).isoformat() for j in range(n)];vs=[0]*n
+           fixture['macro'][c].append({'engine_series_id':f'SYNTHETIC_{i}','dates':ds,'values':vs,'last_date':ds[-1],'last_value':0,'observation_count':n})
+          raw_fixture=b'<!doctype html><html><head><style>body{color:white;background:#101820}</style></head><body><main>SHADOW TEST ONLY</main><script id="snapshot" type="application/json">'+json.dumps(fixture,separators=(',',':'),allow_nan=False).replace('<','\\u003c').encode()+b'</script><script>window.shadowTest=true;</script></body></html>'
+          sha_fixture=hashlib.sha256(raw_fixture).hexdigest()
+          assert sum(map(len,fixture['macro'].values()))==1240
+          assert sum(len(x['dates']) for ls in fixture['macro'].values() for x in ls)==565492
+          assert assemble(raw_fixture,fixture,set(),sha_fixture)==(raw_fixture,0)
+          updated=copy.deepcopy(fixture)
+          for c,ls in updated['macro'].items():
+           for x in ls:
+            key=(c,x['engine_series_id'])
+            if key not in keys:continue
+            f=frequencies[key];k=period(x['last_date'],f);t=next_date(k,f)
+            x['dates'].append(canonical_date(period(t,f),f));x['values'].append(x['values'][-1]);refresh_summary(x);x['observation_count']=len(x['dates']);x['staging_update_receipt']={'status':'UNPUBLISHED_SHADOW','synthetic':True}
+          out,n=assemble(raw_fixture,updated,keys,sha_fixture)
+          assert n==85 and PAT.sub(b'',out)==PAT.sub(b'',raw_fixture)
+          assert sum(len(x['dates']) for ls in load_snapshot(out)['macro'].values() for x in ls)==565577
+          assert hashlib.sha256(raw_fixture).hexdigest()==sha_fixture
+          checks=['scale_1240_565492','byte_identical_noop','batch_append_85','template_byte_identity','roundtrip_all_sections','original_unchanged']
+          def block(change,allow,sha=sha_fixture):
+           try:assemble(raw_fixture,change,allow,sha)
+           except ValueError:return
+           raise AssertionError('unsafe assembly accepted')
+          block(updated,set());checks.append('unapproved_block')
+          block(updated,keys,'0'*64);checks.append('wrong_baseline_block')
+          bad=copy.deepcopy(updated);bad['rates']={'sentinel':'ALTERED'};block(bad,keys);checks.append('nonmacro_block')
+          c,i=next(iter(keys));bad=copy.deepcopy(updated);x=next(x for x in bad['macro'][c] if x['engine_series_id']==i);x['values'][0]+=1;block(bad,keys);checks.append('historical_change_block')
+          bad=copy.deepcopy(updated);x=next(x for x in bad['macro'][c] if x['engine_series_id']==i);x.pop('staging_update_receipt');block(bad,keys);checks.append('receipt_block')
+          bad=copy.deepcopy(updated);bad['macro'][c].pop();block(bad,keys);checks.append('inventory_block')
+          print('VISUAL28_HTML_SHADOW '+json.dumps({'scope':'SCALE_MATCHED_SYNTHETIC_HTML_WITH_85_REAL_REPOSITORY_WINDOWS','real_window_observations':n_obs,'fixture_series':1240,'fixture_observations_before':565492,'simulated_appends':n,'fixture_observations_after':565577,'tests':checks,'production_html_uploaded':False,'publication':'DISABLED','actual_site_writes':0},sort_keys=True))
           PY
