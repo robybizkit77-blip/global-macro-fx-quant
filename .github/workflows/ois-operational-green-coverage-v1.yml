@@ -37,8 +37,13 @@ jobs:
         run: |
           python validation/cb_pricing/build_cb_pricing_estimated_v1.py
           python validation/cb_pricing/build_ois_operational_view_v1.py
-      - name: Verify committed operational view core is unchanged and V2 dated-only
+      - name: Verify deterministic source-derived operational view and V2 dated-only
         run: |
+          # A committed view may legitimately lag new source dates. Repeat the
+          # same build from unchanged inputs; compare derived bytes, not stale snapshots.
+          cp live_data/sections/OIS_OPERATIONAL_VIEW.json /tmp/ois_rebuilt.before.json
+          python validation/cb_pricing/build_ois_operational_view_v1.py
+          cmp /tmp/ois_rebuilt.before.json live_data/sections/OIS_OPERATIONAL_VIEW.json
           python - <<'PY'
           import json
 
@@ -63,7 +68,16 @@ jobs:
                   return [strip_additive_metadata(x) for x in obj]
               return obj
 
-          assert all(strip_additive_metadata(before['currencies'][c]) == strip_additive_metadata(after['currencies'][c]) for c in ('USD','EUR','GBP','JPY','CHF','CAD','AUD')), 'healthy currency semantic drift'
+          official=json.load(open('live_data/sections/OIS_DATA.json'))['currencies']
+          assert set(after['currencies'])==set(before['currencies'])==set(official)
+          for c,row in after['currencies'].items():
+              if row['operational_status']=='GREEN_OFFICIAL':
+                  original=official[c]
+                  assert original['status']=='ACTIVE' and row['as_of']==original['as_of']
+                  assert row['source']==original['source'] and row['horizons']==original['horizons']
+              if row['operational_status']=='WITHHELD':
+                  assert row['backtest_eligible_as_official'] is False
+                  assert all(h.get('rate') is None and h.get('policy_delta_bp') is None for h in row['horizons'].values())
           summary=after['summary']
           assert summary['g8_total']==8
           assert summary['operational_green']+summary['operational_withheld']==8
@@ -76,7 +90,8 @@ jobs:
               if row['operational_status']=='WITHHELD':
                   # Source freshness/curve completeness must fail closed per currency.
                   assert row['withheld_reason'] in ('STALE_OR_INCOMPLETE_PRICING',
-                                                    'NO_USABLE_OFFICIAL_OR_ESTIMATED_PRICING'), row
+                                                    'NO_USABLE_OFFICIAL_OR_ESTIMATED_PRICING',
+                                                    'SECONDARY_QUOTE_CONFLICT_QUARANTINED'), row
                   assert all(row['horizons'][h]['rate'] is None for h in ('3m','6m','12m')), row
                   assert row['change_1d_available'] is False
                   assert row['change_1w_available'] is False
@@ -134,7 +149,7 @@ jobs:
               assert row['horizons']['3m']['rate'] is None, row
               assert row['horizons']['6m']['rate'] is None, row
               assert row['horizons']['12m']['rate'] is None, row
-          print('PASS V2 dated-only OIS core determinism with governed NZD directional metadata')
+          print('PASS source-derived OIS determinism with governed NZD directional metadata')
           PY
       - name: Run coverage and estimated self-tests
         run: |
