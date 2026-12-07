@@ -1,7 +1,7 @@
 {
   "currencies": {
     "AUD": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-04",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -10,21 +10,21 @@
       "horizons": {
         "12m": {
           "change_1d_bp": 0.5,
-          "change_1w_bp": -4.0,
-          "policy_delta_bp": -29.5,
-          "rate": 4.555
+          "change_1w_bp": 5.5,
+          "policy_delta_bp": -24.5,
+          "rate": 4.605
         },
         "3m": {
           "change_1d_bp": 0.0,
-          "change_1w_bp": 0.5,
+          "change_1w_bp": 0.0,
           "policy_delta_bp": -0.5,
           "rate": 4.845
         },
         "6m": {
-          "change_1d_bp": 0.5,
-          "change_1w_bp": 2.5,
-          "policy_delta_bp": -1.5,
-          "rate": 4.835
+          "change_1d_bp": -0.5,
+          "change_1w_bp": 1.5,
+          "policy_delta_bp": -0.5,
+          "rate": 4.845
         }
       },
       "official_status": "ACTIVE",
@@ -35,39 +35,41 @@
     },
     "CAD": {
       "as_of": "2026-11-25",
-      "backtest_eligible_as_official": true,
-      "change_1d_available": true,
-      "change_1w_available": true,
+      "backtest_eligible_as_official": false,
+      "change_1d_available": false,
+      "change_1w_available": false,
       "confidence": "A",
-      "direction_vs_policy": "UP",
+      "direction_vs_policy": null,
       "horizons": {
         "12m": {
-          "change_1d_bp": 0,
-          "change_1w_bp": -6,
-          "policy_delta_bp": 68,
-          "rate": 3.18
+          "change_1d_bp": null,
+          "change_1w_bp": null,
+          "policy_delta_bp": null,
+          "rate": null
         },
         "3m": {
-          "change_1d_bp": -1,
-          "change_1w_bp": 2,
-          "policy_delta_bp": 31.5,
-          "rate": 2.815
+          "change_1d_bp": null,
+          "change_1w_bp": null,
+          "policy_delta_bp": null,
+          "rate": null
         },
         "6m": {
-          "change_1d_bp": -0.5,
-          "change_1w_bp": -1.5,
-          "policy_delta_bp": 48.5,
-          "rate": 2.985
+          "change_1d_bp": null,
+          "change_1w_bp": null,
+          "policy_delta_bp": null,
+          "rate": null
         }
       },
       "official_status": "ACTIVE",
-      "operational_status": "GREEN_OFFICIAL",
+      "operational_status": "WITHHELD",
       "policy_rate": 2.5,
-      "quality": "OFFICIAL_CERTIFIED",
-      "source": "Montréal Exchange public Market Review · Three-Month CORRA Futures (CRA)"
+      "policy_repricing_inference_allowed": false,
+      "quality": "OFFICIAL_HISTORICAL_WITHHELD",
+      "source": "Montréal Exchange public Market Review · Three-Month CORRA Futures (CRA)",
+      "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
     },
     "CHF": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-04",
       "backtest_eligible_as_official": false,
       "change_1d_available": false,
       "change_1w_available": false,
@@ -76,63 +78,63 @@
       "horizons": {
         "12m": {
           "accrual_start": "2027-12-15",
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3Z2027",
           "contract_description": "Dec 2027",
           "expiration": "2028-03-14",
-          "futures_price": 99.46,
+          "futures_price": 99.415,
           "mapping": "nearest ICE SARON accrual start to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-30T16:40:19Z",
-          "quote_as_of": "2026-11-30",
+          "price_valid_until": "2026-12-04T17:52:43Z",
+          "quote_as_of": "2026-12-04",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 0.54,
+          "rate": 0.585,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 54.0,
+          "raw_level_minus_spot_policy_bp": 58.5,
           "symbol": "ICEEUR:SA3Z2027"
         },
         "3m": {
           "accrual_start": "2027-03-17",
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3H2027",
           "contract_description": "ICE quarter 2027-03 (calendar-derived identity)",
           "expiration": "2027-06-15",
-          "futures_price": 99.79,
+          "futures_price": 99.82,
           "mapping": "nearest ICE SARON accrual start to today+90d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-30T17:59:55Z",
-          "quote_as_of": "2026-11-30",
+          "price_valid_until": "2026-12-04T17:59:51Z",
+          "quote_as_of": "2026-12-04",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 0.21,
+          "rate": 0.18,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 21.0,
+          "raw_level_minus_spot_policy_bp": 18.0,
           "roster_quality": "ICE_LISTED_QUARTER_CALENDAR_DERIVED_UNQUOTED",
           "symbol": "ICEEUR:SA3H2027"
         },
         "6m": {
           "accrual_start": "2027-06-16",
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3M2027",
           "contract_description": "Jun 2027",
           "expiration": "2027-09-14",
-          "futures_price": 99.62,
+          "futures_price": 99.63,
           "mapping": "nearest ICE SARON accrual start to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-30T17:29:55Z",
-          "quote_as_of": "2026-11-30",
+          "price_valid_until": "2026-12-04T17:59:51Z",
+          "quote_as_of": "2026-12-04",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 0.38,
+          "rate": 0.37,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 38.0,
+          "raw_level_minus_spot_policy_bp": 37.0,
           "symbol": "ICEEUR:SA3M2027"
         }
       },
@@ -157,76 +159,76 @@
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures"
     },
     "EUR": {
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-04",
       "backtest_eligible_as_official": false,
       "change_1d_available": false,
       "change_1w_available": false,
       "confidence": "B",
-      "direction_vs_policy": null,
+      "direction_vs_policy": "WITHHELD",
       "horizons": {
         "12m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3U2027",
           "contract_description": "Sep 2027",
           "expiration": "2027-12-15",
-          "futures_price": 96.9925,
+          "futures_price": 96.9975,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-30T17:09:21Z",
-          "quote_as_of": "2026-11-30",
+          "price_valid_until": "2026-12-04T22:17:04Z",
+          "quote_as_of": "2026-12-04",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 3.0025,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 50.7,
+          "raw_level_minus_spot_policy_bp": 50.2,
           "symbol": "EUREX:FST3U2027"
         },
         "3m": {
           "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
-          "contract": "FST3X2026",
-          "contract_description": "Nov 2026",
-          "expiration": "2027-02-17",
-          "futures_price": 97.3975,
+          "contract": "FST3Z2026",
+          "contract_description": "Dec 2026",
+          "expiration": "2027-03-17",
+          "futures_price": 97.3075,
           "mapping": "nearest dated listed contract expiry to today+90d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-27T22:15:29Z",
-          "quote_as_of": "2026-11-27",
+          "price_valid_until": "2026-12-04T22:17:24Z",
+          "quote_as_of": "2026-12-04",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 2.6925,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 10.3,
-          "symbol": "EUREX:FST3X2026"
+          "raw_level_minus_spot_policy_bp": 19.2,
+          "symbol": "EUREX:FST3Z2026"
         },
         "6m": {
           "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
-          "contract": "FST3G2027",
-          "contract_description": "Feb 2027",
-          "expiration": "2027-05-19",
-          "futures_price": 97.1725,
+          "contract": "FST3H2027",
+          "contract_description": "Mar 2027",
+          "expiration": "2027-06-16",
+          "futures_price": 97.1325,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-27T22:15:05Z",
-          "quote_as_of": "2026-11-27",
+          "price_valid_until": "2026-12-04T22:17:19Z",
+          "quote_as_of": "2026-12-04",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 2.8675,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 32.8,
-          "symbol": "EUREX:FST3G2027"
+          "raw_level_minus_spot_policy_bp": 36.8,
+          "symbol": "EUREX:FST3H2027"
         }
       },
       "input_mode": "LIVE_SECONDARY_OVERLAY",
       "market_direction_proxy": null,
       "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
       "official_status": "WITHHELD",
-      "operational_status": "WITHHELD",
+      "operational_status": "GREEN_ESTIMATED",
       "policy_rate": 2.5,
       "policy_repricing_inference_allowed": false,
       "quality": "ESTIMATED_INFORMATIONAL",
@@ -240,42 +242,10 @@
         "weekly_min_age_days": 5,
         "weekly_reference_captured_at_utc": null
       },
-      "secondary_quote_context": {
-        "backtest_eligible_as_official": false,
-        "cross_date_join_allowed": false,
-        "date_mismatch": true,
-        "full_curve_usable": false,
-        "horizons": {
-          "12m": {
-            "contract": "FST3U2027",
-            "quote_as_of": "2026-11-30",
-            "rate_indicative": 3.0075,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          },
-          "3m": {
-            "contract": "FST3X2026",
-            "quote_as_of": "2026-11-27",
-            "rate_indicative": 2.6025,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          },
-          "6m": {
-            "contract": "FST3G2027",
-            "quote_as_of": "2026-11-27",
-            "rate_indicative": 2.8275,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          }
-        },
-        "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
-        "policy_delta_allowed": false,
-        "repricing_signal_allowed": false,
-        "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-        "status": "INDICATIVE_OBSERVATIONS_NON_OIS"
-      },
-      "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
+      "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures"
     },
     "GBP": {
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-04",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -283,25 +253,25 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": 3.4,
-          "change_1w_bp": 3.4,
+          "change_1d_bp": -4.8,
+          "change_1w_bp": 1.7,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 85.6,
-          "rate": 4.8557
+          "policy_delta_bp": 87.3,
+          "rate": 4.873
         },
         "3m": {
-          "change_1d_bp": 0.2,
-          "change_1w_bp": 5.0,
+          "change_1d_bp": -0.2,
+          "change_1w_bp": 2.0,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 36.7,
-          "rate": 4.3674
+          "policy_delta_bp": 38.7,
+          "rate": 4.3872
         },
         "6m": {
-          "change_1d_bp": 1.6,
-          "change_1w_bp": 6.9,
+          "change_1d_bp": -2.0,
+          "change_1w_bp": 0.9,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 64.5,
-          "rate": 4.6452
+          "policy_delta_bp": 65.4,
+          "rate": 4.654
         }
       },
       "official_status": "ACTIVE",
@@ -311,7 +281,7 @@
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive"
     },
     "JPY": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-07",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -319,22 +289,22 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": 2.0,
-          "change_1w_bp": 2.0,
-          "policy_delta_bp": 59.2,
-          "rate": 1.842
+          "change_1d_bp": -0.7,
+          "change_1w_bp": 1.1,
+          "policy_delta_bp": 60.2,
+          "rate": 1.852
         },
         "3m": {
-          "change_1d_bp": 2.0,
-          "change_1w_bp": 2.0,
-          "policy_delta_bp": 21.0,
-          "rate": 1.46
+          "change_1d_bp": 0.7,
+          "change_1w_bp": 1.2,
+          "policy_delta_bp": 22.1,
+          "rate": 1.471
         },
         "6m": {
-          "change_1d_bp": 2.0,
-          "change_1w_bp": 2.0,
-          "policy_delta_bp": 35.5,
-          "rate": 1.605
+          "change_1d_bp": 0.7,
+          "change_1w_bp": 6.1,
+          "policy_delta_bp": 41.5,
+          "rate": 1.665
         }
       },
       "official_status": "ACTIVE",
@@ -378,42 +348,42 @@
       },
       "input_mode": "NATIVE_CB_FALLBACK",
       "market_direction_proxy": {
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-04",
         "basis_warning": "Bank-bill/FRA rates contain bank-credit and term/basis components. Do not treat these levels as OCR OIS and do not compute OCR policy deltas from them.",
         "confidence_grade": "B_FOR_DIRECTION_C_FOR_POLICY_LEVEL",
         "horizons": {
           "12m": {
             "change_1d_bp": 1.0,
-            "change_1w_bp": 1.0,
+            "change_1w_bp": 9.0,
             "expiration": "2027-12-15",
             "expiry_label": "Dec 2027",
-            "implied_bank_bill_rate": 3.87,
+            "implied_bank_bill_rate": 3.95,
             "mapping": "nearest listed expiry to trade_date+365d; no interpolation",
             "settlement_change": -0.01,
-            "settlement_price": 96.13,
-            "weekly_reference_trade_date": "2026-11-23"
+            "settlement_price": 96.05,
+            "weekly_reference_trade_date": "2026-11-27"
           },
           "3m": {
-            "change_1d_bp": 1.0,
-            "change_1w_bp": 4.0,
+            "change_1d_bp": null,
+            "change_1w_bp": 3.0,
             "expiration": "2027-03-10",
             "expiry_label": "Mar 2027",
-            "implied_bank_bill_rate": 3.53,
+            "implied_bank_bill_rate": 3.55,
             "mapping": "nearest listed expiry to trade_date+90d; no interpolation",
-            "settlement_change": -0.01,
-            "settlement_price": 96.47,
-            "weekly_reference_trade_date": "2026-11-23"
+            "settlement_change": null,
+            "settlement_price": 96.45,
+            "weekly_reference_trade_date": "2026-11-27"
           },
           "6m": {
-            "change_1d_bp": 2.0,
-            "change_1w_bp": 3.0,
+            "change_1d_bp": null,
+            "change_1w_bp": 6.0,
             "expiration": "2027-06-16",
             "expiry_label": "Jun 2027",
-            "implied_bank_bill_rate": 3.73,
+            "implied_bank_bill_rate": 3.77,
             "mapping": "nearest listed expiry to trade_date+180d; no interpolation",
-            "settlement_change": -0.02,
-            "settlement_price": 96.27,
-            "weekly_reference_trade_date": "2026-11-23"
+            "settlement_change": null,
+            "settlement_price": 96.23,
+            "weekly_reference_trade_date": "2026-11-27"
           }
         },
         "instrument": "ASX New Zealand 90 Day Bank Accepted Bill Futures (BB)",
@@ -421,7 +391,7 @@
         "policy_delta_from_proxy_allowed": false,
         "source": "ASX official NZ futures end-of-day total traded report",
         "source_quality": "OFFICIAL_EXCHANGE_DIRECTIONAL_PROXY",
-        "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261130ZFT.htm",
+        "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261204ZFT.htm",
         "status": "LIVE_DIRECTIONAL_PROXY_READY",
         "substitutes_for_ois_level": false
       },
@@ -445,7 +415,7 @@
       "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
     },
     "USD": {
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-04",
       "backtest_eligible_as_official": false,
       "change_1d_available": false,
       "change_1w_available": false,
@@ -459,16 +429,16 @@
           "contract": "ZQX2027",
           "contract_description": "Nov 2027",
           "expiration": "2027-12-01",
-          "futures_price": 95.42,
+          "futures_price": 95.325,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-27T21:15:02Z",
-          "quote_as_of": "2026-11-27",
+          "price_valid_until": "2026-12-04T21:58:58Z",
+          "quote_as_of": "2026-12-04",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 70.5,
+          "raw_level_minus_spot_policy_bp": 80.0,
           "symbol": "CBOT:ZQX2027"
         },
         "3m": {
@@ -478,16 +448,16 @@
           "contract": "ZQG2027",
           "contract_description": "Feb 2027",
           "expiration": "2027-03-01",
-          "futures_price": 95.7,
+          "futures_price": 95.685,
           "mapping": "nearest dated listed contract expiry to today+90d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-30T10:08:00Z",
-          "quote_as_of": "2026-11-30",
+          "price_valid_until": "2026-12-07T11:22:20Z",
+          "quote_as_of": "2026-12-07",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 42.5,
+          "raw_level_minus_spot_policy_bp": 44.0,
           "symbol": "CBOT:ZQG2027"
         },
         "6m": {
@@ -497,16 +467,16 @@
           "contract": "ZQK2027",
           "contract_description": "May 2027",
           "expiration": "2027-06-01",
-          "futures_price": 95.475,
+          "futures_price": 95.435,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-11-30T11:13:50Z",
-          "quote_as_of": "2026-11-30",
+          "price_valid_until": "2026-12-07T12:07:02Z",
+          "quote_as_of": "2026-12-07",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 65.0,
+          "raw_level_minus_spot_policy_bp": 69.0,
           "symbol": "CBOT:ZQK2027"
         }
       },
@@ -536,20 +506,20 @@
         "horizons": {
           "12m": {
             "contract": "ZQX2027",
-            "quote_as_of": "2026-11-27",
-            "rate_indicative": 4.58,
+            "quote_as_of": "2026-12-04",
+            "rate_indicative": 4.675,
             "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
           },
           "3m": {
             "contract": "ZQG2027",
-            "quote_as_of": "2026-11-30",
-            "rate_indicative": 4.3,
+            "quote_as_of": "2026-12-07",
+            "rate_indicative": 4.315,
             "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
           },
           "6m": {
             "contract": "ZQK2027",
-            "quote_as_of": "2026-11-30",
-            "rate_indicative": 4.525,
+            "quote_as_of": "2026-12-07",
+            "rate_indicative": 4.565,
             "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
           }
         },
@@ -568,8 +538,8 @@
   "status": "PARTIAL_WITHHELD",
   "summary": {
     "g8_total": 8,
-    "green_estimated": 1,
-    "green_official": 4,
+    "green_estimated": 2,
+    "green_official": 3,
     "operational_green": 5,
     "operational_withheld": 3
   }
