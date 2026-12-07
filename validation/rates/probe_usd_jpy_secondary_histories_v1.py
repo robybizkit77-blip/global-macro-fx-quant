@@ -5,6 +5,7 @@ from hashlib import sha256
 from pathlib import Path
 from validation.fetch_rates_usd_jpy import fetch,decode_csv,norm,parse_date,locate_jgb_header,TREASURY_URL,MOF_URL
 ROOT=Path(__file__).resolve().parents[2]
+MOF_HISTORY_URL="https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv"
 def extract(raw,c):
     rows=list(csv.reader(io.StringIO(decode_csv(raw))))
     hi=0 if c=="USD" else locate_jgb_header(rows)[0]
@@ -35,6 +36,15 @@ def main():
         try:
             raw=fetch(url);assert 0<len(raw)<20_000_000
             src=extract(raw,c)
+            history_sha=None
+            if c=="JPY":
+                archive=fetch(MOF_HISTORY_URL);assert 0<len(archive)<20_000_000
+                history_sha=sha256(archive).hexdigest()
+                hist=extract(archive,c)
+                for t in src:
+                    shared=set(hist[t])&set(src[t]);assert shared,"no historical/current overlap"
+                    assert all(abs(hist[t][d]-src[t][d])<=1e-8 for d in shared),"MOF edition overlap conflict"
+                    src[t]={**hist[t],**src[t]}
             for t in (2,5,10,30):
                 ident=f"US_DGS{t}_history_DGS{t}" if c=="USD" else f"JPY_RATES_2016_2026_{t}Y"
                 row=next(x for x in m[c] if x["id"]==ident)
@@ -42,7 +52,7 @@ def main():
                 h=src[t];overlap=sorted(set(old)&set(h));errs=[abs(old[d]-h[d]) for d in overlap]
                 native=next((x for x in n[c]["tenors"] if x["tenor"]==f"{t}Y"),None)
                 results.append({"currency":c,"id":ident,"source_url":url,"sha256":sha256(raw).hexdigest(),
-                    "source_start":min(h),"source_end":max(h),"source_latest":h[max(h)],
+                    "archive_url":MOF_HISTORY_URL if c=="JPY" else None,"archive_sha256":history_sha,"interior_missing":sum(min(old)<=d<=max(old) and d not in old for d in h),"source_start":min(h),"source_end":max(h),"source_latest":h[max(h)],
                     "canonical_count":len(old),"overlap":len(overlap),"exact":sum(e<=1e-8 for e in errs),
                     "max_error":max(errs,default=None),"median_error":statistics.median(errs) if errs else None,
                     "missing_old_dates":sorted(set(old)-set(h)),"conflicts":[[d,old[d],h[d]] for d in overlap if abs(old[d]-h[d])>1e-8],
