@@ -20,7 +20,7 @@
  "first_release_pit_verified": false,
  "eligible_for_fx_core": false,
  "eligible_for_backtest": false,
- "last_checked_rome": "2026-11-30",
+ "last_checked_rome": "2026-12-07",
  "observation_period": "2026-10",
  "release_date": "2026-11-30",
  "monthly_growth_pct": 0.6,
@@ -34,7 +34,7 @@
   "frequency": "M",
   "unit": "percent_per_annum",
   "proxy_kind": "loan_price_not_lending_standards",
-  "latest_observation": "2026-09",
+  "latest_observation": "2026-10",
   "history": {
    "2026-09": {
     "small": {
@@ -48,6 +48,20 @@
     "large": {
      "outstanding": 5.85,
      "new": 5.71
+    }
+   },
+   "2026-10": {
+    "small": {
+     "outstanding": 7.63,
+     "new": 7.47
+    },
+    "medium": {
+     "outstanding": 6.43,
+     "new": 6.5
+    },
+    "large": {
+     "outstanding": 5.98,
+     "new": 5.85
     }
    }
   },
