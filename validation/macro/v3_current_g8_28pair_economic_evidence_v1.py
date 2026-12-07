@@ -197,6 +197,8 @@ def build(observed, heat, legacy, setup, *, as_of, issuer_releases=(), live_cuto
                 "observation_period_is_not_release_instant": True,
                 "source": h.get("source"),
             }
+            if research.get("observation_precision_receipt") is not None:
+                dims[pillar]["observation_precision_receipt"] = research["observation_precision_receipt"]
         g = observed["growth_quarterly_gdp_web"][c]
         need(g.get("status") == "OFFICIAL_WEB_STATEMENT_RESEARCH_NOT_PIT_CERTIFIED" and
              g.get("quarter") == "2026Q2" and

@@ -18,6 +18,8 @@ on:
       - 'validation/publishing/verify_pages_http_delivery_v1.py'
       - 'validation/publishing/test_verify_pages_http_delivery_v1.py'
       - 'validation/macro/v3_current_g8_28pair_economic_evidence_v1.py'
+      - 'validation/macro/v2_g8_observed_feature_bridge_v1.py'
+      - 'validation/macro/test_v2_g8_observed_feature_bridge_v1.py'
       - 'validation/macro/recurring_macro_context_v1.py'
       - 'validation/macro/test_recurring_macro_context_v1.py'
       - 'validation/macro/test_v3_current_g8_28pair_economic_evidence_v1.py'
@@ -67,6 +69,8 @@ on:
       - 'validation/macro/ons_quarterly_gdp_v1.py'
       - 'validation/macro/test_ons_quarterly_gdp_v1.py'
       - 'validation/macro/v3_current_g8_28pair_economic_evidence_v1.py'
+      - 'validation/macro/v2_g8_observed_feature_bridge_v1.py'
+      - 'validation/macro/test_v2_g8_observed_feature_bridge_v1.py'
       - 'validation/macro/recurring_macro_context_v1.py'
       - 'validation/macro/test_recurring_macro_context_v1.py'
       - 'validation/macro/v3_gdp_q3_official_overlay_v1.py'
@@ -121,6 +125,7 @@ jobs:
         run: python validation/publishing/test_verify_pages_http_delivery_v1.py
       - name: Source integrity regression (8 economies and 28 pairs)
         run: |
+          python -m unittest validation.macro.test_v2_g8_observed_feature_bridge_v1 -v
           python -m unittest validation.macro.test_v3_current_g8_28pair_economic_evidence_v1 -v
           python -m unittest validation.macro.test_recurring_macro_context_v1 -v
           python -m unittest validation.macro.test_ons_quarterly_gdp_v1 -v

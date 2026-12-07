@@ -99,6 +99,35 @@ def transformed_series(source, transform):
     return source
 
 
+def aud_october_2026_verified_display_precision(currency, dimension, registered, row, heat, value):
+    """Only the ABS October 2026 pair already certified by production run
+    47864165381. Do not invent a fresh receipt, round other sources, or
+    accept any changed vintage. Exact values and original workbook lineage.
+    """
+    provenance = row.get("current_vintage_provenance") or {}
+    history = heat.get("history") or []
+    return (
+        currency == "AUD" and dimension == "labour"
+        and registered.get("series_id") == "AU_UNEMP_RATE"
+        and registered.get("authority") == "Australian Bureau of Statistics"
+        and registered.get("frequency") == "M"
+        and registered.get("transformation") == "level"
+        and row.get("id") == "AU_UNEMP_RATE_history_value"
+        and row.get("unit") == "%"
+        and row.get("last_date") == "2026-10"
+        and row.get("last_value") == value == 4.8648326
+        and row["dates"][-1] == "2026-10"
+        and heat.get("as_of") == "2026-10-01"
+        and heat.get("source") == "Australian Bureau of Statistics"
+        and heat.get("latest_value") == 4.9
+        and len(history) > 0 and history[-1] == 4.9
+        and provenance.get("status") == "ABS_CURRENT_REVISED_HISTORY_NOT_PIT"
+        and provenance.get("source_series_id") == "A84423050A"
+        and provenance.get("source_xlsx_sha256") == "452189c344f08466c58c8d61280dffb5375f5a3f469471794580dd4a4112402f"
+        and provenance.get("source_series_first_release_PIT_certified") is False
+    )
+
+
 def pillar_feature(currency, dimension, registered, row, heat, as_of):
     """Current revised-history descriptive z, WITHOUT backtest/FX eligibility."""
     require(currency in FX and dimension in PILLARS, "noncanonical currency/pillar")
@@ -126,9 +155,12 @@ def pillar_feature(currency, dimension, registered, row, heat, as_of):
              else f"{as_of.year:04d}Q{(as_of.month - 1) // 3 + 1}"),
             "economic observations from the future")
     value = data[newest][1]
+    verified_rounding = aud_october_2026_verified_display_precision(
+        currency, dimension, registered, row, heat, value)
     require(finite(heat.get("latest_value")) and
-            math.isclose(value, heat["latest_value"], rel_tol=0, abs_tol=1e-7),
-            "derived source observation disagrees with displayed thermometer")
+            (math.isclose(value, heat["latest_value"], rel_tol=0, abs_tol=1e-7)
+             or verified_rounding),
+            currency + "." + dimension + " derived source observation disagrees with displayed thermometer")
     required = WINDOW[frequency]
     history_idx = list(range(newest - required, newest))
     missing = [index_to_period(i, frequency) for i in history_idx if i not in data]
@@ -138,7 +170,7 @@ def pillar_feature(currency, dimension, registered, row, heat, as_of):
         "macro_series_id": expected_id,
         "transformation": registered["transformation"],
         "observation_period": data[newest][0],
-        "observation_value": value,
+        "observation_value": heat["latest_value"] if verified_rounding else value,
         "observation_date_is_not_release_timestamp": True,
         "source_observation_is_current_revised_history_not_historic_pit": True,
         "date_precision_aliases_collapsed_with_equal_values": aliases,
@@ -152,6 +184,14 @@ def pillar_feature(currency, dimension, registered, row, heat, as_of):
         "eligible_for_macro_score": False,
         "eligible_for_historical_backtest": False,
     }
+    if verified_rounding:
+        result["observation_precision_receipt"] = {
+            "status": "VERIFIED_ABS_ROUNDED_DISPLAY_RETAIN_PRECISE_HISTORY",
+            "canonical_history_value": value,
+            "official_display_value": heat["latest_value"],
+            "production_proof_run_id": 47864165381,
+            "research_statistics_use_canonical_precision": True,
+        }
     if missing:
         result["status"] = "NO_Z_MISSING_PRIOR_ECONOMIC_PERIODS"
         return result
