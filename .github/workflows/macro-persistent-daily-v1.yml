@@ -259,6 +259,33 @@ env:
   PYTHONDONTWRITEBYTECODE: '1'
 
 jobs:
+  chf-fso-rolling-cpi-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'fix/chf-cpi-fso-rolling-asset-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install openpyxl requests
+      - name: Verify live FSO successor and core CPI overlap
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_core_jpy_chf_canonical_v1 -v
+          python -m validation.macro.prepare_core_jpy_chf_canonical_v1 --candidate /tmp/chf-fso/candidate.json --receipt /tmp/chf-fso/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/chf-fso/receipt.json'))
+          s=next(x for x in r['series'] if x['id']=='CH_CPI_CORE1_YOY_history_value')
+          assert s['status'] in ('READY','NO_CHANGE') and s['after']>='2026-11' and s['exact_overlap']>=84,s
+          assert s['latest']==0.6,s
+          PY
+      - name: Read-only FSO headline CPI identity and overlap
+        run: python -m validation.macro.probe_chf_fso_headline_overlap_v1
+
   gbp-dmp-vintage-drift-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'research/dmp-november-vintage-20261207'
     runs-on: ubuntu-24.04
