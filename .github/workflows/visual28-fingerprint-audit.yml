@@ -68,4 +68,76 @@ jobs:
             counts[status]+=1;rows.append({'currency':c,'id':x['id'],'status':status})
           assert seen==set(expected) and obs==15620
           print('VISUAL28_SHADOW_FINGERPRINT '+json.dumps({'series':len(rows),'observations':obs,'counts':dict(counts),'rows':rows,'site_html_sha256':'8bdddc35489f00d00e0d7e91bef7595acb866ee5ba610eb501973db249e9059c','scope':'SCREENING_ONLY_NO_PROMOTION_NO_PUBLICATION'},sort_keys=True))
+          import copy
+          def metadata(x):
+           p=x.get('current_vintage_provenance') or {}
+           return (p.get('source_series_id') or p.get('series_id'),x.get('unit') or p.get('source_units') or p.get('source_units_verified'),x.get('frequency') or p.get('source_frequency'),p.get('status'))
+          def proof(x):
+           p=x.get('current_vintage_provenance') or {}
+           return any('sha256' in k and isinstance(v,str) and re.fullmatch('[a-fA-F0-9]{64}',v) for k,v in p.items())
+          def normalized(x,f):
+           ds=x['dates'];vs=x['values']
+           if not ds or len(ds)!=len(vs) or any(type(v) not in (int,float) or not math.isfinite(v) for v in vs):raise ValueError('bad input')
+           if x['last_date']!=ds[-1] or x['last_value']!=vs[-1]:raise ValueError('summary mismatch')
+           z=[(period(t,f),v) for t,v in zip(ds,vs)]
+           if [k for k,v in z]!=sorted(set(k for k,v in z)):raise ValueError('date order or duplicate')
+           return dict(z)
+          def incremental(state,upstream,f,cutoff):
+           if state['id']!=upstream['id'] or metadata(state)!=metadata(upstream) or not proof(upstream):raise ValueError('source contract')
+           a=normalized(state,f);b=normalized(upstream,f)
+           if not a.keys()<=b.keys():raise ValueError('coverage loss')
+           if any(b[k]!=v for k,v in a.items()):raise ValueError('historical revision')
+           if max(b)>cutoff:raise ValueError('future period')
+           out=copy.deepcopy(state)
+           for t,v in zip(upstream['dates'],upstream['values']):
+            if period(t,f)>max(a):out['dates'].append(t);out['values'].append(v)
+           out['last_date']=out['dates'][-1];out['last_value']=out['values'][-1]
+           if normalized(out,f)!=b:raise ValueError('unexpected historical insertion')
+           return out
+          def next_date(k,f):
+           y=k//10000
+           if f==4:
+            return (dt.date.fromisocalendar(y,k%100,1)+dt.timedelta(days=7)).isoformat()
+           m=k//100%100
+           if f==3:return (dt.date(y,m,k%100)+dt.timedelta(days=1)).isoformat()
+           step=3 if f==2 else 1
+           v=y*12+m-1+step
+           return dt.date(v//12,v%12+1,1).isoformat()
+          def refresh_summary(x):
+           x['last_date']=x['dates'][-1];x['last_value']=x['values'][-1]
+           return x
+          def reject(state,bad,f,cutoff):
+           before=copy.deepcopy(state)
+           try:incremental(state,bad,f,cutoff)
+           except ValueError:pass
+           else:raise AssertionError('unsafe update accepted')
+           assert state==before
+          tests=collections.Counter(); admitted=[]; unchanged=0
+          for row in rows:
+           if row['status']!='FINGERPRINT_MATCH':continue
+           x=next(v for v in d[row['currency']] if v['id']==row['id'])
+           md=metadata(x)
+           if not all(md[:3]) or not proof(x):continue
+           i=ident(row['currency']+':'+x['id']);f=expected[i][0]
+           old=copy.deepcopy(x);a=normalized(x,f); cutoff=max(a)
+           assert incremental(x,x,f,cutoff)==x
+           tests['unchanged']+=1
+           t=next_date(cutoff,f);new=copy.deepcopy(x);new['dates'].append(t);new['values'].append(x['values'][-1]);refresh_summary(new)
+           future=period(t,f)
+           assert future>cutoff
+           accepted=incremental(x,new,f,future)
+           assert accepted['dates'][:-1]==x['dates'] and accepted['values'][:-1]==x['values'] and len(accepted['dates'])==len(x['dates'])+1
+           assert incremental(accepted,new,f,future)==accepted
+           tests['append_and_idempotency']+=1
+           bad=copy.deepcopy(new);bad['values'][0]+=1;reject(x,bad,f,future);tests['revision_block']+=1
+           bad=copy.deepcopy(new);bad['dates'].pop(0);bad['values'].pop(0);reject(x,bad,f,future);tests['coverage_block']+=1
+           bad=copy.deepcopy(new);bad['dates'].append(t);bad['values'].append(new['values'][-1]);refresh_summary(bad);reject(x,bad,f,future);tests['duplicate_block']+=1
+           bad=copy.deepcopy(new);bad['current_vintage_provenance']['source_series_id']='SYNTHETIC_DIFFERENT_SOURCE';reject(x,bad,f,future);tests['identity_block']+=1
+           bad=copy.deepcopy(new);bad['current_vintage_provenance']={k:v for k,v in bad['current_vintage_provenance'].items() if 'sha256' not in k};reject(x,bad,f,future);tests['missing_provenance_block']+=1
+           reject(x,new,f,cutoff);tests['future_block']+=1
+           assert x==old;tests['original_unchanged']+=1
+           admitted.append({'currency':row['currency'],'id':row['id'],'checkpoint_observations':len(x['dates'])})
+          assert len(admitted)==85 and all(v==85 for v in tests.values())
+          assert p is not None
+          print('VISUAL28_INCREMENTAL_SHADOW '+json.dumps({'candidate_count':len(admitted),'checkpoint_observations':sum(z['checkpoint_observations'] for z in admitted),'checks':dict(tests),'actual_new_observations':0,'scope':'REPOSITORY_WINDOW_ONLY_SYNTHETIC_APPEND_NO_SITE_PROMOTION','publication':'DISABLED','candidates':admitted},sort_keys=True))
           PY
