@@ -105,6 +105,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  aud-cad-secondary-history-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'research/aud-cad-secondary-yields-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install openpyxl
+      - name: Audit official RBA and BoC historical yield identities
+        run: |
+          set -euo pipefail
+          python -m validation.rates.probe_aud_cad_secondary_histories_v1
+          git diff --exit-code -- live_data payload
+
+
   chf-snb-five-tenor-history-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'research/chf-snb-five-tenors-20261207'
     runs-on: ubuntu-24.04
