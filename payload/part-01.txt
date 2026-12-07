@@ -37708,112 +37708,563 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
-        55048.6,
-        54605.0,
-        55318.5,
-        55410.8,
-        53902.9,
-        52287.7,
-        41836.1,
-        49182.4,
-        52509.1,
-        54925.4,
-        51773.6,
-        51734.4,
-        52746.3,
-        54487.7,
-        54901.6,
-        54359.6,
-        53691.8,
-        54939.2,
-        55427.6,
-        55552.2,
-        54500.6,
-        52806.3,
-        51548.5,
-        53043.4,
-        56258.7,
-        58898.5,
-        59506.9,
-        59275.1,
-        61871.0,
-        63046.6,
-        64557.4,
-        65386.1,
-        66099.1,
-        67409.7,
-        67641.3,
-        68563.8,
-        69645.1,
-        69263.0,
-        69428.2,
-        70438.0,
-        70572.0,
-        70360.4,
-        71190.2,
-        71176.8,
-        71111.4,
-        71255.0,
-        71847.7,
-        72973.1,
-        72080.5,
-        72543.5,
-        72087.0,
-        73336.6,
-        73043.2,
-        72682.4,
-        73069.2,
-        73169.5,
-        73211.7,
-        72968.5,
-        73621.2,
-        73574.6,
-        74241.5,
-        74654.4,
-        74990.4,
-        75446.7,
-        75619.0,
-        75702.3,
-        75828.7,
-        76518.3,
-        76741.1,
-        76904.2,
-        77065.4,
-        77384.0,
-        78238.9,
-        79061.9,
-        78691.9,
-        78910.5,
-        79142.3,
-        80500.7,
-        79699.8,
-        80668.0,
-        81342.0,
-        82173.2,
-        82077.6,
-        82610.8
+        56367.4,
+        55923.6,
+        56648.6,
+        56835.4,
+        55257.8,
+        53468.7,
+        42692.3,
+        50250.5,
+        53779.0,
+        56222.1,
+        52918.8,
+        52891.2,
+        53908.3,
+        55645.4,
+        56082.7,
+        55489.8,
+        54806.0,
+        56046.9,
+        56514.4,
+        56619.4,
+        55556.9,
+        53817.2,
+        52523.3,
+        54012.5,
+        57286.6,
+        59941.3,
+        60562.0,
+        60268.9,
+        62946.2,
+        64182.6,
+        65686.6,
+        66547.3,
+        67323.1,
+        68668.0,
+        68940.7,
+        69910.6,
+        71074.1,
+        70669.8,
+        70862.1,
+        71865.3,
+        72073.7,
+        71834.8,
+        72660.2,
+        72652.4,
+        72598.7,
+        72718.9,
+        73267.9,
+        74363.3,
+        73556.9,
+        73993.5,
+        73497.6,
+        74717.2,
+        74501.1,
+        74076.8,
+        74507.5,
+        74556.7,
+        74643.9,
+        74391.3,
+        75042.1,
+        74935.3,
+        75798.9,
+        76155.7,
+        76514.5,
+        76970.8,
+        77177.3,
+        77287.4,
+        77350.7,
+        78134.8,
+        78293.1,
+        78476.4,
+        78584.3,
+        78897.1,
+        80002.1,
+        80706.0,
+        80336.4,
+        80621.2,
+        80817.7,
+        82206.6,
+        81420.7,
+        82381.6,
+        83056.3,
+        83866.2,
+        83805.1,
+        84265.3,
+        84324.6
       ],
       "unit": "AUD million SA current price",
       "frequency": "M",
       "source_file": "AU_HOUSEHOLD_SPENDING_history.csv",
-      "last_date": "2026-09",
-      "last_value": 82610.8,
+      "last_date": "2026-10",
+      "last_value": 84324.6,
       "current_vintage_provenance": {
         "status": "ABS_CURRENT_REVISED_HISTORY_NOT_PIT",
-        "source_url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/sep-2026/5682001.xlsx",
+        "source_url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/oct-2026/5682001.xlsx",
         "source_series_id": "A130200584T",
         "source_title": "Household spending ;  Total (Household Spending Categories) ;  Australia ;  Current Price ;",
         "source_unit": "$ millions",
-        "source_xlsx_sha256": "fe060a72b7acb72b888a70b3afedf42cfbf52e6b169ab46163433ffb19600750",
-        "median_overlap_relative_error": 0.00014367536273991055,
-        "max_overlap_relative_error": 0.0020051421999240427,
+        "source_xlsx_sha256": "1f77fbb4c55c54882ce271eaf84c9f8200c64577444c3090bc11eb8ab4ca4f49",
+        "median_overlap_relative_error": 0.020383775830282856,
+        "max_overlap_relative_error": 0.02570978942733183,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T11:34:40.853208+00:00"
-      }
+        "runner_first_seen_utc": "2026-12-07T20:42:02.406017+00:00"
+      },
+      "reviewed_abs_spending_transitions": [
+        {
+          "id": "A130200584T",
+          "previous_period": "2026-09",
+          "period": "2026-10",
+          "previous_url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/sep-2026/5682001.xlsx",
+          "previous_sha256": "fe060a72b7acb72b888a70b3afedf42cfbf52e6b169ab46163433ffb19600750",
+          "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/oct-2026/5682001.xlsx",
+          "sha256": "1f77fbb4c55c54882ce271eaf84c9f8200c64577444c3090bc11eb8ab4ca4f49",
+          "title": "Household spending ;  Total (Household Spending Categories) ;  Australia ;  Current Price ;",
+          "revisions": [
+            {
+              "period": "2019-10",
+              "old": 55048.6,
+              "new": 56367.4
+            },
+            {
+              "period": "2019-11",
+              "old": 54605.0,
+              "new": 55923.6
+            },
+            {
+              "period": "2019-12",
+              "old": 55318.5,
+              "new": 56648.6
+            },
+            {
+              "period": "2020-01",
+              "old": 55410.8,
+              "new": 56835.4
+            },
+            {
+              "period": "2020-02",
+              "old": 53902.9,
+              "new": 55257.8
+            },
+            {
+              "period": "2020-03",
+              "old": 52287.7,
+              "new": 53468.7
+            },
+            {
+              "period": "2020-04",
+              "old": 41836.1,
+              "new": 42692.3
+            },
+            {
+              "period": "2020-05",
+              "old": 49182.4,
+              "new": 50250.5
+            },
+            {
+              "period": "2020-06",
+              "old": 52509.1,
+              "new": 53779.0
+            },
+            {
+              "period": "2020-07",
+              "old": 54925.4,
+              "new": 56222.1
+            },
+            {
+              "period": "2020-08",
+              "old": 51773.6,
+              "new": 52918.8
+            },
+            {
+              "period": "2020-09",
+              "old": 51734.4,
+              "new": 52891.2
+            },
+            {
+              "period": "2020-10",
+              "old": 52746.3,
+              "new": 53908.3
+            },
+            {
+              "period": "2020-11",
+              "old": 54487.7,
+              "new": 55645.4
+            },
+            {
+              "period": "2020-12",
+              "old": 54901.6,
+              "new": 56082.7
+            },
+            {
+              "period": "2021-01",
+              "old": 54359.6,
+              "new": 55489.8
+            },
+            {
+              "period": "2021-02",
+              "old": 53691.8,
+              "new": 54806.0
+            },
+            {
+              "period": "2021-03",
+              "old": 54939.2,
+              "new": 56046.9
+            },
+            {
+              "period": "2021-04",
+              "old": 55427.6,
+              "new": 56514.4
+            },
+            {
+              "period": "2021-05",
+              "old": 55552.2,
+              "new": 56619.4
+            },
+            {
+              "period": "2021-06",
+              "old": 54500.6,
+              "new": 55556.9
+            },
+            {
+              "period": "2021-07",
+              "old": 52806.3,
+              "new": 53817.2
+            },
+            {
+              "period": "2021-08",
+              "old": 51548.5,
+              "new": 52523.3
+            },
+            {
+              "period": "2021-09",
+              "old": 53043.4,
+              "new": 54012.5
+            },
+            {
+              "period": "2021-10",
+              "old": 56258.7,
+              "new": 57286.6
+            },
+            {
+              "period": "2021-11",
+              "old": 58898.5,
+              "new": 59941.3
+            },
+            {
+              "period": "2021-12",
+              "old": 59506.9,
+              "new": 60562.0
+            },
+            {
+              "period": "2022-01",
+              "old": 59275.1,
+              "new": 60268.9
+            },
+            {
+              "period": "2022-02",
+              "old": 61871.0,
+              "new": 62946.2
+            },
+            {
+              "period": "2022-03",
+              "old": 63046.6,
+              "new": 64182.6
+            },
+            {
+              "period": "2022-04",
+              "old": 64557.4,
+              "new": 65686.6
+            },
+            {
+              "period": "2022-05",
+              "old": 65386.1,
+              "new": 66547.3
+            },
+            {
+              "period": "2022-06",
+              "old": 66099.1,
+              "new": 67323.1
+            },
+            {
+              "period": "2022-07",
+              "old": 67409.7,
+              "new": 68668.0
+            },
+            {
+              "period": "2022-08",
+              "old": 67641.3,
+              "new": 68940.7
+            },
+            {
+              "period": "2022-09",
+              "old": 68563.8,
+              "new": 69910.6
+            },
+            {
+              "period": "2022-10",
+              "old": 69645.1,
+              "new": 71074.1
+            },
+            {
+              "period": "2022-11",
+              "old": 69263.0,
+              "new": 70669.8
+            },
+            {
+              "period": "2022-12",
+              "old": 69428.2,
+              "new": 70862.1
+            },
+            {
+              "period": "2023-01",
+              "old": 70438.0,
+              "new": 71865.3
+            },
+            {
+              "period": "2023-02",
+              "old": 70572.0,
+              "new": 72073.7
+            },
+            {
+              "period": "2023-03",
+              "old": 70360.4,
+              "new": 71834.8
+            },
+            {
+              "period": "2023-04",
+              "old": 71190.2,
+              "new": 72660.2
+            },
+            {
+              "period": "2023-05",
+              "old": 71176.8,
+              "new": 72652.4
+            },
+            {
+              "period": "2023-06",
+              "old": 71111.4,
+              "new": 72598.7
+            },
+            {
+              "period": "2023-07",
+              "old": 71255.0,
+              "new": 72718.9
+            },
+            {
+              "period": "2023-08",
+              "old": 71847.7,
+              "new": 73267.9
+            },
+            {
+              "period": "2023-09",
+              "old": 72973.1,
+              "new": 74363.3
+            },
+            {
+              "period": "2023-10",
+              "old": 72080.5,
+              "new": 73556.9
+            },
+            {
+              "period": "2023-11",
+              "old": 72543.5,
+              "new": 73993.5
+            },
+            {
+              "period": "2023-12",
+              "old": 72087.0,
+              "new": 73497.6
+            },
+            {
+              "period": "2024-01",
+              "old": 73336.6,
+              "new": 74717.2
+            },
+            {
+              "period": "2024-02",
+              "old": 73043.2,
+              "new": 74501.1
+            },
+            {
+              "period": "2024-03",
+              "old": 72682.4,
+              "new": 74076.8
+            },
+            {
+              "period": "2024-04",
+              "old": 73069.2,
+              "new": 74507.5
+            },
+            {
+              "period": "2024-05",
+              "old": 73169.5,
+              "new": 74556.7
+            },
+            {
+              "period": "2024-06",
+              "old": 73211.7,
+              "new": 74643.9
+            },
+            {
+              "period": "2024-07",
+              "old": 72968.5,
+              "new": 74391.3
+            },
+            {
+              "period": "2024-08",
+              "old": 73621.2,
+              "new": 75042.1
+            },
+            {
+              "period": "2024-09",
+              "old": 73574.6,
+              "new": 74935.3
+            },
+            {
+              "period": "2024-10",
+              "old": 74241.5,
+              "new": 75798.9
+            },
+            {
+              "period": "2024-11",
+              "old": 74654.4,
+              "new": 76155.7
+            },
+            {
+              "period": "2024-12",
+              "old": 74990.4,
+              "new": 76514.5
+            },
+            {
+              "period": "2025-01",
+              "old": 75446.7,
+              "new": 76970.8
+            },
+            {
+              "period": "2025-02",
+              "old": 75619.0,
+              "new": 77177.3
+            },
+            {
+              "period": "2025-03",
+              "old": 75702.3,
+              "new": 77287.4
+            },
+            {
+              "period": "2025-04",
+              "old": 75828.7,
+              "new": 77350.7
+            },
+            {
+              "period": "2025-05",
+              "old": 76518.3,
+              "new": 78134.8
+            },
+            {
+              "period": "2025-06",
+              "old": 76741.1,
+              "new": 78293.1
+            },
+            {
+              "period": "2025-07",
+              "old": 76904.2,
+              "new": 78476.4
+            },
+            {
+              "period": "2025-08",
+              "old": 77065.4,
+              "new": 78584.3
+            },
+            {
+              "period": "2025-09",
+              "old": 77384.0,
+              "new": 78897.1
+            },
+            {
+              "period": "2025-10",
+              "old": 78238.9,
+              "new": 80002.1
+            },
+            {
+              "period": "2025-11",
+              "old": 79061.9,
+              "new": 80706.0
+            },
+            {
+              "period": "2025-12",
+              "old": 78691.9,
+              "new": 80336.4
+            },
+            {
+              "period": "2026-01",
+              "old": 78910.5,
+              "new": 80621.2
+            },
+            {
+              "period": "2026-02",
+              "old": 79142.3,
+              "new": 80817.7
+            },
+            {
+              "period": "2026-03",
+              "old": 80500.7,
+              "new": 82206.6
+            },
+            {
+              "period": "2026-04",
+              "old": 79699.8,
+              "new": 81420.7
+            },
+            {
+              "period": "2026-05",
+              "old": 80668.0,
+              "new": 82381.6
+            },
+            {
+              "period": "2026-06",
+              "old": 81342.0,
+              "new": 83056.3
+            },
+            {
+              "period": "2026-07",
+              "old": 82173.2,
+              "new": 83866.2
+            },
+            {
+              "period": "2026-08",
+              "old": 82077.6,
+              "new": 83805.1
+            },
+            {
+              "period": "2026-09",
+              "old": 82610.8,
+              "new": 84265.3
+            }
+          ],
+          "historical_overlap": 84,
+          "prior_provenance": {
+            "status": "ABS_CURRENT_REVISED_HISTORY_NOT_PIT",
+            "source_url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/sep-2026/5682001.xlsx",
+            "source_series_id": "A130200584T",
+            "source_title": "Household spending ;  Total (Household Spending Categories) ;  Australia ;  Current Price ;",
+            "source_unit": "$ millions",
+            "source_xlsx_sha256": "fe060a72b7acb72b888a70b3afedf42cfbf52e6b169ab46163433ffb19600750",
+            "median_overlap_relative_error": 0.00014367536273991055,
+            "max_overlap_relative_error": 0.0020051421999240427,
+            "source_series_first_release_PIT_certified": false,
+            "historical_levels_may_be_revised_again": true,
+            "runner_first_seen_utc": "2026-11-26T11:34:40.853208+00:00"
+          },
+          "first_release_PIT_certified": false
+        }
+      ]
     },
     {
       "id": "AU_CPI_HEADLINE_M_YOY_context_value",
