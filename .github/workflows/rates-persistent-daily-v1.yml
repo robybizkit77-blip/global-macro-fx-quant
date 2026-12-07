@@ -128,6 +128,9 @@ jobs:
       - name: Test exact reviewed NZD snapshot contract (offline)
         run: python3 validation/test_nzd_rates_reviewed_snapshot_v1.py
 
+      - name: Verify NZD reviewed runtime from package import used by Control Room
+        run: python3 -m validation.check_nzd_rates_reviewed_snapshot_v1
+
       - name: Test delayed DST-safe Rates schedule gate
         run: python3 validation/test_rates_schedule_gate_v2.py
       - name: Test source-age status labels for blocked/manual Rates

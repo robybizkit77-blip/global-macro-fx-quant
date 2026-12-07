@@ -87,7 +87,10 @@ def validate(rates: dict, registry: dict, *, root: Path = ROOT) -> dict:
     meta = registry["currencies"]["NZD"]
     row = rates["NZD"]
     if row.get("date", "") > "2026-11-26":
-        from rates.continue_nzd_postroll_observations_v1 import verify_row
+        if __package__:
+            from .rates.continue_nzd_postroll_observations_v1 import verify_row
+        else:
+            from rates.continue_nzd_postroll_observations_v1 import verify_row
         anchor = review_file(root, meta["postroll_reviewed_release"]["evidence"])
         base = validate_postroll(anchor["canonical_row"], meta, root)
         latest = json.loads((root/"site/fx-quant-v2/nzd-rbnz-b2-reconciled-research.json").read_text())
