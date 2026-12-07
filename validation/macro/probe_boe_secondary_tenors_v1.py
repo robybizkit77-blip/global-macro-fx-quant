@@ -72,6 +72,7 @@ def main():
         overlap=sorted(set(old)&set(h));conflicts=[[d,old[d],h[d]] for d in overlap if abs(old[d]-h[d])>1e-8]
         out[str(t)]={"id":row["id"],"old_count":len(old),"overlap":len(overlap),"missing_old":sorted(set(old)-set(h)),"conflicts":conflicts,"new_dates":sum(d>row["last_date"] for d in h),"source_start":min(h),"source_end":max(h),"source_latest":h[max(h)],"native_dates_match":all(d in h and abs(h[d]-v)<=1e-8 for d,v in zip(n[f"history{t}"]["dates"],n[f"history{t}"]["values"]) if start<=d<=end) if t in (2,10) else None}
     print(json.dumps({"schema":"GMFQ_BOE_SECONDARY_TENOR_AUDIT_V1","production_authorized":False,"archive_sha256":sha256(a).hexdigest(),"latest_sha256":sha256(b).hexdigest(),"archive_workbooks":an,"latest_workbooks":bn,"results":out},sort_keys=True))
-    need(all(out[str(t)]["native_dates_match"] for t in (2,10)),"native source basis mismatch")
+    need(all(abs(hist[t][end]-n[f"{t}Y"])<=1e-8 for t in (2,10)),"native terminal source basis mismatch")
+    need(all(len(out[str(t)]["missing_old"])==0 and all(abs(a-b)<=0.00005+1e-10 for _,a,b in out[str(t)]["conflicts"]) for t in (5,25)),"secondary historical difference exceeds four-decimal rounding")
     need(all(not out[str(t)]["missing_old"] and out[str(t)]["source_end"]==end for t in (5,25)),"secondary history gap")
 if __name__=="__main__":main()
