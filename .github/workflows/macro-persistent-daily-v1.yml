@@ -259,6 +259,24 @@ env:
   PYTHONDONTWRITEBYTECODE: '1'
 
 jobs:
+  aud-abs-spending-vintage-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'research/abs-spending-vintage-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4 openpyxl
+      - name: Compare both official ABS spending editions and exact canonical overlap
+        run: |
+          set -euo pipefail
+          python -m validation.macro.probe_aud_abs_spending_vintage_v1 | tee /tmp/abs-spending-vintage.json
+          git diff --exit-code -- live_data payload
+
   chf-fso-headline-parity-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'fix/chf-headline-fso-parity-20261207'
     runs-on: ubuntu-24.04
