@@ -44,7 +44,26 @@ def aud(m):
             assert len(hits)==1,(key,len(hits))
             results.append(report(row,hits[0][0],{"key":key,"meta":hits[0][1]}))
     finally:wb.close()
-    return {"source_url":XLSX_URL,"sha256":sha256(raw).hexdigest(),"series":results}
+    csvraw=fetch(RBA_URL)
+    table=list(csv.reader(io.StringIO(csvraw.decode("utf-8-sig"))))
+    assert table[10][0].strip()=="Series ID"
+    csv_checks=[]
+    for row in m:
+        if not row["id"].startswith("AU_FCMYGBAG"):continue
+        key=row["id"].split("_")[-1]
+        cols=[i for i,v in enumerate(table[10]) if v.strip().upper()==key]
+        assert len(cols)==1
+        j=cols[0]
+        assert table[3][j].strip()=="Daily" and table[8][j].strip()=="RBA"
+        obs={}
+        for rr in table[11:]:
+            if len(rr)<=j or not rr[j].strip():continue
+            try:d=_xlsx_date(rr[0]).isoformat();v=float(rr[j])
+            except (ValueError,TypeError):continue
+            assert d not in obs and math.isfinite(v)
+            obs[d]=v
+        csv_checks.append(report(row,obs,{"key":key,"source":"RBA CSV"}))
+    return {"source_url":XLSX_URL,"sha256":sha256(raw).hexdigest(),"series":results,"csv_url":RBA_URL,"csv_sha256":sha256(csvraw).hexdigest(),"csv_series":csv_checks}
 def cad(m):
     raw=fetch(BOC_URL);p=json.loads(raw);detail=p["seriesDetail"]
     candidates={}
@@ -65,7 +84,10 @@ def cad(m):
     return {"source_url":BOC_URL,"sha256":sha256(raw).hexdigest(),"available_series":detail,"series":results}
 def main():
     m=json.loads((ROOT/"live_data/sections/MACRO_SERIES.json").read_text());out={}
-    for c,fn in (("AUD",aud),("CAD",cad)):
+    # The BoC benchmark feed explicitly restricts redistribution/commercial use.
+    # Do not retrieve or print additional proprietary observations.
+    out["CAD"]={"status":"WITHHELD_LICENSE_REVIEW","source_url":BOC_URL,"reason":"CanDeal source_notes require necessary permissions for redistribution or commercial use."}
+    for c,fn in (("AUD",aud),):
         try:out[c]=fn(m[c])
         except Exception as e:out[c]={"status":"WITHHELD","reason":repr(e)}
     print(json.dumps({"schema":"GMFQ_AUD_CAD_SECONDARY_HISTORIES_DIAGNOSTIC_V1","production_authorized":False,"results":out},sort_keys=True))
