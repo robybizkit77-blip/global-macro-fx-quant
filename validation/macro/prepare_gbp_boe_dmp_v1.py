@@ -65,7 +65,28 @@ def observations(book,ident,period):
         else:obs[d]=float(vs[0])
     need(obs and max(obs)==period,"workbook period mismatch")
     return obs
-def prepare_row(row,ident,obs,period,url,digest,now):
+# Explicitly reviewed publisher transition. All other large revisions retain the old hold.
+REVIEWED_TRANSITION = {
+    "previous_period":"2026-10",
+    "previous_sha256":"b3379c0903cf9b9543264c820b7151768f23d5c68a43512b371da6b26f36615f",
+    "previous_url":"https://www.bankofengland.co.uk/-/media/boe/files/decision-maker-panel-survey/2026/monthly-dmp-data-october-2026.xlsx",
+    "period":"2026-11",
+    "sha256":"c975d115f25588e117cb95aa1c14541b8ee1132d4242002c6a993738ac81615d",
+    "url":"https://www.bankofengland.co.uk/-/media/boe/files/decision-maker-panel-survey/2026/monthly-dmp-data-november-2026.xlsx",
+}
+def reviewed_transition(row,old,obs,period,url,digest,prior_evidence):
+    t=REVIEWED_TRANSITION
+    if not prior_evidence or (period,url,digest)!=(t["period"],t["url"],t["sha256"]):
+        return False
+    pperiod,purl,pdigest,prior_obs=prior_evidence
+    provenance=row.get("current_vintage_provenance",{})
+    return (max(old)==t["previous_period"] and
+            (pperiod,purl,pdigest)==(t["previous_period"],t["previous_url"],t["previous_sha256"]) and
+            provenance.get("source_workbook_sha256")==pdigest and provenance.get("source_url")==purl and
+            set(old)<=set(prior_obs) and all(prior_obs[d]==v for d,v in old.items()) and
+            set(prior_obs)<=set(obs) and max(obs)==period)
+
+def prepare_row(row,ident,obs,period,url,digest,now,prior_evidence=None):
     need(row["id"]==ident and row["source_file"]=="UK_BOE_DMP_LEAD_INDICATORS_history.csv","local source mismatch")
     need(len(row["dates"])==len(row["values"])>=36 and row["last_date"]==row["dates"][-1] and row["last_value"]==row["values"][-1],"invalid legacy history")
     old={month(d):float(v) for d,v in zip(row["dates"],row["values"])}
@@ -76,7 +97,14 @@ def prepare_row(row,ident,obs,period,url,digest,now):
     changes=[{"month":d,"old":v,"official":obs[d]} for d,v in sorted(old.items()) if abs(obs[d]-v)>.00051]
     # Original seven-series live proof: max revision 0.036 percentage points.
     # Fail closed if a later vintage materially diverges from the certified series.
-    need(statistics.median(errors)<=.001 and max(errors)<=.05,"historical revision exceeds validated guard")
+    reviewed=reviewed_transition(row,old,obs,period,url,digest,prior_evidence)
+    need((statistics.median(errors)<=.001 and max(errors)<=.05) or reviewed,"historical revision exceeds validated guard")
+    if reviewed:
+        history=copy.deepcopy(row.get("reviewed_dmp_vintage_transitions",[]))
+        need(not any(t["period"]==period for t in history),"duplicate reviewed transition")
+        history.append({**REVIEWED_TRANSITION,"revisions":changes,"historical_overlap":len(old),
+                        "previous_canonical_exact_match":True,"first_release_PIT_certified":False})
+        row["reviewed_dmp_vintage_transitions"]=history
     dates=[datetime.strptime(d,"%Y-%m").strftime("%b-%y") for d in ds];vs=[obs[d] for d in ds]
     prior=row.get("current_vintage_provenance",{});source_id="BOE_DMP_MONTHLY:"+ident.removeprefix(PREFIX)
     need(not prior.get("source_series_id") or prior["source_series_id"]==source_id,"certified identity changed")
@@ -90,16 +118,27 @@ def prepare_row(row,ident,obs,period,url,digest,now):
     return {"id":ident,"status":"READY" if changed else "NO_CHANGE","before":before,"after":period,"latest":vs[-1],"overlap":len(old),"max_abs_revision":max(errors),"revisions":changes}
 def prepare(current,*,now,fetcher=fetch):
     need(now.utcoffset() is not None,"aware clock required")
-    out=copy.deepcopy(current);receipts=[]
+    out=copy.deepcopy(current);receipts=[];prior_book=None;prior_info=None
     try:book,url,period,digest=discover(now,fetcher)
     except (OSError,ValueError,KeyError,TypeError) as e:
         book=None;reason=str(e)
+    if book is not None and (period,url,digest)==(REVIEWED_TRANSITION["period"],REVIEWED_TRANSITION["url"],REVIEWED_TRANSITION["sha256"]):
+        try:
+            asof=datetime.strptime(period+"-01","%Y-%m-%d").replace(tzinfo=timezone.utc)
+            prior_book,purl,pperiod,pdigest=discover(asof,fetcher)
+            prior_info=(pperiod,purl,pdigest)
+        except (OSError,ValueError,KeyError,TypeError):
+            prior_info=None
     for ident in CONFIG:
         try:
             need(book is not None,reason if book is None else "")
             hits=[z for z in out["GBP"] if z["id"]==ident];need(len(hits)==1,"unique source required")
-            row=copy.deepcopy(hits[0]);receipt=prepare_row(row,ident,observations(book,ident,period),period,url,digest,now);hits[0].update(row);receipts.append(receipt)
+            row=copy.deepcopy(hits[0])
+            evidence=(*prior_info,observations(prior_book,ident,prior_info[0])) if prior_info else None
+            receipt=prepare_row(row,ident,observations(book,ident,period),period,url,digest,now,evidence)
+            hits[0].update(row);receipts.append(receipt)
         except (OSError,ValueError,KeyError,TypeError,IndexError) as e:receipts.append({"id":ident,"status":"WITHHELD","reason":str(e)})
+    if prior_book is not None:prior_book.close()
     if book is not None:book.close()
     return out,{"schema":"GMFQ_GBP_BOE_DMP_REVISED_V1","series":receipts,"status":"READY" if any(r["status"]=="READY" for r in receipts) else "NO_CHANGE_OR_WITHHELD","first_release_PIT_certified":False,"affects_fx_core":False}
 def main():
