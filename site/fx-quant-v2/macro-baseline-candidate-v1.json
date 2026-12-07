@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_FXV2_MACRO_CANDIDATE_8X3_DESCRIPTIVE_V1",
-  "as_of_research": "2026-11-30",
+  "as_of_research": "2026-12-07",
   "published_source_lineage": "MACRO_V3_OBSERVED_REVISED_NOT_PIT",
   "formula_version": "V1_FIXED_NO_CALIBRATED_WEIGHTS",
   "legacy_macro_as_of": "2026-09-25",
@@ -33,14 +33,14 @@
         "series_id": "CPIAUCSL"
       },
       "unemployment_change_pp": {
-        "value": 0.0,
-        "level": 4.1,
+        "value": -0.1,
+        "level": 4.0,
         "unit": "UNEMP_RATE_CHANGE_OVER_THREE_OBSERVATION_INTERVALS_PP",
-        "period": "2026-10",
+        "period": "2026-11",
         "period_frequency": "M",
         "intervals": 3,
         "intervals_are_not_fixed_calendar_months": true,
-        "direction": "FLAT_WITHIN_DESCRIPTIVE_0_05PP",
+        "direction": "DOWN",
         "interpretation": "unemployment ↑ = labour slack ↑; not FX signal",
         "series_id": "UNRATE"
       }
@@ -56,10 +56,10 @@
         "level_does_not_measure_relative_fx_strength": true
       },
       "inflation_change_pp": {
-        "value": 1.0,
-        "level": 4.0,
+        "value": 0.5,
+        "level": 3.7,
         "unit": "YOY_CHANGE_OVER_THREE_OBSERVATION_INTERVALS_PP",
-        "period": "2026-10",
+        "period": "2026-11",
         "period_frequency": "M",
         "intervals": 3,
         "intervals_are_not_fixed_calendar_months": true,
@@ -68,10 +68,10 @@
         "series_id": "EA_HICP_HEADLINE_YOY"
       },
       "unemployment_change_pp": {
-        "value": 0.1,
-        "level": 6.5,
+        "value": 0.2,
+        "level": 6.6,
         "unit": "UNEMP_RATE_CHANGE_OVER_THREE_OBSERVATION_INTERVALS_PP",
-        "period": "2026-09",
+        "period": "2026-10",
         "period_frequency": "M",
         "intervals": 3,
         "intervals_are_not_fixed_calendar_months": true,
@@ -138,14 +138,14 @@
         "series_id": "JP_CPI_HEADLINE_YOY"
       },
       "unemployment_change_pp": {
-        "value": -0.1,
+        "value": 0.0,
         "level": 2.4,
         "unit": "UNEMP_RATE_CHANGE_OVER_THREE_OBSERVATION_INTERVALS_PP",
-        "period": "2026-09",
+        "period": "2026-10",
         "period_frequency": "M",
         "intervals": 3,
         "intervals_are_not_fixed_calendar_months": true,
-        "direction": "DOWN",
+        "direction": "FLAT_WITHIN_DESCRIPTIVE_0_05PP",
         "interpretation": "unemployment ↑ = labour slack ↑; not FX signal",
         "series_id": "JP_UNEMP_RATE"
       }
@@ -187,11 +187,11 @@
     },
     "CAD": {
       "growth_qoq_pct": {
-        "value": 0.8,
+        "value": 0.5,
         "unit": "PERCENT_QOQ_NONANNUALIZED_WITHIN_COUNTRY",
-        "period": "2026Q2",
-        "publisher_release_day": "2026-08-28",
-        "gdp_acceleration_pp": 0.7,
+        "period": "2026Q3",
+        "publisher_release_day": "2026-11-30",
+        "gdp_acceleration_pp": -0.5,
         "acceleration_quality": "TWO_CONTIGUOUS_QUARTERS",
         "level_does_not_measure_relative_fx_strength": true
       },
@@ -208,14 +208,14 @@
         "series_id": "CA_CPI_HEADLINE_YOY"
       },
       "unemployment_change_pp": {
-        "value": 0.3,
-        "level": 6.7,
+        "value": 0.0,
+        "level": 6.4,
         "unit": "UNEMP_RATE_CHANGE_OVER_THREE_OBSERVATION_INTERVALS_PP",
-        "period": "2026-10",
+        "period": "2026-11",
         "period_frequency": "M",
         "intervals": 3,
         "intervals_are_not_fixed_calendar_months": true,
-        "direction": "UP",
+        "direction": "FLAT_WITHIN_DESCRIPTIVE_0_05PP",
         "interpretation": "unemployment ↑ = labour slack ↑; not FX signal",
         "series_id": "CA_UNEMP_RATE"
       }
@@ -302,14 +302,14 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "unemployment_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": 0.1,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
-          "same_quarter_and_historical_depth": true,
-          "delta_base_minus_quote_pp": -0.6,
-          "reason": "WITHIN_COUNTRY_ACCELERATIONS_SAME_QUARTER"
+          "same_quarter_and_historical_depth": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "NO_COMPARABLE_TWO_QUARTER_DEPTH"
         }
       },
       "macro_fx_signal": null,
@@ -352,9 +352,9 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "unemployment_change_pp": {
-          "same_period": false,
-          "delta_base_minus_quote_pp": null,
-          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
+          "same_period": true,
+          "delta_base_minus_quote_pp": 0.4,
+          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
         },
         "growth_acceleration_pp": {
           "same_quarter_and_historical_depth": false,
@@ -402,9 +402,9 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "unemployment_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": 0.4,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
           "same_quarter_and_historical_depth": false,
@@ -427,14 +427,14 @@
           "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
         },
         "unemployment_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": 0.341807,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
-          "same_quarter_and_historical_depth": false,
-          "delta_base_minus_quote_pp": null,
-          "reason": "NO_COMPARABLE_TWO_QUARTER_DEPTH"
+          "same_quarter_and_historical_depth": true,
+          "delta_base_minus_quote_pp": 0.8,
+          "reason": "WITHIN_COUNTRY_ACCELERATIONS_SAME_QUARTER"
         }
       },
       "macro_fx_signal": null,
@@ -457,9 +457,9 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
-          "same_quarter_and_historical_depth": false,
-          "delta_base_minus_quote_pp": null,
-          "reason": "NO_COMPARABLE_TWO_QUARTER_DEPTH"
+          "same_quarter_and_historical_depth": true,
+          "delta_base_minus_quote_pp": -0.1,
+          "reason": "WITHIN_COUNTRY_ACCELERATIONS_SAME_QUARTER"
         }
       },
       "macro_fx_signal": null,
@@ -477,9 +477,9 @@
           "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
         },
         "unemployment_change_pp": {
-          "same_period": false,
-          "delta_base_minus_quote_pp": null,
-          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
+          "same_period": true,
+          "delta_base_minus_quote_pp": -0.041807,
+          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
         },
         "growth_acceleration_pp": {
           "same_quarter_and_historical_depth": true,
@@ -502,9 +502,9 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "unemployment_change_pp": {
-          "same_period": false,
-          "delta_base_minus_quote_pp": null,
-          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
+          "same_period": true,
+          "delta_base_minus_quote_pp": -0.2,
+          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
         },
         "growth_acceleration_pp": {
           "same_quarter_and_historical_depth": false,
@@ -522,9 +522,9 @@
       "quote": "CAD",
       "contrasts": {
         "inflation_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": 0.946841,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "unemployment_change_pp": {
           "same_period": false,
@@ -532,9 +532,9 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
-          "same_quarter_and_historical_depth": false,
-          "delta_base_minus_quote_pp": null,
-          "reason": "NO_COMPARABLE_TWO_QUARTER_DEPTH"
+          "same_quarter_and_historical_depth": true,
+          "delta_base_minus_quote_pp": 0.3,
+          "reason": "WITHIN_COUNTRY_ACCELERATIONS_SAME_QUARTER"
         }
       },
       "macro_fx_signal": null,
@@ -547,14 +547,14 @@
       "quote": "CHF",
       "contrasts": {
         "inflation_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": -0.1,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
-        },
-        "unemployment_change_pp": {
           "same_period": false,
           "delta_base_minus_quote_pp": null,
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
+        },
+        "unemployment_change_pp": {
+          "same_period": true,
+          "delta_base_minus_quote_pp": 0.241807,
+          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
         },
         "growth_acceleration_pp": {
           "same_quarter_and_historical_depth": true,
@@ -572,14 +572,14 @@
       "quote": "GBP",
       "contrasts": {
         "inflation_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": 0.3,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "unemployment_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": 0.4,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
           "same_quarter_and_historical_depth": true,
@@ -597,9 +597,9 @@
       "quote": "JPY",
       "contrasts": {
         "inflation_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": 0.6,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "unemployment_change_pp": {
           "same_period": true,
@@ -707,9 +707,9 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
-          "same_quarter_and_historical_depth": false,
-          "delta_base_minus_quote_pp": null,
-          "reason": "NO_COMPARABLE_TWO_QUARTER_DEPTH"
+          "same_quarter_and_historical_depth": true,
+          "delta_base_minus_quote_pp": 0.7,
+          "reason": "WITHIN_COUNTRY_ACCELERATIONS_SAME_QUARTER"
         }
       },
       "macro_fx_signal": null,
@@ -752,9 +752,9 @@
           "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
         },
         "unemployment_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": -0.2,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
           "same_quarter_and_historical_depth": true,
@@ -832,9 +832,9 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
-          "same_quarter_and_historical_depth": true,
-          "delta_base_minus_quote_pp": -1.4,
-          "reason": "WITHIN_COUNTRY_ACCELERATIONS_SAME_QUARTER"
+          "same_quarter_and_historical_depth": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "NO_COMPARABLE_TWO_QUARTER_DEPTH"
         }
       },
       "macro_fx_signal": null,
@@ -928,13 +928,13 @@
         },
         "unemployment_change_pp": {
           "same_period": true,
-          "delta_base_minus_quote_pp": -0.3,
+          "delta_base_minus_quote_pp": -0.1,
           "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
         },
         "growth_acceleration_pp": {
-          "same_quarter_and_historical_depth": false,
-          "delta_base_minus_quote_pp": null,
-          "reason": "NO_COMPARABLE_TWO_QUARTER_DEPTH"
+          "same_quarter_and_historical_depth": true,
+          "delta_base_minus_quote_pp": 1.012568,
+          "reason": "WITHIN_COUNTRY_ACCELERATIONS_SAME_QUARTER"
         }
       },
       "macro_fx_signal": null,
@@ -952,9 +952,9 @@
           "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "unemployment_change_pp": {
-          "same_period": true,
-          "delta_base_minus_quote_pp": 0.041807,
-          "reason": "SAME_OBSERVATION_PERIOD_ONLY_NO_FX_BIAS"
+          "same_period": false,
+          "delta_base_minus_quote_pp": null,
+          "reason": "PERIOD_MISMATCH_NOT_COMPARABLE"
         },
         "growth_acceleration_pp": {
           "same_quarter_and_historical_depth": true,
@@ -998,7 +998,7 @@
     "features": 24,
     "pairs": 28,
     "gdp_accelerations_calculable": 8,
-    "pair_gdp_acceleration_contrasts": 13,
+    "pair_gdp_acceleration_contrasts": 16,
     "estimated_macro_scores": 0,
     "trading_signals_generated": 0
   },
@@ -1013,5 +1013,5 @@
   "eligible_for_backtests": false,
   "eligible_for_automatic_core_rebase": false,
   "canonical_fx_core_untouched": true,
-  "source_content_sha256": "257923e8df2da0bb771586c069ea8a9b1e07dfd4778417c8e99281be6221e23f"
+  "source_content_sha256": "5ef745a6f2bd5bf9c14d882b984f1f1bb7ad6db443fe4890684ecea5728b3975"
 }

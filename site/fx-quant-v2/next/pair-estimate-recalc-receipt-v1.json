@@ -1,36 +1,450 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
-  "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-12-01T10:44:28.001Z",
-  "checkedDay": "2026-12-01",
-  "sourceCommit": "dbb2a8877359861f5492f98f0a4f97149db4abfc",
+  "status": "RECALCULATED_WITH_CHANGES",
+  "checkedAtUtc": "2026-12-07T17:26:05.765Z",
+  "checkedDay": "2026-12-07",
+  "sourceCommit": "ccd3e1c41c56cccfcfe938cf7d1192752f931b97",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
-    "observed": "bed25e0df75f6e93283551c51dda2ca1b517f7031f2bee655eb34e5c0219c3f5",
-    "prices": "80ca306f9b8b43252a94c3887d1f0488074f7ab50eaf17074ed2a82466fc86dd",
-    "ois": "8c94d9ff1a1db0c6312674018436e2cb6b71c1bb624517e55d82ae023da01e6e",
-    "rates": "b01860d597c3fc4b4f0fd8422627363e3197a71ad74f827a3dd3da25a20a63cf",
-    "model": "c2ea9a0e8b2513de00da8042c490da2f7fbbb0e10e20750ca2d4cace281400c3"
+    "observed": "c2ba40c20379620e2e516cba4e08f72ffe64d2a6e1640711231950ed67c0718b",
+    "prices": "96d3a92a7a03aed3bb15ab393d76d251be1f3a60fe826cad0538f1f8fbe75e13",
+    "ois": "425735463988a64ba5b1233502794951194789ae416e484dfc8b8a9b653c4db5",
+    "rates": "133109fa674bacaaf9b1a87d72837db83d177a5745c48da495ce6a5cc664d820",
+    "model": "46c317ff2235bc7624b2034cdc445421457c9ae34b41f1065165a99492dce853"
   },
   "inputChanges": [
+    "observed",
+    "prices",
+    "ois",
+    "rates",
     "model"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
   "previousFixingAsOf": "2026-11-30",
   "previousMacroAsOf": "2026-11-30",
-  "fixingAsOf": "2026-11-30",
-  "macroAsOf": "2026-11-30",
+  "fixingAsOf": "2026-12-07",
+  "macroAsOf": "2026-12-07",
   "legacyMacroAsOf": "2026-09-25",
   "coverage": {
     "currencies": 8,
     "pairs": 28,
-    "official6M": 4,
+    "official6M": 3,
     "withGDPAcceleration": 8
   },
-  "changedPairs": [],
-  "changedRanks": [],
-  "factorChanges": [],
+  "changedPairs": [
+    {
+      "key": "AUDCAD",
+      "previous": {
+        "favored": "CAD",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      },
+      "current": {
+        "favored": null,
+        "thesis": "NON DISTINTA",
+        "timing": "NON VALUTABILE"
+      }
+    },
+    {
+      "key": "AUDNZD",
+      "previous": {
+        "favored": "AUD",
+        "thesis": "PARZIALE",
+        "timing": "BASSA ORA"
+      },
+      "current": {
+        "favored": "AUD",
+        "thesis": "CONTRASTATA",
+        "timing": "NON SUPPORTATA"
+      }
+    },
+    {
+      "key": "CADCHF",
+      "previous": {
+        "favored": "CAD",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      },
+      "current": {
+        "favored": null,
+        "thesis": "NON DISTINTA",
+        "timing": "NON VALUTABILE"
+      }
+    },
+    {
+      "key": "EURGBP",
+      "previous": {
+        "favored": "GBP",
+        "thesis": "PARZIALE",
+        "timing": "IN ATTESA"
+      },
+      "current": {
+        "favored": "GBP",
+        "thesis": "PARZIALE",
+        "timing": "BASSA ORA"
+      }
+    },
+    {
+      "key": "EURJPY",
+      "previous": {
+        "favored": "JPY",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      },
+      "current": {
+        "favored": "JPY",
+        "thesis": "PARZIALE",
+        "timing": "BASSA ORA"
+      }
+    },
+    {
+      "key": "GBPAUD",
+      "previous": {
+        "favored": "GBP",
+        "thesis": "COERENTE",
+        "timing": "BASSA ORA"
+      },
+      "current": {
+        "favored": "GBP",
+        "thesis": "PARZIALE",
+        "timing": "BASSA ORA"
+      }
+    },
+    {
+      "key": "GBPCAD",
+      "previous": {
+        "favored": "GBP",
+        "thesis": "COERENTE",
+        "timing": "BASSA ORA"
+      },
+      "current": {
+        "favored": "GBP",
+        "thesis": "CONTRASTATA",
+        "timing": "NON SUPPORTATA"
+      }
+    },
+    {
+      "key": "GBPCHF",
+      "previous": {
+        "favored": "GBP",
+        "thesis": "PARZIALE",
+        "timing": "BASSA ORA"
+      },
+      "current": {
+        "favored": "GBP",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      }
+    },
+    {
+      "key": "GBPJPY",
+      "previous": {
+        "favored": "GBP",
+        "thesis": "COERENTE",
+        "timing": "BASSA ORA"
+      },
+      "current": {
+        "favored": "GBP",
+        "thesis": "CONTRASTATA",
+        "timing": "NON SUPPORTATA"
+      }
+    },
+    {
+      "key": "GBPNZD",
+      "previous": {
+        "favored": "GBP",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      },
+      "current": {
+        "favored": "GBP",
+        "thesis": "CONTRASTATA",
+        "timing": "NON SUPPORTATA"
+      }
+    },
+    {
+      "key": "GBPUSD",
+      "previous": {
+        "favored": "GBP",
+        "thesis": "PARZIALE",
+        "timing": "BASSA ORA"
+      },
+      "current": {
+        "favored": null,
+        "thesis": "NON DISTINTA",
+        "timing": "NON VALUTABILE"
+      }
+    },
+    {
+      "key": "USDJPY",
+      "previous": {
+        "favored": "USD",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      },
+      "current": {
+        "favored": "USD",
+        "thesis": "CONTRASTATA",
+        "timing": "NON SUPPORTATA"
+      }
+    }
+  ],
+  "changedRanks": [
+    {
+      "ccy": "CHF",
+      "previous": 5,
+      "current": 7
+    },
+    {
+      "ccy": "EUR",
+      "previous": 7,
+      "current": 5
+    },
+    {
+      "ccy": "GBP",
+      "previous": 1,
+      "current": 2
+    },
+    {
+      "ccy": "USD",
+      "previous": 2,
+      "current": 1
+    }
+  ],
+  "factorChanges": [
+    {
+      "ccy": "CAD",
+      "rank": {
+        "previous": 3,
+        "current": 3
+      },
+      "changes": {
+        "score": {
+          "previous": 0.235714,
+          "current": 0.167857,
+          "delta": -0.067857
+        },
+        "macroScore": {
+          "previous": 0.3,
+          "current": -0.25,
+          "delta": -0.55
+        },
+        "policyScore": {
+          "previous": 0,
+          "current": 0.5,
+          "delta": 0.5
+        },
+        "priceScore": {
+          "previous": 0.428571,
+          "current": 0.714286,
+          "delta": 0.285715
+        }
+      },
+      "monetaryQuality": {
+        "previous": "UFFICIALE",
+        "current": "PROXY"
+      }
+    },
+    {
+      "ccy": "CHF",
+      "rank": {
+        "previous": 5,
+        "current": 7
+      },
+      "changes": {
+        "score": {
+          "previous": -0.196429,
+          "current": -0.367857,
+          "delta": -0.171428
+        },
+        "macroScore": {
+          "previous": -0.45,
+          "current": -0.45,
+          "delta": 0
+        },
+        "policyScore": {
+          "previous": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "priceScore": {
+          "previous": 0.142857,
+          "current": -0.714286,
+          "delta": -0.857143
+        }
+      },
+      "monetaryQuality": {
+        "previous": "ASSENTE",
+        "current": "ASSENTE"
+      }
+    },
+    {
+      "ccy": "EUR",
+      "rank": {
+        "previous": 7,
+        "current": 5
+      },
+      "changes": {
+        "score": {
+          "previous": -0.385714,
+          "current": -0.271429,
+          "delta": 0.114285
+        },
+        "macroScore": {
+          "previous": -0.6,
+          "current": -0.6,
+          "delta": 0
+        },
+        "policyScore": {
+          "previous": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "priceScore": {
+          "previous": -0.428571,
+          "current": 0.142857,
+          "delta": 0.571428
+        }
+      },
+      "monetaryQuality": {
+        "previous": "PROXY",
+        "current": "PROXY"
+      }
+    },
+    {
+      "ccy": "GBP",
+      "rank": {
+        "previous": 1,
+        "current": 2
+      },
+      "changes": {
+        "score": {
+          "previous": 0.771429,
+          "current": 0.471429,
+          "delta": -0.3
+        },
+        "macroScore": {
+          "previous": 1,
+          "current": 1,
+          "delta": 0
+        },
+        "policyScore": {
+          "previous": 1,
+          "current": 0,
+          "delta": -1
+        },
+        "priceScore": {
+          "previous": -0.142857,
+          "current": -0.142857,
+          "delta": 0
+        }
+      },
+      "monetaryQuality": {
+        "previous": "UFFICIALE",
+        "current": "UFFICIALE"
+      }
+    },
+    {
+      "ccy": "JPY",
+      "rank": {
+        "previous": 4,
+        "current": 4
+      },
+      "changes": {
+        "score": {
+          "previous": 0.092857,
+          "current": 0.160714,
+          "delta": 0.067857
+        },
+        "macroScore": {
+          "previous": -0.1,
+          "current": -0.45,
+          "delta": -0.35
+        },
+        "policyScore": {
+          "previous": 0,
+          "current": 1,
+          "delta": 1
+        },
+        "priceScore": {
+          "previous": 0.714286,
+          "current": 0.428571,
+          "delta": -0.285715
+        }
+      },
+      "monetaryQuality": {
+        "previous": "UFFICIALE",
+        "current": "UFFICIALE"
+      }
+    },
+    {
+      "ccy": "NZD",
+      "rank": {
+        "previous": 8,
+        "current": 8
+      },
+      "changes": {
+        "score": {
+          "previous": -0.542857,
+          "current": -0.380714,
+          "delta": 0.162143
+        },
+        "macroScore": {
+          "previous": -0.8,
+          "current": -0.8,
+          "delta": 0
+        },
+        "policyScore": {
+          "previous": 0,
+          "current": 0.35,
+          "delta": 0.35
+        },
+        "priceScore": {
+          "previous": -0.714286,
+          "current": -0.428571,
+          "delta": 0.285715
+        }
+      },
+      "monetaryQuality": {
+        "previous": "PROXY",
+        "current": "PROXY"
+      }
+    },
+    {
+      "ccy": "USD",
+      "rank": {
+        "previous": 2,
+        "current": 1
+      },
+      "changes": {
+        "score": {
+          "previous": 0.675,
+          "current": 0.85,
+          "delta": 0.175
+        },
+        "macroScore": {
+          "previous": 0.65,
+          "current": 1,
+          "delta": 0.35
+        },
+        "policyScore": {
+          "previous": 0.5,
+          "current": 0.5,
+          "delta": 0
+        },
+        "priceScore": {
+          "previous": 1,
+          "current": 1,
+          "delta": 0
+        }
+      },
+      "monetaryQuality": {
+        "previous": "PROXY",
+        "current": "PROXY"
+      }
+    }
+  ],
   "currencies": [
     {
       "ccy": "AUD",
@@ -40,92 +454,92 @@
       "policyScore": 0,
       "priceScore": -1,
       "monetaryQuality": "UFFICIALE",
-      "monetaryAsOf": "2026-11-30",
+      "monetaryAsOf": "2026-12-04",
       "partial": false
     },
     {
       "ccy": "CAD",
       "rank": 3,
-      "score": 0.235714,
-      "macroScore": 0.3,
-      "policyScore": 0,
-      "priceScore": 0.428571,
-      "monetaryQuality": "UFFICIALE",
-      "monetaryAsOf": "2026-11-25",
-      "partial": false
+      "score": 0.167857,
+      "macroScore": -0.25,
+      "policyScore": 0.5,
+      "priceScore": 0.714286,
+      "monetaryQuality": "PROXY",
+      "monetaryAsOf": "2026-12-04",
+      "partial": true
     },
     {
       "ccy": "CHF",
-      "rank": 5,
-      "score": -0.196429,
+      "rank": 7,
+      "score": -0.367857,
       "macroScore": -0.45,
       "policyScore": 0,
-      "priceScore": 0.142857,
+      "priceScore": -0.714286,
       "monetaryQuality": "ASSENTE",
       "monetaryAsOf": null,
       "partial": true
     },
     {
       "ccy": "EUR",
-      "rank": 7,
-      "score": -0.385714,
+      "rank": 5,
+      "score": -0.271429,
       "macroScore": -0.6,
       "policyScore": 0,
-      "priceScore": -0.428571,
+      "priceScore": 0.142857,
       "monetaryQuality": "PROXY",
-      "monetaryAsOf": "2026-11-27",
+      "monetaryAsOf": "2026-12-04",
       "partial": true
     },
     {
       "ccy": "GBP",
-      "rank": 1,
-      "score": 0.771429,
+      "rank": 2,
+      "score": 0.471429,
       "macroScore": 1,
-      "policyScore": 1,
+      "policyScore": 0,
       "priceScore": -0.142857,
       "monetaryQuality": "UFFICIALE",
-      "monetaryAsOf": "2026-11-27",
+      "monetaryAsOf": "2026-12-04",
       "partial": false
     },
     {
       "ccy": "JPY",
       "rank": 4,
-      "score": 0.092857,
-      "macroScore": -0.1,
-      "policyScore": 0,
-      "priceScore": 0.714286,
+      "score": 0.160714,
+      "macroScore": -0.45,
+      "policyScore": 1,
+      "priceScore": 0.428571,
       "monetaryQuality": "UFFICIALE",
-      "monetaryAsOf": "2026-11-30",
+      "monetaryAsOf": "2026-12-07",
       "partial": false
     },
     {
       "ccy": "NZD",
       "rank": 8,
-      "score": -0.542857,
+      "score": -0.380714,
       "macroScore": -0.8,
-      "policyScore": 0,
-      "priceScore": -0.714286,
+      "policyScore": 0.35,
+      "priceScore": -0.428571,
       "monetaryQuality": "PROXY",
-      "monetaryAsOf": "2026-11-30",
+      "monetaryAsOf": "2026-12-04",
       "partial": true
     },
     {
       "ccy": "USD",
-      "rank": 2,
-      "score": 0.675,
-      "macroScore": 0.65,
+      "rank": 1,
+      "score": 0.85,
+      "macroScore": 1,
       "policyScore": 0.5,
       "priceScore": 1,
       "monetaryQuality": "PROXY",
-      "monetaryAsOf": "2026-11-30",
+      "monetaryAsOf": "2026-12-03",
       "partial": true
     }
   ],
   "pairs": {
     "AUDCAD": {
-      "favored": "CAD",
-      "thesis": "PARZIALE",
-      "timing": "DA VALIDARE"
+      "favored": null,
+      "thesis": "NON DISTINTA",
+      "timing": "NON VALUTABILE"
     },
     "AUDCHF": {
       "favored": null,
@@ -139,8 +553,8 @@
     },
     "AUDNZD": {
       "favored": "AUD",
-      "thesis": "PARZIALE",
-      "timing": "BASSA ORA"
+      "thesis": "CONTRASTATA",
+      "timing": "NON SUPPORTATA"
     },
     "AUDUSD": {
       "favored": "USD",
@@ -148,9 +562,9 @@
       "timing": "DA VALIDARE"
     },
     "CADCHF": {
-      "favored": "CAD",
-      "thesis": "PARZIALE",
-      "timing": "DA VALIDARE"
+      "favored": null,
+      "thesis": "NON DISTINTA",
+      "timing": "NON VALUTABILE"
     },
     "CADJPY": {
       "favored": null,
@@ -180,12 +594,12 @@
     "EURGBP": {
       "favored": "GBP",
       "thesis": "PARZIALE",
-      "timing": "IN ATTESA"
+      "timing": "BASSA ORA"
     },
     "EURJPY": {
       "favored": "JPY",
       "thesis": "PARZIALE",
-      "timing": "DA VALIDARE"
+      "timing": "BASSA ORA"
     },
     "EURNZD": {
       "favored": null,
@@ -199,33 +613,33 @@
     },
     "GBPAUD": {
       "favored": "GBP",
-      "thesis": "COERENTE",
+      "thesis": "PARZIALE",
       "timing": "BASSA ORA"
     },
     "GBPCAD": {
       "favored": "GBP",
-      "thesis": "COERENTE",
-      "timing": "BASSA ORA"
+      "thesis": "CONTRASTATA",
+      "timing": "NON SUPPORTATA"
     },
     "GBPCHF": {
       "favored": "GBP",
       "thesis": "PARZIALE",
-      "timing": "BASSA ORA"
+      "timing": "DA VALIDARE"
     },
     "GBPJPY": {
       "favored": "GBP",
-      "thesis": "COERENTE",
-      "timing": "BASSA ORA"
+      "thesis": "CONTRASTATA",
+      "timing": "NON SUPPORTATA"
     },
     "GBPNZD": {
       "favored": "GBP",
-      "thesis": "PARZIALE",
-      "timing": "DA VALIDARE"
+      "thesis": "CONTRASTATA",
+      "timing": "NON SUPPORTATA"
     },
     "GBPUSD": {
-      "favored": "GBP",
-      "thesis": "PARZIALE",
-      "timing": "BASSA ORA"
+      "favored": null,
+      "thesis": "NON DISTINTA",
+      "timing": "NON VALUTABILE"
     },
     "NZDCAD": {
       "favored": "CAD",
@@ -259,8 +673,8 @@
     },
     "USDJPY": {
       "favored": "USD",
-      "thesis": "PARZIALE",
-      "timing": "DA VALIDARE"
+      "thesis": "CONTRASTATA",
+      "timing": "NON SUPPORTATA"
     }
   },
   "governance": {
