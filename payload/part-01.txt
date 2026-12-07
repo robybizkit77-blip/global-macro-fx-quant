@@ -434,25 +434,25 @@ window.__GMFQ_DATA.MACRO_SERIES={
         85757.0,
         86295.0,
         87616.0,
-        88343.0,
-        89383.0
+        88397.0,
+        89477.0
       ],
       "unit": "Millions of Dollars",
       "frequency": "M",
       "source_file": "US_NEWORDER_history.csv",
       "last_date": "2026-10-01",
-      "last_value": 89383.0,
+      "last_value": 89477.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "NEWORDER",
         "source_url": "https://fred.stlouisfed.org/series/NEWORDER",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NEWORDER&cosd=2019-10-01",
-        "source_csv_sha256": "68f6aca28163278e29f2121db2a74d85e059e4d08f8e13cd3c31c4158613fa69",
-        "source_metadata_sha256": "0e0df75a30961c9c8dce8ac0c5c8fad01eceebbc1d0fefb5d55560e0d44f30ce",
+        "source_csv_sha256": "dc112642e840292e6b4de02a4395303213599f839fcc20d54885fd2492cdf876",
+        "source_metadata_sha256": "e6dd9e74d3bf3e72d10d4e93ab160fdb00246361997e67c9033099a9a4fb1db8",
         "source_units_verified": "millions of dollars , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:17:24.649149+00:00"
       }
     },
     {
@@ -2442,7 +2442,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-10-01"
       ],
       "values": [
         3.8,
@@ -2528,24 +2529,25 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.4,
         3.2,
         3.3,
+        3.4,
         3.4
       ],
       "unit": "Rate, seasonally adjusted",
       "frequency": "M",
       "source_file": "US_JTSHIR_history.csv",
-      "last_date": "2026-09-01",
+      "last_date": "2026-10-01",
       "last_value": 3.4,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "JTSHIR",
         "source_url": "https://fred.stlouisfed.org/series/JTSHIR",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSHIR&cosd=2019-10-01",
-        "source_csv_sha256": "c9e2935cd2faec96b2b111a71641332fc0d37bdf8758a88e02912e95d4eb7b03",
-        "source_metadata_sha256": "8fccb4dd3bc3346eab10317753c59b167b25a555a778ca2e7782ed3ab90be1fa",
+        "source_csv_sha256": "af550701ee646f5cd70a121716df4375b310ac57eeb05f699723264f20243db9",
+        "source_metadata_sha256": "94abdc1e7201c7e4492f29e11133f75c4ce27bfad2cdb4b3981792951da2b786",
         "source_units_verified": "rate , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:17:24.649149+00:00"
       }
     },
     {
@@ -2636,7 +2638,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
         7289.0,
@@ -2722,24 +2725,25 @@ window.__GMFQ_DATA.MACRO_SERIES={
         7182.0,
         7335.0,
         7190.0,
-        7523.0
+        7525.0,
+        7739.0
       ],
       "unit": "Thousands of job openings, seasonally adjusted",
       "frequency": "M",
       "source_file": "US_JTSJOL_history.csv",
-      "last_date": "2026-09",
-      "last_value": 7523.0,
+      "last_date": "2026-10",
+      "last_value": 7739.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "JTSJOL",
         "source_url": "https://fred.stlouisfed.org/series/JTSJOL",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL&cosd=2019-10-01",
-        "source_csv_sha256": "06c0e7daead34a22312ab558cb352304747cc42818638741719d7bdbcf221e82",
-        "source_metadata_sha256": "ac6ef39cc52515fd130152c35010fe60a0414b70d2d4cbc8fac6168f2aa0b607",
+        "source_csv_sha256": "fec883b7b49a14dc91ba1ac83840b91ea8f221ba2ce6265f37456e0a8e2e72c6",
+        "source_metadata_sha256": "5fde244f1feca7dd0ee538e966dd43d66f61db35eca1d3f6f5f03962a89a8de7",
         "source_units_verified": "level in thousands , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:17:24.649149+00:00"
       }
     },
     {
@@ -2830,7 +2834,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-10-01"
       ],
       "values": [
         2.3,
@@ -2916,24 +2921,25 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.0,
         1.9,
         1.9,
+        2.2,
         2.1
       ],
       "unit": "Rate, seasonally adjusted",
       "frequency": "M",
       "source_file": "US_JTSQUR_history.csv",
-      "last_date": "2026-09-01",
+      "last_date": "2026-10-01",
       "last_value": 2.1,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "JTSQUR",
         "source_url": "https://fred.stlouisfed.org/series/JTSQUR",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSQUR&cosd=2019-10-01",
-        "source_csv_sha256": "0349ed290f3928723beb1b71015897d615efffc32bc9e67512c64713887eb512",
-        "source_metadata_sha256": "c1b0ddaa048cb7e129b2eeec59c96f07f8ad84c502a4ef8f28bf3a2d5f8bfbcc",
+        "source_csv_sha256": "259f0a3dd607a2bf4f52e3ba0faa1de4e9e850424e4cc637fdb69706c38e2bf6",
+        "source_metadata_sha256": "c41ace5c10d3879a760c867aa20a60ca6c3f332f2aac20d9b0e9cf7d8a128278",
         "source_units_verified": "rate , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:17:24.649149+00:00"
       }
     },
     {
@@ -3024,7 +3030,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         151667.0,
@@ -3109,25 +3116,26 @@ window.__GMFQ_DATA.MACRO_SERIES={
         158892.0,
         158882.0,
         159068.0,
-        159128.0,
-        159293.0
+        159071.0,
+        159215.0,
+        159209.0
       ],
       "unit": "Thousands of persons",
       "frequency": "M",
       "source_file": "US_PAYEMS_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 159293.0,
+      "last_date": "2026-11-01",
+      "last_value": 159209.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "PAYEMS",
         "source_url": "https://fred.stlouisfed.org/series/PAYEMS",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2019-11-01",
-        "source_csv_sha256": "5167b5e1df73eb863d44b9751b1d2cca724ced29031137cf696bc2f4ca031f5c",
-        "source_metadata_sha256": "61b767d87706e60c17c18db78f1ec503af53b51f9e1510583695593a21653c7d",
+        "source_csv_sha256": "39e392d10ccaa7fd16673ab49a456c08a357dac51491c3f51faf3bc180c7f9a5",
+        "source_metadata_sha256": "a6f790ec01c2b8368cf2f26571f3afd178419856011a2f8ea26aa863ccc87e50",
         "source_units_verified": "thousands of persons , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:17:24.649149+00:00"
       }
     },
     {
@@ -3338,7 +3346,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         28.34,
@@ -3423,25 +3432,26 @@ window.__GMFQ_DATA.MACRO_SERIES={
         37.59,
         37.64,
         37.76,
-        37.86,
-        38.0
+        37.88,
+        38.02,
+        38.1
       ],
       "unit": "U.S. dollars per hour, seasonally adjusted",
       "frequency": "M",
       "source_file": "US_AHE_TOTAL_PRIVATE_history.csv",
-      "last_date": "2026-10",
-      "last_value": 38.0,
+      "last_date": "2026-11",
+      "last_value": 38.1,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "CES0500000003",
         "source_url": "https://fred.stlouisfed.org/series/CES0500000003",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES0500000003&cosd=2019-11-01",
-        "source_csv_sha256": "6ab1886cfdff66822b58a9b714a615d66a083c21a4fb3e8edf2548aa2c6ccb15",
-        "source_metadata_sha256": "08f02ebdb1655bfeff6241b347246f119409f7e7d00511b95ac1d7c4431298e9",
+        "source_csv_sha256": "effda263ac0e37cb04d0d454745e328a46c1341268c0847703c08c632253209f",
+        "source_metadata_sha256": "18d7a2274ca4b53e14273e1a8d8f816ea35abf66a6f1e51040a6efdc65d38821",
         "source_units_verified": "dollars per hour , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:17:24.649149+00:00"
       }
     },
     {
