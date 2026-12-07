@@ -75,12 +75,12 @@ def main() -> None:
         # individual-quotes overlay is prohibited, not silently accepted.
         mutated["currencies"]["EUR"]["secondary_quote_context"] = {
             "full_curve_usable": False,
-            "cross_date_join_allowed": False,
+            "cross_date_join_allowed": True,
             "policy_delta_allowed": False,
             "repricing_signal_allowed": False,
             "backtest_eligible_as_official": False,
         }
-        rejects(plan, mutated, official, "secondary quote context not allowed")
+        rejects(plan, mutated, official, "unsafe promotion flag" if view["currencies"]["EUR"]["operational_status"]=="WITHHELD" else "secondary quote context not allowed")
 
     # USD/CHF have estimated futures levels today; a changed estimated rate
     # is NOT a WITHHELD level leak. Assert the actual governance boundary:
@@ -115,12 +115,12 @@ def main() -> None:
         altered = deepcopy(view)
         altered["currencies"]["CHF"]["secondary_quote_context"] = {
             "full_curve_usable": False,
-            "cross_date_join_allowed": False,
+            "cross_date_join_allowed": True,
             "policy_delta_allowed": False,
             "repricing_signal_allowed": False,
             "backtest_eligible_as_official": False,
         }
-        rejects(plan, altered, official, "secondary quote context not allowed")
+        rejects(plan, altered, official, "unsafe promotion flag" if view["currencies"]["CHF"]["operational_status"]=="WITHHELD" else "secondary quote context not allowed")
 
     mutated = deepcopy(view)
     mutated["currencies"]["NZD"]["market_direction_proxy"]["policy_delta_from_proxy_allowed"] = True

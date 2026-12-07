@@ -48,8 +48,12 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          sha256sum live_data/sections/OIS_DATA.json live_data/sections/NATIVE_CB_DATA.json > /tmp/ois-probe-official.sha256
+          python3 validation/cb_pricing/build_ois_operational_view_v1.py
           cp live_data/sections/OIS_OPERATIONAL_VIEW.json /tmp/ois-producer-before.json
           python3 validation/cb_pricing/build_ois_operational_view_v1.py
+          cmp /tmp/ois-producer-before.json live_data/sections/OIS_OPERATIONAL_VIEW.json
+          sha256sum -c /tmp/ois-probe-official.sha256
           python3 - <<'PY'
           import json
           old=json.load(open('/tmp/ois-producer-before.json'))
@@ -61,7 +65,7 @@ jobs:
           assert new['status']==('PARTIAL_WITHHELD' if summary['operational_withheld'] else 'GREEN_8_OF_8')
           assert set(new['currencies'])==set(old['currencies'])
           for ccy,row in new['currencies'].items():
-            assert row['operational_status']==old['currencies'][ccy]['operational_status'],ccy
+            assert row==old['currencies'][ccy],ccy
             if row['operational_status']=='WITHHELD':
               assert row['backtest_eligible_as_official'] is False,ccy
               assert all(h['rate'] is None and h['policy_delta_bp'] is None for h in row['horizons'].values()),ccy

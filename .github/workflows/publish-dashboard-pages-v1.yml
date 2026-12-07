@@ -101,6 +101,15 @@ jobs:
         if: github.event_name == 'pull_request' || steps.pages-mirror.outputs.publish_needed == 'true'
         run: python validation/publishing/test_verify_pages_http_delivery_v1.py
 
+      - name: Rebuild candidate OIS views for PR preflight only
+        if: github.event_name == 'pull_request'
+        run: |
+          # Production still checks the committed exact bytes and never
+          # regenerates or substitutes a view during public delivery.
+          python validation/cb_pricing/build_ois_operational_view_v1.py
+          python validation/cb_pricing/build_ois_source_readiness_view_v1.py
+          git diff --exit-code -- live_data/sections/OIS_DATA.json live_data/sections/NATIVE_CB_DATA.json
+
       - name: Fail closed on stale pending-source dossier before public mirror
         if: github.event_name == 'pull_request' || steps.pages-mirror.outputs.publish_needed == 'true'
         run: |
@@ -150,8 +159,14 @@ jobs:
           ois_official=json.loads(Path('live_data/sections/OIS_DATA.json').read_text())
           ois=json.loads(Path('live_data/sections/OIS_OPERATIONAL_VIEW.json').read_text())
           assert ois_official['schema_version'] and set(ois_official['currencies'])=={'USD','EUR','GBP','JPY','CHF','CAD','AUD','NZD'}
-          assert {c for c,v in ois_official['currencies'].items() if v['status']=='ACTIVE'}=={
-            c for c,v in ois['currencies'].items() if v['operational_status']=='GREEN_OFFICIAL'}
+          # The preceding exact readiness-parity validator independently
+          # proves each withheld historical official observation (age, source,
+          # canonical status and null live levels). Keep active != fresh.
+          active={c for c,v in ois_official['currencies'].items() if v['status']=='ACTIVE'}
+          current={c for c,v in ois['currencies'].items() if v['operational_status']=='GREEN_OFFICIAL'}
+          historical={c for c,v in ois['currencies'].items() if v.get('quality')=='OFFICIAL_HISTORICAL_WITHHELD'
+                      and v.get('operational_status')=='WITHHELD' and v.get('backtest_eligible_as_official') is False}
+          assert current.isdisjoint(historical) and active==current|historical
           cal=json.loads(Path('live_data/sections/CALENDAR_OPERATIONAL_VIEW.json').read_text())
           news=json.loads(Path('live_data/sections/NEWS_PULSE_OPERATIONAL.json').read_text())
           macro_heat=json.loads(Path('live_data/sections/MACRO_THERMOMETER_DATA.json').read_text())

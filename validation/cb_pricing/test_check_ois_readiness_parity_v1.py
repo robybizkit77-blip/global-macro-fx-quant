@@ -36,7 +36,7 @@ def main():
         ("EUR futures cross-date joined",lambda v,r,o,p:
              r["currencies"]["EUR"]["research_context"].update(cross_date_join_allowed=True)),
         ("EUR falsely equal dates",lambda v,r,o,p:
-             r["currencies"]["EUR"]["research_context"].update(same_date_across_horizons=True)),
+             r["currencies"]["EUR"]["research_context"].update(same_date_across_horizons=not r["currencies"]["EUR"]["research_context"]["same_date_across_horizons"])),
         ("NZD bank bill policy pricing",lambda v,r,o,p:
              r["currencies"]["NZD"]["research_context"].update(policy_delta_allowed=True)),
         ("NZD false bank bill asof",lambda v,r,o,p:
@@ -48,6 +48,14 @@ def main():
             r.update(operational_summary=copy.deepcopy(v["summary"]),blocked_currency_count=3),
             r["currencies"].pop("USD"))),
     ]
+    for c,row in ready["currencies"].items():
+        if row.get("readiness_kind")=="STALE_CERTIFIED_OFFICIAL":
+            v,r,o,p=copy.deepcopy(originals)
+            r["currencies"][c]["age_calendar_days"]+=1
+            reject(v,r,o,p,"invented stale age")
+            v,r,o,p=copy.deepcopy(originals)
+            v["currencies"][c]["horizons"]["3m"]["rate"]=2.0
+            reject(v,r,o,p,"stale official price leak")
     for label,fn in scenarios:
         copies=copy.deepcopy(originals)
         fn(*copies)
@@ -73,7 +81,7 @@ def main():
         v["currencies"][c]["operational_status"]=="WITHHELD"
         for c in r["currencies"])
     future=validate(v,r,o,p)
-    assert future["certified"]==5 and future["pending"]==3
+    assert future["certified"]==receipt["certified"]+1 and future["pending"]==receipt["pending"]-1
     stale=copy.deepcopy(originals[1])
     reject(v,stale,o,p,"fifth source with former readiness")
     print("OIS_READINESS_ATOMIC_REFRESH_FAIL_CLOSED_TESTS_PASS",

@@ -77,7 +77,7 @@ def audit(plan: dict, view: dict, official: dict) -> dict:
         # All four currently blocked source lanes must be examined. No source
         # name or access plan upgrades a WITHHELD operational row to GREEN.
         if c == "EUR" and status == "WITHHELD":
-            if row.get("quality") != "ESTIMATED_INFORMATIONAL":
+            if row.get("quality") not in ("ESTIMATED_INFORMATIONAL","UNAVAILABLE","OFFICIAL_HISTORICAL_WITHHELD"):
                 raise ValueError("EUR withheld source quality changed unexpectedly")
         quote_dates = {}
         ctx = row.get("secondary_quote_context")

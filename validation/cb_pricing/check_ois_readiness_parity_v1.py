@@ -25,6 +25,49 @@ def need(ok,detail):
     if not ok:
         raise ValueError("OIS_READINESS_OPERATIONAL_PARITY_FAIL: "+detail)
 
+def historical_official_dossier(currency, row, canonical, stamp, reviewed):
+    """Prove a previously certified source is withheld for age, not lack of license.
+    An incomplete/future/mismatched official source still fails closed.
+    """
+    need(canonical.get("status")=="ACTIVE" and row.get("official_status")=="ACTIVE",
+         currency+" historical source not active in canonical")
+    need(row.get("operational_status")=="WITHHELD" and
+         row.get("quality")=="OFFICIAL_HISTORICAL_WITHHELD" and
+         row.get("withheld_reason")=="STALE_OR_INCOMPLETE_PRICING" and
+         row.get("backtest_eligible_as_official") is False and
+         row.get("policy_repricing_inference_allowed") is False and
+         row.get("change_1d_available") is False and row.get("change_1w_available") is False and
+         row.get("direction_vs_policy") is None,
+         currency+" stale official governance")
+    need(row.get("as_of")==canonical.get("as_of") and
+         row.get("source")==canonical.get("source"),currency+" historical source lineage")
+    try:
+        age=(stamp-date.fromisoformat(canonical["as_of"])).days
+    except (ValueError,TypeError,KeyError) as exc:
+        raise ValueError("OIS_READINESS_OPERATIONAL_PARITY_FAIL: invalid official historical date") from exc
+    need(age>5,currency+" official observation not demonstrably stale")
+    flags=canonical.get("validation") or {}
+    need(all(flags.get(k) is True for k in ("source_validated","asof_validated","meeting_path_validated","changes_validated")),
+         currency+" official source verification missing")
+    import math
+    for h in ("3m","6m","12m"):
+        q=(row.get("horizons") or {}).get(h) or {}
+        o=(canonical.get("horizons") or {}).get(h) or {}
+        need(type(o.get("rate")) in (int,float) and math.isfinite(o["rate"]),
+             currency+" missing canonical official rate")
+        need(all(q.get(k) is None for k in ("rate","policy_delta_bp","change_1d_bp","change_1w_bp")),
+             currency+" stale official quote leaked")
+    url=canonical.get("source_url")
+    need(isinstance(url,str) and url.startswith("https://"),currency+" missing official source URL")
+    return {"currency":currency,"status":"WITHHELD","source_reviewed_as_of":reviewed,
+            "source_title":canonical["source"],"source_url":url,
+            "obstacle":"Ultima osservazione ufficiale certificata non recente; non utilizzabile come pricing corrente.",
+            "activation_requirement":"Acquisire e verificare una nuova osservazione ufficiale sulla stessa base.",
+            "indicative_quote_dates":{},"dates_joinable":False,"usable_for_policy_pricing":False,
+            "operational_as_of":row["as_of"],"price_or_curve_embedded":False,
+            "backtest_eligible_as_official":False,"readiness_kind":"STALE_CERTIFIED_OFFICIAL",
+            "age_calendar_days":age}
+
 def validate(operational,readiness,official,plan):
     need(operational.get("schema")=="GMFQ_OIS_OPERATIONAL_VIEW_V1","operational schema")
     need(readiness.get("schema")=="GMFQ_OIS_SOURCE_READINESS_VIEW_V1"
@@ -60,11 +103,16 @@ def validate(operational,readiness,official,plan):
              for k in active),"unapproved official runtime promotion")
     rows=readiness.get("currencies")
     need(isinstance(rows,dict) and set(rows)==pending,"pending identities diverged")
-    need(set(rows).issubset(set(plan.get("blocked_sources",{}))),"pending source absent from reviewed inventory")
+    historical={k for k in pending if official["currencies"][k].get("status")=="ACTIVE"}
+    need((set(rows)-historical).issubset(set(plan.get("blocked_sources",{}))),"pending source absent from reviewed inventory")
     need(readiness.get("blocked_currency_count")==
          sum(states[k]["operational_status"]=="WITHHELD" for k in pending),"blocked count")
     for k in pending:
         p=rows[k]
+        if k in historical:
+            expected=historical_official_dossier(k,states[k],official["currencies"][k],stamp,readiness["source_reviewed_as_of"])
+            need(p==expected,k+" stale official dossier mismatch")
+            continue
         need(p.get("currency")==k and
              p.get("status")==states[k]["operational_status"] and
              p.get("operational_as_of")==states[k].get("as_of"),k+" status/as-of mismatch")
@@ -78,7 +126,7 @@ def validate(operational,readiness,official,plan):
              isinstance(p.get("activation_requirement"),str) and bool(p["activation_requirement"]),
              k+" missing access explanation")
     # EUR/NZD contextual dates are informational, not OIS policy curves.
-    if "EUR" in pending:
+    if "EUR" in pending and "EUR" not in historical:
         x=rows["EUR"].get("research_context") or {}
         quotes=((states["EUR"].get("secondary_quote_context") or {}).get("horizons") or {})
         actual_dates={h:r.get("quote_as_of") for h,r in quotes.items()}
@@ -93,7 +141,7 @@ def validate(operational,readiness,official,plan):
              all(x.get(k) is False for k in ("rates_embedded","cross_date_join_allowed",
                                             "policy_delta_allowed","eligible_as_ois")),
              "EUR mixed-date futures cannot become OIS")
-    if "NZD" in pending:
+    if "NZD" in pending and "NZD" not in historical:
         x=rows["NZD"].get("research_context") or {}
         raw=states["NZD"].get("market_direction_proxy")
         is_ok=(isinstance(raw,dict) and
