@@ -32,7 +32,7 @@ def extract(raw,start,end):
                 for ws in wb:
                     title=ws.title.lower()
                     print(json.dumps({"workbook":name,"sheet":ws.title},sort_keys=True),flush=True)
-                    if "spot" not in title or "forward" in title:continue
+                    if "spot curve" not in title or "short end" in title or "forward" in title:continue
                     rows=iter(ws.iter_rows(values_only=True)); cols=None
                     for i,row in enumerate(rows):
                         if i>=25:break
