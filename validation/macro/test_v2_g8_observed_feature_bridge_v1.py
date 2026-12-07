@@ -77,6 +77,40 @@ class ObservedBridgeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "identity"):
             pillar_feature("USD", "labour", reg, row, heat, date(2026, 10, 27))
 
+    def test_exact_aud_october_display_receipt_and_negative_cases(self):
+        # Replay the verified real observation using a disposable fixture.
+        reg, row, heat = fixture()
+        reg.update(series_id="AU_UNEMP_RATE", authority="Australian Bureau of Statistics")
+        reg["historical_replay_evidence"]["macro_series_id"]="AU_UNEMP_RATE_history_value"
+        row.update(id="AU_UNEMP_RATE_history_value", unit="%", last_date="2026-10",
+                   last_value=4.8648326, current_vintage_provenance={
+                       "status":"ABS_CURRENT_REVISED_HISTORY_NOT_PIT",
+                       "source_series_id":"A84423050A",
+                       "source_xlsx_sha256":"452189c344f08466c58c8d61280dffb5375f5a3f469471794580dd4a4112402f",
+                       "source_series_first_release_PIT_certified":False})
+        row["dates"]=[f"{(2024*12+9+i)//12:04d}-{(2024*12+9+i)%12+1:02d}" for i in range(25)]
+        row["values"]=row["values"][:25]
+        row["values"][-1]=4.8648326
+        heat.update(series_id="AU_UNEMP_RATE",source="Australian Bureau of Statistics",
+                    as_of="2026-10-01",latest_value=4.9,history=[*row["values"][:-1],4.9])
+        originals=copy.deepcopy((reg,row,heat))
+        result=pillar_feature("AUD","labour",reg,row,heat,date(2026,12,7))
+        self.assertEqual(result["observation_value"],4.9)
+        self.assertEqual(result["observation_precision_receipt"]["canonical_history_value"],4.8648326)
+        self.assertFalse(result["eligible_for_macro_score"])
+        self.assertEqual((reg,row,heat),originals)
+        for change in (
+            lambda r,s,h:h.update(latest_value=5.0),
+            lambda r,s,h:s["current_vintage_provenance"].update(source_series_id="OTHER"),
+            lambda r,s,h:s["current_vintage_provenance"].update(source_xlsx_sha256="changed"),
+            lambda r,s,h:s.update(last_value=4.86),
+            lambda r,s,h:h.update(source="Unknown"),
+        ):
+            r,s,h=copy.deepcopy(originals)
+            change(r,s,h)
+            with self.assertRaisesRegex(ValueError,"disagrees"):
+                pillar_feature("AUD","labour",r,s,h,date(2026,12,7))
+
     def test_no_future_economic_periods(self):
         reg, row, heat = fixture()
         with self.assertRaisesRegex(ValueError, "future"):

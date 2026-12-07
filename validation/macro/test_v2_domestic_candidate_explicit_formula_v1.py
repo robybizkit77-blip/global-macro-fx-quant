@@ -140,12 +140,33 @@ class CandidateFormulaTests(unittest.TestCase):
             eur=full["countries"]["EUR"]["axes"]["labour"]
             d=eur["zero_mad_descriptive_context_only"]
             self.assertEqual(eur["upstream_status"],"NO_Z_ZERO_ROBUST_DISPERSION")
-            self.assertEqual(d["ordinal_relation"],"ABOVE_ALL_PRIOR")
-            self.assertAlmostEqual(d["latest_observation"],6.5)
-            self.assertAlmostEqual(d["prior_median"],6.4)
-            self.assertAlmostEqual(d["current_minus_prior_median_original_units"],.1)
+            # Independently recompute from the dated canonical EUR source,
+            # rather than pin a daily test to the October 2026 market vintage.
+            import statistics
+            from datetime import date
+            source=next(r for r in raw_series["EUR"] if r["id"]=="EA_UNEMP_history_value")
+            dated={}
+            for day,val in zip(source["dates"],source["values"]):
+                month=day[:7]
+                if month in dated:
+                    self.assertEqual(dated[month],val)
+                dated[month]=val
+            last=max(dated)
+            year,month=map(int,last.split("-"))
+            index=12*year+month-1
+            prior=[dated[f"{i//12:04d}-{i%12+1:02d}"] for i in range(index-24,index)]
+            current=dated[last]
+            median=statistics.median(prior)
+            self.assertAlmostEqual(statistics.median(abs(v-median) for v in prior),0)
+            expected=("ABOVE_ALL_PRIOR" if current>max(prior) else
+                      "BELOW_ALL_PRIOR" if current<min(prior) else "WITHIN_OR_TIED_PRIOR_RANGE")
+            self.assertEqual(d["ordinal_relation"],expected)
+            self.assertAlmostEqual(d["latest_observation"],current)
+            self.assertAlmostEqual(d["prior_median"],median)
+            self.assertAlmostEqual(d["current_minus_prior_median_original_units"],current-median)
             self.assertEqual(d["prior_reference_periods"],24)
-            self.assertEqual(d["midrank_fraction_of_prior"],1.0)
+            self.assertAlmostEqual(d["midrank_fraction_of_prior"],
+                (sum(v<current for v in prior)+.5*sum(v==current for v in prior))/24)
             self.assertFalse(full["countries"]["EUR"][
                              "complete_three_axis_research_candidate"])
 
