@@ -576,7 +576,7 @@
       "unit": "abitazioni (SA)",
       "source_url": "https://www.stats.govt.nz/information-releases/building-consents-issued-october-2026/",
       "source_series_id": "BLDM.SFTZ1100A1S",
-      "source_sha256": "ac777bcbda39e1792926f872e6a39cef7abd3b2a566efbe1cbeb6b6ccc2e8dfb",
+      "source_sha256": "cfbfc3e099043e78ffa56b53e5325f7cc33741fde0b07ab3decb5f97599ef36b",
       "dates": [
         "2019-10",
         "2019-11",

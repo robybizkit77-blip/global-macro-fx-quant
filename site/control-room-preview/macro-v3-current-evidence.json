@@ -3162,19 +3162,19 @@
           "velocity_pp": -0.11422653662149784
         },
         {
-          "acceleration_pp": 2.31487836087384,
+          "acceleration_pp": 0.25184823312263127,
           "frequency": "D",
           "horizon": "EXACT_CALENDAR_DAY",
           "label": "Liquidità in eccesso",
-          "level": 2039750.0,
+          "level": 2035702.0,
           "measurement": "STOCK",
-          "momentum_pct": -0.6713782123234258,
+          "momentum_pct": 0.0,
           "pillar": "liquidity",
           "quality": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-11-26",
+          "reference_period": "2026-12-06",
           "series_id": "EA_EXCESS_LIQUIDITY_history_value",
           "unit": "EUR millions",
-          "velocity_pp": 0.6353291580847853
+          "velocity_pp": 0.0
         },
         {
           "acceleration_pp": 0.37455565302828564,
@@ -3738,7 +3738,7 @@
     "writes_live_data": false
   },
   "sector_financial_status": "RESEARCH_ONLY",
-  "snapshot_content_sha256": "937e94f92a5f5dade28388abae6ad0aabc799b3c28a450e618e5198886be73e1",
+  "snapshot_content_sha256": "a18f5b8a04fc46bf904bd909ef5765dcf12c59b29aa6f1eeb6a21b9a6e4f9a62",
   "source_observation_periods_not_release_days": true,
   "source_receipt_sha256": "8bcbbd4eaa1f05dffb10cf81f8b93cf9b4353ff328cf46aad038742ac5e0ffd1",
   "source_value_quality": "OBSERVED_REVISED_SERIES_AND_PUBLISHER_WEB_GDP",
