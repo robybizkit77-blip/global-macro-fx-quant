@@ -12,6 +12,7 @@ from validation.macro.collect_us_nz_household_firm_sources_v1 import fetch
 SOURCE=Path(__file__).resolve().parents[2]/"live_data/sections/MACRO_SERIES.json"
 # local id -> FRED ID, title token, units token, cadence, adjustment, old unit
 CONFIG={
+ "US_THREEFYTP10_history_THREEFYTP10":("THREEFYTP10","Term Premium on a 10 Year Zero Coupon Bond","Percent","D","not seasonally adjusted",""),
  "US_CCSA_history_CCSA":("CCSA","Continued Claims (Insured Unemployment)","Number","W","seasonally adjusted",""),
  "US_MORTGAGE30US_history_MORTGAGE30US":("MORTGAGE30US","30-Year Fixed Rate Mortgage Average","Percent","W","not seasonally adjusted",""),
  "US_TOTBKCR_history_value":("TOTBKCR","Bank Credit, All Commercial Banks","Billions of U.S. Dollars","W","seasonally adjusted","Billions of U.S. Dollars"),
@@ -67,6 +68,9 @@ def prepare_row(row,ident,now,fetcher):
     ds=[d for d in obs if d>=row["dates"][0]]
     vs=[obs[d] for d in ds]
     need(ds and ds[0]==row["dates"][0] and ds[-1]>=row["last_date"] and set(row["dates"])<=set(ds),"source does not cover canonical dates; do not relabel or fill gaps")
+    if fred=="THREEFYTP10":
+        need(len(set(row["dates"]))==len(row["dates"]) and row["dates"]==sorted(row["dates"]),"canonical dates invalid")
+        need(all(abs(v-obs[d])<=1e-8 for d,v in zip(row["dates"],row["values"])),"Kim-Wright historical revision requires review")
     if freq=="W":
         gaps=[(date.fromisoformat(b)-date.fromisoformat(a)).days for a,b in zip(ds,ds[1:])]
         # Freddie Mac can publish on a different weekday around holidays.
