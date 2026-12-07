@@ -259,6 +259,43 @@ env:
   PYTHONDONTWRITEBYTECODE: '1'
 
 jobs:
+  aud-abs-spending-vintage-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'research/abs-spending-vintage-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4 openpyxl
+      - name: Compare both official ABS spending editions and exact canonical overlap
+        run: |
+          set -euo pipefail
+          python -m validation.macro.probe_aud_abs_spending_vintage_v1 | tee /tmp/abs-spending-vintage.json
+          git diff --exit-code -- live_data payload
+          python -m unittest validation.macro.test_prepare_aud_abs_activity_revised_v1 -v
+          python -m validation.macro.prepare_aud_abs_activity_revised_v1 --candidate /tmp/abs-spending/candidate.json --receipt /tmp/abs-spending/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/abs-spending/receipt.json'))
+          s=next(x for x in r['series'] if x['id']=='AU_HOUSEHOLD_SPENDING_history_value')
+          assert s['status']=='READY' and s['after']=='2026-10' and s['latest']==84324.6,s
+          old=json.load(open('live_data/sections/MACRO_SERIES.json'))
+          new=json.load(open('/tmp/abs-spending/candidate.json'))
+          changed={(c,a['id']) for c in old for a,b in zip(old[c],new[c]) if a!=b}
+          assert changed=={('AUD','AU_HOUSEHOLD_SPENDING_history_value')},changed
+          row=next(x for x in new['AUD'] if x['id']=='AU_HOUSEHOLD_SPENDING_history_value')
+          assert len(row['reviewed_abs_spending_transitions'][0]['revisions'])==84
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/abs-spending/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
+
   gbp-lf24-window-end-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'fix/gbp-lf24-window-end-20261207'
     runs-on: ubuntu-24.04
