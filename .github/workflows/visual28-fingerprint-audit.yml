@@ -329,6 +329,56 @@ jobs:
           export_receipt={'schema':'FX_QUANT_PUBLIC_MACRO_TRANSFER_V1','commit':live_commit,'git_blob_sha1':live_blob,'sha256':hashlib.sha256(live_raw).hexdigest(),'bytes':len(live_raw),'series':sum(map(len,live.values())),'observations':sum(len(x['dates']) for ls in live.values() for x in ls),'production_writes':0}
           (export/'transfer-receipt.json').write_text(json.dumps(export_receipt,indent=2,sort_keys=True)+'\n')
           print('VISUAL28_PUBLIC_MACRO_TRANSFER '+json.dumps(export_receipt,sort_keys=True))
+          # Reproduce the actual production AUD labour failure; test a narrow precision-preserving guard.
+          from decimal import Decimal, ROUND_HALF_UP
+          def freshness_guard(candidate,row,heat_cell,audit):
+           cm=str(candidate['observation_date'])[:7];rm=str(row['dates'][-1])[:7]
+           if cm<rm:return 'NO_UPDATE_STALE_OFFICIAL_SOURCE'
+           if cm>rm:return 'ACTIONABLE'
+           sv=float(candidate.get('series_value',candidate['value']));hv=float(candidate['value'])
+           cv=float(row['values'][-1]);ch=float(heat_cell['latest_value'])
+           same_series=math.isclose(sv,cv,rel_tol=0,abs_tol=1e-12)
+           same_heat=math.isclose(hv,ch,rel_tol=0,abs_tol=1e-12)
+           if same_series and same_heat:return 'NO_UPDATE_CANONICAL_MATCH'
+           p=row.get('current_vintage_provenance',{})
+           narrow=(candidate.get('currency')=='AUD' and candidate.get('dimension')=='labour'
+             and candidate.get('macro_series_id')=='AU_UNEMP_RATE_history_value'
+             and row.get('id')==candidate['macro_series_id']
+             and p.get('source_series_id')=='A84423050A'
+             and p.get('status')=='ABS_CURRENT_REVISED_HISTORY_NOT_PIT'
+             and candidate.get('source')=='Australian Bureau of Statistics'
+             and candidate.get('series_id')=='AU_UNEMP_RATE'
+             and candidate.get('frequency')=='M' and candidate.get('transformation')=='level'
+             and audit.get('seasonal_adjustment')=='seasonally adjusted'
+             and candidate.get('unit')=='%' and row.get('unit')=='%'
+             and cm==str(heat_cell.get('as_of',''))[:7] and same_heat
+             and 'series_value' not in candidate
+             and Decimal(str(sv))==Decimal(str(sv)).quantize(Decimal('0.1'))
+             and Decimal(str(cv)).quantize(Decimal('0.1'),rounding=ROUND_HALF_UP)==Decimal(str(sv)))
+           return 'NO_UPDATE_OFFICIAL_ROUNDED_MATCH_RETAIN_PRECISION' if narrow else 'ACTIONABLE'
+          real_row=next(x for x in d['AUD'] if x['id']=='AU_UNEMP_RATE_history_value')
+          real_heat=json.loads(Path('live_data/sections/MACRO_THERMOMETER_DATA.json').read_text())['currencies']['AUD']['labour']
+          real_candidate={'currency':'AUD','dimension':'labour','macro_series_id':real_row['id'],'observation_date':'2026-10-01','value':4.9,'source':'Australian Bureau of Statistics','series_id':'AU_UNEMP_RATE','frequency':'M','transformation':'level','unit':'%'}
+          real_audit={'seasonal_adjustment':'seasonally adjusted'}
+          before_row=copy.deepcopy(real_row);before_heat=copy.deepcopy(real_heat)
+          assert real_row['values'][-1]==4.8648326 and real_heat['latest_value']==4.9
+          assert freshness_guard(real_candidate,real_row,real_heat,real_audit)=='NO_UPDATE_OFFICIAL_ROUNDED_MATCH_RETAIN_PRECISION'
+          cases=[
+           ({'value':5.0},{},'ACTIONABLE'),
+           ({'observation_date':'2026-11-01'},{},'ACTIONABLE'),
+           ({'observation_date':'2026-09-01'},{},'NO_UPDATE_STALE_OFFICIAL_SOURCE'),
+           ({'series_value':4.85},{},'ACTIONABLE'),
+           ({'source':'UNVERIFIED'},{},'ACTIONABLE'),
+           ({'currency':'CAD'},{},'ACTIONABLE'),
+           ({},{'seasonal_adjustment':'unadjusted'},'ACTIONABLE')]
+          for patch,audit_patch,wanted in cases:
+           assert freshness_guard({**real_candidate,**patch},real_row,real_heat,{**real_audit,**audit_patch})==wanted,(patch,wanted)
+          bad=copy.deepcopy(real_row);bad['current_vintage_provenance']['source_series_id']='OTHER'
+          assert freshness_guard(real_candidate,bad,real_heat,real_audit)=='ACTIONABLE'
+          badheat={**real_heat,'latest_value':4.8}
+          assert freshness_guard(real_candidate,real_row,badheat,real_audit)=='ACTIONABLE'
+          assert real_row==before_row and real_heat==before_heat
+          print('VISUAL28_AUD_PRECISION_GUARD '+json.dumps({'production_failure_run':47838655970,'currency':'AUD','period':'2026-10','canonical_precise':real_row['values'][-1],'official_rounded_from_failed_run':4.9,'heatmap':real_heat['latest_value'],'checks':11,'decision':freshness_guard(real_candidate,real_row,real_heat,real_audit),'scope':'SHADOW_REPLAY_ONLY_NO_PRODUCTION_PATCH','production_writes':0},sort_keys=True))
           PY
       - name: Retain native BLS candidate receipt
         uses: actions/upload-artifact@v4
