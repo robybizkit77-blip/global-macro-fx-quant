@@ -42,4 +42,18 @@ class SourceTests(unittest.TestCase):
         with self.assertRaises(ValueError):prepare_row(x,IDENT,NOW,response)
     def test_future_rejected(self):
         with self.assertRaises(ValueError):csv_rows(b"DATE,NFCI\n2027-01-01,1\n","NFCI",NOW.date())
+    def test_term_premium_exact_overlap_and_revision(self):
+        ident="US_THREEFYTP10_history_THREEFYTP10"
+        x=row(ident)
+        def daily(url):
+            raw,final=response(url)
+            if "/series/" in url:return raw.replace(b"Weekly",b"Daily"),final
+            return raw.replace(b"2025-01-03,-0.25",b"2025-01-03,-1.0").replace(b"2025-01-10,-0.24",b"2025-01-10,-0.5"),final
+        self.assertEqual(prepare_row(x,ident,NOW,daily)["status"],"READY")
+        self.assertEqual(prepare_row(x,ident,NOW,daily)["status"],"NO_CHANGE")
+        def revised(url):
+            raw,final=daily(url)
+            return raw.replace(b"2025-01-03,-1.0",b"2025-01-03,-0.99"),final
+        with self.assertRaisesRegex(ValueError,"historical revision"):
+            prepare_row(x,ident,NOW,revised)
 if __name__=="__main__":unittest.main()
