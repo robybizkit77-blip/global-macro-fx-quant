@@ -6295,7 +6295,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
         2.39,
@@ -6429,23 +6430,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.18,
         2.16,
         2.13,
-        2.11
+        2.11,
+        2.12
       ],
       "unit": "Percent",
       "frequency": "D",
       "source_file": "US_T10YIE_history.csv",
-      "last_date": "2026-12-04",
-      "last_value": 2.11,
+      "last_date": "2026-12-07",
+      "last_value": 2.12,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "T10YIE",
         "source_url": "https://fred.stlouisfed.org/series/T10YIE",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-05-27",
-        "source_csv_sha256": "9432e34c7229fbef420ba71fe11174a1208f6015167a30773739541f7e61b600",
-        "source_metadata_sha256": "665260f0649c9c1797c4bc92ad55236755942b13c7153749a832e9e9c4b8ff8b",
+        "source_csv_sha256": "6a7b51359fd55e7066c1b69d1135eed540baea2506a8c42cf0d44c2d860f0525",
+        "source_metadata_sha256": "33167cc85527f4779eace31ca4db81a7d9a6acb85e3b327318476f3c0950556e",
         "source_units_verified": "percent , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-07T16:17:40.567266+00:00",
+        "runner_first_seen_utc": "2026-12-07T22:08:06.876698+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
