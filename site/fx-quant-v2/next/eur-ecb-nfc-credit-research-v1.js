@@ -18,7 +18,7 @@
  "eligible_for_fx_core": false,
  "eligible_for_backtest": false,
  "observation_is_not_publication_date": true,
- "last_checked_rome": "2026-12-04",
+ "last_checked_rome": "2026-12-07",
  "latest_observation": "2026-10",
  "anchor_revision_pct": -0.0079,
  "dates": [
@@ -100,9 +100,6 @@
   "frequency": "D",
   "unit": "milioni EUR",
   "dates": [
-   "2026-09-15",
-   "2026-09-16",
-   "2026-09-17",
    "2026-09-18",
    "2026-09-19",
    "2026-09-20",
@@ -179,12 +176,12 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
   ],
   "values": [
-   2133116.0,
-   2139867.0,
-   2131380.0,
    2136264.0,
    2136264.0,
    2136264.0,
@@ -261,9 +258,12 @@
    2035098.0,
    2032537.0,
    2038178.0,
-   2030588.0
+   2030588.0,
+   2035702.0,
+   2035702.0,
+   2035702.0
   ],
-  "latest_observation": "2026-12-03",
+  "latest_observation": "2026-12-06",
   "first_release_pit_verified": false,
   "eligible_for_fx_core": false,
   "eligible_for_backtest": false
