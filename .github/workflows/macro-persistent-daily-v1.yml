@@ -76,6 +76,8 @@ on:
       - 'validation/macro/test_prepare_aud_abs_cpi_context_v1.py'
       - 'validation/macro/probe_aud_abs_quarterly_trimmed_v1.py'
       - 'validation/macro/prepare_aud_abs_quarterly_trimmed_v1.py'
+      - 'validation/macro/prepare_abs_gdp_canonical_v1.py'
+      - 'validation/macro/test_prepare_abs_gdp_canonical_v1.py'
       - 'validation/macro/test_prepare_aud_abs_quarterly_trimmed_v1.py'
       - 'validation/macro/prepare_chf_snb_revised_v1.py'
       - 'validation/macro/test_prepare_chf_snb_revised_v1.py'
@@ -187,6 +189,8 @@ on:
       - 'validation/macro/test_prepare_aud_abs_cpi_context_v1.py'
       - 'validation/macro/probe_aud_abs_quarterly_trimmed_v1.py'
       - 'validation/macro/prepare_aud_abs_quarterly_trimmed_v1.py'
+      - 'validation/macro/prepare_abs_gdp_canonical_v1.py'
+      - 'validation/macro/test_prepare_abs_gdp_canonical_v1.py'
       - 'validation/macro/test_prepare_aud_abs_quarterly_trimmed_v1.py'
       - 'validation/macro/prepare_chf_snb_revised_v1.py'
       - 'validation/macro/test_prepare_chf_snb_revised_v1.py'
@@ -254,6 +258,35 @@ env:
   PYTHONDONTWRITEBYTECODE: '1'
 
 jobs:
+  abs-gdp-canonical-bridge-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'fix/abs-gdp-canonical-bridge-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install openpyxl requests
+      - name: Test and dry-run official ABS GDP canonical bridge
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_abs_gdp_canonical_v1 -v
+          python -m validation.macro.prepare_abs_gdp_canonical_v1 --candidate /tmp/abs-gdp/candidate.json --receipt /tmp/abs-gdp/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/abs-gdp/receipt.json'))
+          assert r['status']=='READY' and r['before']=='2026-06' and r['after']=='2026-09' and r['latest']==0.3,r
+          assert r['revisions'][-1]['previous_canonical_value']==0.4 and r['revisions'][-1]['revised_value']==0.5,r
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/abs-gdp/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- validation/macro/ABS_QUARTERLY_GDP_V1.json live_data/sections/D.json
+
   jpy-employment-lfs-source-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'research/jpy-employment-source-20261126'
     runs-on: ubuntu-24.04
@@ -4649,6 +4682,29 @@ jobs:
           changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
           assert changed and changed.issubset(set(managed)),changed
           print(json.dumps(persist(managed=managed,protected=('live_data/sections/MACRO_SERIES.json',),commit_message='Synchronize certified native G8 liquidity lanes with verified Macro histories'),sort_keys=True))
+          PY
+
+      - name: Align official ABS GDP edition tail to canonical Macro history
+        if: github.ref == 'refs/heads/main' && success()
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m unittest validation.macro.test_prepare_abs_gdp_canonical_v1 -v
+          python -m validation.macro.prepare_abs_gdp_canonical_v1 --candidate /tmp/macro-persistent/abs-gdp/candidate.json --receipt /tmp/macro-persistent/abs-gdp/receipt.json
+          status="$(python -c "import json; print(json.load(open('/tmp/macro-persistent/abs-gdp/receipt.json'))['status'])")"
+          if [ "$status" = NO_CHANGE ]; then exit 0; fi
+          test "$status" = READY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/macro-persistent/abs-gdp/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          python - <<'PY'
+          import json,subprocess
+          from validation.macro.persist_calendar_news_safe_v12 import persist
+          managed=('live_data/sections/MACRO_SERIES.json','live_data/manifest.v2.json','payload/part-00.txt','payload/part-01.txt')
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert changed and changed.issubset(set(managed)),changed
+          print(json.dumps(persist(managed=managed,protected=('validation/macro/ABS_QUARTERLY_GDP_V1.json','validation/macro/prepare_abs_gdp_canonical_v1.py'),commit_message='Synchronize verified ABS GDP edition tail to canonical macro history'),sort_keys=True))
           PY
 
       - name: Align verified ECB and BoE lending surveys to canonical and native histories
