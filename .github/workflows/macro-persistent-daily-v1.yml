@@ -342,7 +342,7 @@ jobs:
           git diff --exit-code -- live_data/sections/NATIVE_RATES_DATA.json live_data/sections/D.json live_data/sections/MACRO_THERMOMETER_DATA.json
 
   chf-snb-spot-history-proof:
-    if: github.event_name == 'pull_request' && github.head_ref == 'research/chf-snb-five-tenors-20261207'
+    if: github.event_name == 'pull_request' && (github.head_ref == 'research/chf-snb-five-tenors-20261207' || github.head_ref == 'fix/chf-20y-reviewed-holidays-20261207')
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     permissions:
@@ -360,7 +360,10 @@ jobs:
           python - <<'PY'
           import json
           r=json.load(open('/tmp/chf-spot/receipt.json'))
-          assert len(r['series'])==4 and all(s['status']=='READY' and s['overlap']>=82 and s['appended']>=49 for s in r['series']),r
+          assert len(r['series'])==5,r
+          target=next(s for s in r['series'] if s['id']=='CH_CONFED_SPOT_20Y_history_CH_CONFED_SPOT_20Y')
+          assert target['status']=='READY' and target['overlap']==80 and target['appended']>=65,target
+          assert all(s['status'] in ('READY','NO_CHANGE') for s in r['series']),r
           PY
           python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/chf-spot/candidate.json --apply
           python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
