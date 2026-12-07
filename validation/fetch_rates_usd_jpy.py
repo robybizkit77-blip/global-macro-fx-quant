@@ -59,7 +59,22 @@ def parse_treasury(raw:bytes)->dict:
         vals.append((dt,y2,y10))
     if not vals: raise RuntimeError('Treasury: no valid rows')
     dt,y2,y10=max(vals,key=lambda x:x[0])
-    return {'date':dt.isoformat(),'2Y':y2,'10Y':y10,'source_url':TREASURY_URL,'authority':'U.S. Department of the Treasury'}
+    result={'date':dt.isoformat(),'2Y':y2,'10Y':y10,'source_url':TREASURY_URL,'authority':'U.S. Department of the Treasury'}
+    matching=[]
+    for row in rows[1:]:
+        try:
+            if parse_date(row[di])==dt: matching.append(row)
+        except (IndexError,ValueError): continue
+    if len(matching)==1:
+        normalized=[norm(h) for h in headers]
+        for n in (5,30):
+            keys={f'{n}yr',f'{n}year',f'bc{n}year'}
+            hits=[i for i,h in enumerate(normalized) if h in keys]
+            if len(hits)!=1: continue
+            try: value=float(matching[0][hits[0]])
+            except (ValueError,IndexError): continue
+            if math.isfinite(value) and -5<=value<=25: result[f'{n}Y']=value
+    return result
 
 def locate_jgb_header(rows:list[list[str]])->tuple[int,int,int,int]:
     for ri,r in enumerate(rows[:20]):
