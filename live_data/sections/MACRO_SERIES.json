@@ -20348,7 +20348,8 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
         5083404.0,
@@ -20434,24 +20435,25 @@
         6750336.0,
         6764306.0,
         6778576.0,
-        6790944.0
+        6790104.0,
+        6812001.0
       ],
       "unit": "100 million yen",
       "frequency": "M",
       "source_file": "JP_BANK_CREDIT_DOMESTIC_BANKS_history.csv",
-      "last_date": "2026-09",
-      "last_value": 6790944.0,
+      "last_date": "2026-10",
+      "last_value": 6812001.0,
       "current_vintage_provenance": {
         "status": "BOJ_CURRENT_REVISED_HISTORY_NOT_PIT",
-        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD11&startDate=201910&endDate=202611&code=DLCLAEDBLTTO",
+        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD11&startDate=201910&endDate=202612&code=DLCLAEDBLTTO",
         "source_database": "MD11",
         "source_series_id": "DLCLAEDBLTTO",
         "source_title": "Outstanding Loans and Bills Discounted/End of Period/Banking Accounts, Trust Accounts and Overseas Office Accounts/Domestically Licensed Banks",
-        "source_json_sha256": "0d8dd082bd080df4e23d3e178d7577e47a566d341316242a16661e58b92ab4a2",
-        "historical_overlap_exact": 82,
+        "source_json_sha256": "479a34dca0a5874fb1112c0c7c94464f994eef0dac8824ef7b9350dd72cd3f73",
+        "historical_overlap_exact": 83,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T09:49:19.287221+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:19:30.096217+00:00"
       }
     },
     {
