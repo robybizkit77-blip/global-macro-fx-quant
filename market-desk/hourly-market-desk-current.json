@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-07T08:25:13.621467Z",
-  "edition_time_rome": "2026-12-07 09:25",
-  "material_digest": "ba5f69f74fa1d32da5080afeb3f6256f8c3c1d8e6778a0829b3df6aae6a5bfaa",
+  "generated_at_utc": "2026-12-07T15:36:27.831208Z",
+  "edition_time_rome": "2026-12-07 16:36",
+  "material_digest": "3847e079a218636c11114700bdce917a7c9abbfbc1d17d93915341c908bbe451",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Volatilità in rialzo, dollaro in rialzo",
@@ -48,6 +48,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +0,33% al 4 dicembre. WTI −1,53% al 4 dicembre."
     },
     {
+      "headline": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
+      "kind": "NEWS",
+      "published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "market_area": "ENERGIA",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68584"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "Natural gas generation set summer record as renewables gained market share",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
       "kind": "FOLLOW_UP",
@@ -58,23 +70,11 @@
         "https://www.eia.gov/todayinenergy/detail.php?id=68564"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "Nevada relies on neighboring states for its transport fuels",
-      "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-02",
-      "event_date": "2026-12-02",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68546"
-      ],
-      "evidence": ""
     }
   ],
-  "desk_judgment": "La volatilità azionaria è salita alla chiusura del 4 dicembre. Il 4 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 4 dicembre, il Nasdaq Composite ha perso terreno. Nella seduta del 3 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
+  "desk_judgment": "La volatilità azionaria è salita alla chiusura del 4 dicembre. Il 4 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 4 dicembre, il Nasdaq Composite ha perso terreno.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 4 dicembre l’oro sale e il WTI scende. Nella seduta del 3 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
+  "what_changed": "Nei proxy futures del 4 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
@@ -84,13 +84,13 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68546",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68564"
+      "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68584"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-04",
-      "rss_checked_at_utc": "2026-12-07T08:25:13.621467Z",
+      "rss_checked_at_utc": "2026-12-07T15:36:27.831208Z",
       "commodities": "2026-12-04"
     },
     "no_paid_api": true,
@@ -98,6 +98,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-07T08:25:13.621467Z",
+      "headline": "Volatilità in rialzo, dollaro in rialzo",
+      "material_digest": "ba5f69f74fa1d32da5080afeb3f6256f8c3c1d8e6778a0829b3df6aae6a5bfaa"
+    },
     {
       "generated_at_utc": "2026-12-07T01:54:53.111167Z",
       "headline": "Volatilità in rialzo, dollaro in rialzo",
@@ -212,11 +217,6 @@
       "generated_at_utc": "2026-12-02T05:01:06.420914Z",
       "headline": "Dollaro misto",
       "material_digest": "e8a4ec442f28aee9cb710e8f64df944dde1bddb746bb8aa2a2c66d3ae2057179"
-    },
-    {
-      "generated_at_utc": "2026-12-01T22:47:00.102418Z",
-      "headline": "Dollaro misto",
-      "material_digest": "f5fd6cf298c22921312abbe0ce26e9f054870ed31de137ed427cd49106b5b437"
     }
   ]
 }
