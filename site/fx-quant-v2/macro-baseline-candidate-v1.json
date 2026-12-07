@@ -1013,5 +1013,5 @@
   "eligible_for_backtests": false,
   "eligible_for_automatic_core_rebase": false,
   "canonical_fx_core_untouched": true,
-  "source_content_sha256": "aa97741f1ff44b8b74a8d93061ea6790419625584a5a2a6b6bacb38048f13d68"
+  "source_content_sha256": "c8d2158a7f15d0475d89c78b47101af202762e0e66b2feff507476504152de5a"
 }

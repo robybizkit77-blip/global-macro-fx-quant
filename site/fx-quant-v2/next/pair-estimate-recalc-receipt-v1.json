@@ -1,19 +1,19 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
-  "status": "RECALCULATED_WITH_CHANGES",
-  "checkedAtUtc": "2026-12-07T18:49:22.378Z",
+  "status": "NO_MATERIAL_THESIS_CHANGE",
+  "checkedAtUtc": "2026-12-07T20:10:24.746Z",
   "checkedDay": "2026-12-07",
-  "sourceCommit": "96f8a6be2148b2e5e5d561b531259278a868e81d",
+  "sourceCommit": "9820df005782fd15d87c2437f36993e943c6b4fc",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
-    "observed": "ccc9e5173b55dd15f2505e28d47de7fbb849826daa8d91720879db019d1f2975",
+    "observed": "d2da008d3e7f4577b21ce9c6fec1332f94b084ea3e889fb0c8f97f39000f9aff",
     "prices": "96d3a92a7a03aed3bb15ab393d76d251be1f3a60fe826cad0538f1f8fbe75e13",
     "ois": "ed892fc8191560169c37698f4dd6510812c71864e0813c0f68c6bc9dcdb099c2",
     "rates": "133109fa674bacaaf9b1a87d72837db83d177a5745c48da495ce6a5cc664d820",
     "model": "d96db870354a51e4a6e08dc6e819c94a2c2951847dec60d6e512ab8ff4b4ad82"
   },
   "inputChanges": [
-    "ois"
+    "observed"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
@@ -28,57 +28,9 @@
     "official6M": 3,
     "withGDPAcceleration": 8
   },
-  "changedPairs": [
-    {
-      "key": "GBPNZD",
-      "previous": {
-        "favored": "GBP",
-        "thesis": "CONTRASTATA",
-        "timing": "NON SUPPORTATA"
-      },
-      "current": {
-        "favored": "GBP",
-        "thesis": "PARZIALE",
-        "timing": "IN ATTESA"
-      }
-    }
-  ],
+  "changedPairs": [],
   "changedRanks": [],
-  "factorChanges": [
-    {
-      "ccy": "NZD",
-      "rank": {
-        "previous": 7,
-        "current": 7
-      },
-      "changes": {
-        "score": {
-          "previous": -0.380714,
-          "current": -0.485714,
-          "delta": -0.105
-        },
-        "macroScore": {
-          "previous": -0.8,
-          "current": -0.8,
-          "delta": 0
-        },
-        "policyScore": {
-          "previous": 0.35,
-          "current": 0,
-          "delta": -0.35
-        },
-        "priceScore": {
-          "previous": -0.428571,
-          "current": -0.428571,
-          "delta": 0
-        }
-      },
-      "monetaryQuality": {
-        "previous": "PROXY",
-        "current": "PROXY"
-      }
-    }
-  ],
+  "factorChanges": [],
   "currencies": [
     {
       "ccy": "AUD",
