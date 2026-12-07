@@ -259,6 +259,20 @@ env:
   PYTHONDONTWRITEBYTECODE: '1'
 
 jobs:
+  eur-secondary-tenor-source-proof:
+    if: github.event_name == 'pull_request' && github.head_ref == 'research/ecb-secondary-tenors-20261207'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit official ECB AAA 5Y and 30Y histories without publishing
+        run: python -m validation.macro.probe_ecb_secondary_tenors_v1
+
   eur-approved-curve-macro-parity-proof:
     if: github.event_name == 'pull_request' && github.head_ref == 'fix/eur-macro-approved-curve-parity-20261207'
     runs-on: ubuntu-24.04
