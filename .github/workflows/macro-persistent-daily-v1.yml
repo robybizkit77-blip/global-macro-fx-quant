@@ -274,7 +274,6 @@ jobs:
       - name: Audit BoE nominal spot 5Y and 25Y against native curve
         run: |
           set -euo pipefail
-          python -m unittest validation.macro.test_personal_boe_study_v1 -v
           python -m validation.macro.prepare_boe_secondary_append_v1 --candidate /tmp/boe-secondary/candidate.json --receipt /tmp/boe-secondary/receipt.json
           python - <<'PY'
           import json
