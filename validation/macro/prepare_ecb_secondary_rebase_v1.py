@@ -16,9 +16,14 @@ def prepare(macro,native,fetcher=get):
         need(n["quality"]=="FULL_CURRENT_OFFICIAL" and n["history_status"]=="FULL_ECB_SAME_BASIS_2Y_10Y_OFFICIAL_PUBLISHED","native identity")
         calendar={d for d in n["history2"]["dates"] if d>="2026-01-01"}
         need(calendar=={d for d in n["history10"]["dates"] if d>="2026-01-01"} and max(calendar)==cutoff,"native calendar")
+        official_calendar=None
         for t in (2,10):
             raw=fetcher(ECB_TMPL.format(series=f"SR_{t}Y")); obs=parse(raw,t,date.today().isoformat())
             need(all(d in obs and abs(obs[d]-v)<=1e-8 for d,v in zip(n[f"history{t}"]["dates"],n[f"history{t}"]["values"]) if d in calendar),"native source basis")
+            source_calendar={d for d in obs if d<=cutoff}
+            need(calendar<=source_calendar,"native dates missing in official source")
+            if official_calendar is None: official_calendar=source_calendar
+            else: need(source_calendar==official_calendar,"official 2Y/10Y calendars differ")
         for t,(anchor,digest) in ANCHORS.items():
             ident=f"EA_ZC_{t}Y_history_EA_ZC_{t}Y"
             row=next(x for x in out["EUR"] if x["id"]==ident)
@@ -26,7 +31,7 @@ def prepare(macro,native,fetcher=get):
             need(row["category"]=="Rates" and row["source_file"]==f"EA_ZC_{t}Y_history.csv" and len(old)==len(ds)==len(vs) and ds==sorted(ds) and row["last_date"]==ds[-1] and row["last_value"]==vs[-1],"legacy integrity")
             raw=fetcher(ECB_TMPL.format(series=f"SR_{t}Y")); h=parse(raw,t,date.today().isoformat()); fingerprint=sha256(raw).hexdigest()
             h={d:v for d,v in h.items() if d<=cutoff}
-            need(set(h)==calendar and set(old)<=set(h),"secondary calendar mismatch")
+            need(set(h)==official_calendar and set(old)<=set(h),f"secondary calendar mismatch {t}Y: missing={sorted(official_calendar-set(h))}, extra={sorted(set(h)-official_calendar)}, legacy_missing={sorted(set(old)-set(h))}")
             if not row.get("approved_ecb_secondary_rebase"):
                 need(fingerprint==digest and cutoff=="2026-12-04" and len(old)==82 and ds[0]=="2026-06-01" and ds[-1]=="2026-09-22" and vs[-1]==anchor and sum(abs(v-h[d])>1e-8 for d,v in old.items())==82,"unreviewed initial source vintage")
                 row["approved_ecb_secondary_rebase"]={"previous_dates":ds[:],"previous_values":vs[:],"previous_source_file":row["source_file"],"reviewed_csv_sha256":digest,"source_rebase_not_market_move":True,"first_release_PIT_certified":False}
