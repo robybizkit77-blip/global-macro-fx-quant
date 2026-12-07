@@ -20857,7 +20857,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         5176305.0,
@@ -20943,30 +20944,31 @@
         5549259.0,
         5430070.0,
         5328464.0,
-        5325717.0
+        5325717.0,
+        5308554.0
       ],
       "unit": "100 million yen",
       "frequency": "M",
       "source_file": "JP_MONETARY_BASE_history.csv",
-      "last_date": "2026-10",
-      "last_value": 5325717.0,
+      "last_date": "2026-11",
+      "last_value": 5308554.0,
       "current_vintage_provenance": {
         "status": "BOJ_CURRENT_REVISED_HISTORY_NOT_PIT",
-        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD01&startDate=201911&endDate=202611&code=MABS1AN11",
+        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD01&startDate=201911&endDate=202612&code=MABS1AN11",
         "source_database": "MD01",
         "source_series_id": "MABS1AN11",
         "source_title": "Monetary Base/Average Amounts Outstanding",
-        "source_json_sha256": "a8309470393a6ecdba7ab8b9667d3b30b1f52e12b7fd10ed335c6f9889469d63",
-        "historical_overlap_exact": 82,
+        "source_json_sha256": "e78737eeb7f89d370daf56b538d413c266a620428760a67a2545d9f95e901b8c",
+        "historical_overlap_exact": 84,
         "historical_overlap_audit": {
-          "overlap_count": 82,
-          "exact": 82,
+          "overlap_count": 84,
+          "exact": 84,
           "median_relative_error": 0.0,
           "max_relative_error": 0.0
         },
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T11:34:48.632710+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:19:34.633121+00:00"
       }
     },
     {
@@ -21057,7 +21059,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         4053420.0,
@@ -21143,30 +21146,31 @@
         4353368.0,
         4234230.0,
         4136678.0,
-        4139317.0
+        4139317.0,
+        4120996.0
       ],
       "unit": "100 million yen",
       "frequency": "M",
       "source_file": "JP_BOJ_CURRENT_ACCOUNT_BALANCES_history.csv",
-      "last_date": "2026-10",
-      "last_value": 4139317.0,
+      "last_date": "2026-11",
+      "last_value": 4120996.0,
       "current_vintage_provenance": {
         "status": "BOJ_CURRENT_REVISED_HISTORY_NOT_PIT",
-        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD01&startDate=201911&endDate=202611&code=MABS1AN113",
+        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD01&startDate=201911&endDate=202612&code=MABS1AN113",
         "source_database": "MD01",
         "source_series_id": "MABS1AN113",
         "source_title": "Monetary Base/Current Account Balances/Average Amounts Outstanding",
-        "source_json_sha256": "6a83687d4d599de97bf4a6e13191368983852f2f318d5713fede6b01f63458d9",
-        "historical_overlap_exact": 82,
+        "source_json_sha256": "7c9d1516b29175f290f56f7c676c62ac11db5f2dd93715fa7fd144f8280ac357",
+        "historical_overlap_exact": 84,
         "historical_overlap_audit": {
-          "overlap_count": 82,
-          "exact": 82,
+          "overlap_count": 84,
+          "exact": 84,
           "median_relative_error": 0.0,
           "max_relative_error": 0.0
         },
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T11:34:48.632710+00:00"
+        "runner_first_seen_utc": "2026-12-07T16:19:34.633121+00:00"
       }
     },
     {
