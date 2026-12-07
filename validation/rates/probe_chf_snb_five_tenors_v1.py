@@ -12,6 +12,7 @@ def main():
     m=json.loads((ROOT/"live_data/sections/MACRO_SERIES.json").read_text())["CHF"]
     rows={t:next(r for r in m if r["id"]==i) for t,i in IDS.items()}
     start=min(r["dates"][0] for r in rows.values());today=date.today().isoformat()
+    print("CHF_20Y_UNMATCHED_LEGACY",json.dumps([{"date":d,"value":v,"weekday":date.fromisoformat(d).weekday()} for d,v in zip(rows[20]["dates"],rows[20]["values"]) if d in ("2026-05-14","2026-05-25")]))
     query=urlencode({"dimSel":"D0(CHF),D1(2J,5J,10J,20J,30J)","fromDate":start,"toDate":today})
     url=SOURCE+"?"+query
     try:
@@ -41,4 +42,5 @@ def main():
         print(json.dumps({"schema":"GMFQ_SNB_FIVE_TENOR_HISTORY_DIAGNOSTIC_V1","source_url":url,"sha256":sha256(raw).hexdigest(),"series":results,"production_authorized":False},sort_keys=True))
     except Exception as e:
         print(json.dumps({"schema":"GMFQ_SNB_FIVE_TENOR_HISTORY_DIAGNOSTIC_V1","status":"WITHHELD","reason":str(e),"production_authorized":False}))
+        raise
 if __name__=="__main__":main()
