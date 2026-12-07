@@ -13,8 +13,8 @@ def main():
     today=date.today().isoformat()
     report=build(plan,view,official,rates,chf10,today=today)
     assert report['status']=='READ_ONLY_SOURCE_READINESS'
-    pending={c for c in plan['blocked_sources']
-             if view['currencies'][c]['operational_status']!='GREEN_OFFICIAL'}
+    pending={c for c,row in view['currencies'].items()
+             if row['operational_status']!='GREEN_OFFICIAL'}
     assert set(report['currencies'])==pending
     assert report['blocked_currency_count']==sum(
         row['operational_status']=='WITHHELD'
@@ -109,12 +109,12 @@ def main():
         assert result['no_automatic_promotions'] and result['prices_omitted']
         return result,future_view
     us_approved,us_view=activate('USD')
-    assert len(us_approved['currencies'])==3
+    assert len(us_approved['currencies'])==len(report['currencies'])-1
     assert 'CHF' in us_approved['currencies']
     ch_approved,_=activate('CHF')
     assert 'government_rates' not in ch_approved['currencies'].get('CHF',{})
     two_approved,_=activate('USD','CHF')
-    assert set(two_approved['currencies'])=={'EUR','NZD'}
+    assert set(two_approved['currencies'])==set(report['currencies'])-{'USD','CHF'}
     # Never accept a forged official flag in the derived operational view
     # without the separately active, certified canonical OIS runtime.
     forged=deepcopy(view)

@@ -275,8 +275,14 @@ def build():
     from datetime import date
     for issue in check(out, datetime.now(timezone.utc).date()):
         row=out['currencies'][issue['currency']]
+        was_official = row.get('operational_status')=='GREEN_OFFICIAL'
         row['operational_status']='WITHHELD'
         row['withheld_reason']='STALE_OR_INCOMPLETE_PRICING'
+        if was_official:
+            # Certified source history remains intact; it is not current pricing.
+            row['quality']='OFFICIAL_HISTORICAL_WITHHELD'
+            row['backtest_eligible_as_official']=False
+            row['policy_repricing_inference_allowed']=False
         row['direction_vs_policy']=None
         row['change_1d_available']=False
         row['change_1w_available']=False
@@ -287,7 +293,7 @@ def build():
             horizon['change_1w_bp']=None
     for ccy in ('USD', 'EUR', 'CHF'):
         row = out['currencies'][ccy]
-        if row['operational_status'] == 'WITHHELD':
+        if row['operational_status'] == 'WITHHELD' and row.get('official_status')!='ACTIVE':
             context = _secondary_verified_quotes(ccy, live_quotes, datetime.now(timezone.utc).date())
             if context:
                 row['secondary_quote_context'] = context

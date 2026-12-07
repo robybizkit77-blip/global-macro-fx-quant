@@ -42,7 +42,13 @@ for ccy, row in VIEW['currencies'].items():
 
 # Derive approved official scope from canonical OIS, never a frozen currency list.
 # An unauthorized estimated/secondary row cannot count as a certified source.
-approved={c for c,o in OFFICIAL.items() if o.get('status')=='ACTIVE'}
+from check_ois_readiness_parity_v1 import historical_official_dossier
+today=datetime.now(timezone.utc).date()
+approved={c for c,o in OFFICIAL.items() if o.get('status')=='ACTIVE'
+          and 0 <= (today-datetime.fromisoformat(o['as_of']).date()).days <= 5}
+for c,o in OFFICIAL.items():
+    if o.get('status')=='ACTIVE' and c not in approved:
+        historical_official_dossier(c,VIEW['currencies'][c],o,today,today.isoformat())
 displayed={c for c,r in VIEW['currencies'].items()
            if r['operational_status']=='GREEN_OFFICIAL'}
 assert displayed==approved, (displayed,approved)

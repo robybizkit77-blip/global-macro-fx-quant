@@ -33,6 +33,7 @@ def check(ois:dict, cb:dict, view:dict):
     require(set(source)>=set(G8) and set(cb)>=set(G8) and set(v)>=set(G8), "G8 currencies")
     require(view.get("schema")=="GMFQ_OIS_OPERATIONAL_VIEW_V1", "schema")
     active=[]
+    historical=[]
     pre_decision=[]
     for c in G8:
         o=source[c]
@@ -42,6 +43,15 @@ def check(ois:dict, cb:dict, view:dict):
             require(x.get("operational_status")!="GREEN_OFFICIAL" and
                     x.get("backtest_eligible_as_official") is False,
                     c+" unauthorized official upgrade")
+            continue
+        if x.get("operational_status")=="WITHHELD":
+            from check_ois_readiness_parity_v1 import historical_official_dossier
+            historical_official_dossier(c,x,o,date.today(),date.today().isoformat())
+            historical.append(c)
+            # Retained original official row and CB source still require parity.
+            require(x.get("as_of")==o.get("as_of")==p.get("as_of") and x.get("source")==o.get("source")==p.get("source"),c+" stale source lineage")
+            for h in HORIZONS:
+                require(equal(o["horizons"][h].get("rate"),p.get("h"+h)),c+" stale CB price mismatch")
             continue
         active.append(c)
         require(x.get("operational_status")=="GREEN_OFFICIAL" and
@@ -85,9 +95,9 @@ def check(ois:dict, cb:dict, view:dict):
             require(equal(displayed.get("rate"),p["h"+t]),c+" "+t+" CB price mismatch")
     # New separately certified sources may become active in the future; never
     # pin the count to today's four or allow the view to invent that promotion.
-    require(len(active)>0, "no official sources")
+    require(len(active)+len(historical)>0, "no certified official sources")
     require(view["summary"]["green_official"]==len(active), "certified count mismatch")
-    return {"status":"PASS","aligned_currencies":active,
+    return {"status":"PASS","aligned_currencies":active,"historical_withheld_currencies":historical,
             "pre_decision_policy_anchor_currencies":pre_decision,
             "as_of":{c:v[c]["as_of"] for c in active},
             "official_only":True,"estimated_promoted":False}
@@ -119,6 +129,11 @@ def main():
     before=hist_cb["CAD"]
     exposed=hist_view["currencies"]["CAD"]
     original.update(as_of="2026-10-27",policy_rate=2.25)
+    if exposed.get("operational_status")=="WITHHELD":
+        hist_view["summary"]["green_official"]+=1
+        hist_view["summary"]["operational_green"]+=1
+        hist_view["summary"]["operational_withheld"]-=1
+        exposed.update(operational_status="GREEN_OFFICIAL",quality="OFFICIAL_CERTIFIED",backtest_eligible_as_official=True)
     exposed.update(as_of="2026-10-27",policy_rate=2.25)
     for tenor,rate in historic_prices.items():
         daily,weekly=historic_moves[tenor]

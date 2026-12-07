@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from audit_ois_source_access_v1 import ACCESS, VIEW, OFFICIAL, audit
+from check_ois_readiness_parity_v1 import historical_official_dossier
 
 ROOT = Path(__file__).resolve().parents[2]
 RATES = ROOT / "live_data/sections/NATIVE_RATES_DATA.json"
@@ -43,7 +44,12 @@ def build(plan: dict, operational: dict, official: dict, rates: dict, chf10: dic
     # certification: a separately approved official source must leave this
     # pending list without the audit itself certifying any data.
     items = {}
+    for ccy, actual in operational["currencies"].items():
+        if actual["operational_status"]=="WITHHELD" and official["currencies"][ccy].get("status")=="ACTIVE":
+            items[ccy]=historical_official_dossier(ccy,actual,official["currencies"][ccy],date,evidence["source_reviewed_as_of"])
     for ccy in BLOCKED:
+        if ccy in items:
+            continue
         row = decisions[ccy]
         actual = operational["currencies"][ccy]
         if row["operational_status"] != actual["operational_status"]:
@@ -79,7 +85,7 @@ def build(plan: dict, operational: dict, official: dict, rates: dict, chf10: dic
     # The user must see the useful non-OIS research context without
     # accidentally interpreting a secondary future or bank-bill contract as
     # an official policy curve. Export dates and provenance only, no levels.
-    if "EUR" in items:
+    if "EUR" in items and items["EUR"].get("readiness_kind")!="STALE_CERTIFIED_OFFICIAL":
         q=decisions["EUR"]["individual_verified_quote_dates"]
         if any(h not in ("3m","6m","12m") for h in q):
             raise ValueError("EUR unapproved source tenor")
@@ -95,7 +101,7 @@ def build(plan: dict, operational: dict, official: dict, rates: dict, chf10: dic
             "rates_embedded":False,"cross_date_join_allowed":False,
             "policy_delta_allowed":False,"eligible_as_ois":False,
         }
-    if "NZD" in items:
+    if "NZD" in items and items["NZD"].get("readiness_kind")!="STALE_CERTIFIED_OFFICIAL":
         p=operational["currencies"]["NZD"].get("market_direction_proxy")
         proxy_ok=(isinstance(p,dict) and
                   p.get("status")=="LIVE_DIRECTIONAL_PROXY_READY" and
@@ -143,7 +149,7 @@ def build(plan: dict, operational: dict, official: dict, rates: dict, chf10: dic
         candidate = datetime.strptime(chf10["as_of"], "%Y-%m-%d").date()
         if 0 <= (date-candidate).days <= 5:
             single_day = candidate.isoformat()
-    if "CHF" in items:
+    if "CHF" in items and items["CHF"].get("readiness_kind")!="STALE_CERTIFIED_OFFICIAL":
         items["CHF"]["government_rates"] = {
         "last_paired_2y10y_as_of": paired_date.isoformat(),
         "paired_current": 0 <= (date-paired_date).days <= 5,

@@ -185,7 +185,11 @@ def main():
     if operational_ois.get("official_runtime_untouched") is not True:
         raise SystemExit("OIS operational view no longer preserves official runtime")
     for ccy in ("AUD", "CAD", "GBP", "JPY"):
-        if operational_ois["currencies"][ccy].get("operational_status") != "GREEN_OFFICIAL":
+        row=operational_ois["currencies"][ccy]
+        if row.get("operational_status")!="GREEN_OFFICIAL" and not (
+                row.get("operational_status")=="WITHHELD" and
+                row.get("quality")=="OFFICIAL_HISTORICAL_WITHHELD" and
+                row.get("backtest_eligible_as_official") is False):
             raise SystemExit(f"{ccy} official operational OIS status drift")
     for ccy in ("USD", "EUR", "CHF"):
         row = operational_ois["currencies"][ccy]
