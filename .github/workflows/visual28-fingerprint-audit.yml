@@ -323,11 +323,24 @@ jobs:
           target.write_text(json.dumps(handoff,indent=2,sort_keys=True,allow_nan=False)+'\n',encoding='utf-8')
           assert json.loads(target.read_text())==handoff
           print('VISUAL28_NATIVE_HANDOFF '+json.dumps({'status':handoff['status'],'candidate_count':handoff['candidate_count'],'shared_parser_verified':handoff['shared_parser_verified'],'receipt_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'production_authorized':False},sort_keys=True))
+          # Export only the already-public current macro file, never the extended Visual 28 history.
+          export=Path('/tmp/fx-visual28-public-macro');export.mkdir(parents=True,exist_ok=True)
+          (export/'MACRO_SERIES.json').write_bytes(live_raw)
+          export_receipt={'schema':'FX_QUANT_PUBLIC_MACRO_TRANSFER_V1','commit':live_commit,'git_blob_sha1':live_blob,'sha256':hashlib.sha256(live_raw).hexdigest(),'bytes':len(live_raw),'series':sum(map(len,live.values())),'observations':sum(len(x['dates']) for ls in live.values() for x in ls),'production_writes':0}
+          (export/'transfer-receipt.json').write_text(json.dumps(export_receipt,indent=2,sort_keys=True)+'\n')
+          print('VISUAL28_PUBLIC_MACRO_TRANSFER '+json.dumps(export_receipt,sort_keys=True))
           PY
       - name: Retain native BLS candidate receipt
         uses: actions/upload-artifact@v4
         with:
           name: visual28-native-bls-receipt-${{ github.run_id }}
           path: /tmp/fx-visual28-native-handoff/bls-candidate-receipt.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Export already-public macro snapshot for complete local reconciliation
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual28-public-macro-${{ github.run_id }}
+          path: /tmp/fx-visual28-public-macro/
           if-no-files-found: error
           retention-days: 7
