@@ -301,4 +301,33 @@ jobs:
           except (urllib.error.URLError,TimeoutError,ValueError,KeyError,TypeError,OSError) as exc:
            receipt['acquisition']='BLOCKED';receipt['reason']=str(exc)[:400]
           print('VISUAL28_NATIVE_BLS '+json.dumps(receipt,sort_keys=True))
+          # Reuse existing BLS parser and create a machine-readable handoff, never a site write.
+          import importlib.util
+          spec=importlib.util.spec_from_file_location('existing_bls_adapter',Path('validation/sources/us_bls_core_macro.py'))
+          adapter=importlib.util.module_from_spec(spec);spec.loader.exec_module(adapter)
+          handoff={'schema':'FX_QUANT_NATIVE_SOURCE_CANDIDATE_V1','site_baseline_sha256':receipt['site_sha256'],'source':'BLS','retrieved_utc':receipt['retrieved_utc'],'source_payload_sha256':receipt.get('payload_sha256'),'source_receipt':receipt,'production_authorized':False,'publication':'DISABLED','candidates':[],'shared_parser_verified':False}
+          if receipt['acquisition']=='SUCCESS':
+           for sid in contracts:
+            parsed={int(t.replace('-','')):v for t,v in adapter.parse_series(official,sid)}
+            assert parsed==found[sid], 'existing BLS parser disagreement'
+           handoff['shared_parser_verified']=True
+           for rr in receipt['results']:
+            if rr['status']!='SOURCE_OVERLAP_MATCH':continue
+            sid=rr['bls_series']
+            for k in rr['new_periods']:
+             handoff['candidates'].append({'currency':'USD','engine_series_id':rr['site_id'],'source_series_id':sid,'reference_period':f'{k//100:04d}-{k%100:02d}','value':found[sid][k],'frequency':'M','units':'index 1982-1984=100 seasonally adjusted','source_payload_sha256':receipt['payload_sha256'],'observed_at_utc':receipt['retrieved_utc'],'historical_pit_certified':False,'status':'REVIEW_ONLY'})
+          handoff['candidate_count']=len(handoff['candidates'])
+          handoff['status']='ACQUISITION_BLOCKED' if receipt['acquisition']!='SUCCESS' else 'RECONCILIATION_BLOCKED' if any(r['status']!='SOURCE_OVERLAP_MATCH' for r in receipt['results']) else 'NEW_DATA_REVIEW_ONLY' if handoff['candidates'] else 'NO_NEW_OBSERVATIONS'
+          outdir=Path('/tmp/fx-visual28-native-handoff');outdir.mkdir(parents=True,exist_ok=True)
+          target=outdir/'bls-candidate-receipt.json'
+          target.write_text(json.dumps(handoff,indent=2,sort_keys=True,allow_nan=False)+'\n',encoding='utf-8')
+          assert json.loads(target.read_text())==handoff
+          print('VISUAL28_NATIVE_HANDOFF '+json.dumps({'status':handoff['status'],'candidate_count':handoff['candidate_count'],'shared_parser_verified':handoff['shared_parser_verified'],'receipt_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'production_authorized':False},sort_keys=True))
           PY
+      - name: Retain native BLS candidate receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual28-native-bls-receipt-${{ github.run_id }}
+          path: /tmp/fx-visual28-native-handoff/bls-candidate-receipt.json
+          if-no-files-found: error
+          retention-days: 7
