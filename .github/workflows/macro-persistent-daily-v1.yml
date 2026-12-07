@@ -1789,7 +1789,7 @@ jobs:
           if-no-files-found: warn
 
   us-market-source-proof:
-    if: github.event_name == 'pull_request' && github.head_ref == 'fix/us-weekly-daily-macro-batch-20261126'
+    if: github.event_name == 'pull_request' && (github.head_ref == 'fix/us-weekly-daily-macro-batch-20261126' || github.head_ref == 'fix/us-kim-wright-term-premium-20261207')
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     permissions:
@@ -1809,7 +1809,10 @@ jobs:
           import json
           d=json.load(open('/tmp/us-market-proof/receipt.json'))
           for r in d['series']: print(r)
-          assert len(d['series'])==13
+          assert len(d['series'])==14
+          term=next(r for r in d['series'] if r['id']=='US_THREEFYTP10_history_THREEFYTP10')
+          assert term['status'] in ('READY','NO_CHANGE'),term
+          assert term['after']>='2026-11-27',term
           # Prove each verified row and require meaningful real-source coverage;
           # independent withheld rows are explicit, never promoted.
           approved=[r for r in d['series'] if r['status'] in ('READY','NO_CHANGE')]
@@ -2500,7 +2503,7 @@ jobs:
           python - <<'PY'
           import json
           j=json.load(open('/tmp/macro-persistent/us-market-revised-receipt.json'))
-          assert len(j['series'])==13 and j['first_release_PIT_certified'] is False and j['affects_fx_core'] is False
+          assert len(j['series'])==14 and j['first_release_PIT_certified'] is False and j['affects_fx_core'] is False
           for row in j['series']:
               if row['status']=='WITHHELD': print('::warning::US daily/weekly '+row['id']+' '+row['reason'])
           PY
