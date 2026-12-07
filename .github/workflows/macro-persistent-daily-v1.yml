@@ -276,6 +276,23 @@ jobs:
           set -euo pipefail
           python -m validation.macro.probe_gbp_dmp_vintage_drift_v1 | tee /tmp/dmp-vintage-drift.json
           git diff --exit-code -- live_data payload
+          python -m unittest validation.macro.test_prepare_gbp_boe_dmp_v1 -v
+          python -m validation.macro.prepare_gbp_boe_dmp_v1 --candidate /tmp/dmp-reviewed/candidate.json --receipt /tmp/dmp-reviewed/receipt.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/dmp-reviewed/receipt.json'))
+          assert len(r['series'])==7 and all(s['status']=='READY' and s['after']=='2026-11' for s in r['series']),r
+          old=json.load(open('live_data/sections/MACRO_SERIES.json'))
+          new=json.load(open('/tmp/dmp-reviewed/candidate.json'))
+          from validation.macro.prepare_gbp_boe_dmp_v1 import CONFIG
+          changed={(c,a['id']) for c in old for a,b in zip(old[c],new[c]) if a!=b}
+          assert changed=={('GBP',i) for i in CONFIG},changed
+          PY
+          python validation/update_live_direct_section.py --section MACRO_SERIES --replacement /tmp/dmp-reviewed/candidate.json --apply
+          python validation/build_live_manifest_v2.py --write live_data/manifest.v2.json
+          python validation/check_live_update_contract.py
+          python validation/rebuild_live_data_runtime.py --verify-only
+          git diff --exit-code -- live_data/sections/D.json
       - uses: actions/upload-artifact@v4
         with:
           name: dmp-vintage-drift

@@ -1,7 +1,7 @@
 import unittest,io
 from datetime import datetime,timezone
 from openpyxl import Workbook
-from validation.macro.prepare_gbp_boe_dmp_v1 import CONFIG,observations,prepare_row,discover
+from validation.macro.prepare_gbp_boe_dmp_v1 import CONFIG,observations,prepare_row,discover,REVIEWED_TRANSITION
 NOW=datetime(2026,11,26,tzinfo=timezone.utc)
 def fixture():
     w=Workbook();w.remove(w.active)
@@ -27,6 +27,26 @@ class Tests(unittest.TestCase):
             self.assertEqual(prepare_row(row,key,obs,"2026-10","url","hash",NOW)["status"],"NO_CHANGE")
             broken=obs.copy();broken[ds[0]]+=5
             with self.assertRaises(ValueError):prepare_row(row,key,broken,"2026-10","url","hash",NOW)
+    def test_reviewed_revision_requires_exact_two_vintage_evidence(self):
+        t=REVIEWED_TRANSITION
+        key=next(k for k in CONFIG if k.endswith("EmploymentExpected"))
+        old=observations(fixture(),key,"2026-10")
+        ds=sorted(old);dates=[datetime.strptime(d,"%Y-%m").strftime("%b-%y") for d in ds];vs=[old[d] for d in ds]
+        row=dict(id=key,source_file="UK_BOE_DMP_LEAD_INDICATORS_history.csv",dates=dates,values=vs,last_date=dates[-1],last_value=vs[-1],
+                 current_vintage_provenance={"source_workbook_sha256":t["previous_sha256"],"source_url":t["previous_url"]})
+        from copy import deepcopy
+        new={d:v+.2 for d,v in old.items()};new["2026-11"]=-.139
+        evidence=(t["previous_period"],t["previous_url"],t["previous_sha256"],old)
+        now=datetime(2026,12,7,tzinfo=timezone.utc)
+        for bad in (None,(*evidence[:3],dict(old,**{ds[0]:99})),(evidence[0],evidence[1],"bad",old)):
+            with self.assertRaises(ValueError):prepare_row(deepcopy(row),key,new,t["period"],t["url"],t["sha256"],now,bad)
+        with self.assertRaises(ValueError):prepare_row(deepcopy(row),key,new,t["period"],t["url"],"bad",now,evidence)
+        out=deepcopy(row);r=prepare_row(out,key,new,t["period"],t["url"],t["sha256"],now,evidence)
+        self.assertEqual(r["status"],"READY")
+        self.assertEqual(out["last_value"],-.139)
+        self.assertEqual(len(out["reviewed_dmp_vintage_transitions"][0]["revisions"]),len(old))
+        self.assertEqual(prepare_row(out,key,new,t["period"],t["url"],t["sha256"],now,evidence)["status"],"NO_CHANGE")
+        self.assertEqual(len(out["reviewed_dmp_vintage_transitions"]),1)
     def test_discovery(self):
         b=io.BytesIO();fixture().save(b)
         def fetch(url):
