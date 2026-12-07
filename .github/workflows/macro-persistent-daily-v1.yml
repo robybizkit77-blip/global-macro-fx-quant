@@ -1586,6 +1586,9 @@ jobs:
       - name: Verify BLS transient transport quarantine and PIT fail-closed rules (offline)
         run: python -m unittest validation.test_us_bls_transport_withheld_v1 -v
 
+      - name: Verify ABS unemployment precision guard and actual handoff schema (offline)
+        run: python -m unittest validation.macro.test_aud_unemployment_precision_guard_v1 -v
+
       - name: Verify SNB transient transport retry without weakening source guards
         run: python -m unittest validation.test_snb_core_transport_retry_v1 -v
 
@@ -1720,6 +1723,11 @@ jobs:
               same_series=math.isclose(series_value,canonical_series,rel_tol=0.0,abs_tol=1e-12)
               same_heat=math.isclose(heat_value,canonical_heat,rel_tol=0.0,abs_tol=1e-12)
               status='NO_UPDATE_CANONICAL_MATCH' if same_series and same_heat else 'ACTIONABLE'
+              if status=='ACTIONABLE' and '$key'=='AUD_labour':
+                  from validation.macro.aud_unemployment_precision_guard_v1 import rounded_match
+                  receipt=json.load(open('$work/adapter-audit.json'))
+                  if rounded_match(candidate,row,heat['currencies']['$ccy']['$dim'],receipt):
+                      status='NO_UPDATE_OFFICIAL_ROUNDED_MATCH_RETAIN_PRECISION'
           else:
               status='ACTIONABLE'
           receipt={
