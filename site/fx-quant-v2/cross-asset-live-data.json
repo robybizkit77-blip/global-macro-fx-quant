@@ -859,16 +859,12 @@
       "no_core_or_backtest_effect": true
     },
     "IG_OAS": {
-      "date": "2026-12-03",
-      "previous_date": "2026-12-02",
-      "value": 0.93,
-      "previous": 0.94,
-      "change_1d_pct": -1.0638,
+      "date": "2026-12-04",
+      "previous_date": "2026-12-03",
+      "value": 0.94,
+      "previous": 0.93,
+      "change_1d_pct": 1.0753,
       "history": [
-        [
-          "2026-07-17",
-          0.79
-        ],
         [
           "2026-07-20",
           0.78
@@ -1264,6 +1260,10 @@
         [
           "2026-12-03",
           0.93
+        ],
+        [
+          "2026-12-04",
+          0.94
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -1272,21 +1272,17 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 4,
+      "source_age_calendar_days": 3,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "HY_OAS": {
-      "date": "2026-12-03",
-      "previous_date": "2026-12-02",
-      "value": 3.48,
+      "date": "2026-12-04",
+      "previous_date": "2026-12-03",
+      "value": 3.55,
       "previous": 3.48,
-      "change_1d_pct": 0.0,
+      "change_1d_pct": 2.0115,
       "history": [
-        [
-          "2026-07-17",
-          2.73
-        ],
         [
           "2026-07-20",
           2.69
@@ -1682,6 +1678,10 @@
         [
           "2026-12-03",
           3.48
+        ],
+        [
+          "2026-12-04",
+          3.55
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -1690,7 +1690,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 4,
+      "source_age_calendar_days": 3,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
