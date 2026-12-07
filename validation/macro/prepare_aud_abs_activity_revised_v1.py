@@ -28,7 +28,24 @@ def locate(html,url,heading):
     need(len(links)==1 and urlparse(links[0]).scheme=="https" and urlparse(links[0]).hostname=="www.abs.gov.au","ABS workbook link not unique/official")
     return links[0]
 def text(x):return str(x or "").strip()
-def parse_book(raw,kind,old,latest):
+SPENDING_TRANSITION={"id":"A130200584T","previous_period":"2026-09","period":"2026-10",
+ "previous_url":"https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/sep-2026/5682001.xlsx",
+ "previous_sha256":"fe060a72b7acb72b888a70b3afedf42cfbf52e6b169ab46163433ffb19600750",
+ "url":"https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/oct-2026/5682001.xlsx",
+ "sha256":"1f77fbb4c55c54882ce271eaf84c9f8200c64577444c3090bc11eb8ab4ca4f49",
+ "title":"Household spending ;  Total (Household Spending Categories) ;  Australia ;  Current Price ;"}
+def reviewed_spending(row,old,latest,link,raw,book_fetch):
+    t=SPENDING_TRANSITION
+    p=row.get("current_vintage_provenance",{})
+    if (latest,link,sha256(raw).hexdigest())!=(t["period"],t["url"],t["sha256"]):return False
+    if (max(old),p.get("source_series_id"),p.get("source_url"),p.get("source_xlsx_sha256"))!=(t["previous_period"],t["id"],t["previous_url"],t["previous_sha256"]):return False
+    previous=book_fetch(t["previous_url"])
+    need(sha256(previous).hexdigest()==t["previous_sha256"],"reviewed previous ABS workbook changed")
+    sid,title,unit,ds,vs,med,mx=parse_book(previous,"spending",old,t["previous_period"])
+    need(sid==t["id"] and title==t["title"] and unit=="$ millions" and dict(zip(ds,vs))==old,"ABS prior vintage not exact")
+    return True
+
+def parse_book(raw,kind,old,latest,reviewed=False):
     book=load_workbook(io.BytesIO(raw),read_only=True,data_only=True)
     candidates=[];diagnostics=[]
     try:
@@ -68,7 +85,7 @@ def parse_book(raw,kind,old,latest):
                     if any(not 0<v<100 for v in obs.values()):continue
                     absolute=[abs(obs[d]-v) for d,v in old.items()]
                     accepted=len(absolute)>=24 and statistics.median(absolute)<=.15 and max(absolute)<=.5
-                else:accepted=med<=.005 and mx<=.025
+                else:accepted=(med<=.005 and mx<=.025) or (kind=="spending" and reviewed and ident==SPENDING_TRANSITION["id"] and title==SPENDING_TRANSITION["title"] and unit=="$ millions")
                 if accepted:candidates.append((ident,title,unit,obs,med,mx))
     finally:book.close()
     need(len(candidates)==1,"ABS exact history column not uniquely identified: "+str(diagnostics[:20]))
@@ -87,7 +104,14 @@ def prepare(current,*,now,html_fetch=fetch_text,book_fetch=fetch_bytes):
             old=dict(zip([str(d)[:7] for d in ds0] if kind=="unemployment" else ds0,vs0));need(len(old)==len(ds0),"duplicate local periods");html=html_fetch(url);y,m=parse_reference_period(text_from_html(html));latest=f"{y:04d}-{m:02d}"
             need(latest<now.strftime("%Y-%m") and latest>=max(old),"unclosed or regressed source month")
             link=locate(html,url,heading);raw=book_fetch(link);need(0<len(raw)<=10_000_000,"unexpected workbook size")
-            sid,title,srcunit,ds,vs,med,mx=parse_book(raw,kind,old,latest)
+            reviewed=kind=="spending" and reviewed_spending(row,old,latest,link,raw,book_fetch)
+            sid,title,srcunit,ds,vs,med,mx=parse_book(raw,kind,old,latest,reviewed)
+            if reviewed:
+                revisions=[{"period":d,"old":v,"new":dict(zip(ds,vs))[d]} for d,v in sorted(old.items()) if v!=dict(zip(ds,vs))[d]]
+                archive=copy.deepcopy(row.get("reviewed_abs_spending_transitions",[]))
+                need(not any(x["period"]==latest for x in archive),"duplicate ABS reviewed transition")
+                archive.append({**SPENDING_TRANSITION,"revisions":revisions,"historical_overlap":len(old),"prior_provenance":copy.deepcopy(row.get("current_vintage_provenance",{})),"first_release_PIT_certified":False})
+                row["reviewed_abs_spending_transitions"]=archive
             if kind=="unemployment":
                 headline=parse_labour_unemployment(text_from_html(html),y,m)
                 need(abs(vs[-1]-headline)<=.05000001,"ABS headline and workbook mismatch")
