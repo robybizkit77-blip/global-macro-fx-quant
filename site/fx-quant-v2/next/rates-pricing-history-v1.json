@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_NEXT_G8_PRICING_HISTORY_V1",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "eligible_for_fx_engine": false,
   "eligible_for_backtests_as_official_ois": false,
   "official_ois_created": false,
@@ -230,6 +230,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-30T11:45:22.225159Z"
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 4.315,
+            "contract": "ZQG2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ],
         "6m": [
@@ -432,6 +440,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-30T11:45:22.225159Z"
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 4.565,
+            "contract": "ZQK2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ],
         "12m": [
@@ -650,26 +666,34 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-27T22:03:48.025282Z"
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 4.675,
+            "contract": "ZQX2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ]
       },
-      "latest_date": "2026-11-30",
-      "observed_dates": 28,
+      "latest_date": "2026-12-07",
+      "observed_dates": 30,
       "derived_reference_points": 0,
       "estimated_roll_momentum": {
         "20": {
-          "from": "2026-11-02",
-          "to": "2026-11-30",
+          "from": "2026-11-09",
+          "to": "2026-12-07",
           "roll_date": "2026-11-18",
           "old_contract": "ZQJ2027",
           "new_contract": "ZQK2027",
-          "start_rate": 4.28,
+          "start_rate": 4.27,
           "old_roll_rate": 4.495,
           "new_roll_rate": 4.55,
-          "end_rate": 4.525,
-          "old_move_bp": 21.5,
-          "new_move_bp": -2.5,
-          "change_bp": 19.0,
+          "end_rate": 4.565,
+          "old_move_bp": 22.5,
+          "new_move_bp": 1.5,
+          "change_bp": 24.0,
           "capture_gap_hours": 4.804,
           "old_capture_utc": "2026-11-18T21:50:30.443447Z",
           "new_capture_utc": "2026-11-19T02:38:45.888047Z",
@@ -916,6 +940,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-28T21:00:27.699806Z"
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 2.6925,
+            "contract": "FST3Z2026",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ],
         "6m": [
@@ -1150,6 +1182,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-28T10:14:21.746439Z"
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 2.8675,
+            "contract": "FST3H2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ],
         "12m": [
@@ -1360,11 +1400,19 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-30T18:23:27.066633Z"
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 3.0025,
+            "contract": "FST3U2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ]
       },
-      "latest_date": "2026-11-30",
-      "observed_dates": 32,
+      "latest_date": "2026-12-04",
+      "observed_dates": 33,
       "derived_reference_points": 0
     },
     "GBP": {
@@ -1575,6 +1623,13 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 4.3872,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ],
         "6m": [
@@ -1777,6 +1832,13 @@
           {
             "date": "2026-11-27",
             "rate": 4.6452,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 4.654,
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
@@ -1985,11 +2047,18 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 4.873,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-11-27",
-      "observed_dates": 29,
+      "latest_date": "2026-12-04",
+      "observed_dates": 30,
       "derived_reference_points": 0
     },
     "JPY": {
@@ -2193,6 +2262,13 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 1.471,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ],
         "6m": [
@@ -2388,6 +2464,13 @@
           {
             "date": "2026-11-30",
             "rate": 1.605,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 1.665,
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
@@ -2589,11 +2672,18 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 1.852,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-11-30",
-      "observed_dates": 28,
+      "latest_date": "2026-12-07",
+      "observed_dates": 29,
       "derived_reference_points": 0
     },
     "CHF": {
@@ -2825,6 +2915,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-30T19:31:20.759844Z"
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 0.18,
+            "contract": "SA3H2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ],
         "6m": [
@@ -3035,6 +3133,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-30T18:23:27.066633Z"
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 0.37,
+            "contract": "SA3M2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ],
         "12m": [
@@ -3245,11 +3351,19 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-11-30T18:23:27.066633Z"
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 0.585,
+            "contract": "SA3Z2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-07T17:10:48.111113Z"
           }
         ]
       },
-      "latest_date": "2026-11-30",
-      "observed_dates": 30,
+      "latest_date": "2026-12-04",
+      "observed_dates": 31,
       "derived_reference_points": 0
     },
     "AUD": {
@@ -3474,6 +3588,13 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 4.845,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ],
         "6m": [
@@ -3690,6 +3811,13 @@
           {
             "date": "2026-11-30",
             "rate": 4.835,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 4.845,
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
@@ -3912,11 +4040,18 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 4.605,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-11-30",
-      "observed_dates": 31,
+      "latest_date": "2026-12-04",
+      "observed_dates": 32,
       "derived_reference_points": 0
     },
     "NZD": {
@@ -4004,6 +4139,14 @@
             "expiration": "2027-03-10",
             "source_class": "BANK_BILL_PROXY",
             "derived": false
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 3.55,
+            "contract": "Mar 2027",
+            "expiration": "2027-03-10",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
           }
         ],
         "6m": [
@@ -4082,6 +4225,14 @@
           {
             "date": "2026-11-30",
             "rate": 3.73,
+            "contract": "Jun 2027",
+            "expiration": "2027-06-16",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 3.77,
             "contract": "Jun 2027",
             "expiration": "2027-06-16",
             "source_class": "BANK_BILL_PROXY",
@@ -4168,22 +4319,37 @@
             "expiration": "2027-12-15",
             "source_class": "BANK_BILL_PROXY",
             "derived": false
+          },
+          {
+            "date": "2026-12-03",
+            "rate": 3.94,
+            "contract": "Dec 2027",
+            "source_class": "BANK_BILL_PROXY_DELTA_REFERENCE",
+            "derived": true
+          },
+          {
+            "date": "2026-12-04",
+            "rate": 3.95,
+            "contract": "Dec 2027",
+            "expiration": "2027-12-15",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-11-30",
-      "observed_dates": 10,
-      "derived_reference_points": 0,
+      "latest_date": "2026-12-04",
+      "observed_dates": 11,
+      "derived_reference_points": 1,
       "fixed_contract_20d": {
-        "from": "2026-11-02",
-        "to": "2026-11-30",
+        "from": "2026-11-06",
+        "to": "2026-12-04",
         "contract": "Jun 2027",
         "expiration": "2027-06-16",
-        "reference_rate": 3.89,
-        "current_rate": 3.73,
-        "change_bp": -16.0,
-        "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261102ZFT.htm",
-        "source_sha256": "d58b14d0406c1685ea337cbe43918a0b6ad31eb93314f1495241bc6c6ba60c5f",
+        "reference_rate": 3.65,
+        "current_rate": 3.77,
+        "change_bp": 12.0,
+        "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261106ZFT.htm",
+        "source_sha256": "60aac367e6ab62e24fa3a79d32e0a9fcb1fdd803773b26947970da99f8aa7966",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
