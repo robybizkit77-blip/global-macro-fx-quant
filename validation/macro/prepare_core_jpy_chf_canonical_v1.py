@@ -3,18 +3,74 @@ import argparse,copy,json,math
 from datetime import datetime,timezone
 from hashlib import sha256
 from pathlib import Path
+import re
+from urllib.request import Request,urlopen
+from urllib.parse import urljoin,urlsplit
+from html.parser import HTMLParser
 from validation.macro.prepare_chf_snb_revised_v1 import SOURCE,need
 from validation.macro.collect_g8_semaphore_gaps_v1 import JP_CORE_URL,CH_CORE_URL,parse_jp_core,parse_ch_core,fetch_issuer
 CONFIG={
  "JP_CPI_CORE_YOY_history_value":("JPY",JP_CORE_URL,parse_jp_core,"ESTAT_JP_2025_CORE_0161_YOY"),
  "CH_CPI_CORE1_YOY_history_value":("CHF",CH_CORE_URL,parse_ch_core,"FSO_LIK25B25_CORE1_YOY"),
 }
+FSO_SEED="https://statistik.admin.ch/en/asset/36970583"
+FSO_TITLE="CPI (december 2025=100), detailed results since 1982, structure of basket 2025, including additional classifications. [LIK25B25]"
+class AssetPage(HTMLParser):
+    def __init__(self):
+        super().__init__();self.links=[];self.href=None;self.parts=[];self.text=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=="a":
+            self.href=dict(attrs).get("href");self.parts=[]
+    def handle_data(self,data):
+        self.text.append(data)
+        if self.href:self.parts.append(data)
+    def handle_endtag(self,tag):
+        if tag=="a" and self.href:
+            self.links.append((self.href," ".join(" ".join(self.parts).split())))
+            self.href=None
+def fso_fetch(url):
+    u=urlsplit(url)
+    need(u.scheme=="https" and ((u.hostname=="statistik.admin.ch" and re.fullmatch(r"/en/asset/\d+",u.path)) or
+         (u.hostname=="dam-api.bfs.admin.ch" and re.fullmatch(r"/hub/api/dam/assets/\d+/master",u.path))) and not u.query and not u.fragment,
+         "unregistered FSO URL")
+    with urlopen(Request(url,headers={"User-Agent":"GMFQ-Economic-Research/1.0"}),timeout=40) as r:
+        need(r.geturl()==url,"FSO redirect")
+        raw=r.read(15_000_001)
+    need(0<len(raw)<=15_000_000,"FSO size guard")
+    return raw
+def discover_fso_core(fetcher=fso_fetch):
+    page=FSO_SEED;seen=set()
+    for _ in range(24):
+        need(page not in seen,"FSO asset cycle");seen.add(page)
+        h=AssetPage();h.feed(fetcher(page).decode("utf-8","replace"))
+        flat=" ".join(" ".join(h.text).split())
+        need(FSO_TITLE in flat and "su-e-05.02.66" in flat,"FSO dataset identity changed")
+        nexts=set()
+        for href,label in h.links:
+            target=urljoin(page,href)
+            if label==FSO_TITLE and re.fullmatch(r"https://statistik\.admin\.ch/en/asset/\d+",target) and target!=page:
+                nexts.add(target)
+        need(len(nexts)<=1,"ambiguous FSO newer edition")
+        if nexts:
+            page=nexts.pop();continue
+        need("newer version" not in flat.casefold(),"missing successor link")
+        ident=page.rsplit("/",1)[1]
+        url=f"https://dam-api.bfs.admin.ch/hub/api/dam/assets/{ident}/master"
+        downloads={urljoin(page,h) for h,t in h.links if re.match(r"^XLSX\b",t,re.I)}
+        need(downloads=={url},"FSO exact XLSX link not verified")
+        raw=fetcher(url);need(raw.startswith(b"PK"),"FSO file not XLSX")
+        return url,raw
+    raise ValueError("FSO edition chain too long")
 def prepare_row(row,ident,now,fetcher):
     ccy,url,parser,code=CONFIG[ident]
     need(row["id"]==ident and row["source_file"]==ident.removesuffix("_value")+".csv" and row["unit"]=="Percent YoY" and row["frequency"]=="M","wrong local identity")
     need(len(row["dates"])==len(row["values"])>=36 and row["last_date"]==row["dates"][-1] and row["last_value"]==row["values"][-1],"invalid local history")
     old=dict(zip(row["dates"],row["values"]));need(len(old)==len(row["dates"]),"duplicate legacy month")
-    raw=fetcher(url);obs=dict(parser(raw,now.date()));ds=sorted(d for d in obs if d>=min(old))
+    if ident=="CH_CPI_CORE1_YOY_history_value" and fetcher is fetch_issuer:
+        url,raw=discover_fso_core()
+    else:
+        raw=fetcher(url)
+    obs=dict(parser(raw,now.date()));ds=sorted(d for d in obs if d>=min(old))
     need(set(old)<=set(ds) and ds[-1]>=max(old),"history coverage regression")
     ordinal=lambda d:int(d[:4])*12+int(d[5:7])
     need(all(ordinal(b)-ordinal(a)==1 for a,b in zip(ds,ds[1:])),"monthly gap")
