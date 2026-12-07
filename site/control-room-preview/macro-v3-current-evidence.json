@@ -268,29 +268,31 @@
       "FX_strength": null,
       "country_relative_rank": null,
       "growth": {
+        "historical_pit_training_vintages_certified": false,
         "is_growth_strength_score": false,
         "later_revisions_not_identical_to_first_release": true,
         "national_definitions_are_not_fully_cross_country_equivalent": true,
-        "nonannualized_qoq_descriptive_pct": 0.4,
+        "nonannualized_qoq_descriptive_pct": 0.3,
         "prior_documented_quarter": {
           "historical_pit_training_vintages_certified": false,
           "is_growth_strength_score": false,
           "later_revisions_not_identical_to_first_release": true,
-          "nonannualized_qoq_descriptive_pct": 0.3,
-          "publication_stage": "PRIOR_QUARTER_AS_REPORTED_IN_Q2_EDITION",
-          "publisher_release_day": "2026-09-02",
-          "publisher_source": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/jun-2026",
-          "reference_quarter": "2026Q1",
+          "national_definitions_are_not_fully_cross_country_equivalent": true,
+          "nonannualized_qoq_descriptive_pct": 0.5,
+          "publisher_release_day": "2026-12-02",
+          "publisher_source": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026",
+          "reference_quarter": "2026Q2",
           "reported_unit": "PERCENT_QOQ_SA_CHAIN_VOLUME",
-          "reported_value": 0.3,
-          "source_locator": "June quarter key figures, chain volume GDP, Dec 25–Mar 26 and Mar 26–Jun 26."
+          "reported_value": 0.5
         },
         "prior_value_from_same_publisher_edition": true,
-        "publisher_release_day": "2026-09-02",
-        "publisher_source": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/jun-2026",
-        "reference_quarter": "2026Q2",
+        "publication_stage": "QUARTERLY_NATIONAL_ACCOUNTS",
+        "publisher_release_day": "2026-12-02",
+        "publisher_source": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026",
+        "reference_quarter": "2026Q3",
         "reported_unit": "PERCENT_QOQ_SA_CHAIN_VOLUME",
-        "reported_value": 0.4
+        "reported_value": 0.3,
+        "source_first_observed_at_utc": "2026-12-07T17:35:25.859695+00:00"
       },
       "inflation": {
         "change_direction": "UP",
@@ -1579,12 +1581,12 @@
       "base": "AUD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "AUD": 0.4,
+        "AUD": 0.3,
         "CAD": 0.5
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "AUD": "2026Q2",
+        "AUD": "2026Q3",
         "CAD": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -1620,12 +1622,12 @@
       "base": "AUD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "AUD": 0.4,
+        "AUD": 0.3,
         "CHF": 0.2
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "AUD": "2026Q2",
+        "AUD": "2026Q3",
         "CHF": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -1661,12 +1663,12 @@
       "base": "AUD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "AUD": 0.4,
+        "AUD": 0.3,
         "JPY": -0.0
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "AUD": "2026Q2",
+        "AUD": "2026Q3",
         "JPY": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -1702,12 +1704,12 @@
       "base": "AUD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "AUD": 0.4,
+        "AUD": 0.3,
         "NZD": 0.2
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "AUD": "2026Q2",
+        "AUD": "2026Q3",
         "NZD": "2026Q2"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -1743,12 +1745,12 @@
       "base": "AUD",
       "estimated_FX_expected_return": null,
       "growth": {
-        "AUD": 0.4,
+        "AUD": 0.3,
         "USD": 1.058088
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "AUD": "2026Q2",
+        "AUD": "2026Q3",
         "USD": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -1904,12 +1906,12 @@
       "base": "EUR",
       "estimated_FX_expected_return": null,
       "growth": {
-        "AUD": 0.4,
+        "AUD": 0.3,
         "EUR": 0.4
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "AUD": "2026Q2",
+        "AUD": "2026Q3",
         "EUR": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -2182,12 +2184,12 @@
       "base": "GBP",
       "estimated_FX_expected_return": null,
       "growth": {
-        "AUD": 0.4,
+        "AUD": 0.3,
         "GBP": 0.7
       },
       "growth_levels_not_comparable_as_relative_currency_strength": true,
       "growth_periods": {
-        "AUD": "2026Q2",
+        "AUD": "2026Q3",
         "GBP": "2026Q3"
       },
       "inflation_change_does_not_imply_hawkish_policy": true,
@@ -3547,24 +3549,24 @@
           "velocity_pp": 8.4
         },
         {
-          "acceleration_pp": -0.20855805510851022,
+          "acceleration_pp": 6.295319922891826,
           "change_interval": "MONTH",
           "frequency": "M",
           "horizon": "ROLLING_3M_OVER_PREVIOUS_3M",
           "label": "Nuove abitazioni autorizzate — destagionalizzate",
-          "level": 3218,
+          "level": 3168,
           "measurement": "QUANTITY",
-          "momentum_pct": -8.183066361556069,
+          "momentum_pct": -5.095357349258334,
           "pillar": "housing",
-          "previous_momentum_pct": -5.081150866838802,
+          "previous_momentum_pct": -8.341745434523261,
           "quality": "STATSNZ_CURRENT_REVISED_HISTORY_NOT_PIT",
-          "reference_period": "2026-09",
-          "released": "2026-11-03",
+          "reference_period": "2026-10",
+          "released": "2026-12-02",
           "series_id": "NZ_NEW_DWELLINGS_CONSENTED_SA",
           "source_series_id": "BLDM.SFTZ1100A1S",
-          "turning_point": "NONE",
+          "turning_point": "DOWN_TO_UP",
           "unit": "abitazioni (SA)",
-          "velocity_pp": -3.101915494717267
+          "velocity_pp": 3.246388085264927
         }
       ],
       "USD": [
@@ -3736,13 +3738,13 @@
     "writes_live_data": false
   },
   "sector_financial_status": "RESEARCH_ONLY",
-  "snapshot_content_sha256": "090bf78f0d12ecdaa5b0237fa8bf8ad4ba6efdea88206e633408f6f80ffc9fdc",
+  "snapshot_content_sha256": "937e94f92a5f5dade28388abae6ad0aabc799b3c28a450e618e5198886be73e1",
   "source_observation_periods_not_release_days": true,
-  "source_receipt_sha256": "0610413d1a273b1fafef4c884aff3cf32924757fc7ebe7055fbf76ebaf409a24",
+  "source_receipt_sha256": "8bcbbd4eaa1f05dffb10cf81f8b93cf9b4353ff328cf46aad038742ac5e0ffd1",
   "source_value_quality": "OBSERVED_REVISED_SERIES_AND_PUBLISHER_WEB_GDP",
   "status": "OBSERVED_ECONOMIC_CONTEXT_NOT_FX_SIGNAL",
   "summary": {
-    "GDP_later_quarter_official_releases": 6,
+    "GDP_later_quarter_official_releases": 7,
     "GDP_publishers_visible": 8,
     "currencies": 8,
     "economic_dimensions": 24,
