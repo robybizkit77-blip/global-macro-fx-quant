@@ -1,0 +1,71 @@
+name: Visual 28 isolated fingerprint audit
+on:
+  push:
+    branches:
+      - audit/visual28-fingerprint-20261207
+    paths:
+      - .github/workflows/visual28-fingerprint-audit.yml
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Screen complete pinned macro file against site fingerprints
+        run: |
+          python3 - <<'PY'
+          import base64,collections,datetime as dt,hashlib,json,math,re,struct
+          from pathlib import Path
+          p=Path('live_data/sections/MACRO_SERIES.json')
+          raw=p.read_bytes()
+          assert hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest()=='48d40ec9fe56c3a9a9b034d8a9d378d942eb967a'
+          b=base64.b64decode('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',validate=True)
+          assert hashlib.sha256(b).hexdigest()=='63460f95a0557ccd65a483e8c3d93e9faa53e4587aefb0d488aba6e22f2f1bc5'
+          expected={i:(f,h) for i,f,h in struct.iter_unpack('<IB8s',b)}
+          assert len(expected)==204
+          def ident(s):
+           h=2166136261
+           for x in s.encode('utf-16le'):h=((h^x)*16777619)&0xffffffff
+           return h
+          def period(t,f):
+           m=re.fullmatch(r'(\d{4})-?Q([1-4])',t)
+           if m:
+            if f!=2:raise ValueError(t)
+            return int(m[1])*10000+(int(m[2])*3-2)*100
+           m=re.fullmatch(r'(\d{4})-W(\d{2})',t)
+           if m:
+            if f!=4:raise ValueError(t)
+            return int(m[1])*10000+5000+int(m[2])
+           d=None
+           for fmt in ('%Y-%m-%d','%Y-%m','%Y/%m','%d/%m/%Y','%d %b %Y','%d-%b-%Y','%b-%y','%Y-%m-%dT%H:%M:%SZ'):
+            try:d=dt.datetime.strptime(t,fmt).date();break
+            except ValueError:pass
+           if d is None:raise ValueError(t)
+           y,m,day=d.year,d.month,d.day
+           if f==4:
+            w=d.isocalendar();return w.year*10000+5000+w.week
+           return y*10000+((m-1)//3*3+1 if f==2 else m)*100+(0 if f in (1,2) else day)
+          d=json.loads(raw);assert set(d)==set('USD EUR GBP JPY CHF CAD AUD NZD'.split())
+          counts=collections.Counter(); rows=[];seen=set();obs=0
+          for c,ls in d.items():
+           for x in ls:
+            i=ident(c+':'+x['id']);assert i not in seen and i in expected;seen.add(i)
+            dates=x['dates'];vs=x['values'];obs+=len(dates)
+            assert len(dates)==len(vs) and len(dates)==len(set(dates)) and all(type(v) in (float,int) and math.isfinite(v) for v in vs)
+            assert x['last_date']==dates[-1] and x['last_value']==vs[-1]
+            f,h=expected[i]; status='BLOCKED_SITE_MAPPING_OR_FORMAT'
+            if f:
+             try:
+              z=sorted((period(t,f),v) for t,v in zip(dates,vs))
+              if len(set(p for p,v in z))!=len(z):raise ValueError('normalized duplicate')
+              dig=hashlib.sha256(b''.join(struct.pack('<Id',p,v) for p,v in z)).digest()[:8]
+              status='FINGERPRINT_MATCH' if dig==h else 'WINDOW_DIFFERENCE_REVIEW'
+             except (ValueError,TypeError,OverflowError):status='BLOCKED_REPO_FORMAT'
+            counts[status]+=1;rows.append({'currency':c,'id':x['id'],'status':status})
+          assert seen==set(expected) and obs==15620
+          print('VISUAL28_SHADOW_FINGERPRINT '+json.dumps({'series':len(rows),'observations':obs,'counts':dict(counts),'rows':rows,'site_html_sha256':'8bdddc35489f00d00e0d7e91bef7595acb866ee5ba610eb501973db249e9059c','scope':'SCREENING_ONLY_NO_PROMOTION_NO_PUBLICATION'},sort_keys=True))
+          PY
