@@ -22,7 +22,7 @@ def number(x):
     try:return float(x)
     except (ValueError,TypeError):return None
 def extract(raw,start,end):
-    result={t:{} for t in TENORS}; names=[]
+    result={t:{} for t in TENORS}; origins={t:{} for t in TENORS}; names=[]
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         for name in z.namelist():
             if not name.lower().endswith(".xlsx") or "nominal" not in name.lower():continue
@@ -31,6 +31,7 @@ def extract(raw,start,end):
             try:
                 for ws in wb:
                     title=ws.title.lower()
+                    print(json.dumps({"workbook":name,"sheet":ws.title},sort_keys=True),flush=True)
                     if "spot" not in title or "forward" in title:continue
                     rows=iter(ws.iter_rows(values_only=True)); cols=None
                     for i,row in enumerate(rows):
@@ -47,8 +48,8 @@ def extract(raw,start,end):
                             v=number(row[j]) if j<len(row) else None
                             if v is None:continue
                             need(math.isfinite(v) and -5<=v<=25,"invalid yield")
-                            need(d not in result[t] or abs(result[t][d]-v)<=1e-8,"conflicting workbook values")
-                            result[t][d]=v
+                            need(d not in result[t] or abs(result[t][d]-v)<=1e-8,f"conflicting workbook values: {t}Y {d}: {result[t].get(d)} from {origins[t].get(d)} vs {v} from {(name,ws.title)}")
+                            result[t][d]=v; origins[t][d]=(name,ws.title)
                         seen+=1
                     if seen:names.append((name,ws.title,seen))
             finally:wb.close()
