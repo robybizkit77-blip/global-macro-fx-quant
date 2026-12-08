@@ -31097,7 +31097,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-26",
         "2026-11-27",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
         2.507,
@@ -31233,21 +31234,22 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.704,
         2.709,
         2.81,
-        2.783
+        2.783,
+        2.771
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-04",
-      "last_value": 2.783,
+      "last_date": "2026-12-07",
+      "last_value": 2.771,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-04",
-        "source_history_sha256": "a4ff3fc7034f241b28f0f2688992d66ea5c008475ff22064e29d400baf971b48",
-        "verified_overlap": 82,
-        "appended_count": 52,
+        "source_as_of": "2026-12-07",
+        "source_history_sha256": "4ddea9949f5601f9094ac60d0553195af8a00fcc9ddf7415452385c62bed2470",
+        "verified_overlap": 134,
+        "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
       }
@@ -31390,7 +31392,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-26",
         "2026-11-27",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
         1.385,
@@ -31526,21 +31529,22 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1.747,
         1.761,
         1.862,
-        1.852
+        1.852,
+        1.858
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-04",
-      "last_value": 1.852,
+      "last_date": "2026-12-07",
+      "last_value": 1.858,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-04",
-        "source_history_sha256": "5e62dd78ddd516495090a9e8720fa215df2e8983e8aae4be2500e80cabc376b2",
-        "verified_overlap": 82,
-        "appended_count": 52,
+        "source_as_of": "2026-12-07",
+        "source_history_sha256": "c36341693eb4f5b1f64791263913bde75f7fb157d27748d806c4b160ab1527a9",
+        "verified_overlap": 134,
+        "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
       }
