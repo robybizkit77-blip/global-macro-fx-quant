@@ -11053,7 +11053,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-03T00:00:00Z",
         "2026-12-04T00:00:00Z",
         "2026-12-05T00:00:00Z",
-        "2026-12-06T00:00:00Z"
+        "2026-12-06T00:00:00Z",
+        "2026-12-07T00:00:00Z"
       ],
       "values": [
         2198583.0,
@@ -11213,29 +11214,30 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2030588.0,
         2035702.0,
         2035702.0,
-        2035702.0
+        2035702.0,
+        2030279.0
       ],
       "unit": "EUR millions",
       "frequency": "D",
       "source_file": "EA_EXCESS_LIQUIDITY_history.csv",
-      "last_date": "2026-12-06T00:00:00Z",
-      "last_value": 2035702.0,
+      "last_date": "2026-12-07T00:00:00Z",
+      "last_value": 2030279.0,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/ILM/D.U2.C.EXLIQ.U2.EUR?format=csvdata&startPeriod=2026-07-02",
         "source_series_id": "ILM.D.U2.C.EXLIQ.U2.EUR",
-        "source_csv_sha256": "ba37947e2c160f1617e067b35e4acd40740cfb237ce4e2b56950aba2823419e3",
-        "historical_overlap_exact": 148,
+        "source_csv_sha256": "fda8fcc7cb5bfa226a2cc06c5c4046620a357737ed71871b3f485cee43573a6b",
+        "historical_overlap_exact": 158,
         "historical_overlap_audit": {
-          "count": 148,
-          "exact": 148,
+          "count": 158,
+          "exact": 158,
           "median_scaled_error": 0.0,
           "max_scaled_error": 0.0
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-07T17:56:37.290397+00:00"
+        "runner_first_seen_utc": "2026-12-08T12:09:19.027288+00:00"
       }
     },
     {
