@@ -12328,7 +12328,8 @@
         "2026-11-27",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
         2.7626046351,
@@ -12641,13 +12642,14 @@
         3.3050886662,
         3.3477785347,
         3.3089393307,
-        3.2650067122
+        3.2650067122,
+        3.2558559336
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_10Y_history.csv",
-      "last_date": "2026-12-04",
-      "last_value": 3.2650067122,
+      "last_date": "2026-12-07",
+      "last_value": 3.2558559336,
       "approved_ecb_macro_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -12841,7 +12843,7 @@
         "source": "ECB AAA Svensson spot curve",
         "source_section": "NATIVE_RATES_DATA",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
-        "source_as_of": "2026-12-04",
+        "source_as_of": "2026-12-07",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -13161,7 +13163,8 @@
         "2026-11-27",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
         1.9778896988,
@@ -13474,13 +13477,14 @@
         3.0156630567,
         3.0889124594,
         3.0441477283,
-        3.013650838
+        3.013650838,
+        3.0037438671
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_2Y_history.csv",
-      "last_date": "2026-12-04",
-      "last_value": 3.013650838,
+      "last_date": "2026-12-07",
+      "last_value": 3.0037438671,
       "approved_ecb_macro_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -13674,7 +13678,7 @@
         "source": "ECB AAA Svensson spot curve",
         "source_section": "NATIVE_RATES_DATA",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
-        "source_as_of": "2026-12-04",
+        "source_as_of": "2026-12-07",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
