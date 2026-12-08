@@ -245,7 +245,7 @@
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures"
     },
     "GBP": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -253,25 +253,25 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": -4.8,
-          "change_1w_bp": 1.7,
+          "change_1d_bp": -5.1,
+          "change_1w_bp": -2.7,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 87.3,
-          "rate": 4.873
+          "policy_delta_bp": 82.2,
+          "rate": 4.822
         },
         "3m": {
           "change_1d_bp": -0.2,
-          "change_1w_bp": 2.0,
+          "change_1w_bp": 1.6,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 38.7,
-          "rate": 4.3872
+          "policy_delta_bp": 38.5,
+          "rate": 4.3852
         },
         "6m": {
-          "change_1d_bp": -2.0,
-          "change_1w_bp": 0.9,
+          "change_1d_bp": -1.4,
+          "change_1w_bp": -0.8,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 65.4,
-          "rate": 4.654
+          "policy_delta_bp": 64.0,
+          "rate": 4.6396
         }
       },
       "official_status": "ACTIVE",
