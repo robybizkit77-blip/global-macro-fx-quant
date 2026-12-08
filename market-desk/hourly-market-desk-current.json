@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-08T05:00:11.026681Z",
-  "edition_time_rome": "2026-12-08 06:00",
-  "material_digest": "03496ebea60350e0ca3c42735516833598445bdd7ee097ff0378a4f25f881197",
+  "generated_at_utc": "2026-12-08T07:48:26.065343Z",
+  "edition_time_rome": "2026-12-08 08:48",
+  "material_digest": "690c6ad8fbb3cafa7dcce88b720ae00e84e5d956f0a2a26029ba92862fdd2c21",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in calo",
@@ -48,9 +48,21 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +0,53% al 8 dicembre. WTI −1,53% al 4 dicembre."
     },
     {
+      "headline": "Philip R. Lane: Interview with Le Monde",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "NEWS",
+      "published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "Statement by the Monetary Policy Board: Monetary Policy Decision",
       "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-08",
       "event_date": "2026-12-08",
       "market_area": "BANCHE CENTRALI",
@@ -70,18 +82,6 @@
         "https://www.eia.gov/todayinenergy/detail.php?id=68584"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "Natural gas generation set summer record as renewables gained market share",
-      "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-03",
-      "event_date": "2026-12-03",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68564"
-      ],
-      "evidence": ""
     }
   ],
   "desk_judgment": "Il 7 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno.",
@@ -95,15 +95,15 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68564",
       "https://www.eia.gov/todayinenergy/detail.php?id=68584",
       "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-07",
-      "rss_checked_at_utc": "2026-12-08T05:00:11.026681Z",
+      "rss_checked_at_utc": "2026-12-08T07:48:26.065343Z",
       "commodities": "2026-12-08"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-08T05:00:11.026681Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "03496ebea60350e0ca3c42735516833598445bdd7ee097ff0378a4f25f881197"
+    },
     {
       "generated_at_utc": "2026-12-08T02:10:36.384890Z",
       "headline": "Dollaro in calo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-03T07:16:06.870052Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "b4fae9c6d4e44a4a4e1c750dee99f5b40c6eb5278ee449f1684e79ebeb359a8d"
-    },
-    {
-      "generated_at_utc": "2026-12-03T03:56:54.970968Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "0fad6c6310b82c396c50b5747dda4fa2bbee6a84af1893632ebcde01b1ba0c82"
     }
   ]
 }
