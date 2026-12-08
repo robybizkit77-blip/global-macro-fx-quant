@@ -956,6 +956,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-07T17:10:48.111113Z"
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 2.6975,
+            "contract": "FST3Z2026",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-08T05:42:34.904937Z"
           }
         ],
         "6m": [
@@ -3643,6 +3651,13 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 4.845,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ],
         "6m": [
@@ -3866,6 +3881,13 @@
           {
             "date": "2026-12-04",
             "rate": 4.845,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 4.84,
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
@@ -4095,11 +4117,18 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-07",
+            "rate": 4.585,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-12-04",
-      "observed_dates": 32,
+      "latest_date": "2026-12-07",
+      "observed_dates": 33,
       "derived_reference_points": 0
     },
     "NZD": {
@@ -4414,7 +4443,7 @@
         "current_rate": 3.77,
         "change_bp": 9.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261109ZFT.htm",
-        "source_sha256": "697395e1421e609621480a20905eb82dafc6b847f5865e0c9d66d7538b9270c7",
+        "source_sha256": "ca4eacd8818f122a022f993d6459d32b8368700a76c972a61fde6dfebf07812b",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },

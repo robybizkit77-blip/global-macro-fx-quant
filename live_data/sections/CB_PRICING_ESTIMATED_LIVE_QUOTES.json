@@ -60,7 +60,7 @@
       "status": "LIVE_SECONDARY_READY"
     },
     "EUR": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "confidence_grade": "B",
       "freshness_status": "LIVE_OR_RECENT_SESSION",
       "horizons": {
@@ -79,17 +79,17 @@
           "symbol": "EUREX:FST3U2027"
         },
         "3m": {
-          "business_day_lag": 2,
+          "business_day_lag": 1,
           "contract": "FST3Z2026",
           "contract_description": "Dec 2026",
           "expiration": "2027-03-17",
-          "futures_price": 97.3075,
+          "futures_price": 97.3025,
           "mapping": "nearest dated listed contract expiry to today+90d; no interpolation",
-          "price_valid_until": "2026-12-04T22:17:24Z",
-          "quote_as_of": "2026-12-04",
+          "price_valid_until": "2026-12-07T22:30:01Z",
+          "quote_as_of": "2026-12-07",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 2.6925,
+          "rate": 2.6975,
           "symbol": "EUREX:FST3Z2026"
         },
         "6m": {
@@ -170,7 +170,7 @@
       "status": "LIVE_SECONDARY_READY"
     }
   },
-  "generated_at_utc": "2026-12-08T02:12:40.434721Z",
+  "generated_at_utc": "2026-12-08T05:42:34.904937Z",
   "governance": {
     "backtest_eligible_as_official_ois": false,
     "bias_effect": "NONE",
