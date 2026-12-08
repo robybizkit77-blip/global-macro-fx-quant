@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-08T15:37:59.062332Z",
-  "edition_time_rome": "2026-12-08 16:37",
-  "material_digest": "e0ab82b6204baa2ef15d9a122756df78ffd40cae63e6120a5c49ea44b5c94ebb",
+  "generated_at_utc": "2026-12-08T18:22:16.074249Z",
+  "edition_time_rome": "2026-12-08 19:22",
+  "material_digest": "844579ec843a40125cce7b740e4f50c857139a1ffb90826d58c297781c0758d8",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro in calo",
-  "lead": "Il 7 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno.",
+  "headline": "Dollaro in rialzo",
+  "lead": "Il 8 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno.",
   "news": [
     {
-      "headline": "Dollaro in calo",
-      "analysis": "Il 7 dicembre il dollaro ha ceduto contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "headline": "Dollaro in rialzo",
+      "analysis": "Il 8 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-07",
-      "event_date": "2026-12-07",
+      "published_date": "2026-12-08",
+      "event_date": "2026-12-08",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 7 dicembre, EUR/USD ha segnato +0,59% e USD/JPY −0,38%."
+      "evidence": "Al fixing BCE del 8 dicembre, EUR/USD ha segnato −0,17% e USD/JPY +0,14%."
     },
     {
       "headline": "Wall Street scende",
@@ -84,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 7 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno.",
+  "desk_judgment": "Il 8 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 8 dicembre l’oro sale e il WTI resta stabile.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -102,8 +102,8 @@
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-07",
-      "rss_checked_at_utc": "2026-12-08T15:37:59.062332Z",
+      "news": "2026-12-08",
+      "rss_checked_at_utc": "2026-12-08T18:22:16.074249Z",
       "commodities": "2026-12-08"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-08T15:37:59.062332Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "e0ab82b6204baa2ef15d9a122756df78ffd40cae63e6120a5c49ea44b5c94ebb"
+    },
     {
       "generated_at_utc": "2026-12-08T08:17:32.587959Z",
       "headline": "Dollaro in calo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-03T19:33:25.200942Z",
       "headline": "Dollaro misto",
       "material_digest": "1d2416a9e28214bcbd1bb795afdaef7fd33925e314159e8438e28de2d66f3f16"
-    },
-    {
-      "generated_at_utc": "2026-12-03T18:09:20.303214Z",
-      "headline": "Dollaro misto",
-      "material_digest": "3204718087ccc50df72fab197522aff02e56a6e2349c5ec99bc4ad74b8256e0a"
     }
   ]
 }
