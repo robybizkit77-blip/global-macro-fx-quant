@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-07T22:58:28.007300Z",
-  "edition_time_rome": "2026-12-07 23:58",
-  "material_digest": "979a1a41eee88995842127739812aea4dc306aed7a149cb0e64259a3143039ad",
+  "generated_at_utc": "2026-12-08T02:10:36.384890Z",
+  "edition_time_rome": "2026-12-08 03:10",
+  "material_digest": "461d7d8a4035cf8d9d537327b3b9926e4ef946d493543d5698a4ac2e48865215",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in calo",
@@ -74,10 +74,10 @@
     }
   ],
   "desk_judgment": "Il 7 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 4 dicembre, il Nasdaq Composite ha perso terreno e il premio sul debito più rischioso è salito.",
-  "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
+  "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 4 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
-  "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
+  "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
@@ -92,7 +92,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-07",
-      "rss_checked_at_utc": "2026-12-07T22:58:28.007300Z",
+      "rss_checked_at_utc": "2026-12-08T02:10:36.384890Z",
       "commodities": "2026-12-04"
     },
     "no_paid_api": true,
@@ -100,6 +100,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-07T22:58:28.007300Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "979a1a41eee88995842127739812aea4dc306aed7a149cb0e64259a3143039ad"
+    },
     {
       "generated_at_utc": "2026-12-07T21:02:27.872593Z",
       "headline": "Dollaro in calo",
@@ -214,11 +219,6 @@
       "generated_at_utc": "2026-12-02T23:04:27.483504Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "c2d9ea0ebdcf44136ded35bb0c919b9d4deff9edc1a3896b956ce08c8a79b8ad"
-    },
-    {
-      "generated_at_utc": "2026-12-02T19:18:07.596280Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "79e199192220f01b81a9ca1dd4aa1e2f662e6c91f87d2ddd566c2c6e8b40b789"
     }
   ]
 }
