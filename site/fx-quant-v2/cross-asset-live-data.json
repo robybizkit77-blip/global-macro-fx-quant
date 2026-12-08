@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_FXV2_CROSS_ASSET_SOURCE_OVERLAY_V1",
   "status": "SEVEN_STREAMS_VERIFIED",
-  "collected_on": "2026-12-07",
+  "collected_on": "2026-12-08",
   "attempted_sources": [
     "DJIA",
     "SX5E",
@@ -23,20 +23,12 @@
   "source_errors": {},
   "streams": {
     "SP500": {
-      "date": "2026-12-03",
-      "previous_date": "2026-12-02",
-      "value": 7405.98,
-      "previous": 7401.26,
-      "change_1d_pct": 0.0638,
+      "date": "2026-12-07",
+      "previous_date": "2026-12-04",
+      "value": 7222.54,
+      "previous": 7297.07,
+      "change_1d_pct": -1.0214,
       "history": [
-        [
-          "2026-07-15",
-          7572.4
-        ],
-        [
-          "2026-07-16",
-          7533.77
-        ],
         [
           "2026-07-17",
           7457.69
@@ -428,6 +420,14 @@
         [
           "2026-12-03",
           7405.98
+        ],
+        [
+          "2026-12-04",
+          7297.07
+        ],
+        [
+          "2026-12-07",
+          7222.54
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -436,21 +436,17 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 4,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "NASDAQCOM": {
-      "date": "2026-12-04",
-      "previous_date": "2026-12-03",
-      "value": 24186.78,
-      "previous": 24773.02,
-      "change_1d_pct": -2.3664,
+      "date": "2026-12-07",
+      "previous_date": "2026-12-04",
+      "value": 23826.04,
+      "previous": 24186.78,
+      "change_1d_pct": -1.4915,
       "history": [
-        [
-          "2026-07-16",
-          25881.95
-        ],
         [
           "2026-07-17",
           25520.24
@@ -846,6 +842,10 @@
         [
           "2026-12-04",
           24186.78
+        ],
+        [
+          "2026-12-07",
+          23826.04
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -854,7 +854,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 3,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -1272,7 +1272,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 3,
+      "source_age_calendar_days": 4,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -1690,21 +1690,17 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 3,
+      "source_age_calendar_days": 4,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "VIX": {
-      "date": "2026-12-04",
-      "previous_date": "2026-12-03",
-      "value": 21.67,
-      "previous": 18.46,
-      "change_1d_pct": 17.3889,
+      "date": "2026-12-07",
+      "previous_date": "2026-12-04",
+      "value": 23.26,
+      "previous": 21.67,
+      "change_1d_pct": 7.3373,
       "history": [
-        [
-          "2026-07-20",
-          18.65
-        ],
         [
           "2026-07-21",
           17.05
@@ -2100,6 +2096,10 @@
         [
           "2026-12-04",
           21.67
+        ],
+        [
+          "2026-12-07",
+          23.26
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2108,21 +2108,17 @@
       "kind": "VOLATILITY_INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 3,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "DJIA": {
-      "date": "2026-12-04",
-      "previous_date": "2026-12-03",
-      "value": 50760.79,
-      "previous": 51156.87,
-      "change_1d_pct": -0.7742,
+      "date": "2026-12-07",
+      "previous_date": "2026-12-04",
+      "value": 50420.61,
+      "previous": 50760.79,
+      "change_1d_pct": -0.6702,
       "history": [
-        [
-          "2026-07-16",
-          52552.97
-        ],
         [
           "2026-07-17",
           52146.42
@@ -2518,6 +2514,10 @@
         [
           "2026-12-04",
           50760.79
+        ],
+        [
+          "2026-12-07",
+          50420.61
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2526,7 +2526,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 3,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -2804,7 +2804,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 0,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     }
