@@ -1,7 +1,7 @@
 {
   "currencies": {
     "CHF": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "change_1d_bp": null,
       "change_1w_bp": null,
       "change_status": "DERIVED_ONLY_FROM_HOMOGENEOUS_SNAPSHOT_HISTORY",
@@ -20,7 +20,7 @@
       "horizons": {
         "12m": {
           "accrual_start": "2027-12-15",
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "contract": "SA3Z2027",
           "contract_description": "Dec 2027",
           "expiration": "2028-03-14",
@@ -45,8 +45,8 @@
           "futures_price": 99.82,
           "mapping": "nearest ICE SARON accrual start to today+90d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-04T17:59:51Z",
-          "quote_as_of": "2026-12-04",
+          "price_valid_until": "2026-12-07T17:32:06Z",
+          "quote_as_of": "2026-12-07",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": 0.18,
@@ -61,16 +61,16 @@
           "contract": "SA3M2027",
           "contract_description": "Jun 2027",
           "expiration": "2027-09-14",
-          "futures_price": 99.63,
+          "futures_price": 99.635,
           "mapping": "nearest ICE SARON accrual start to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-04T17:59:51Z",
-          "quote_as_of": "2026-12-04",
+          "price_valid_until": "2026-12-07T17:57:51Z",
+          "quote_as_of": "2026-12-07",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 0.37,
+          "rate": 0.365,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 37.0,
+          "raw_level_minus_spot_policy_bp": 36.5,
           "symbol": "ICEEUR:SA3M2027"
         }
       },
@@ -106,7 +106,7 @@
       },
       "horizons": {
         "12m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "contract": "FST3U2027",
           "contract_description": "Sep 2027",
           "expiration": "2027-12-15",
@@ -123,7 +123,7 @@
           "symbol": "EUREX:FST3U2027"
         },
         "3m": {
-          "business_day_lag": 1,
+          "business_day_lag": 2,
           "contract": "FST3Z2026",
           "contract_description": "Dec 2026",
           "expiration": "2027-03-17",
@@ -144,16 +144,16 @@
           "contract": "FST3H2027",
           "contract_description": "Mar 2027",
           "expiration": "2027-06-16",
-          "futures_price": 97.1325,
+          "futures_price": 97.125,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-04T22:17:19Z",
-          "quote_as_of": "2026-12-04",
+          "price_valid_until": "2026-12-07T22:29:43Z",
+          "quote_as_of": "2026-12-07",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 2.8675,
+          "rate": 2.875,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 36.8,
+          "raw_level_minus_spot_policy_bp": 37.5,
           "symbol": "EUREX:FST3H2027"
         }
       },
@@ -287,7 +287,7 @@
       },
       "horizons": {
         "12m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "contract": "ZQX2027",
           "contract_description": "Nov 2027",
           "expiration": "2027-12-01",
@@ -304,7 +304,7 @@
           "symbol": "CBOT:ZQX2027"
         },
         "3m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "contract": "ZQG2027",
           "contract_description": "Feb 2027",
           "expiration": "2027-03-01",
@@ -321,7 +321,7 @@
           "symbol": "CBOT:ZQG2027"
         },
         "6m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "contract": "ZQK2027",
           "contract_description": "May 2027",
           "expiration": "2027-06-01",
