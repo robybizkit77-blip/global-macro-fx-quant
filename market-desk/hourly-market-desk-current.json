@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-08T07:48:26.065343Z",
-  "edition_time_rome": "2026-12-08 08:48",
-  "material_digest": "690c6ad8fbb3cafa7dcce88b720ae00e84e5d956f0a2a26029ba92862fdd2c21",
+  "generated_at_utc": "2026-12-08T08:17:32.587959Z",
+  "edition_time_rome": "2026-12-08 09:17",
+  "material_digest": "cea072beb34a7d03d54a246be8b30450596aa32615696925300368fe72edf66e",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in calo",
@@ -35,8 +35,8 @@
       "evidence": "Alla chiusura del 7 dicembre, S&P 500 −1,02% e VIX +1,59 punti."
     },
     {
-      "headline": "L’oro sale",
-      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
+      "headline": "L’oro sale, il petrolio resta stabile",
+      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-08",
       "event_date": "2026-12-08",
@@ -45,12 +45,12 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,53% al 8 dicembre. WTI −1,53% al 4 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,45% al 8 dicembre. WTI 0,00% al 8 dicembre."
     },
     {
       "headline": "Philip R. Lane: Interview with Le Monde",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-08",
       "event_date": "2026-12-08",
       "market_area": "BANCHE CENTRALI",
@@ -86,7 +86,7 @@
   ],
   "desk_judgment": "Il 7 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 8 dicembre l’oro sale.",
+  "what_changed": "Nei proxy futures del 8 dicembre l’oro sale e il WTI resta stabile.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-07",
-      "rss_checked_at_utc": "2026-12-08T07:48:26.065343Z",
+      "rss_checked_at_utc": "2026-12-08T08:17:32.587959Z",
       "commodities": "2026-12-08"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-08T07:48:26.065343Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "690c6ad8fbb3cafa7dcce88b720ae00e84e5d956f0a2a26029ba92862fdd2c21"
+    },
     {
       "generated_at_utc": "2026-12-08T05:00:11.026681Z",
       "headline": "Dollaro in calo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-03T16:39:44.908368Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "1d5527a8b6be501b4f82ffa81aed99acbdaa02bc1416f3ea7320bc9883444899"
-    },
-    {
-      "generated_at_utc": "2026-12-03T07:16:06.870052Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "b4fae9c6d4e44a4a4e1c750dee99f5b40c6eb5278ee449f1684e79ebeb359a8d"
     }
   ]
 }
