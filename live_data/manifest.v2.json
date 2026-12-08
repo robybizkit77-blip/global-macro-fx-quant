@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "db7cc8d69a97532e159ae0920e6c87be6570110ba9f7048e48d0ea1a00280f49",
-  "runtime_bytes": 3595110,
+  "runtime_sha256": "63b87ba41aa1a19bc87b9f3d00829cb61d49c700e1a2d9e8dd176ecedfa6715d",
+  "runtime_bytes": 3595251,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
@@ -51,8 +51,8 @@
       "key": "NATIVE_RATES_DATA",
       "file": "NATIVE_RATES_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 143336,
-      "sha256": "133109fa674bacaaf9b1a87d72837db83d177a5745c48da495ce6a5cc664d820",
+      "bytes": 143407,
+      "sha256": "18498f74b2e005adc55fc12d697bbfccb58856c9d42d3c984950e5942f795009",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -61,8 +61,8 @@
       "key": "OIS_DATA",
       "file": "OIS_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 14606,
-      "sha256": "b9f65f948ed5a391ac4eff99c4c25fd502c7c06ff3cd3b47655bfa136c5c963f",
+      "bytes": 14678,
+      "sha256": "12056a312e2aeaeed9a9f76c13352e3d94f352d732a35954b65d2c3210eece78",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -91,8 +91,8 @@
       "key": "NATIVE_CB_DATA",
       "file": "NATIVE_CB_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 12051,
-      "sha256": "4517d94ab65e49477802db5b55f16bdc09038e76bee9e04f32c3da85d63e06d5",
+      "bytes": 12050,
+      "sha256": "b6bd2a3a12774cd7b22081d9173992bbac3aa516292d44419e1e7177956b0054",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -142,7 +142,7 @@
       "file": "RATES_AUDIT_METADATA.json",
       "mode": "DERIVED_BUILDER_REQUIRED",
       "bytes": 3016,
-      "sha256": "3315986a8c99eb0df33200e8d0915c76f0c699ede0972c24e2f9d864d0b6e89a",
+      "sha256": "85028d4f38e5487d10d1e3978bf57d34c2b50d1e7d6ca92eb547a6286bf334cb",
       "occurrences_in_payload": 0,
       "part": null,
       "direct_update_allowed": false
