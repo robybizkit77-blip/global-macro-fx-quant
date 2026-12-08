@@ -1,8 +1,51 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-08T08:15:49Z",
+  "generated_at_utc": "2026-12-08T20:31:09Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-1e16e0b45118127d6f2f",
+      "observed_at_utc": "2026-12-08T00:08:18Z",
+      "headline": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+      "summary": "Reuters riporta: US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-586b04f91a8f38fa7017",
+      "observed_at_utc": "2026-12-08T00:14:15Z",
+      "headline": "UK consumer spending lags inflation even as gamers flock to Grand Theft Auto",
+      "summary": "Reuters riporta: UK consumer spending lags inflation even as gamers flock to Grand Theft Auto. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "MACRO",
+      "currencies": [
+        "GBP"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWpvSFpGR2V3SkZPcDdVaVV5QlRYQmtQWDM4Y0lxbk5fLWNIdkZZT2VEN01rclZGbDZ5UFdqWGR4YlkxX2xCY3ZaaUZ4VVdjeE1nOHhoWUh1MF9oaS1DVGdQZzZIQTJ0MzFNSnZ5aU9fVm5abHF3cFhIQUFBR0pMem0xSmQtZjlTa3BlUzVqbGJ5N19mckxsOWM2UHhLZFJGZk5BZkhmVTU2dkJ3SEFla0lwVnltdlR5TnZGWWdDSTZkSmVvN2d0V3JnMA?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-3c61a16f9b693c9623b9",
+      "observed_at_utc": "2026-12-07T16:27:15Z",
+      "headline": "Mexico hikes minimum wage for 2027 despite inflation concerns",
+      "summary": "Reuters riporta: Mexico hikes minimum wage for 2027 despite inflation concerns. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "MACRO",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjZMdi1adjRkYzJjYkJMYlI5MDRwSUVwQ3JVc0JYcGFUQ2tyUnVRZXNYeEFqdUM5VXNCSTYxVklBb29ia1E3em9QNGxPcm5BajBMZ2U1WWZvcktkSS1FSmIzTl9BRkphbnVqQnM2Qm93VlV4VnZoS28wM2hPVHpnSTB6d0o4QmRJYUotSFI0eHRrV1c2cjBNeS00ZnJKaHBUeWt6Mjc0TXhQZw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-005e2c51cb0ab2927a7d",
       "observed_at_utc": "2026-12-07T19:59:51Z",
@@ -1370,51 +1413,10 @@
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHFuVnp6cHlDTXlRMnZXTHlyWGo3UWdKVHZOb0x0NWFPZmxBWFl1RWNOTVBoX0NNWlozRUxVV0tZZHlJM20td2llbkRlS1MtX29DMzZTUF9qemlJcFoxTXc4cWNsbTdCc29iRGx2ajdwdkp6OUFQU3NsMzJDdzdxVEU2VlF4QmRxVzlNYVdIUU1QU1ZRUTdXSWpiR21Nbl8zSURwbWpUQ09BUQ?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-3682d792c1a5a66d6d46",
-      "observed_at_utc": "2026-11-21T14:01:00Z",
-      "headline": "A 10% drop for the stock market is unnerving, but it’s not that unusual",
-      "summary": "AP News riporta: A 10% drop for the stock market is unnerving, but it’s not that unusual. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "EQUITY",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "AP News · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQekJLM2U0dXhaeEo3d2hmNFltdUpLQzF4a2VtY3RNR3otMW44Zld5R0Q3TGpTNWJ5bnA1RG00YXU4NkNpYTBtMVpnUmV4cFZPSF9HWnRjdlRPZ1Bsc0dwOENCQWM4QXc2MjdPRWhPcXZjeXNRbXhUdV9fSDVwcW5kUlJGZTVUbW1Lc0h5YzJCYWtpNDd5dzRJ?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-4a70343e715886ad53da",
-      "observed_at_utc": "2026-11-21T19:38:00Z",
-      "headline": "Iran strikes 3 tankers as it shows off missile launchers, and other Mideast news",
-      "summary": "AP News riporta: Iran strikes 3 tankers as it shows off missile launchers, and other Mideast news. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "AP News · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVlUcjlPZURmRnhmY2JJZVVBTkhfUEM2bmhqRDZfQkZJMTBEc2hQSDdRVFQ0N1BjTW1rMXNrSnM4R0R6SVcyZXJpWEVVU3hkU0dsX0otVk1HNV9abFFBTkVUeXMtdHk2WVFUcEVFOVVUVlZUeTFUdXBuVzVHMVFmeFdFVExwTWtJVC1sd0dEVDVSdXdHZUhVRDc4MU5rYU1laFBn?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-2efd221cfa85513db790",
-      "observed_at_utc": "2026-11-20T18:13:43Z",
-      "headline": "Fed's Cook says central bank watching AI industry financing",
-      "summary": "Reuters riporta: Fed's Cook says central bank watching AI industry financing. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHI2aWRzcEgxVVM4TVNuQWFOMVpVZ2cwb19XUEo2ZlhhYjJQXzJlMXdZVFlRVFdicHlrYmoxRE9GZ1NZUFF0R09CeFZ4SV80dWh5M0YxUzFyUEVqMXJLUDBGR0Q5NEhNMkhDYWRRVHZMVWZYZ05UczcyT1hvMkdJLW5jSDZyQU9lUloza1hhQ2EzZWl1cldEaXdmUE50aWJZVGoxYmF3?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
     }
   ],
   "policy": {
-    "source": "REUTERS_AP_NEWS_WITH_BBC_OFFICIAL_RSS_FALLBACK",
+    "source": "INDEPENDENT_REUTERS_AP_NEWS_RSS",
     "max_history": 100,
     "deduplicate_by": "event_id",
     "certification": "PUBLISHER_ATTRIBUTED_NOT_INDEPENDENTLY_CONFIRMED"
