@@ -2267,33 +2267,33 @@
         121.494,
         122.904,
         124.018,
-        124.6,
-        124.393
+        124.289,
+        123.648
       ],
       "unit": "",
       "frequency": "",
       "source_file": "US_ULCNFB_history.csv",
       "last_date": "2026-07-01",
-      "last_value": 124.393,
+      "last_value": 123.648,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "ULCNFB",
         "source_url": "https://fred.stlouisfed.org/series/ULCNFB",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ULCNFB&cosd=2016-01-01",
-        "source_csv_sha256": "b7aa5c2eedfbfe4bab6df69bd772d03f3584ddafd4a1f95562a3738162e561c4",
+        "source_csv_sha256": "c3ebab8b11b0ea59ba84df54b4b085d2fb25cb31c2610b5d6747c9d9231f9dfd",
         "source_units_verified": "index 2017=100 , seasonally adjusted",
         "source_frequency": "Q",
         "legacy_duplicate_column_repair": false,
         "historical_overlap": {
-          "count": 42,
-          "exact": 20,
-          "median_error": 0.0007091016405174745,
-          "max_error": 0.011066006332710883
+          "count": 43,
+          "exact": 41,
+          "median_error": 0.0,
+          "max_error": 0.005989082986984835
         },
         "legacy_segment_comparisons": null,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T13:22:17.086810+00:00"
+        "runner_first_seen_utc": "2026-12-08T19:01:56.301758+00:00"
       }
     },
     {
@@ -3172,32 +3172,32 @@
         119.823,
         120.243,
         120.862,
-        121.922
+        122.317
       ],
       "unit": "",
       "frequency": "",
       "source_file": "US_OPHNFB_history.csv",
       "last_date": "2026-07-01",
-      "last_value": 121.922,
+      "last_value": 122.317,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "OPHNFB",
         "source_url": "https://fred.stlouisfed.org/series/OPHNFB",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OPHNFB&cosd=2016-01-01",
-        "source_csv_sha256": "55f0550a8fe2b492a30d4e909e59cd6eabd51291a7bffbcd09529d2f3941a8b4",
+        "source_csv_sha256": "9d1952803786b10b07f61942abe6e2e150cf0e612b8ee25838a2c890e048e6c7",
         "source_units_verified": "index 2017=100 , seasonally adjusted",
         "source_frequency": "Q",
         "legacy_duplicate_column_repair": false,
         "historical_overlap": {
-          "count": 42,
-          "exact": 20,
-          "median_error": 0.0009070837202841036,
-          "max_error": 0.007040669238524533
+          "count": 43,
+          "exact": 42,
+          "median_error": 0.0,
+          "max_error": 0.003239776250389561
         },
         "legacy_segment_comparisons": null,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T13:22:17.086810+00:00"
+        "runner_first_seen_utc": "2026-12-08T19:01:56.301758+00:00"
       }
     },
     {
