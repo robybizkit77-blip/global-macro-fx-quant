@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-08T18:22:16.074249Z",
-  "edition_time_rome": "2026-12-08 19:22",
-  "material_digest": "844579ec843a40125cce7b740e4f50c857139a1ffb90826d58c297781c0758d8",
+  "generated_at_utc": "2026-12-08T18:23:36.394455Z",
+  "edition_time_rome": "2026-12-08 19:23",
+  "material_digest": "5ee6d7b3cb3c7df0b777e383bd57cfc3702dc097e6a05e92c48a30147775b77a",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 8 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno.",
+  "lead": "Il 8 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -22,17 +22,18 @@
       "evidence": "Al fixing BCE del 8 dicembre, EUR/USD ha segnato −0,17% e USD/JPY +0,14%."
     },
     {
-      "headline": "Wall Street scende",
-      "analysis": "Alla chiusura del 7 dicembre, Wall Street ha perso terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Azioni in calo e credito più cauto",
+      "analysis": "Alla chiusura del 7 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-07",
       "event_date": "2026-12-07",
       "market_area": "RISCHIO",
       "sources": [
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       ],
-      "evidence": "Alla chiusura del 7 dicembre, S&P 500 −1,02% e VIX +1,59 punti."
+      "evidence": "Alla chiusura del 7 dicembre, S&P 500 −1,02%, VIX +1,59 punti e spread high yield +8 pb."
     },
     {
       "headline": "L’oro sale, il petrolio resta stabile",
@@ -84,7 +85,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 8 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno.",
+  "desk_judgment": "Il 8 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 8 dicembre l’oro sale e il WTI resta stabile.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -92,6 +93,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
@@ -103,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-08",
-      "rss_checked_at_utc": "2026-12-08T18:22:16.074249Z",
+      "rss_checked_at_utc": "2026-12-08T18:23:36.394455Z",
       "commodities": "2026-12-08"
     },
     "no_paid_api": true,
@@ -111,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-08T18:22:16.074249Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "844579ec843a40125cce7b740e4f50c857139a1ffb90826d58c297781c0758d8"
+    },
     {
       "generated_at_utc": "2026-12-08T15:37:59.062332Z",
       "headline": "Dollaro in calo",
@@ -225,11 +232,6 @@
       "generated_at_utc": "2026-12-03T21:40:10.538210Z",
       "headline": "Dollaro misto",
       "material_digest": "fc447f4ca9ab5566feced67b5d158fe352057501585263eaf3de0f3253d580ff"
-    },
-    {
-      "generated_at_utc": "2026-12-03T19:33:25.200942Z",
-      "headline": "Dollaro misto",
-      "material_digest": "1d2416a9e28214bcbd1bb795afdaef7fd33925e314159e8438e28de2d66f3f16"
     }
   ]
 }
