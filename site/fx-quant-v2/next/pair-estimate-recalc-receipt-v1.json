@@ -1,19 +1,19 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
-  "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-12-09T20:40:27.125Z",
+  "status": "RECALCULATED_WITH_CHANGES",
+  "checkedAtUtc": "2026-12-09T21:23:17.617Z",
   "checkedDay": "2026-12-09",
-  "sourceCommit": "1398f38573e245605d2d4780fb95638c1fbd2d64",
+  "sourceCommit": "129ba96ac01d2c262ece2104fdd930bd4ab11413",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
     "observed": "d2da008d3e7f4577b21ce9c6fec1332f94b084ea3e889fb0c8f97f39000f9aff",
     "prices": "b8e4c7373ecbe031dbc89ec51d89c9fedf32ad92e040e1ccfba1073f15b128fc",
     "ois": "cff0e62e7d8781e84013b80136ccb9c81b77b03059e82d998c05da63d8b35127",
-    "rates": "fd80d0064506a813b4e4dc1f85495c7bc577066fa484854bffebff329f37bc6a",
+    "rates": "9cc4c35bb18eab62d26c4d3356cf54834c5be22dc4937a05e452515870f27427",
     "model": "0bf95aae9cc72d9395376cb3399bb581f9baa618dcf52f7876ac55bcbcc36cd3"
   },
   "inputChanges": [
-    "model"
+    "rates"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
@@ -28,9 +28,57 @@
     "official6M": 3,
     "withGDPAcceleration": 8
   },
-  "changedPairs": [],
+  "changedPairs": [
+    {
+      "key": "USDCAD",
+      "previous": {
+        "favored": "USD",
+        "thesis": "PARZIALE",
+        "timing": "BASSA ORA"
+      },
+      "current": {
+        "favored": "USD",
+        "thesis": "CONTRASTATA",
+        "timing": "NON SUPPORTATA"
+      }
+    }
+  ],
   "changedRanks": [],
-  "factorChanges": [],
+  "factorChanges": [
+    {
+      "ccy": "USD",
+      "rank": {
+        "previous": 1,
+        "current": 1
+      },
+      "changes": {
+        "score": {
+          "previous": 0.85,
+          "current": 0.7,
+          "delta": -0.15
+        },
+        "macroScore": {
+          "previous": 1,
+          "current": 1,
+          "delta": 0
+        },
+        "policyScore": {
+          "previous": 0.5,
+          "current": 0,
+          "delta": -0.5
+        },
+        "priceScore": {
+          "previous": 1,
+          "current": 1,
+          "delta": 0
+        }
+      },
+      "monetaryQuality": {
+        "previous": "PROXY",
+        "current": "PROXY"
+      }
+    }
+  ],
   "currencies": [
     {
       "ccy": "AUD",
@@ -112,12 +160,12 @@
     {
       "ccy": "USD",
       "rank": 1,
-      "score": 0.85,
+      "score": 0.7,
       "macroScore": 1,
-      "policyScore": 0.5,
+      "policyScore": 0,
       "priceScore": 1,
       "monetaryQuality": "PROXY",
-      "monetaryAsOf": "2026-12-08",
+      "monetaryAsOf": "2026-12-09",
       "partial": true
     }
   ],
@@ -249,8 +297,8 @@
     },
     "USDCAD": {
       "favored": "USD",
-      "thesis": "PARZIALE",
-      "timing": "BASSA ORA"
+      "thesis": "CONTRASTATA",
+      "timing": "NON SUPPORTATA"
     },
     "USDCHF": {
       "favored": "USD",
