@@ -698,6 +698,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-07T22:54:28.008007Z"
+          },
+          {
+            "date": "2026-12-08",
+            "rate": 4.71,
+            "contract": "ZQX2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-09T00:50:04.373469Z"
           }
         ]
       },
@@ -1456,11 +1464,19 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-07T21:55:28.887397Z"
+          },
+          {
+            "date": "2026-12-08",
+            "rate": 2.9825,
+            "contract": "FST3U2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-09T00:50:04.373469Z"
           }
         ]
       },
-      "latest_date": "2026-12-07",
-      "observed_dates": 34,
+      "latest_date": "2026-12-08",
+      "observed_dates": 35,
       "derived_reference_points": 0
     },
     "GBP": {
@@ -3000,6 +3016,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-08T02:12:40.434721Z"
+          },
+          {
+            "date": "2026-12-08",
+            "rate": 0.175,
+            "contract": "SA3H2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-09T00:50:04.373469Z"
           }
         ],
         "6m": [
@@ -4533,7 +4557,7 @@
         "current_rate": 3.76,
         "change_bp": 9.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261110ZFT.htm",
-        "source_sha256": "8e07f82668821b300a69431415815b1b9bdd530027172bb4d91e470c9c5aecff",
+        "source_sha256": "a8b599122a1c7ffbac8e76f0b510199f10cacc089756a58f3e60f75a66562809",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },

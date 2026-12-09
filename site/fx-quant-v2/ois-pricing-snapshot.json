@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_FXV2_PRICING_SNAPSHOT_V1",
-  "snapshot_built_from_repo_date": "2026-12-08",
+  "snapshot_built_from_repo_date": "2026-12-09",
   "ui_only": true,
   "eligible_for_fx_engine": false,
   "notes": "Automatically refreshed from dated G8 operational futures/OIS, secondary estimated futures and NZD ASX bank-bill proxy. Each tenor retains its own observation date; no fake OIS, no FX signal.",
@@ -26,8 +26,8 @@
           "contract": "ZQK2027"
         },
         "12m": {
-          "rate": 4.665,
-          "as_of": "2026-12-07",
+          "rate": 4.71,
+          "as_of": "2026-12-08",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQX2027"
@@ -38,7 +38,7 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "horizons": {
         "3m": {
           "rate": 2.6975,
@@ -55,8 +55,8 @@
           "contract": "FST3H2027"
         },
         "12m": {
-          "rate": 2.99,
-          "as_of": "2026-12-07",
+          "rate": 2.9825,
+          "as_of": "2026-12-08",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3U2027"
@@ -128,8 +128,8 @@
       "as_of": "2026-12-08",
       "horizons": {
         "3m": {
-          "rate": 0.18,
-          "as_of": "2026-12-07",
+          "rate": 0.175,
+          "as_of": "2026-12-08",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3H2027"
