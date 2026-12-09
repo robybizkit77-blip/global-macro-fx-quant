@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-09T18:00:02.196091Z",
-  "edition_time_rome": "2026-12-09 19:00",
-  "material_digest": "246480e1ddbe57ae0cb13a8bd6152bec5a83963594d008f2e65c6bc71b0ec95e",
+  "generated_at_utc": "2026-12-09T20:55:27.829243Z",
+  "edition_time_rome": "2026-12-09 21:55",
+  "material_digest": "d5ac6338ec7e5c2c1253b26446901eec36fb803da17f91932b7252ee384abf2c",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -51,7 +51,7 @@
     {
       "headline": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-09",
       "event_date": "2026-12-09",
       "market_area": "ENERGIA",
@@ -75,7 +75,7 @@
     {
       "headline": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-08",
       "event_date": "2026-12-08",
       "market_area": "ENERGIA",
@@ -85,9 +85,9 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 9 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 8 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "desk_judgment": "Il 9 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 8 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Nella seduta del 8 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 9 dicembre l’oro scende e il WTI scende.",
+  "what_changed": "Nei proxy futures del 9 dicembre l’oro scende e il WTI scende. Nella seduta del 8 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-09",
-      "rss_checked_at_utc": "2026-12-09T18:00:02.196091Z",
+      "rss_checked_at_utc": "2026-12-09T20:55:27.829243Z",
       "commodities": "2026-12-09"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-09T18:00:02.196091Z",
+      "headline": "Dollaro misto",
+      "material_digest": "246480e1ddbe57ae0cb13a8bd6152bec5a83963594d008f2e65c6bc71b0ec95e"
+    },
     {
       "generated_at_utc": "2026-12-09T11:50:27.281018Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-04T23:14:32.109354Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "c6f8e275a2ad5dfb44f5bd5c0a60b04a1ca21673752f8a296ce923d3ee73c382"
-    },
-    {
-      "generated_at_utc": "2026-12-04T18:05:31.007688Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "b8b94ff13d3f11c473dbc826904466e155d79ffdf93b0ca10ac3d67ee63845ff"
     }
   ]
 }
