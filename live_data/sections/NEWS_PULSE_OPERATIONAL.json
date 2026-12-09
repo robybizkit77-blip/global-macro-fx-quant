@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-08",
-  "generated_at_utc": "2026-12-09T05:53:08.800024Z",
+  "generated_at_utc": "2026-12-09T08:33:51.765855Z",
   "items": [
     {
       "as_of": "2026-12-08",
@@ -38,6 +38,32 @@
       "reference_previous_date": "2026-12-07",
       "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-08",
       "title": "USD: governativo 2Y +4.0 pb, 10Y +0.0 pb"
+    },
+    {
+      "as_of": "2026-12-08",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 24026.10; confronto con chiusura 2026-12-07. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-07",
+      "source": "Nasdaq, Inc. via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "title": "Nasdaq Composite: +0.84% nella chiusura del 2026-12-08"
+    },
+    {
+      "as_of": "2026-12-08",
+      "category": "MARKET_VOLATILITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 21.83; confronto con chiusura 2026-12-07. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-07",
+      "source": "Cboe Global Markets, VIX daily close",
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "title": "VIX: -1.43 punti nella chiusura del 2026-12-08"
     },
     {
       "as_of": "2026-12-08",
@@ -116,32 +142,6 @@
     },
     {
       "as_of": "2026-12-07",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 23826.04; confronto con chiusura 2026-12-04. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-04",
-      "source": "Nasdaq, Inc. via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "title": "Nasdaq Composite: -1.49% nella chiusura del 2026-12-07"
-    },
-    {
-      "as_of": "2026-12-07",
-      "category": "MARKET_VOLATILITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 23.26; confronto con chiusura 2026-12-04. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-04",
-      "source": "Cboe Global Markets, VIX daily close",
-      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "title": "VIX: +1.59 punti nella chiusura del 2026-12-07"
-    },
-    {
-      "as_of": "2026-12-07",
       "category": "MARKET_CREDIT_OAS",
       "ccy": "",
       "confidence": "B",
@@ -179,7 +179,7 @@
       "title": "EUR: governativo 2Y -1.0 pb, 10Y -0.9 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-09T05:53:08.800024Z",
+  "last_checked_at_utc": "2026-12-09T08:33:51.765855Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
