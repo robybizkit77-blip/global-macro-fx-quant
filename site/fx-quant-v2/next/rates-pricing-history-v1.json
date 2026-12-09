@@ -988,6 +988,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-08T05:42:34.904937Z"
+          },
+          {
+            "date": "2026-12-08",
+            "rate": 2.695,
+            "contract": "FST3Z2026",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-09T02:39:15.948969Z"
           }
         ],
         "6m": [
@@ -4557,7 +4565,7 @@
         "current_rate": 3.76,
         "change_bp": 9.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261110ZFT.htm",
-        "source_sha256": "a8b599122a1c7ffbac8e76f0b510199f10cacc089756a58f3e60f75a66562809",
+        "source_sha256": "e6671b20f3ef54613c13807261756e64f85b4d901757a9e38ae2e76f60813e6c",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
