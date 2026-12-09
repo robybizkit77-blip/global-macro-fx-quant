@@ -1,7 +1,18 @@
 {
   "content_as_of": "2026-12-08",
-  "generated_at_utc": "2026-12-08T20:31:49.553257Z",
+  "generated_at_utc": "2026-12-09T05:53:08.800024Z",
   "items": [
+    {
+      "as_of": "2026-12-08",
+      "category": "FUTURES_IMPLIED_REPRICING",
+      "ccy": "AUD",
+      "confidence": "A",
+      "detail": "Movimento 1D -8.0 bp sul bucket 12M; variazione 1W -8.0 bp. Indicazione tratta da futures: non equivale a una curva OIS osservata.",
+      "importance": "HIGH",
+      "quality": "OFFICIAL_CERTIFIED",
+      "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
+      "title": "AUD: repricing implicito da futures più dovish (-8.0 bp 12M in 1D)"
+    },
     {
       "as_of": "2026-12-08",
       "category": "MARKET_FX_ECB_FIXING",
@@ -18,6 +29,18 @@
     },
     {
       "as_of": "2026-12-08",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "USD",
+      "confidence": "A",
+      "detail": "Fra 2026-12-07 e 2026-12-08; 2Y 4.830%, 10Y 5.010%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-07",
+      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-08",
+      "title": "USD: governativo 2Y +4.0 pb, 10Y +0.0 pb"
+    },
+    {
+      "as_of": "2026-12-08",
       "category": "MARKET_FX_ECB_FIXING",
       "ccy": "EUR",
       "confidence": "A",
@@ -29,6 +52,29 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "EUR/USD: -0.17% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-08",
+      "category": "FUTURES_IMPLIED_REPRICING",
+      "ccy": "JPY",
+      "confidence": "A",
+      "detail": "Movimento 1D +0.0 bp sul bucket 6M; variazione 1W +0.9 bp. Indicazione tratta da futures: non equivale a una curva OIS osservata.",
+      "importance": "MEDIUM",
+      "quality": "OFFICIAL_CERTIFIED",
+      "source": "Tokyo Financial Exchange · Three-month TONA Futures",
+      "title": "JPY: repricing implicito da futures invariato (+0.0 bp 6M in 1D)"
+    },
+    {
+      "as_of": "2026-12-08",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "JPY",
+      "confidence": "A",
+      "detail": "Fra 2026-12-07 e 2026-12-08; 2Y 1.837%, 10Y 2.720%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-07",
+      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-08",
+      "title": "JPY: governativo 2Y -2.1 pb, 10Y -5.1 pb"
     },
     {
       "as_of": "2026-12-08",
@@ -54,29 +100,6 @@
       "quality": "OFFICIAL_CERTIFIED",
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
       "title": "GBP: repricing OIS più dovish (-5.1 bp 12M in 1D)"
-    },
-    {
-      "as_of": "2026-12-07",
-      "category": "FUTURES_IMPLIED_REPRICING",
-      "ccy": "AUD",
-      "confidence": "A",
-      "detail": "Movimento 1D -2.0 bp sul bucket 12M; variazione 1W +3.0 bp. Indicazione tratta da futures: non equivale a una curva OIS osservata.",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CERTIFIED",
-      "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
-      "title": "AUD: repricing implicito da futures più dovish (-2.0 bp 12M in 1D)"
-    },
-    {
-      "as_of": "2026-12-07",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "USD",
-      "confidence": "A",
-      "detail": "Fra 2026-12-03 e 2026-12-07; 2Y 4.790%, 10Y 5.010%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-03",
-      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-07",
-      "title": "USD: governativo 2Y -7.0 pb, 10Y -7.0 pb"
     },
     {
       "as_of": "2026-12-07",
@@ -154,32 +177,9 @@
       "reference_previous_date": "2026-12-04",
       "source": "European Central Bank · AAA Svensson spot curve · 2026-12-07",
       "title": "EUR: governativo 2Y -1.0 pb, 10Y -0.9 pb"
-    },
-    {
-      "as_of": "2026-12-07",
-      "category": "FUTURES_IMPLIED_REPRICING",
-      "ccy": "JPY",
-      "confidence": "A",
-      "detail": "Movimento 1D +0.7 bp sul bucket 6M; variazione 1W +6.1 bp. Indicazione tratta da futures: non equivale a una curva OIS osservata.",
-      "importance": "MEDIUM",
-      "quality": "OFFICIAL_CERTIFIED",
-      "source": "Tokyo Financial Exchange · Three-month TONA Futures",
-      "title": "JPY: repricing implicito da futures più hawkish (+0.7 bp 6M in 1D)"
-    },
-    {
-      "as_of": "2026-12-07",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "JPY",
-      "confidence": "A",
-      "detail": "Fra 2026-12-04 e 2026-12-07; 2Y 1.858%, 10Y 2.771%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-04",
-      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-07",
-      "title": "JPY: governativo 2Y +0.6 pb, 10Y -1.2 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-08T20:31:49.553257Z",
+  "last_checked_at_utc": "2026-12-09T05:53:08.800024Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -364,19 +364,19 @@
     "headlines": [
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
-        "ccy": "EUR",
+        "ccy": "JPY",
         "desk_context": {
           "analysis_basis": "SOURCE_HEADLINE_ONLY",
           "market_direction": "NOT_DETERMINED",
           "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "REVIEW",
-          "topic": "CB_COMMUNICATION",
-          "verify_next": "Esaminare il testo integrale; identificare eventuali novità rispetto alla posizione precedente e verificare la reazione del mercato.",
-          "why_watch": "Intervento di una banca centrale: il solo titolo non permette di classificare il tono hawkish o dovish."
+          "operational_relevance": "CONTEXT",
+          "topic": "INSTITUTIONAL",
+          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
+          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
         },
-        "id": "ECB_PRESS:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+        "id": "BOJ_NEWS:https://www.boj.or.jp/en/paym/market/market2612.htm",
         "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-08T07:30:00Z",
+        "published_at_utc": "2026-12-09T04:00:00Z",
         "quality": "OFFICIAL_RSS_DATED_LINK",
         "reaction_evidence": {
           "causal_attribution": "NOT_ESTABLISHED",
@@ -387,13 +387,13 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 2.875,
-            "date": "2026-12-07",
+            "6m_rate_pct": 1.665,
+            "date": "2026-12-08",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
-            "quality": "ESTIMATED_INFORMATIONAL",
+            "quality": "OFFICIAL_CERTIFIED",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "source": "Tokyo Financial Exchange · Three-month TONA Futures",
             "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
@@ -403,19 +403,19 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-07",
+            "date": "2026-12-08",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-07",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-08",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.0037438671
+            "yield_2y_pct": 1.837
           }
         },
-        "source": "Banca centrale europea",
-        "source_id": "ECB_PRESS",
-        "title": "Philip R. Lane: Interview with Le Monde",
-        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
+        "source": "Bank of Japan",
+        "source_id": "BOJ_NEWS",
+        "title": "Trends in the Money Market in Japan",
+        "url": "https://www.boj.or.jp/en/paym/market/market2612.htm"
       },
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
@@ -424,14 +424,14 @@
           "analysis_basis": "SOURCE_HEADLINE_ONLY",
           "market_direction": "NOT_DETERMINED",
           "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "MONITOR",
-          "topic": "CB_POLICY",
-          "verify_next": "Verificare testo della decisione, confronto con consenso, repricing OIS/futures, rendimento 2Y e variazione FX dopo la pubblicazione.",
-          "why_watch": "Annuncio potenzialmente relativo a una decisione o comunicazione di politica monetaria; direzione della decisione non identificata dal titolo."
+          "operational_relevance": "CONTEXT",
+          "topic": "INSTITUTIONAL",
+          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
+          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
         },
-        "id": "RBA_PRESS:https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+        "id": "RBA_PRESS:https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
         "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-08T04:30:00Z",
+        "published_at_utc": "2026-12-09T01:30:00Z",
         "quality": "OFFICIAL_RSS_DATED_LINK",
         "reaction_evidence": {
           "causal_attribution": "NOT_ESTABLISHED",
@@ -442,8 +442,8 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.84,
-            "date": "2026-12-07",
+            "6m_rate_pct": 4.825,
+            "date": "2026-12-08",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
             "quality": "OFFICIAL_CERTIFIED",
@@ -469,8 +469,8 @@
         },
         "source": "Reserve Bank of Australia",
         "source_id": "RBA_PRESS",
-        "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
-        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+        "title": "Review of Payments System Regulation – Issues Prioritisation Paper",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html"
       },
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
@@ -484,9 +484,9 @@
           "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
           "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
         },
-        "id": "BOJ_NEWS:https://www.boj.or.jp/en/about/organization/notice/index.htm",
+        "id": "BOJ_NEWS:https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
         "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-08T01:00:00Z",
+        "published_at_utc": "2026-12-08T23:50:00Z",
         "quality": "OFFICIAL_RSS_DATED_LINK",
         "reaction_evidence": {
           "causal_attribution": "NOT_ESTABLISHED",
@@ -498,62 +498,7 @@
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
             "6m_rate_pct": 1.665,
-            "date": "2026-12-07",
-            "event_window_proof": false,
-            "instrument": "FUTURES_IMPLIED",
-            "quality": "OFFICIAL_CERTIFIED",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Tokyo Financial Exchange · Three-month TONA Futures",
-            "status": "DAILY_CONTEXT_ONLY"
-          },
-          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
-          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
-          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
-          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
-          "status": "NOT_VERIFIABLE_INTRADAY",
-          "valid_release_timestamp": true,
-          "yield_2y": {
-            "date": "2026-12-07",
-            "event_window_proof": false,
-            "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-07",
-            "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.858
-          }
-        },
-        "source": "Bank of Japan",
-        "source_id": "BOJ_NEWS",
-        "title": "Warning against Scams Using the Bank of Japan's Name",
-        "url": "https://www.boj.or.jp/en/about/organization/notice/index.htm"
-      },
-      {
-        "category": "OFFICIAL_INSTITUTION_RELEASE",
-        "ccy": "JPY",
-        "desk_context": {
-          "analysis_basis": "SOURCE_HEADLINE_ONLY",
-          "market_direction": "NOT_DETERMINED",
-          "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "CONTEXT",
-          "topic": "INSTITUTIONAL",
-          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
-          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
-        },
-        "id": "BOJ_NEWS:https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-07T23:50:00Z",
-        "quality": "OFFICIAL_RSS_DATED_LINK",
-        "reaction_evidence": {
-          "causal_attribution": "NOT_ESTABLISHED",
-          "direction": "NOT_DETERMINED",
-          "fx": {
-            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
-            "status": "NO_CERTIFIED_EVENT_WINDOW"
-          },
-          "market_reaction": "NOT_MEASURED",
-          "ois_or_futures": {
-            "6m_rate_pct": 1.665,
-            "date": "2026-12-07",
+            "date": "2026-12-08",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
             "quality": "OFFICIAL_CERTIFIED",
@@ -568,19 +513,122 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-07",
+            "date": "2026-12-08",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-07",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-08",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.858
+            "yield_2y_pct": 1.837
           }
         },
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
-        "title": "Principal Figures of Financial Institutions (Nov.)",
-        "url": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf"
+        "title": "Money Stock (Nov.)",
+        "url": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf"
+      },
+      {
+        "category": "OFFICIAL_INSTITUTION_RELEASE",
+        "ccy": "NZD",
+        "desk_context": {
+          "analysis_basis": "SOURCE_HEADLINE_ONLY",
+          "market_direction": "NOT_DETERMINED",
+          "market_reaction": "NOT_MEASURED",
+          "operational_relevance": "CONTEXT",
+          "topic": "INSTITUTIONAL",
+          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
+          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
+        },
+        "id": "RBNZ_NEWS:https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
+        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
+        "published_at_utc": "2026-12-08T11:00:00Z",
+        "quality": "OFFICIAL_RSS_DATED_LINK",
+        "reaction_evidence": {
+          "causal_attribution": "NOT_ESTABLISHED",
+          "direction": "NOT_DETERMINED",
+          "fx": {
+            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
+            "status": "NO_CERTIFIED_EVENT_WINDOW"
+          },
+          "market_reaction": "NOT_MEASURED",
+          "ois_or_futures": {
+            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+          },
+          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
+          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
+          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
+          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
+          "status": "NOT_VERIFIABLE_INTRADAY",
+          "valid_release_timestamp": true,
+          "yield_2y": {
+            "date": "2026-12-01",
+            "event_window_proof": false,
+            "quality": "FULL_CURRENT_OFFICIAL_POSTROLL_RECONCILED",
+            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
+            "source": "Reserve Bank of New Zealand B2 · NZFMA indicative government bond closing yields · HTML/XLSX reconciled",
+            "status": "DAILY_CONTEXT_ONLY",
+            "yield_2y_pct": 3.87
+          }
+        },
+        "source": "Reserve Bank of New Zealand",
+        "source_id": "RBNZ_NEWS",
+        "title": "OCR increased by 25 basis points to 3%",
+        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+      },
+      {
+        "category": "OFFICIAL_INSTITUTION_RELEASE",
+        "ccy": "EUR",
+        "desk_context": {
+          "analysis_basis": "SOURCE_HEADLINE_ONLY",
+          "market_direction": "NOT_DETERMINED",
+          "market_reaction": "NOT_MEASURED",
+          "operational_relevance": "REVIEW",
+          "topic": "CB_COMMUNICATION",
+          "verify_next": "Esaminare il testo integrale; identificare eventuali novità rispetto alla posizione precedente e verificare la reazione del mercato.",
+          "why_watch": "Intervento di una banca centrale: il solo titolo non permette di classificare il tono hawkish o dovish."
+        },
+        "id": "ECB_PRESS:https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
+        "published_at_utc": "2026-12-08T07:30:00Z",
+        "quality": "OFFICIAL_RSS_DATED_LINK",
+        "reaction_evidence": {
+          "causal_attribution": "NOT_ESTABLISHED",
+          "direction": "NOT_DETERMINED",
+          "fx": {
+            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
+            "status": "NO_CERTIFIED_EVENT_WINDOW"
+          },
+          "market_reaction": "NOT_MEASURED",
+          "ois_or_futures": {
+            "6m_rate_pct": 2.8575,
+            "date": "2026-12-08",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
+          },
+          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
+          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
+          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
+          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
+          "status": "NOT_VERIFIABLE_INTRADAY",
+          "valid_release_timestamp": true,
+          "yield_2y": {
+            "date": "2026-12-07",
+            "event_window_proof": false,
+            "quality": "FULL_CURRENT_OFFICIAL",
+            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-07",
+            "status": "DAILY_CONTEXT_ONLY",
+            "yield_2y_pct": 3.0037438671
+          }
+        },
+        "source": "Banca centrale europea",
+        "source_id": "ECB_PRESS",
+        "title": "Philip R. Lane: Interview with Le Monde",
+        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
       },
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
@@ -702,7 +750,14 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+            "6m_rate_pct": 4.58,
+            "date": "2026-12-08",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -711,13 +766,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-07",
+            "date": "2026-12-08",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-07",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-08",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.79
+            "yield_2y_pct": 4.83
           }
         },
         "source": "Federal Reserve Board",
@@ -750,8 +805,8 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 2.875,
-            "date": "2026-12-07",
+            "6m_rate_pct": 2.8575,
+            "date": "2026-12-08",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
             "quality": "ESTIMATED_INFORMATIONAL",
@@ -860,7 +915,14 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+            "6m_rate_pct": 4.58,
+            "date": "2026-12-08",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -869,13 +931,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-07",
+            "date": "2026-12-08",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-07",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-08",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.79
+            "yield_2y_pct": 4.83
           }
         },
         "source": "Federal Reserve Board",
@@ -932,8 +994,8 @@
         "url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/"
       }
     ],
-    "last_attempt_day_rome": "2026-12-08",
-    "latest_published_at_utc": "2026-12-08T07:30:00Z",
+    "last_attempt_day_rome": "2026-12-09",
+    "latest_published_at_utc": "2026-12-09T04:00:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
       "method": "FAIL_CLOSED_NO_PRE_POST_INTRADAY_SNAPSHOTS",
@@ -977,10 +1039,10 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 19,
+        "accepted_items": 21,
         "ccy": "JPY",
         "entries_rejected": 23,
-        "feed_entries_seen": 42,
+        "feed_entries_seen": 44,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
@@ -1017,14 +1079,14 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 0,
+        "accepted_items": 1,
         "ccy": "NZD",
-        "entries_rejected": 200,
+        "entries_rejected": 199,
         "feed_entries_seen": 200,
         "feed_url": "https://www.rbnz.govt.nz/feeds/news",
         "source": "Reserve Bank of New Zealand",
         "source_id": "RBNZ_NEWS",
-        "status": "NO_VERIFIED_RECENT_ITEMS"
+        "status": "OK_RECENT_ITEMS"
       },
       {
         "accepted_items": 6,
