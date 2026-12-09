@@ -1,28 +1,14 @@
 {
   "coverage": {
-    "cb_schedule_available": 8,
+    "cb_schedule_available": 7,
     "consensus_available_events": 0,
     "g8_total": 8,
     "macro_ccy_coverage": 7,
     "previous_only_events": 0,
     "upcoming_macro_events": 62,
-    "upcoming_total_events": 70
+    "upcoming_total_events": 69
   },
   "events": [
-    {
-      "bank": "Reserve Bank of Australia",
-      "ccy": "AUD",
-      "consensus_status": "NOT_APPLICABLE",
-      "current_rate": 4.85,
-      "date": "2026-12-08",
-      "event_type": "CENTRAL_BANK_DECISION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_SCHEDULE_FROM_CERTIFIED_CB_LAYER",
-      "source_layer": "NATIVE_CB_DATA",
-      "stance": "HAWKISH · nuovo cash rate 4,85%",
-      "status": "UPCOMING",
-      "title": "RBA · decisione di politica monetaria"
-    },
     {
       "bank": "Federal Reserve",
       "ccy": "USD",
@@ -1113,8 +1099,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-02T23:03:30.564280Z",
-  "last_checked_at_utc": "2026-12-08T08:16:55.895340Z",
+  "generated_at_utc": "2026-12-09T05:34:28.065669Z",
+  "last_checked_at_utc": "2026-12-09T05:34:28.065669Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
