@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-08T20:32:28.786111Z",
-  "edition_time_rome": "2026-12-08 21:32",
-  "material_digest": "70b93ab8214349135ca834c6e5fc8a030eb66bb495f4a45a2d15133c677c70b3",
+  "generated_at_utc": "2026-12-09T00:48:18.869895Z",
+  "edition_time_rome": "2026-12-09 01:48",
+  "material_digest": "8cc6ad5e138986c72790cdea16e55ae0f92256ca131c2109c5587021ae8779c5",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -36,7 +36,7 @@
       "evidence": "Alla chiusura del 7 dicembre, S&P 500 −1,02%, VIX +1,59 punti e spread high yield +8 pb."
     },
     {
-      "headline": "L’oro sale, il petrolio resta stabile",
+      "headline": "L’oro scende, il petrolio resta stabile",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-08",
@@ -46,7 +46,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,45% al 8 dicembre. WTI 0,00% al 8 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −0,20% al 8 dicembre. WTI 0,00% al 8 dicembre."
     },
     {
       "headline": "Philip R. Lane: Interview with Le Monde",
@@ -57,18 +57,6 @@
       "market_area": "BANCHE CENTRALI",
       "sources": [
         "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
-      ],
-      "evidence": ""
-    },
-    {
-      "headline": "Statement by the Monetary Policy Board: Monetary Policy Decision",
-      "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-08",
-      "event_date": "2026-12-08",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
       ],
       "evidence": ""
     },
@@ -87,7 +75,7 @@
   ],
   "desk_judgment": "Il 8 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 7 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Nella seduta del 7 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 8 dicembre l’oro sale e il WTI resta stabile. Nella seduta del 7 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
+  "what_changed": "Nei proxy futures del 8 dicembre l’oro scende e il WTI resta stabile. Nella seduta del 7 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -99,13 +87,12 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-      "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      "https://www.eia.gov/todayinenergy/detail.php?id=68584"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-08",
-      "rss_checked_at_utc": "2026-12-08T20:32:28.786111Z",
+      "rss_checked_at_utc": "2026-12-09T00:48:18.869895Z",
       "commodities": "2026-12-08"
     },
     "no_paid_api": true,
@@ -113,6 +100,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-08T20:32:28.786111Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "70b93ab8214349135ca834c6e5fc8a030eb66bb495f4a45a2d15133c677c70b3"
+    },
     {
       "generated_at_utc": "2026-12-08T18:23:36.394455Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +219,6 @@
       "generated_at_utc": "2026-12-04T05:20:20.654049Z",
       "headline": "Dollaro misto",
       "material_digest": "90b84f13d00d915bdb4c8f75fa2946b744491b9c75427ad73c368f15704d3d39"
-    },
-    {
-      "generated_at_utc": "2026-12-03T22:50:24.722035Z",
-      "headline": "Dollaro misto",
-      "material_digest": "f94099dedda8e529aa622353688b4a715c4ac77b44c8df75388a65f9e9b2a5b1"
     }
   ]
 }
