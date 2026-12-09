@@ -1,0 +1,451 @@
+{
+  "base_formula_sha256": "2dbb980aed2c22d7278f9e1e4fd6eb3bdcc99c74fcec93eb5157fa2cda5594f8",
+  "benchmark_from": "2026-12-02",
+  "benchmark_through": "2026-12-09",
+  "capture_at_utc": "2026-12-09T23:15:06.268000+00:00",
+  "capture_day": "2026-12-10",
+  "core_as_of": "2026-09-25",
+  "formula_sha256": "6b6c2c81f374f90a8c68693672e6f4231c21b4f589a95f945f088ee0cd84c688",
+  "historical_vintages_certified": false,
+  "inflation_context": {
+    "AUD": {
+      "change_direction": "UP",
+      "observation_period": "2026Q3"
+    },
+    "CAD": {
+      "change_direction": "UP",
+      "observation_period": "2026-10"
+    },
+    "CHF": {
+      "change_direction": "UP",
+      "observation_period": "2026-10"
+    },
+    "EUR": {
+      "change_direction": "UP",
+      "observation_period": "2026-11"
+    },
+    "GBP": {
+      "change_direction": "UP",
+      "observation_period": "2026-10"
+    },
+    "JPY": {
+      "change_direction": "UP",
+      "observation_period": "2026-10"
+    },
+    "NZD": {
+      "change_direction": "UP",
+      "observation_period": "2026Q3"
+    },
+    "USD": {
+      "change_direction": "UP",
+      "observation_period": "2026-09"
+    }
+  },
+  "input_commit": "d210930767e0b8847a5e356b17f5664e3d05e588",
+  "macro_public_snapshot_day": "2026-12-07",
+  "method": {
+    "fx": "BENCHMARK_ONLY",
+    "government_2y_change_threshold_bp": 5,
+    "government_2y_max_quote_age_days": 7,
+    "growth_acceleration_deadband_pp": 0.1,
+    "growth_basis": "MATCHED_QUARTER_ACCELERATION_WHEN_BOTH_AVAILABLE_ELSE_MATCHED_QUARTER_GDP_LEVEL",
+    "growth_level_deadband_pct": 0.2,
+    "horizon": "FIRST_ECB_FIXING_AFTER_CAPTURE_TO_FIRST_AFTER_SEVEN_CALENDAR_DAYS",
+    "inflation": "CONTEXT_ONLY_NO_ASSUMED_DIRECTION",
+    "policy_rule": "YIELDS_CAN_CONFIRM_OR_VETO_A_MACRO_DIRECTION_BUT_CANNOT_CREATE_ONE",
+    "unemployment_deadband_pp": 0.1,
+    "unemployment_max_observation_lag_months": 1
+  },
+  "pairs": {
+    "AUD/CAD": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": 1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": -1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "AUD/CHF": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": 1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "AUD/JPY": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": -1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": -1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "AUD/NZD": {
+      "baseline_candidate": 1,
+      "candidate": 1,
+      "core": 1,
+      "growth": 1,
+      "growth_basis": "GDP_LEVEL_2026Q2",
+      "labour": null,
+      "momentum": -1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "AUD/USD": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": -1,
+      "growth": -1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": -1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "CAD/CHF": {
+      "baseline_candidate": 0,
+      "candidate": 0,
+      "core": 1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 0,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "CAD/JPY": {
+      "baseline_candidate": 0,
+      "candidate": 0,
+      "core": -1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 0,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "CHF/JPY": {
+      "baseline_candidate": 0,
+      "candidate": 0,
+      "core": -1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 0,
+      "momentum": -1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "EUR/AUD": {
+      "baseline_candidate": 0,
+      "candidate": 0,
+      "core": -1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 0,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "EUR/CAD": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": -1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": [
+        "2026-12-02",
+        "2026-12-08"
+      ],
+      "yield_spread_week_change_bp": -1.23357784
+    },
+    "EUR/CHF": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": 1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "EUR/GBP": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": 1,
+      "growth": -1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": [
+        "2026-12-02",
+        "2026-12-08"
+      ],
+      "yield_spread_week_change_bp": -4.89505405
+    },
+    "EUR/JPY": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": -1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "EUR/NZD": {
+      "baseline_candidate": 1,
+      "candidate": 1,
+      "core": 1,
+      "growth": 1,
+      "growth_basis": "GDP_LEVEL_2026Q2",
+      "labour": null,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "EUR/USD": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": -1,
+      "growth": -1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": -1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "GBP/AUD": {
+      "baseline_candidate": 1,
+      "candidate": 1,
+      "core": -1,
+      "growth": 1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "GBP/CAD": {
+      "baseline_candidate": 0,
+      "candidate": 1,
+      "core": -1,
+      "growth": 1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": null,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": [
+        "2026-12-02",
+        "2026-12-08"
+      ],
+      "yield_spread_week_change_bp": 3.66147621
+    },
+    "GBP/CHF": {
+      "baseline_candidate": 1,
+      "candidate": 1,
+      "core": -1,
+      "growth": 1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "GBP/JPY": {
+      "baseline_candidate": 0,
+      "candidate": 1,
+      "core": -1,
+      "growth": 1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 1,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "GBP/NZD": {
+      "baseline_candidate": 1,
+      "candidate": 1,
+      "core": -1,
+      "growth": 1,
+      "growth_basis": "GDP_LEVEL_2026Q2",
+      "labour": null,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "GBP/USD": {
+      "baseline_candidate": 0,
+      "candidate": 0,
+      "core": -1,
+      "growth": 0,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": null,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "NZD/CAD": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": 0,
+      "growth": -1,
+      "growth_basis": "GDP_LEVEL_2026Q2",
+      "labour": null,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "NZD/CHF": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": -1,
+      "growth": -1,
+      "growth_basis": "GDP_LEVEL_2026Q2",
+      "labour": null,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "NZD/JPY": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": -1,
+      "growth": -1,
+      "growth_basis": "GDP_LEVEL_2026Q2",
+      "labour": null,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "NZD/USD": {
+      "baseline_candidate": -1,
+      "candidate": -1,
+      "core": 0,
+      "growth": -1,
+      "growth_basis": "GDP_LEVEL_2026Q2",
+      "labour": null,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "USD/CAD": {
+      "baseline_candidate": 1,
+      "candidate": 1,
+      "core": 1,
+      "growth": 1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 0,
+      "momentum": -1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "USD/CHF": {
+      "baseline_candidate": 1,
+      "candidate": 1,
+      "core": 1,
+      "growth": 1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 0,
+      "momentum": 1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    },
+    "USD/JPY": {
+      "baseline_candidate": 1,
+      "candidate": 1,
+      "core": -1,
+      "growth": 1,
+      "growth_basis": "GDP_ACCELERATION_2026Q3",
+      "labour": 0,
+      "momentum": -1,
+      "rates_confirmed": false,
+      "rates_contradicted": false,
+      "rates_window": null,
+      "yield_spread_week_change_bp": null
+    }
+  },
+  "rates_window_method": {
+    "end": "LATEST_COMMON_OBSERVATION",
+    "max_span_days": 10,
+    "min_span_days": 6,
+    "source": "OFFICIAL_NATIVE_GOVERNMENT_2Y_HISTORY_WITHIN_VERIFIED_WEEKLY_WINDOW",
+    "start_tie_break": "MOST_RECENT",
+    "target_span_days": 7
+  },
+  "safe_to_publish_new_core": false,
+  "schema": "GMFQ_STRUCTURAL_MACRO_CHALLENGER_WEEKLY_V1",
+  "snapshot_sha256": "5434d1d4238bf743b00328ddb588c1d5de893237bb1aac505ef88dd75b344517",
+  "source_sha256": {
+    "core": "d515416c4ac7623520375bdaef4aee857c7c118750efcac4e865c31d557d2f0f",
+    "macro": "d2da008d3e7f4577b21ce9c6fec1332f94b084ea3e889fb0c8f97f39000f9aff",
+    "prices": "b8e4c7373ecbe031dbc89ec51d89c9fedf32ad92e040e1ccfba1073f15b128fc",
+    "rates": "9cc4c35bb18eab62d26c4d3356cf54834c5be22dc4937a05e452515870f27427"
+  }
+}
