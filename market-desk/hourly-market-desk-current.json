@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-09T08:34:40.770054Z",
-  "edition_time_rome": "2026-12-09 09:34",
-  "material_digest": "a4b6ffa6e36f92cfd6117b521fd86b46a2fd841b89edaa959e156d28254f8be0",
+  "generated_at_utc": "2026-12-09T11:50:27.281018Z",
+  "edition_time_rome": "2026-12-09 12:50",
+  "material_digest": "55a150846dffe61241c9675ea224d71bf3459b8b0a553eadd90b08a2dd3e8ae1",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -48,6 +48,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro −0,58% al 9 dicembre. WTI −0,41% al 9 dicembre."
     },
     {
+      "headline": "Press Conference: Policy Rate Announcement — December 2026",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "NEWS",
+      "published_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "Philip R. Lane: Interview with Le Monde",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
       "kind": "FOLLOW_UP",
@@ -83,6 +95,7 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
+      "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www.eia.gov/todayinenergy/detail.php?id=68584"
@@ -90,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-08",
-      "rss_checked_at_utc": "2026-12-09T08:34:40.770054Z",
+      "rss_checked_at_utc": "2026-12-09T11:50:27.281018Z",
       "commodities": "2026-12-09"
     },
     "no_paid_api": true,
@@ -98,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-09T08:34:40.770054Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "a4b6ffa6e36f92cfd6117b521fd86b46a2fd841b89edaa959e156d28254f8be0"
+    },
     {
       "generated_at_utc": "2026-12-09T06:55:00.694831Z",
       "headline": "Dollaro in rialzo",
@@ -212,11 +230,6 @@
       "generated_at_utc": "2026-12-04T16:26:57.401715Z",
       "headline": "Dollaro misto",
       "material_digest": "ff8c479533a59ef3f53a121cc899a1fe77bab53c60efda25016fa61985e10791"
-    },
-    {
-      "generated_at_utc": "2026-12-04T12:02:34.422095Z",
-      "headline": "Dollaro misto",
-      "material_digest": "e818bade4547316225dc6885655c01bab7ce21fd1d4943dba75d63ce42e17d0e"
     }
   ]
 }
