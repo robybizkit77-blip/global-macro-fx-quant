@@ -41,8 +41,8 @@
       "as_of": "2026-12-08",
       "horizons": {
         "3m": {
-          "rate": 2.6975,
-          "as_of": "2026-12-07",
+          "rate": 2.695,
+          "as_of": "2026-12-08",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3Z2026"
