@@ -30437,7 +30437,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         10370332.0,
@@ -30521,26 +30522,27 @@
         12924478.0,
         12914841.0,
         12932232.0,
-        12946217.0,
-        12964942.0,
-        12960466.0
+        12946216.0,
+        12965071.0,
+        12958661.0,
+        12961027.0
       ],
       "unit": "100 million yen",
       "frequency": "M",
       "source_file": "JP_M2_SA_history.csv",
-      "last_date": "2026-10",
-      "last_value": 12960466.0,
+      "last_date": "2026-11",
+      "last_value": 12961027.0,
       "current_vintage_provenance": {
         "status": "BOJ_CURRENT_REVISED_HISTORY_NOT_PIT",
-        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD02&startDate=201911&endDate=202611&code=MAM1XAM2M2MO",
+        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD02&startDate=201911&endDate=202612&code=MAM1XAM2M2MO",
         "source_database": "MD02",
         "source_series_id": "MAM1XAM2M2MO",
         "source_title": "M2/Average Amounts Outstanding/Seasonally Adjusted/Money Stock",
-        "source_json_sha256": "901aa7290486462bb35f3bbb48ab76b5ce437d7da30a64136f0f01b890feffda",
-        "historical_overlap_exact": 79,
+        "source_json_sha256": "c544254d8e8a6e173d11fb386f3f35bd87ebdbe63ebf7da8604a9e90b21b6bb9",
+        "historical_overlap_exact": 81,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T09:49:19.287221+00:00"
+        "runner_first_seen_utc": "2026-12-09T05:59:19.766842+00:00"
       }
     },
     {
