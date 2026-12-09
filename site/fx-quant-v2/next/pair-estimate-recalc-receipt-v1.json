@@ -1,19 +1,19 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
-  "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-12-09T02:51:23.679Z",
+  "status": "RECALCULATED_WITH_CHANGES",
+  "checkedAtUtc": "2026-12-09T05:35:46.279Z",
   "checkedDay": "2026-12-09",
-  "sourceCommit": "78acedd38de6a745c9b02da1e51f2f9dc3321c38",
+  "sourceCommit": "1caf50c3e9f3d783f4c806173d89b67e9da303f7",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
     "observed": "d2da008d3e7f4577b21ce9c6fec1332f94b084ea3e889fb0c8f97f39000f9aff",
     "prices": "ea673f836a077d862d9a5ccfccf2cc40198ed1d2f5f1ece2f24fcdb6c9f60ad3",
-    "ois": "6baaac985e4ab7710f2fcf19aed77a9cf2c731098156b8cd7fbb22661bdfe77e",
+    "ois": "6d6a31cc2840fe76f5cea0dc94dc0223ec69522b00e491dcda992bbfa4ca524f",
     "rates": "25c126467a8379d0801a62d8ed5818ebd0b9884d74f0355359e1bf6f32a86e3e",
     "model": "43eb98a27901f68a8956369baeafab3024a7de321335e4f269bbc8c2a69c6f16"
   },
   "inputChanges": [
-    "model"
+    "ois"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
@@ -28,9 +28,122 @@
     "official6M": 3,
     "withGDPAcceleration": 8
   },
-  "changedPairs": [],
+  "changedPairs": [
+    {
+      "key": "AUDJPY",
+      "previous": {
+        "favored": "JPY",
+        "thesis": "COERENTE",
+        "timing": "DA VALIDARE"
+      },
+      "current": {
+        "favored": null,
+        "thesis": "NON DISTINTA",
+        "timing": "NON VALUTABILE"
+      }
+    },
+    {
+      "key": "CADJPY",
+      "previous": {
+        "favored": null,
+        "thesis": "NON DISTINTA",
+        "timing": "NON VALUTABILE"
+      },
+      "current": {
+        "favored": "CAD",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      }
+    },
+    {
+      "key": "EURJPY",
+      "previous": {
+        "favored": "JPY",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      },
+      "current": {
+        "favored": null,
+        "thesis": "NON DISTINTA",
+        "timing": "NON VALUTABILE"
+      }
+    },
+    {
+      "key": "GBPJPY",
+      "previous": {
+        "favored": "GBP",
+        "thesis": "CONTRASTATA",
+        "timing": "NON SUPPORTATA"
+      },
+      "current": {
+        "favored": "GBP",
+        "thesis": "PARZIALE",
+        "timing": "BASSA ORA"
+      }
+    },
+    {
+      "key": "NZDJPY",
+      "previous": {
+        "favored": "JPY",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      },
+      "current": {
+        "favored": null,
+        "thesis": "NON DISTINTA",
+        "timing": "NON VALUTABILE"
+      }
+    },
+    {
+      "key": "USDJPY",
+      "previous": {
+        "favored": "USD",
+        "thesis": "CONTRASTATA",
+        "timing": "NON SUPPORTATA"
+      },
+      "current": {
+        "favored": "USD",
+        "thesis": "PARZIALE",
+        "timing": "DA VALIDARE"
+      }
+    }
+  ],
   "changedRanks": [],
-  "factorChanges": [],
+  "factorChanges": [
+    {
+      "ccy": "JPY",
+      "rank": {
+        "previous": 4,
+        "current": 4
+      },
+      "changes": {
+        "score": {
+          "previous": 0.160714,
+          "current": -0.139286,
+          "delta": -0.3
+        },
+        "macroScore": {
+          "previous": -0.45,
+          "current": -0.45,
+          "delta": 0
+        },
+        "policyScore": {
+          "previous": 1,
+          "current": 0,
+          "delta": -1
+        },
+        "priceScore": {
+          "previous": 0.428571,
+          "current": 0.428571,
+          "delta": 0
+        }
+      },
+      "monetaryQuality": {
+        "previous": "UFFICIALE",
+        "current": "UFFICIALE"
+      }
+    }
+  ],
   "currencies": [
     {
       "ccy": "AUD",
@@ -40,7 +153,7 @@
       "policyScore": 0,
       "priceScore": -1,
       "monetaryQuality": "UFFICIALE",
-      "monetaryAsOf": "2026-12-07",
+      "monetaryAsOf": "2026-12-08",
       "partial": false
     },
     {
@@ -90,12 +203,12 @@
     {
       "ccy": "JPY",
       "rank": 4,
-      "score": 0.160714,
+      "score": -0.139286,
       "macroScore": -0.45,
-      "policyScore": 1,
+      "policyScore": 0,
       "priceScore": 0.428571,
       "monetaryQuality": "UFFICIALE",
-      "monetaryAsOf": "2026-12-07",
+      "monetaryAsOf": "2026-12-08",
       "partial": false
     },
     {
@@ -133,9 +246,9 @@
       "timing": "NON VALUTABILE"
     },
     "AUDJPY": {
-      "favored": "JPY",
-      "thesis": "COERENTE",
-      "timing": "DA VALIDARE"
+      "favored": null,
+      "thesis": "NON DISTINTA",
+      "timing": "NON VALUTABILE"
     },
     "AUDNZD": {
       "favored": null,
@@ -153,9 +266,9 @@
       "timing": "NON VALUTABILE"
     },
     "CADJPY": {
-      "favored": null,
-      "thesis": "NON DISTINTA",
-      "timing": "NON VALUTABILE"
+      "favored": "CAD",
+      "thesis": "PARZIALE",
+      "timing": "DA VALIDARE"
     },
     "CHFJPY": {
       "favored": null,
@@ -183,9 +296,9 @@
       "timing": "IN ATTESA"
     },
     "EURJPY": {
-      "favored": "JPY",
-      "thesis": "PARZIALE",
-      "timing": "DA VALIDARE"
+      "favored": null,
+      "thesis": "NON DISTINTA",
+      "timing": "NON VALUTABILE"
     },
     "EURNZD": {
       "favored": null,
@@ -214,8 +327,8 @@
     },
     "GBPJPY": {
       "favored": "GBP",
-      "thesis": "CONTRASTATA",
-      "timing": "NON SUPPORTATA"
+      "thesis": "PARZIALE",
+      "timing": "BASSA ORA"
     },
     "GBPNZD": {
       "favored": "GBP",
@@ -238,9 +351,9 @@
       "timing": "NON VALUTABILE"
     },
     "NZDJPY": {
-      "favored": "JPY",
-      "thesis": "PARZIALE",
-      "timing": "DA VALIDARE"
+      "favored": null,
+      "thesis": "NON DISTINTA",
+      "timing": "NON VALUTABILE"
     },
     "NZDUSD": {
       "favored": "USD",
@@ -259,8 +372,8 @@
     },
     "USDJPY": {
       "favored": "USD",
-      "thesis": "CONTRASTATA",
-      "timing": "NON SUPPORTATA"
+      "thesis": "PARZIALE",
+      "timing": "DA VALIDARE"
     }
   },
   "governance": {
