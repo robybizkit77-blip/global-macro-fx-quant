@@ -1,24 +1,24 @@
 {
   "schema": "GMFQ_MORNING_MACRO_FX_V1",
-  "edition_date": "2026-12-08",
-  "created_at_utc": "2026-12-08T07:08:58.396883Z",
+  "edition_date": "2026-12-09",
+  "created_at_utc": "2026-12-09T05:53:50.113945Z",
   "edition_status": "MORNING_SNAPSHOT",
   "event_status": "RELATIVE_PRICING",
   "editorial_quality": "DATED_RULED_NARRATIVE_NOT_HUMAN_REVIEWED",
-  "observation_cutoff_exclusive": "2026-12-08",
+  "observation_cutoff_exclusive": "2026-12-09",
   "sources": {
-    "fx_fixing": "2026-12-07",
-    "rates": "2026-12-03",
-    "pair_setup": "2026-12-07",
+    "fx_fixing": "2026-12-08",
+    "rates": "2026-12-07",
+    "pair_setup": "2026-12-08",
     "calendar": "OFFICIAL_SEED"
   },
   "headline": "EUR/USD: tassi e prezzo convergono, ma serve capire cosa è già prezzato.",
-  "lead": "Nessun dato domina oggi il calendario ufficiale. Fra 25/11/2026 e 03/12/2026 lo spread USD–EUR si è mosso di +17,5 pb, mentre EUR/USD ha registrato −0,99% nelle stesse date. Il catalizzatore della mattina è dunque verificare se questa relazione prosegua e quale aspettativa monetaria, se presente, l'abbia determinata.",
+  "lead": "Nessun dato domina oggi il calendario ufficiale. Fra 03/12/2026 e 07/12/2026 lo spread USD–EUR si è mosso di −3,0 pb, mentre EUR/USD ha registrato +0,35% nelle stesse date. Il catalizzatore della mattina è dunque verificare se questa relazione prosegua e quale aspettativa monetaria, se presente, l'abbia determinata.",
   "paragraphs": [
     "Il contesto viene dalla Fed del 28 ottobre: tassi invariati al 3,75–4,00%, con due membri favorevoli a un rialzo. La crescita continua a essere descritta come resistente, ma l'inflazione rimane il vincolo per un eventuale allentamento. Per il dollaro la domanda è quanto di questa prudenza sia già incorporato nei tassi e quanto possa ancora sorprendere il mercato.",
-    "Il differenziale governativo a due anni USD–EUR è +182 punti base al 03/12/2026; rispetto al 25/11/2026 è cambiato di +17,5 pb. Il fixing BCE di EUR/USD è 1,0865 al 07/12/2026, +0,59% sul fixing precedente. Confrontando invece rigorosamente le stesse date (25/11/2026–03/12/2026), lo spread si è mosso di +17,5 pb e il cambio di −0,99%. Nell'intervallo sulle stesse date, spread e prezzo si muovono nella direzione economicamente coerente; non dimostrano causalità. Il livello del governativo 2Y non sostituisce un confronto delle variazioni OIS/futures.",
+    "Il differenziale governativo a due anni USD–EUR è +179 punti base al 07/12/2026; rispetto al 03/12/2026 è cambiato di −3,0 pb. Il fixing BCE di EUR/USD è 1,0846 al 08/12/2026, −0,17% sul fixing precedente. Confrontando invece rigorosamente le stesse date (03/12/2026–07/12/2026), lo spread si è mosso di −3,0 pb e il cambio di +0,35%. Nell'intervallo sulle stesse date, spread e prezzo si muovono nella direzione economicamente coerente; non dimostrano causalità. Il livello del governativo 2Y non sostituisce un confronto delle variazioni OIS/futures.",
     "Non forziamo un evento inesistente. Il punto da osservare oggi è se il differenziale USD–EUR e EUR/USD confermino o smentiscano la relazione recente. Senza variazioni comparabili OIS/futures non attribuiamo automaticamente uno shock di banca centrale al movimento governativo.",
-    "Il banco di prova FX è EUR/USD. Nel modello delle coppie del 07/12/2026, USD ha il vantaggio relativo; il quadro resta con rischi. Il prezzo è coerente nell'orizzonte del modello, non necessariamente nell'ultimo fixing. Nel medesimo fixing USD/JPY si muove di −0,38% dal giorno precedente. Una sola controparte non dimostra forza generalizzata della valuta. La tesi economica non è un segnale d'ingresso finché pricing relativo e prezzo non convergono."
+    "Il banco di prova FX è EUR/USD. Nel modello delle coppie del 08/12/2026, USD ha il vantaggio relativo; il quadro resta con rischi. Il prezzo è coerente nell'orizzonte del modello, non necessariamente nell'ultimo fixing. Nel medesimo fixing USD/JPY si muove di +0,14% dal giorno precedente. Una sola controparte non dimostra forza generalizzata della valuta. La tesi economica non è un segnale d'ingresso finché pricing relativo e prezzo non convergono."
   ],
   "catalyst": {
     "title": "Oggi · tassi relativi e conferma valutaria",
@@ -37,14 +37,14 @@
       "text": "Se il prezzo di EUR/USD non conferma la direzione del tasso relativo, cercare altri driver prima di assegnare un bias FX."
     }
   ],
-  "verdict": "Al 03/12/2026 lo spread 2Y USD–EUR è +182 pb; il confronto allineato col cambio è concorde, senza prova causale. Un movimento relativo non è automaticamente un nuovo regime, ma EUR/USD richiede una conferma specifica. Questa lettura non produce un segnale di ingresso.",
+  "verdict": "Al 07/12/2026 lo spread 2Y USD–EUR è +179 pb; il confronto allineato col cambio è concorde, senza prova causale. Un movimento relativo non è automaticamente un nuovo regime, ma EUR/USD richiede una conferma specifica. Questa lettura non produce un segnale di ingresso.",
   "watch": "Seguire EUR/USD e USD/JPY, aggiornamenti dello spread USD–EUR su date omogenee, eventuali OIS/futures comparabili e pubblicazioni ufficiali rispetto ad attese documentate. Il COT è settimanale, non misura flussi intraday.",
   "relative_evidence": {
-    "aligned_from": "2026-11-25",
-    "aligned_to": "2026-12-03",
-    "two_year_spread_bp": 181.585,
-    "spread_change_aligned_bp": 17.455,
-    "pair_change_aligned_pct": -0.9877,
+    "aligned_from": "2026-12-03",
+    "aligned_to": "2026-12-07",
+    "two_year_spread_bp": 178.626,
+    "spread_change_aligned_bp": -2.96,
+    "pair_change_aligned_pct": 0.351,
     "alignment": "COERENTE",
     "companion_pair": "USDJPY",
     "pair_model_quality": "CON RISCHI"
@@ -55,13 +55,9 @@
       "label": "Differenziale 2Y USD–EUR",
       "unit": "pb",
       "precision": 0,
-      "as_of": "2026-12-03",
-      "last_value": 181.585,
+      "as_of": "2026-12-07",
+      "last_value": 178.626,
       "points": [
-        {
-          "date": "2026-10-20",
-          "value": 176.1925
-        },
         {
           "date": "2026-10-21",
           "value": 178.1813
@@ -169,6 +165,10 @@
         {
           "date": "2026-12-03",
           "value": 181.5852
+        },
+        {
+          "date": "2026-12-07",
+          "value": 178.6256
         }
       ]
     },
@@ -176,13 +176,9 @@
       "label": "EUR/USD · fixing BCE",
       "unit": "",
       "precision": 4,
-      "as_of": "2026-12-07",
-      "last_value": 1.0865,
+      "as_of": "2026-12-08",
+      "last_value": 1.0846,
       "points": [
-        {
-          "date": "2026-10-29",
-          "value": 1.113
-        },
         {
           "date": "2026-10-30",
           "value": 1.1172
@@ -290,6 +286,10 @@
         {
           "date": "2026-12-07",
           "value": 1.0865
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1.0846
         }
       ]
     }
