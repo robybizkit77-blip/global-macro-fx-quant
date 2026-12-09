@@ -1,7 +1,7 @@
 {
   "currencies": {
     "AUD": {
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -9,10 +9,10 @@
       "direction_vs_policy": "DOWN",
       "horizons": {
         "12m": {
-          "change_1d_bp": -8.0,
-          "change_1w_bp": -8.0,
-          "policy_delta_bp": -34.5,
-          "rate": 4.505
+          "change_1d_bp": -0.5,
+          "change_1w_bp": -11.5,
+          "policy_delta_bp": -35.0,
+          "rate": 4.5
         },
         "3m": {
           "change_1d_bp": 0.0,
@@ -21,10 +21,10 @@
           "rate": 4.845
         },
         "6m": {
-          "change_1d_bp": -1.5,
-          "change_1w_bp": -2.0,
-          "policy_delta_bp": -2.5,
-          "rate": 4.825
+          "change_1d_bp": -0.5,
+          "change_1w_bp": -2.5,
+          "policy_delta_bp": -3.0,
+          "rate": 4.82
         }
       },
       "official_status": "ACTIVE",
@@ -277,7 +277,7 @@
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures"
     },
     "GBP": {
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -285,25 +285,25 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": -5.1,
-          "change_1w_bp": -2.7,
+          "change_1d_bp": 1.9,
+          "change_1w_bp": -10.0,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 82.2,
-          "rate": 4.822
+          "policy_delta_bp": 84.1,
+          "rate": 4.8413
         },
         "3m": {
-          "change_1d_bp": -0.2,
-          "change_1w_bp": 1.6,
+          "change_1d_bp": 0.6,
+          "change_1w_bp": 1.4,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 38.5,
-          "rate": 4.3852
+          "policy_delta_bp": 39.1,
+          "rate": 4.3911
         },
         "6m": {
-          "change_1d_bp": -1.4,
-          "change_1w_bp": -0.8,
+          "change_1d_bp": 0.9,
+          "change_1w_bp": -3.1,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 64.0,
-          "rate": 4.6396
+          "policy_delta_bp": 64.8,
+          "rate": 4.6483
         }
       },
       "official_status": "ACTIVE",
@@ -313,7 +313,7 @@
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive"
     },
     "JPY": {
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -321,10 +321,10 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": 0.0,
-          "change_1w_bp": -2.1,
-          "policy_delta_bp": 60.2,
-          "rate": 1.852
+          "change_1d_bp": -3.1,
+          "change_1w_bp": -3.8,
+          "policy_delta_bp": 57.1,
+          "rate": 1.821
         },
         "3m": {
           "change_1d_bp": 0.0,
@@ -333,10 +333,10 @@
           "rate": 1.471
         },
         "6m": {
-          "change_1d_bp": 0.0,
-          "change_1w_bp": 0.9,
-          "policy_delta_bp": 41.5,
-          "rate": 1.665
+          "change_1d_bp": -0.8,
+          "change_1w_bp": -0.1,
+          "policy_delta_bp": 40.7,
+          "rate": 1.657
         }
       },
       "official_status": "ACTIVE",
