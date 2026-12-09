@@ -1,56 +1,14 @@
 {
   "coverage": {
-    "cb_schedule_available": 7,
+    "cb_schedule_available": 4,
     "consensus_available_events": 0,
     "g8_total": 8,
     "macro_ccy_coverage": 7,
     "previous_only_events": 0,
     "upcoming_macro_events": 62,
-    "upcoming_total_events": 69
+    "upcoming_total_events": 66
   },
   "events": [
-    {
-      "bank": "Federal Reserve",
-      "ccy": "USD",
-      "consensus_status": "NOT_APPLICABLE",
-      "current_rate": 3.875,
-      "date": "2026-12-09",
-      "event_type": "CENTRAL_BANK_DECISION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_SCHEDULE_FROM_CERTIFIED_CB_LAYER",
-      "source_layer": "NATIVE_CB_DATA",
-      "stance": "INVARIATA · rischio hawkish",
-      "status": "UPCOMING",
-      "title": "Fed · decisione di politica monetaria"
-    },
-    {
-      "bank": "Bank of Canada",
-      "ccy": "CAD",
-      "consensus_status": "NOT_APPLICABLE",
-      "current_rate": 2.5,
-      "date": "2026-12-09",
-      "event_type": "CENTRAL_BANK_DECISION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_SCHEDULE_FROM_CERTIFIED_CB_LAYER",
-      "source_layer": "NATIVE_CB_DATA",
-      "stance": "HAWKISH · rialzo prudente",
-      "status": "UPCOMING",
-      "title": "BoC · decisione di politica monetaria"
-    },
-    {
-      "bank": "Reserve Bank of New Zealand",
-      "ccy": "NZD",
-      "consensus_status": "NOT_APPLICABLE",
-      "current_rate": 2.75,
-      "date": "2026-12-09",
-      "event_type": "CENTRAL_BANK_DECISION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_SCHEDULE_FROM_CERTIFIED_CB_LAYER",
-      "source_layer": "NATIVE_CB_DATA",
-      "stance": "INVARIATA · rischio hawkish",
-      "status": "UPCOMING",
-      "title": "RBNZ · decisione di politica monetaria"
-    },
     {
       "bank": "Swiss National Bank",
       "ccy": "CHF",
@@ -1099,8 +1057,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-09T05:34:28.065669Z",
-  "last_checked_at_utc": "2026-12-09T05:34:28.065669Z",
+  "generated_at_utc": "2026-12-09T23:15:46.962265Z",
+  "last_checked_at_utc": "2026-12-09T23:15:46.962265Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
