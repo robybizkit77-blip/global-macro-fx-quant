@@ -13952,7 +13952,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "values": [
         3.5055081166,
@@ -14193,13 +14194,14 @@
         3.6664895744,
         3.6313914138,
         3.578929099,
-        3.5824567201
+        3.5824567201,
+        3.5481738693
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_30Y_history.csv",
-      "last_date": "2026-12-07",
-      "last_value": 3.5824567201,
+      "last_date": "2026-12-08",
+      "last_value": 3.5481738693,
       "approved_ecb_secondary_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -14377,8 +14379,8 @@
       "ecb_secondary_history_bridge": {
         "source": "ECB AAA Svensson spot curve",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_30Y",
-        "source_csv_sha256": "f823b0b50af53ffd9bc6bfd61ea8849c2a5472453ef3e8d99cf1167cb15413a4",
-        "source_as_of": "2026-12-07",
+        "source_csv_sha256": "d7fa730d920f560e1556ed6ae2eae236ab7ccac37dc90b9a7b3d4a3e140ed678",
+        "source_as_of": "2026-12-08",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -14626,7 +14628,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "values": [
         2.4594262841,
@@ -14867,13 +14870,14 @@
         3.0996530032,
         3.061280868,
         3.0257507678,
-        3.0179434592
+        3.0179434592,
+        2.986773328
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_5Y_history.csv",
-      "last_date": "2026-12-07",
-      "last_value": 3.0179434592,
+      "last_date": "2026-12-08",
+      "last_value": 2.986773328,
       "approved_ecb_secondary_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -15051,8 +15055,8 @@
       "ecb_secondary_history_bridge": {
         "source": "ECB AAA Svensson spot curve",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y",
-        "source_csv_sha256": "4f8d9c3fc7c583ae14ede6d1a7b594d9a406af93e6224eef93c824bb470e50d9",
-        "source_as_of": "2026-12-07",
+        "source_csv_sha256": "002c108fbf33c8fc6596316a7bea28ec4c0c583f292c58434d2c3342cdb25ba3",
+        "source_as_of": "2026-12-08",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
