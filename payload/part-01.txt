@@ -30495,7 +30495,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         10370332.0,
@@ -30579,26 +30580,27 @@ window.__GMFQ_DATA.MACRO_SERIES={
         12924478.0,
         12914841.0,
         12932232.0,
-        12946217.0,
-        12964942.0,
-        12960466.0
+        12946216.0,
+        12965071.0,
+        12958661.0,
+        12961027.0
       ],
       "unit": "100 million yen",
       "frequency": "M",
       "source_file": "JP_M2_SA_history.csv",
-      "last_date": "2026-10",
-      "last_value": 12960466.0,
+      "last_date": "2026-11",
+      "last_value": 12961027.0,
       "current_vintage_provenance": {
         "status": "BOJ_CURRENT_REVISED_HISTORY_NOT_PIT",
-        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD02&startDate=201911&endDate=202611&code=MAM1XAM2M2MO",
+        "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD02&startDate=201911&endDate=202612&code=MAM1XAM2M2MO",
         "source_database": "MD02",
         "source_series_id": "MAM1XAM2M2MO",
         "source_title": "M2/Average Amounts Outstanding/Seasonally Adjusted/Money Stock",
-        "source_json_sha256": "901aa7290486462bb35f3bbb48ab76b5ce437d7da30a64136f0f01b890feffda",
-        "historical_overlap_exact": 79,
+        "source_json_sha256": "c544254d8e8a6e173d11fb386f3f35bd87ebdbe63ebf7da8604a9e90b21b6bb9",
+        "historical_overlap_exact": 81,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T09:49:19.287221+00:00"
+        "runner_first_seen_utc": "2026-12-09T05:59:19.766842+00:00"
       }
     },
     {
@@ -31128,7 +31130,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-27",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "values": [
         2.507,
@@ -31265,20 +31268,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.709,
         2.81,
         2.783,
-        2.771
+        2.771,
+        2.72
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-07",
-      "last_value": 2.771,
+      "last_date": "2026-12-08",
+      "last_value": 2.72,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-07",
-        "source_history_sha256": "4ddea9949f5601f9094ac60d0553195af8a00fcc9ddf7415452385c62bed2470",
-        "verified_overlap": 134,
+        "source_as_of": "2026-12-08",
+        "source_history_sha256": "6a9db997143842e84116f1e740d0d29829710a32f876e4466c355c46b27ac520",
+        "verified_overlap": 135,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31423,7 +31427,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-27",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "values": [
         1.385,
@@ -31560,20 +31565,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1.761,
         1.862,
         1.852,
-        1.858
+        1.858,
+        1.837
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-07",
-      "last_value": 1.858,
+      "last_date": "2026-12-08",
+      "last_value": 1.837,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-07",
-        "source_history_sha256": "c36341693eb4f5b1f64791263913bde75f7fb157d27748d806c4b160ab1527a9",
-        "verified_overlap": 134,
+        "source_as_of": "2026-12-08",
+        "source_history_sha256": "da297e5ac2b2d03ee28d2b5e0e69ba8f802127d42cec0e501038e1b31c2ff007",
+        "verified_overlap": 135,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31729,7 +31735,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "values": [
         3.706,
@@ -31877,23 +31884,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.996,
         4.039,
         4.043,
-        4.019
+        4.019,
+        3.959
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-07",
-      "last_value": 4.019,
+      "last_date": "2026-12-08",
+      "last_value": 3.959,
       "mof_official_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate",
         "archive_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
         "current_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
         "archive_sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
-        "current_sha256": "39dfa8d257bd8c8066a12e21e9c2f0e2ba07943b9ca40062455864814005e858",
+        "current_sha256": "22d3231c81c442e9d2196962ea248dd1c0bfb04385d5a4e5012448f36c08ef93",
         "archive_end": "2026-11-30",
         "current_start": "2026-12-01",
-        "native_cutoff": "2026-12-07",
-        "exact_overlap": 145,
+        "native_cutoff": "2026-12-08",
+        "exact_overlap": 146,
         "appended": 1,
         "first_release_PIT_certified": false,
         "no_interpolation": true
@@ -32049,7 +32057,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "values": [
         1.888,
@@ -32197,23 +32206,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.17,
         2.193,
         2.17,
-        2.167
+        2.167,
+        2.117
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-07",
-      "last_value": 2.167,
+      "last_date": "2026-12-08",
+      "last_value": 2.117,
       "mof_official_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate",
         "archive_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
         "current_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
         "archive_sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
-        "current_sha256": "39dfa8d257bd8c8066a12e21e9c2f0e2ba07943b9ca40062455864814005e858",
+        "current_sha256": "22d3231c81c442e9d2196962ea248dd1c0bfb04385d5a4e5012448f36c08ef93",
         "archive_end": "2026-11-30",
         "current_start": "2026-12-01",
-        "native_cutoff": "2026-12-07",
-        "exact_overlap": 145,
+        "native_cutoff": "2026-12-08",
+        "exact_overlap": 146,
         "appended": 1,
         "first_release_PIT_certified": false,
         "no_interpolation": true
