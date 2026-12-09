@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "c1d6026070d1dfbc2e0c2699a4150bcc63cad8dae7d052f887e5fd7598f56a35",
-  "runtime_bytes": 3596791,
+  "runtime_sha256": "429211d34a5302c429e0eeae5c5825340fe8e143d5f83b35bb0779753a3a80b0",
+  "runtime_bytes": 3597347,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
@@ -131,8 +131,8 @@
       "key": "MACRO_SERIES",
       "file": "MACRO_SERIES.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 1090846,
-      "sha256": "ee3d33ca768d2fa67bb796e92bfbb185076014867bc0cd82d7213f35de97baff",
+      "bytes": 1091402,
+      "sha256": "9cca0d8e90a0652bc53ec6160bf5039cceb5d8b095699c39c9cf086244e6156f",
       "occurrences_in_payload": 1,
       "part": 1,
       "direct_update_allowed": true
