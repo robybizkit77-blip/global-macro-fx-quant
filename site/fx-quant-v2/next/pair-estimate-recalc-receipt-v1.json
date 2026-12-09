@@ -1,24 +1,23 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
-  "status": "RECALCULATED_WITH_CHANGES",
-  "checkedAtUtc": "2026-12-09T17:40:34.942Z",
+  "status": "NO_MATERIAL_THESIS_CHANGE",
+  "checkedAtUtc": "2026-12-09T17:53:16.969Z",
   "checkedDay": "2026-12-09",
-  "sourceCommit": "b10323633f83aedeb15d1545a009aed5fc9f3f99",
+  "sourceCommit": "0a2ef31f3fc83344d299a2d7a6cf5160c651d44b",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
     "observed": "d2da008d3e7f4577b21ce9c6fec1332f94b084ea3e889fb0c8f97f39000f9aff",
     "prices": "b8e4c7373ecbe031dbc89ec51d89c9fedf32ad92e040e1ccfba1073f15b128fc",
     "ois": "5a186193e24fcb723e53e11c614f4d5723e5059c552a637f51da7b5ae7142cda",
     "rates": "25c126467a8379d0801a62d8ed5818ebd0b9884d74f0355359e1bf6f32a86e3e",
-    "model": "43eb98a27901f68a8956369baeafab3024a7de321335e4f269bbc8c2a69c6f16"
+    "model": "cecdd7fe8c278fa5f595f2c68437f15e160433c1ca7aeefc4c8fd25e2b233649"
   },
   "inputChanges": [
-    "prices",
-    "ois"
+    "model"
   ],
   "methodChanged": false,
   "comparisonBasis": "PREVIOUS_RECEIPT",
-  "previousFixingAsOf": "2026-12-08",
+  "previousFixingAsOf": "2026-12-09",
   "previousMacroAsOf": "2026-12-07",
   "fixingAsOf": "2026-12-09",
   "macroAsOf": "2026-12-07",
@@ -29,99 +28,7 @@
     "official6M": 3,
     "withGDPAcceleration": 8
   },
-  "changedPairs": [
-    {
-      "key": "CADJPY",
-      "previous": {
-        "favored": "CAD",
-        "thesis": "PARZIALE",
-        "timing": "DA VALIDARE"
-      },
-      "current": {
-        "favored": "CAD",
-        "thesis": "PARZIALE",
-        "timing": "IN ATTESA"
-      }
-    },
-    {
-      "key": "EURCAD",
-      "previous": {
-        "favored": "CAD",
-        "thesis": "PARZIALE",
-        "timing": "DA VALIDARE"
-      },
-      "current": {
-        "favored": "CAD",
-        "thesis": "PARZIALE",
-        "timing": "BASSA ORA"
-      }
-    },
-    {
-      "key": "EURUSD",
-      "previous": {
-        "favored": "USD",
-        "thesis": "PARZIALE",
-        "timing": "DA VALIDARE"
-      },
-      "current": {
-        "favored": "USD",
-        "thesis": "PARZIALE",
-        "timing": "BASSA ORA"
-      }
-    },
-    {
-      "key": "NZDCAD",
-      "previous": {
-        "favored": "CAD",
-        "thesis": "PARZIALE",
-        "timing": "DA VALIDARE"
-      },
-      "current": {
-        "favored": "CAD",
-        "thesis": "PARZIALE",
-        "timing": "IN ATTESA"
-      }
-    },
-    {
-      "key": "NZDUSD",
-      "previous": {
-        "favored": "USD",
-        "thesis": "PARZIALE",
-        "timing": "DA VALIDARE"
-      },
-      "current": {
-        "favored": "USD",
-        "thesis": "PARZIALE",
-        "timing": "BASSA ORA"
-      }
-    },
-    {
-      "key": "USDCAD",
-      "previous": {
-        "favored": "USD",
-        "thesis": "PARZIALE",
-        "timing": "IN ATTESA"
-      },
-      "current": {
-        "favored": "USD",
-        "thesis": "PARZIALE",
-        "timing": "BASSA ORA"
-      }
-    },
-    {
-      "key": "USDJPY",
-      "previous": {
-        "favored": "USD",
-        "thesis": "PARZIALE",
-        "timing": "DA VALIDARE"
-      },
-      "current": {
-        "favored": "USD",
-        "thesis": "PARZIALE",
-        "timing": "BASSA ORA"
-      }
-    }
-  ],
+  "changedPairs": [],
   "changedRanks": [],
   "factorChanges": [],
   "currencies": [
