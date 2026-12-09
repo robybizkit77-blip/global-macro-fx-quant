@@ -18,7 +18,7 @@
  "eligible_for_fx_core": false,
  "eligible_for_backtest": false,
  "observation_is_not_publication_date": true,
- "last_checked_rome": "2026-12-08",
+ "last_checked_rome": "2026-12-09",
  "latest_observation": "2026-09",
  "dates": [
   "2024-10",
@@ -92,7 +92,9 @@
    "2026-12-02",
    "2026-12-03",
    "2026-12-04",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09"
   ],
   "values": [
    70898.0,
@@ -108,9 +110,11 @@
    81267.0,
    86893.0,
    86379.0,
-   85764.0
+   85764.0,
+   86184.0,
+   85949.0
   ],
-  "latest_observation": "2026-12-07",
+  "latest_observation": "2026-12-09",
   "preliminary_may_be_revised": true,
   "canonical_monthly_equivalence_verified": false,
   "eligible_for_fx_core": false,
