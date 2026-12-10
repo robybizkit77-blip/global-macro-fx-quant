@@ -106,15 +106,15 @@
       },
       "horizons": {
         "12m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "contract": "FST3U2027",
           "contract_description": "Sep 2027",
           "expiration": "2027-12-15",
           "futures_price": 97.0175,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-09T17:25:56Z",
-          "quote_as_of": "2026-12-09",
+          "price_valid_until": "2026-12-10T16:47:22Z",
+          "quote_as_of": "2026-12-10",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": 2.9825,
