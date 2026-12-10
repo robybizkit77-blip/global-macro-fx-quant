@@ -67,27 +67,27 @@
       "kind": "OIS",
       "quality": "FONTE UFFICIALE",
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "horizons": {
         "3m": {
-          "rate": 4.3911,
-          "as_of": "2026-12-08",
-          "change_1d_bp": 0.6,
-          "change_1w_bp": 1.4,
+          "rate": 4.3932,
+          "as_of": "2026-12-09",
+          "change_1d_bp": 0.2,
+          "change_1w_bp": 1.6,
           "contract": null
         },
         "6m": {
-          "rate": 4.6483,
-          "as_of": "2026-12-08",
-          "change_1d_bp": 0.9,
-          "change_1w_bp": -3.1,
+          "rate": 4.6492,
+          "as_of": "2026-12-09",
+          "change_1d_bp": 0.1,
+          "change_1w_bp": -1.2,
           "contract": null
         },
         "12m": {
-          "rate": 4.8413,
-          "as_of": "2026-12-08",
-          "change_1d_bp": 1.9,
-          "change_1w_bp": -10.0,
+          "rate": 4.8331,
+          "as_of": "2026-12-09",
+          "change_1d_bp": -0.8,
+          "change_1w_bp": -8.4,
           "contract": null
         }
       }
@@ -96,27 +96,27 @@
       "kind": "FUTURES",
       "quality": "FONTE UFFICIALE",
       "source": "Tokyo Financial Exchange · Three-month TONA Futures",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "horizons": {
         "3m": {
-          "rate": 1.471,
-          "as_of": "2026-12-09",
-          "change_1d_bp": 0.0,
-          "change_1w_bp": 0.7,
+          "rate": 1.47,
+          "as_of": "2026-12-10",
+          "change_1d_bp": -0.1,
+          "change_1w_bp": 0.6,
           "contract": null
         },
         "6m": {
-          "rate": 1.657,
-          "as_of": "2026-12-09",
-          "change_1d_bp": -0.8,
-          "change_1w_bp": -0.1,
+          "rate": 1.656,
+          "as_of": "2026-12-10",
+          "change_1d_bp": -0.1,
+          "change_1w_bp": -0.2,
           "contract": null
         },
         "12m": {
-          "rate": 1.821,
-          "as_of": "2026-12-09",
-          "change_1d_bp": -3.1,
-          "change_1w_bp": -3.8,
+          "rate": 1.82,
+          "as_of": "2026-12-10",
+          "change_1d_bp": -0.1,
+          "change_1w_bp": -3.9,
           "contract": null
         }
       }
@@ -183,27 +183,27 @@
       "kind": "FUTURES",
       "quality": "FONTE UFFICIALE",
       "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "horizons": {
         "3m": {
           "rate": 4.845,
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "change_1d_bp": 0.0,
           "change_1w_bp": 0.0,
           "contract": null
         },
         "6m": {
-          "rate": 4.82,
-          "as_of": "2026-12-09",
-          "change_1d_bp": -0.5,
+          "rate": 4.825,
+          "as_of": "2026-12-10",
+          "change_1d_bp": 0.5,
           "change_1w_bp": -2.5,
           "contract": null
         },
         "12m": {
-          "rate": 4.5,
-          "as_of": "2026-12-09",
-          "change_1d_bp": -0.5,
-          "change_1w_bp": -11.5,
+          "rate": 4.53,
+          "as_of": "2026-12-10",
+          "change_1d_bp": 3.0,
+          "change_1w_bp": -7.0,
           "contract": null
         }
       }
