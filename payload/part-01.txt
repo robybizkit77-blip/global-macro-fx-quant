@@ -3769,7 +3769,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-07",
         "2026-11-14",
         "2026-11-21",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-05"
       ],
       "values": [
         241000.0,
@@ -3864,19 +3865,20 @@ window.__GMFQ_DATA.MACRO_SERIES={
         202000.0,
         202000.0,
         191000.0,
-        181000.0
+        181000.0,
+        193000.0
       ],
       "unit": "Persons",
       "frequency": "W",
       "source_file": "US_ICSA_history.csv",
-      "last_date": "2026-11-28",
-      "last_value": 181000.0,
+      "last_date": "2026-12-05",
+      "last_value": 193000.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "ICSA",
         "source_url": "https://fred.stlouisfed.org/series/ICSA",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2025-02-08",
-        "source_csv_sha256": "555fa1edcae37a78041bbabe45ecb28f18dc9e43ddf62d211df1b8e435ac9648",
+        "source_csv_sha256": "79cdfa5a07ecb34ebed6567afe2dc5b39f011e7ca410d24342c7572c7050415d",
         "source_units_verified": "number , seasonally adjusted",
         "legacy_calendar_migration": {
           "legacy_weekday": "Friday",
@@ -3889,7 +3891,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         },
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-07T16:18:10.031638+00:00"
+        "runner_first_seen_utc": "2026-12-10T14:45:15.327453+00:00"
       }
     },
     {
