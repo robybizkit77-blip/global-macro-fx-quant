@@ -38,7 +38,7 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "horizons": {
         "3m": {
           "rate": 2.6975,
@@ -56,7 +56,7 @@
         },
         "12m": {
           "rate": 2.9825,
-          "as_of": "2026-12-09",
+          "as_of": "2026-12-10",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3U2027"
