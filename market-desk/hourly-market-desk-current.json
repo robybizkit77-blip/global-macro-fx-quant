@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-10T09:46:01.274836Z",
-  "edition_time_rome": "2026-12-10 10:46",
-  "material_digest": "9e05f01664752c9df17c08f526ed414d3b947ce4365cb4f3cfaf53d033ef6494",
+  "generated_at_utc": "2026-12-10T10:35:04.407928Z",
+  "edition_time_rome": "2026-12-10 11:35",
+  "material_digest": "98b3bdad7484817b7bf94c039b549dfc60215918ac716e157841875fc5d13cf0",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -50,7 +50,7 @@
     {
       "headline": "Frank Elderson: Interview with Milano Finanza",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-10",
       "event_date": "2026-12-10",
       "market_area": "BANCHE CENTRALI",
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-09",
-      "rss_checked_at_utc": "2026-12-10T09:46:01.274836Z",
+      "rss_checked_at_utc": "2026-12-10T10:35:04.407928Z",
       "commodities": "2026-12-10"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-10T09:46:01.274836Z",
+      "headline": "Dollaro misto",
+      "material_digest": "9e05f01664752c9df17c08f526ed414d3b947ce4365cb4f3cfaf53d033ef6494"
+    },
     {
       "generated_at_utc": "2026-12-10T06:15:57.030418Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-07T01:54:53.111167Z",
       "headline": "Volatilità in rialzo, dollaro in rialzo",
       "material_digest": "6db4214c51a48057b10b659d7da743b2a48695d5c190a15222b2994f0614b412"
-    },
-    {
-      "generated_at_utc": "2026-12-05T15:36:54.808016Z",
-      "headline": "Volatilità in rialzo, dollaro in rialzo",
-      "material_digest": "00c89696ca49583d172e5f903e49121fcb02659096aaed3984ef82dd15997f07"
     }
   ]
 }
