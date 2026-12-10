@@ -11651,7 +11651,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-03 00:00:00+00:00",
         "2026-12-04 00:00:00+00:00",
         "2026-12-07 00:00:00+00:00",
-        "2026-12-08 00:00:00+00:00"
+        "2026-12-08 00:00:00+00:00",
+        "2026-12-09 00:00:00+00:00"
       ],
       "values": [
         0.006625715198128509,
@@ -11792,38 +11793,39 @@ window.__GMFQ_DATA.MACRO_SERIES={
         0.03060158483785114,
         0.03130770750710667,
         0.027034484411420163,
-        0.02524474551467803
+        0.02524474551467803,
+        0.023051546154822595
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_CISS_history.csv",
-      "last_date": "2026-12-08 00:00:00+00:00",
-      "last_value": 0.02524474551467803,
+      "last_date": "2026-12-09 00:00:00+00:00",
+      "last_value": 0.023051546154822595,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&startPeriod=2026-05-28",
         "source_series_id": "CISS.D.U2.Z0Z.4F.EC.SS_CIN.IDX",
-        "source_csv_sha256": "fa41bc0795e0d6e04c9879103859dbac9921b384628a730c3110cdf245e7aaac",
-        "historical_overlap_exact": 124,
+        "source_csv_sha256": "4002bf0217f9f8e4b39b92e01ac20e18e4f025c1737212d3d9f1b13a048ddbc1",
+        "historical_overlap_exact": 139,
         "historical_overlap_audit": {
-          "count": 137,
-          "exact": 124,
+          "count": 139,
+          "exact": 139,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 0.00025619189134008097,
+          "max_scaled_error": 0.0,
           "alternative_overlap_count": 0,
           "variant_proof": "POST_LEGACY_TERMINATION_TIGHT_REVISED_OVERLAP",
           "legacy_last_observation": "2025-05-02",
           "legacy_observations": 70,
           "legacy_source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CI.IDX?format=csvdata&startPeriod=2024-01-01",
           "legacy_csv_sha256": "1c2600840461db368e985ff00cb3a27283c2b9664714cec54c67d67d2a5b6743",
-          "same_day_correlation": 0.9999972819988012,
-          "significant_changes": 101,
-          "direction_matches": 101
+          "same_day_correlation": 1.0,
+          "significant_changes": 103,
+          "direction_matches": 103
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-09T21:15:08.388643+00:00"
+        "runner_first_seen_utc": "2026-12-10T23:22:22.288310+00:00"
       }
     },
     {
