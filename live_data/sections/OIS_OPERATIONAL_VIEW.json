@@ -78,7 +78,7 @@
       "horizons": {
         "12m": {
           "accrual_start": "2027-12-15",
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3Z2027",
@@ -104,22 +104,22 @@
           "contract": "SA3H2027",
           "contract_description": "ICE quarter 2027-03 (calendar-derived identity)",
           "expiration": "2027-06-15",
-          "futures_price": 99.825,
+          "futures_price": 99.815,
           "mapping": "nearest ICE SARON accrual start to today+90d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-08T17:59:55Z",
-          "quote_as_of": "2026-12-08",
+          "price_valid_until": "2026-12-09T17:58:00Z",
+          "quote_as_of": "2026-12-09",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 17.5,
+          "raw_level_minus_spot_policy_bp": 18.5,
           "roster_quality": "ICE_LISTED_QUARTER_CALENDAR_DERIVED_UNQUOTED",
           "symbol": "ICEEUR:SA3H2027"
         },
         "6m": {
           "accrual_start": "2027-06-16",
-          "business_day_lag": 1,
+          "business_day_lag": 2,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3M2027",
@@ -170,8 +170,8 @@
           },
           "3m": {
             "contract": "SA3H2027",
-            "quote_as_of": "2026-12-08",
-            "rate_indicative": 0.175,
+            "quote_as_of": "2026-12-09",
+            "rate_indicative": 0.185,
             "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
           },
           "6m": {
@@ -199,7 +199,7 @@
       "direction_vs_policy": null,
       "horizons": {
         "12m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3U2027",
@@ -218,7 +218,7 @@
           "symbol": "EUREX:FST3U2027"
         },
         "3m": {
-          "business_day_lag": 1,
+          "business_day_lag": 2,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3Z2026",
@@ -243,16 +243,16 @@
           "contract": "FST3H2027",
           "contract_description": "Mar 2027",
           "expiration": "2027-06-16",
-          "futures_price": 97.1425,
+          "futures_price": 97.125,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-08T22:32:46Z",
-          "quote_as_of": "2026-12-08",
+          "price_valid_until": "2026-12-09T22:59:40Z",
+          "quote_as_of": "2026-12-09",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 35.7,
+          "raw_level_minus_spot_policy_bp": 37.5,
           "symbol": "EUREX:FST3H2027"
         }
       },
@@ -294,8 +294,8 @@
           },
           "6m": {
             "contract": "FST3H2027",
-            "quote_as_of": "2026-12-08",
-            "rate_indicative": 2.8575,
+            "quote_as_of": "2026-12-09",
+            "rate_indicative": 2.875,
             "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
           }
         },
@@ -487,7 +487,7 @@
       "direction_vs_policy": "WITHHELD",
       "horizons": {
         "12m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQX2027",
@@ -506,7 +506,7 @@
           "symbol": "CBOT:ZQX2027"
         },
         "3m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQG2027",
@@ -525,7 +525,7 @@
           "symbol": "CBOT:ZQG2027"
         },
         "6m": {
-          "business_day_lag": 0,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQK2027",

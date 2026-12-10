@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "blocked_currency_count": 4,
   "currencies": {
     "CAD": {
       "activation_requirement": "Acquisire e verificare una nuova osservazione ufficiale sulla stessa base.",
-      "age_calendar_days": 14,
+      "age_calendar_days": 15,
       "backtest_eligible_as_official": false,
       "currency": "CAD",
       "dates_joinable": false,
@@ -33,7 +33,7 @@
       },
       "indicative_quote_dates": {
         "12m": "2026-12-09",
-        "3m": "2026-12-08",
+        "3m": "2026-12-09",
         "6m": "2026-12-08"
       },
       "obstacle": "Settlement futures SARON ICE/Eurex non certificati in una stessa serie storica.",
@@ -53,7 +53,7 @@
       "indicative_quote_dates": {
         "12m": "2026-12-09",
         "3m": "2026-12-08",
-        "6m": "2026-12-08"
+        "6m": "2026-12-09"
       },
       "obstacle": "Eurex FST3: settlement ufficiali non accessibili con il percorso privato richiesto; contratti secondari su date diverse, non curva OIS.",
       "operational_as_of": "2026-12-08",
@@ -68,7 +68,7 @@
         "quote_dates": {
           "12m": "2026-12-09",
           "3m": "2026-12-08",
-          "6m": "2026-12-08"
+          "6m": "2026-12-09"
         },
         "rates_embedded": false,
         "same_date_across_horizons": false,
