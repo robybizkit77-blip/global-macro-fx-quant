@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-09T20:55:27.829243Z",
-  "edition_time_rome": "2026-12-09 21:55",
-  "material_digest": "d5ac6338ec7e5c2c1253b26446901eec36fb803da17f91932b7252ee384abf2c",
+  "generated_at_utc": "2026-12-10T04:15:07.365964Z",
+  "edition_time_rome": "2026-12-10 05:15",
+  "material_digest": "3c1a9684319eea50920db5d3c41e6bc41ac64fce39af46219c6b716d03b122fe",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -36,17 +36,17 @@
       "evidence": "Alla chiusura del 8 dicembre, S&P 500 +0,48%, VIX −1,43 punti e spread high yield −3 pb."
     },
     {
-      "headline": "Oro e petrolio in calo",
-      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
+      "headline": "L’oro sale",
+      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-09",
-      "event_date": "2026-12-09",
+      "published_date": "2026-12-10",
+      "event_date": "2026-12-10",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −0,58% al 9 dicembre. WTI −0,41% al 9 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,13% al 10 dicembre. WTI −0,41% al 9 dicembre."
     },
     {
       "headline": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -87,7 +87,7 @@
   ],
   "desk_judgment": "Il 9 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 8 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Nella seduta del 8 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 9 dicembre l’oro scende e il WTI scende. Nella seduta del 8 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
+  "what_changed": "Nei proxy futures del 10 dicembre l’oro sale. Nella seduta del 8 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -105,14 +105,19 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-09",
-      "rss_checked_at_utc": "2026-12-09T20:55:27.829243Z",
-      "commodities": "2026-12-09"
+      "rss_checked_at_utc": "2026-12-10T04:15:07.365964Z",
+      "commodities": "2026-12-10"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-09T20:55:27.829243Z",
+      "headline": "Dollaro misto",
+      "material_digest": "d5ac6338ec7e5c2c1253b26446901eec36fb803da17f91932b7252ee384abf2c"
+    },
     {
       "generated_at_utc": "2026-12-09T18:00:02.196091Z",
       "headline": "Dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-05T03:43:08.970914Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "1a68231caca0f3fdf52cb95647ed586b15315bbefee4a682d62e8db3b861b494"
-    },
-    {
-      "generated_at_utc": "2026-12-04T23:14:32.109354Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "c6f8e275a2ad5dfb44f5bd5c0a60b04a1ca21673752f8a296ce923d3ee73c382"
     }
   ]
 }
