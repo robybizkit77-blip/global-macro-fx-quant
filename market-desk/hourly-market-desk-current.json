@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-10T04:15:07.365964Z",
-  "edition_time_rome": "2026-12-10 05:15",
-  "material_digest": "3c1a9684319eea50920db5d3c41e6bc41ac64fce39af46219c6b716d03b122fe",
+  "generated_at_utc": "2026-12-10T06:15:57.030418Z",
+  "edition_time_rome": "2026-12-10 07:15",
+  "material_digest": "7e96c00bbc08f79662a849b45c9145a8e4323669cf5fe2382a4d0d7b7ef34988",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 9 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 8 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "lead": "Il 9 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 9 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -22,18 +22,17 @@
       "evidence": "Al fixing BCE del 9 dicembre, EUR/USD ha segnato +0,31% e USD/JPY +0,33%."
     },
     {
-      "headline": "Si riduce il premio sul debito più rischioso",
-      "analysis": "Alla chiusura del 8 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il Nasdaq Composite sale",
+      "analysis": "Alla chiusura del 9 dicembre, il Nasdaq Composite ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-08",
-      "event_date": "2026-12-08",
+      "published_date": "2026-12-09",
+      "event_date": "2026-12-09",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 8 dicembre, S&P 500 +0,48%, VIX −1,43 punti e spread high yield −3 pb."
+      "evidence": "Alla chiusura del 9 dicembre, Nasdaq Composite +0,16% e VIX −1,10 punti."
     },
     {
       "headline": "L’oro sale",
@@ -85,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 9 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 8 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Nella seduta del 8 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
+  "desk_judgment": "Il 9 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 9 dicembre, il Nasdaq Composite ha guadagnato terreno. Nella seduta del 8 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 10 dicembre l’oro sale. Nella seduta del 8 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
@@ -93,8 +92,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/",
@@ -105,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-09",
-      "rss_checked_at_utc": "2026-12-10T04:15:07.365964Z",
+      "rss_checked_at_utc": "2026-12-10T06:15:57.030418Z",
       "commodities": "2026-12-10"
     },
     "no_paid_api": true,
@@ -113,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-10T04:15:07.365964Z",
+      "headline": "Dollaro misto",
+      "material_digest": "3c1a9684319eea50920db5d3c41e6bc41ac64fce39af46219c6b716d03b122fe"
+    },
     {
       "generated_at_utc": "2026-12-09T20:55:27.829243Z",
       "headline": "Dollaro misto",
@@ -227,11 +230,6 @@
       "generated_at_utc": "2026-12-05T09:10:45.907674Z",
       "headline": "Volatilità in rialzo, dollaro in rialzo",
       "material_digest": "5493820ebff6765137a951ad7e13685d43437d03432ea2b3340797d6cf00a2f4"
-    },
-    {
-      "generated_at_utc": "2026-12-05T03:43:08.970914Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "1a68231caca0f3fdf52cb95647ed586b15315bbefee4a682d62e8db3b861b494"
     }
   ]
 }
