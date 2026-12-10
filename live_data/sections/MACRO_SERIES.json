@@ -11892,7 +11892,8 @@
         "2026-12-04 00:00:00+00:00",
         "2026-12-07 00:00:00+00:00",
         "2026-12-08 00:00:00+00:00",
-        "2026-12-09 00:00:00+00:00"
+        "2026-12-09 00:00:00+00:00",
+        "2026-12-10 00:00:00+00:00"
       ],
       "values": [
         129.3875,
@@ -12032,29 +12033,30 @@
         124.7443,
         125.1456,
         125.1012,
-        125.3297
+        125.3172,
+        125.2227
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_EER40_NOMINAL_history.csv",
-      "last_date": "2026-12-09 00:00:00+00:00",
-      "last_value": 125.3297,
+      "last_date": "2026-12-10 00:00:00+00:00",
+      "last_value": 125.2227,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.E03.EUR.EN00.A?format=csvdata&startPeriod=2026-06-01",
         "source_series_id": "EXR.D.E03.EUR.EN00.A",
-        "source_csv_sha256": "29734a604d8a883701aa7e88a5d497aecb4a67f3916fc67f5a1c2167060005d1",
-        "historical_overlap_exact": 136,
+        "source_csv_sha256": "6daad03ee063c4b63edf790b4bf7d80dd3dc1492da862bfeecafa8bdef49ee62",
+        "historical_overlap_exact": 137,
         "historical_overlap_audit": {
-          "count": 137,
-          "exact": 136,
+          "count": 138,
+          "exact": 137,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 5.355950901126152e-05
+          "max_scaled_error": 9.973693386326499e-05
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-09T21:15:08.388643+00:00"
+        "runner_first_seen_utc": "2026-12-10T15:46:07.650389+00:00"
       }
     },
     {
@@ -39574,7 +39576,8 @@
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         117356.0,
@@ -39660,13 +39663,14 @@
         233644.0,
         231913.0,
         242657.0,
-        232323.0
+        232323.0,
+        243929.0
       ],
       "unit": "CAD millions",
       "frequency": "M",
       "source_file": "CA_BOC_TOTAL_ASSETS_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 232323.0,
+      "last_date": "2026-11-01",
+      "last_value": 243929.0,
       "current_vintage_provenance": {
         "status": "BOC_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.bankofcanada.ca/valet/observations/V36651/json?start_date=2019-11-01",
@@ -39681,12 +39685,12 @@
           "dateFormat": "monthly",
           "metadata": {}
         },
-        "source_json_sha256": "1dc94b8d0720329b948039b04bc433cd92b57d4a3afa3be6189a99b3e9e5ef4a",
-        "historical_overlap_exact": 82,
+        "source_json_sha256": "7b3a227bb32a894c5e894cd6686f8776c4260cf9aa6008fa3d340d83efdb1389",
+        "historical_overlap_exact": 84,
         "period_semantics": "CALENDAR_MONTH_STORED_FIRST_DAY",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T10:05:46.564014+00:00"
+        "runner_first_seen_utc": "2026-12-10T15:45:46.877821+00:00"
       }
     },
     {
@@ -39980,7 +39984,8 @@
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         584.0,
@@ -40066,13 +40071,14 @@
         73485.0,
         74157.0,
         83440.0,
-        73612.0
+        73612.0,
+        83560.0
       ],
       "unit": "CAD millions",
       "frequency": "M",
       "source_file": "CA_SETTLEMENT_BALANCES_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 73612.0,
+      "last_date": "2026-11-01",
+      "last_value": 83560.0,
       "current_vintage_provenance": {
         "status": "BOC_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.bankofcanada.ca/valet/observations/V41886561/json?start_date=2019-11-01",
@@ -40087,12 +40093,12 @@
           "dateFormat": "monthly",
           "metadata": {}
         },
-        "source_json_sha256": "2ea3a9672528aae63cee228d11e8d9bdee471f2348fb294603d2ce0eba6a51ff",
-        "historical_overlap_exact": 82,
+        "source_json_sha256": "2228f56da048a53363c868360bdfda8a67287f2a894b6bc108106a8b5a54be51",
+        "historical_overlap_exact": 84,
         "period_semantics": "CALENDAR_MONTH_STORED_FIRST_DAY",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T10:05:46.564014+00:00"
+        "runner_first_seen_utc": "2026-12-10T15:45:46.877821+00:00"
       }
     },
     {

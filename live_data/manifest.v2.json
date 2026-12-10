@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "ed7b6aaa763ce38a6ea91291fe65bdb7e9852bb4b70812e109ccc0916de22a4f",
-  "runtime_bytes": 3597992,
+  "runtime_sha256": "61c1cd445a47694268ec0e44fd3deb1132353db711319dc4a71317c60a299a57",
+  "runtime_bytes": 3598165,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
@@ -81,8 +81,8 @@
       "key": "NATIVE_LIQ_DATA",
       "file": "NATIVE_LIQ_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 148035,
-      "sha256": "b6e6ebddd2d9f267af6c541e0c88d6ec77a5b700d6eb15cd10ab4eb9e2e29725",
+      "bytes": 148074,
+      "sha256": "097739fb5545e217502a5fc7448191f25d95b179e30e156308b27b3c75982b78",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -131,8 +131,8 @@
       "key": "MACRO_SERIES",
       "file": "MACRO_SERIES.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 1091830,
-      "sha256": "29e550574d931887c82fd522c9985ad3b065745bc426e32b5009f03e52b8fb8a",
+      "bytes": 1091964,
+      "sha256": "6fa54f3f984dd04ed6bc40fd25857d3181adb290f1ad6a5c87da63d61dd02c77",
       "occurrences_in_payload": 1,
       "part": 1,
       "direct_update_allowed": true
