@@ -1,14 +1,14 @@
 {
   "schema": "GMFQ_NEXT_ESTIMATED_FX_RECALC_RECEIPT_V1",
   "status": "NO_MATERIAL_THESIS_CHANGE",
-  "checkedAtUtc": "2026-12-10T20:55:58.308Z",
+  "checkedAtUtc": "2026-12-10T22:39:11.461Z",
   "checkedDay": "2026-12-10",
-  "sourceCommit": "b7f8176112048469e94e1a24e3bb084f6b33a02f",
+  "sourceCommit": "b49d35ad3f635c5c48f00cb60e6ce412fe32552a",
   "method": "d4e489ade8103f4343ed1f7e3c0f1335ad995f7817f4af5a6eb404d2dc1d0a2b",
   "sourceHashes": {
     "observed": "d2da008d3e7f4577b21ce9c6fec1332f94b084ea3e889fb0c8f97f39000f9aff",
     "prices": "8942718e4fbb4c67473439a950bd76ec90f1037002bd2a81e8019e6ab16bb8cf",
-    "ois": "5582aa9da9063485fb389fb680d0bb94d856fca85694e1acb6890dc14a692a09",
+    "ois": "2d9e75d463a548159a10e5801da9b49387b055438c31ef2c54ba46cbf57e183d",
     "rates": "9cc4c35bb18eab62d26c4d3356cf54834c5be22dc4937a05e452515870f27427",
     "model": "e132fdb6cb79c65c16a807b3c11a04a8f7de3cb008fcc9da22f696418be16a28"
   },
