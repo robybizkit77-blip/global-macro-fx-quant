@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-09",
-  "generated_at_utc": "2026-12-10T12:01:20.850437Z",
+  "generated_at_utc": "2026-12-10T14:42:33.203139Z",
   "items": [
     {
       "as_of": "2026-12-09",
@@ -179,7 +179,7 @@
       "title": "JPY: governativo 2Y -2.1 pb, 10Y -5.1 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-10T12:01:20.850437Z",
+  "last_checked_at_utc": "2026-12-10T14:42:33.203139Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1210,9 +1210,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 12,
+        "accepted_items": 11,
         "ccy": "EUR",
-        "entries_rejected": 3,
+        "entries_rejected": 4,
         "feed_entries_seen": 15,
         "feed_url": "https://www.ecb.europa.eu/rss/press.html",
         "source": "Banca centrale europea",
@@ -1280,9 +1280,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 7,
+        "accepted_items": 6,
         "ccy": "ENERGY",
-        "entries_rejected": 11,
+        "entries_rejected": 12,
         "feed_entries_seen": 18,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
