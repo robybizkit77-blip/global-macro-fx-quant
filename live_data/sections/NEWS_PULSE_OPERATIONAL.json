@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-09",
-  "generated_at_utc": "2026-12-10T09:45:27.522072Z",
+  "generated_at_utc": "2026-12-10T12:01:20.850437Z",
   "items": [
     {
       "as_of": "2026-12-09",
@@ -179,7 +179,7 @@
       "title": "JPY: governativo 2Y -2.1 pb, 10Y -5.1 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-10T09:45:27.522072Z",
+  "last_checked_at_utc": "2026-12-10T12:01:20.850437Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1210,9 +1210,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 13,
+        "accepted_items": 12,
         "ccy": "EUR",
-        "entries_rejected": 2,
+        "entries_rejected": 3,
         "feed_entries_seen": 15,
         "feed_url": "https://www.ecb.europa.eu/rss/press.html",
         "source": "Banca centrale europea",
