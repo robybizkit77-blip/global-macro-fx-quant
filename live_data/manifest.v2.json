@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "143f6377dfe0a01cd83c645a8898f063aba0405c2354bd9e5d8779db9f40cd22",
-  "runtime_bytes": 3598126,
+  "runtime_sha256": "61c1cd445a47694268ec0e44fd3deb1132353db711319dc4a71317c60a299a57",
+  "runtime_bytes": 3598165,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
@@ -81,8 +81,8 @@
       "key": "NATIVE_LIQ_DATA",
       "file": "NATIVE_LIQ_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 148035,
-      "sha256": "b6e6ebddd2d9f267af6c541e0c88d6ec77a5b700d6eb15cd10ab4eb9e2e29725",
+      "bytes": 148074,
+      "sha256": "097739fb5545e217502a5fc7448191f25d95b179e30e156308b27b3c75982b78",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
