@@ -1,28 +1,14 @@
 {
   "coverage": {
-    "cb_schedule_available": 4,
+    "cb_schedule_available": 3,
     "consensus_available_events": 0,
     "g8_total": 8,
     "macro_ccy_coverage": 7,
     "previous_only_events": 0,
     "upcoming_macro_events": 62,
-    "upcoming_total_events": 66
+    "upcoming_total_events": 65
   },
   "events": [
-    {
-      "bank": "Swiss National Bank",
-      "ccy": "CHF",
-      "consensus_status": "NOT_APPLICABLE",
-      "current_rate": 0,
-      "date": "2026-12-10",
-      "event_type": "CENTRAL_BANK_DECISION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_SCHEDULE_FROM_CERTIFIED_CB_LAYER",
-      "source_layer": "NATIVE_CB_DATA",
-      "stance": "DOVISH · accomodante",
-      "status": "UPCOMING",
-      "title": "SNB · decisione di politica monetaria"
-    },
     {
       "ccy": "CAD",
       "consensus_status": "NOT_PRESENT",
@@ -1057,8 +1043,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-10T09:45:27.464389Z",
-  "last_checked_at_utc": "2026-12-10T09:45:27.464389Z",
+  "generated_at_utc": "2026-12-10T23:10:35.070084Z",
+  "last_checked_at_utc": "2026-12-10T23:10:35.070084Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
