@@ -1821,6 +1821,13 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-10",
+            "rate": 4.3962,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ],
         "6m": [
@@ -2051,6 +2058,13 @@
           {
             "date": "2026-12-09",
             "rate": 4.6492,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
+          },
+          {
+            "date": "2026-12-10",
+            "rate": 4.654,
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
@@ -2287,11 +2301,18 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-10",
+            "rate": 4.8213,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-12-09",
-      "observed_dates": 33,
+      "latest_date": "2026-12-10",
+      "observed_dates": 34,
       "derived_reference_points": 0
     },
     "JPY": {
@@ -2523,6 +2544,13 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-11",
+            "rate": 1.469,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ],
         "6m": [
@@ -2746,6 +2774,13 @@
           {
             "date": "2026-12-10",
             "rate": 1.656,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
+          },
+          {
+            "date": "2026-12-11",
+            "rate": 1.655,
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
@@ -2975,11 +3010,18 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-11",
+            "rate": 1.819,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-12-10",
-      "observed_dates": 32,
+      "latest_date": "2026-12-11",
+      "observed_dates": 33,
       "derived_reference_points": 0
     },
     "CHF": {
@@ -4023,6 +4065,13 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-11",
+            "rate": 4.845,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ],
         "6m": [
@@ -4274,6 +4323,13 @@
           {
             "date": "2026-12-10",
             "rate": 4.825,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
+          },
+          {
+            "date": "2026-12-11",
+            "rate": 4.82,
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
@@ -4531,11 +4587,18 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-11",
+            "rate": 4.525,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-12-10",
-      "observed_dates": 36,
+      "latest_date": "2026-12-11",
+      "observed_dates": 37,
       "derived_reference_points": 0
     },
     "NZD": {
@@ -4946,7 +5009,7 @@
         "current_rate": 3.76,
         "change_bp": -3.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261113ZFT.htm",
-        "source_sha256": "7f2f924f986a462b3e61c77584d421a8b51e15c675732c41ec36b1aa7eaa4050",
+        "source_sha256": "f885150ba512f8a3d2dca24f71d10523cac9c37e4aeb708671c6f4619551578e",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
