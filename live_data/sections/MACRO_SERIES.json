@@ -16680,7 +16680,8 @@
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
         104.6,
@@ -16766,13 +16767,14 @@
         100.5,
         100.3,
         101.1,
-        101.4
+        101.4,
+        101.7
       ],
       "unit": "Index",
       "frequency": "M",
       "source_file": "UK_PRODUCTION_history.csv",
-      "last_date": "2026-09",
-      "last_value": 101.4,
+      "last_date": "2026-10",
+      "last_value": 101.7,
       "current_vintage_provenance": {
         "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://api.beta.ons.gov.uk/v1/data?uri=%2Feconomy%2Feconomicoutputandproductivity%2Foutput%2Ftimeseries%2Fk222%2Fdiop",
@@ -16783,8 +16785,8 @@
           "title": "IOP: B-E: PRODUCTION: CVMSA",
           "publisher_unit": "Index, base year = 100"
         },
-        "source_json_sha256": "1ef3a3dc41b2eb0dd949689b6f8b1c0ba0740b4357485baa9d0d4e647796958e",
-        "runner_first_seen_utc": "2026-11-26T10:05:40.837129+00:00",
+        "source_json_sha256": "869f426f6e0dc395904c270be3905dbd036773232e65181fca159a4e5a645b09",
+        "runner_first_seen_utc": "2026-12-11T12:50:33.582882+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true
       }
