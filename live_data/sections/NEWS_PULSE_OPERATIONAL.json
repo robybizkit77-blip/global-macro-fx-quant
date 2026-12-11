@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-10",
-  "generated_at_utc": "2026-12-11T12:48:27.137209Z",
+  "generated_at_utc": "2026-12-11T15:32:35.743086Z",
   "items": [
     {
       "as_of": "2026-12-10",
@@ -179,7 +179,7 @@
       "title": "JPY: governativo 2Y -2.1 pb, 10Y -5.1 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-11T12:48:27.137209Z",
+  "last_checked_at_utc": "2026-12-11T15:32:35.743086Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1110,9 +1110,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 5,
+        "accepted_items": 4,
         "ccy": "GBP",
-        "entries_rejected": 45,
+        "entries_rejected": 46,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
@@ -1171,9 +1171,9 @@
         "status": "FETCH_OR_PARSE_FAILED"
       },
       {
-        "accepted_items": 6,
+        "accepted_items": 5,
         "ccy": "ENERGY",
-        "entries_rejected": 12,
+        "entries_rejected": 13,
         "feed_entries_seen": 18,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
