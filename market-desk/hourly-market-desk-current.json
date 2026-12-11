@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-11T03:35:31.535450Z",
-  "edition_time_rome": "2026-12-11 04:35",
-  "material_digest": "f566e88807381aefaea1c2a5bd90845f7a3b95aaf041965463d57625dc82e902",
+  "generated_at_utc": "2026-12-11T08:04:55.729714Z",
+  "edition_time_rome": "2026-12-11 09:04",
+  "material_digest": "10e66f7825c2153e11bf3d746a6f06535fd49d50a2ecca1c90211ea1723f9900",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. La volatilità azionaria è salita alla chiusura del 10 dicembre.",
+  "lead": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, il Nasdaq Composite ha perso terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -22,29 +22,30 @@
       "evidence": "Al fixing BCE del 10 dicembre, EUR/USD ha segnato −0,23% e USD/JPY +0,00%."
     },
     {
-      "headline": "Il quadro del rischio",
-      "analysis": "La volatilità azionaria è salita alla chiusura del 10 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il Nasdaq Composite scende",
+      "analysis": "Alla chiusura del 10 dicembre, il Nasdaq Composite ha perso terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-10",
       "event_date": "2026-12-10",
       "market_area": "RISCHIO",
       "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
         "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 10 dicembre, VIX +5,50 punti."
+      "evidence": "Alla chiusura del 10 dicembre, Nasdaq Composite −3,03% e VIX +5,50 punti."
     },
     {
-      "headline": "L’oro scende, il petrolio sale",
-      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
+      "headline": "L’oro scende",
+      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-10",
-      "event_date": "2026-12-10",
+      "published_date": "2026-12-11",
+      "event_date": "2026-12-11",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −0,18% al 10 dicembre. WTI +0,46% al 10 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −1,88% al 11 dicembre. WTI +0,46% al 10 dicembre."
     },
     {
       "headline": "Frank Elderson: Interview with Milano Finanza",
@@ -83,14 +84,15 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. La volatilità azionaria è salita alla chiusura del 10 dicembre.",
+  "desk_judgment": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, il Nasdaq Composite ha perso terreno.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 10 dicembre l’oro scende e il WTI sale.",
+  "what_changed": "Nei proxy futures del 11 dicembre l’oro scende.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
@@ -101,14 +103,19 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-10",
-      "rss_checked_at_utc": "2026-12-11T03:35:31.535450Z",
-      "commodities": "2026-12-10"
+      "rss_checked_at_utc": "2026-12-11T08:04:55.729714Z",
+      "commodities": "2026-12-11"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-11T03:35:31.535450Z",
+      "headline": "Dollaro misto",
+      "material_digest": "f566e88807381aefaea1c2a5bd90845f7a3b95aaf041965463d57625dc82e902"
+    },
     {
       "generated_at_utc": "2026-12-10T22:39:54.832325Z",
       "headline": "Dollaro misto",
@@ -223,11 +230,6 @@
       "generated_at_utc": "2026-12-07T22:58:28.007300Z",
       "headline": "Dollaro in calo",
       "material_digest": "979a1a41eee88995842127739812aea4dc306aed7a149cb0e64259a3143039ad"
-    },
-    {
-      "generated_at_utc": "2026-12-07T21:02:27.872593Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "6b0822038cfbd0935841fef3ed7d50c42301a17a91af28675da97ed6dde978dd"
     }
   ]
 }
