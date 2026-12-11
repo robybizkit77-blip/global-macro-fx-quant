@@ -19650,7 +19650,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "values": [
         4.8604,
@@ -19777,20 +19778,21 @@
         5.235041924281651,
         5.162931963830897,
         5.132859116054889,
-        5.106013421942555
+        5.106013421942555,
+        5.094062250862587
       ],
       "unit": "",
       "frequency": "",
       "source_file": "GBP_RATES_2016_2026.csv",
-      "last_date": "2026-12-08",
-      "last_value": 5.106013421942555,
+      "last_date": "2026-12-10",
+      "last_value": 5.094062250862587,
       "native_rates_history_bridge": {
         "source": "Bank of England · UK nominal government zero-coupon spot curve ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-08",
-        "source_history_sha256": "62e0e309864a6c7ffee84a3b12892d4994f10df6a3ad6716cf4acf60dff438b1",
-        "verified_overlap": 124,
+        "source_as_of": "2026-12-10",
+        "source_history_sha256": "4eaacf01a2773b5ee16f75d2ac681af6939ab34e33d91d21c13d31afacdef926",
+        "verified_overlap": 125,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -20103,7 +20105,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "values": [
         4.0905000000000005,
@@ -20230,20 +20233,21 @@
         4.72742115414394,
         4.692846909344964,
         4.65957063435354,
-        4.667433998370281
+        4.667433998370281,
+        4.663834645048328
       ],
       "unit": "",
       "frequency": "",
       "source_file": "GBP_RATES_2016_2026.csv",
-      "last_date": "2026-12-08",
-      "last_value": 4.667433998370281,
+      "last_date": "2026-12-10",
+      "last_value": 4.663834645048328,
       "native_rates_history_bridge": {
         "source": "Bank of England · UK nominal government zero-coupon spot curve ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-08",
-        "source_history_sha256": "f7c5df331ac8bb86192e39b1df51c1e9fe50bb7c7e0e8fc16285bd3a2de641e5",
-        "verified_overlap": 124,
+        "source_as_of": "2026-12-10",
+        "source_history_sha256": "8779b0bfa212646ebcabfc9f2f38ed5d03c759f21898e6276512e67b8f318cf7",
+        "verified_overlap": 125,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31161,7 +31165,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "values": [
         2.507,
@@ -31299,20 +31304,21 @@
         2.81,
         2.783,
         2.771,
-        2.72
+        2.72,
+        2.681
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-08",
-      "last_value": 2.72,
+      "last_date": "2026-12-10",
+      "last_value": 2.681,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-08",
-        "source_history_sha256": "6a9db997143842e84116f1e740d0d29829710a32f876e4466c355c46b27ac520",
-        "verified_overlap": 135,
+        "source_as_of": "2026-12-10",
+        "source_history_sha256": "a9288f67e74119c658185844e9cfd20af98034d6f2071159f1ceb39e7558a1bf",
+        "verified_overlap": 136,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31458,7 +31464,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "values": [
         1.385,
@@ -31596,20 +31603,21 @@
         1.862,
         1.852,
         1.858,
-        1.837
+        1.837,
+        1.823
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-08",
-      "last_value": 1.837,
+      "last_date": "2026-12-10",
+      "last_value": 1.823,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-08",
-        "source_history_sha256": "da297e5ac2b2d03ee28d2b5e0e69ba8f802127d42cec0e501038e1b31c2ff007",
-        "verified_overlap": 135,
+        "source_as_of": "2026-12-10",
+        "source_history_sha256": "4ec2c4b1edd28be50ab0c573dbc5b082f63817ad5d56a17f4221a13554428bf9",
+        "verified_overlap": 136,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -40479,7 +40487,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "values": [
         3.47,
@@ -40605,20 +40614,21 @@
         3.84,
         3.77,
         3.75,
-        3.71
+        3.71,
+        3.59
       ],
       "unit": "",
       "frequency": "",
       "source_file": "CAD_RATES_2016_2026.csv",
-      "last_date": "2026-12-08",
-      "last_value": 3.71,
+      "last_date": "2026-12-10",
+      "last_value": 3.59,
       "native_rates_history_bridge": {
         "source": "Bank of Canada · benchmark Government of Canada bond yields ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-08",
-        "source_history_sha256": "7c6d52e52fde162ed80c50ac4583c6b39c23a1a5078459a56f7a64f7e8a5103e",
-        "verified_overlap": 123,
+        "source_as_of": "2026-12-10",
+        "source_history_sha256": "81391c5752fb1eaa3c9422b3316f973538ca0955c81999b3d6821ce3fc581cef",
+        "verified_overlap": 124,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -40752,7 +40762,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "values": [
         2.84,
@@ -40878,20 +40889,21 @@
         3.45,
         3.38,
         3.36,
-        3.35
+        3.35,
+        3.19
       ],
       "unit": "",
       "frequency": "",
       "source_file": "CAD_RATES_2016_2026.csv",
-      "last_date": "2026-12-08",
-      "last_value": 3.35,
+      "last_date": "2026-12-10",
+      "last_value": 3.19,
       "native_rates_history_bridge": {
         "source": "Bank of Canada · benchmark Government of Canada bond yields ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-08",
-        "source_history_sha256": "05d949ceda1e6bacbabfea46bb565ea6422695b5085fb7940e551a88afed22f9",
-        "verified_overlap": 123,
+        "source_as_of": "2026-12-10",
+        "source_history_sha256": "f8d3fc3b02eb085223b15b8b68e5660a90dc3710d7ede7cd484ee6c15a1165a5",
+        "verified_overlap": 124,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
