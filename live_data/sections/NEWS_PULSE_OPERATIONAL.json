@@ -1,7 +1,49 @@
 {
-  "content_as_of": "2026-12-10",
-  "generated_at_utc": "2026-12-11T16:14:35.147183Z",
+  "content_as_of": "2026-12-11",
+  "generated_at_utc": "2026-12-11T20:59:21.433015Z",
   "items": [
+    {
+      "as_of": "2026-12-11",
+      "category": "MARKET_FX_ECB_FIXING",
+      "ccy": "USD",
+      "confidence": "A",
+      "detail": "1 USD = 161.20148 JPY al fixing 2026-12-11; variazione vs 2026-12-10. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "importance": "MEDIUM",
+      "pair": "USDJPY",
+      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "reference_previous_date": "2026-12-10",
+      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
+      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "title": "USD/JPY: +0.00% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-11",
+      "category": "MARKET_FX_ECB_FIXING",
+      "ccy": "EUR",
+      "confidence": "A",
+      "detail": "1 EUR = 1.08200 USD al fixing 2026-12-11; variazione vs 2026-12-10. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "importance": "MEDIUM",
+      "pair": "EURUSD",
+      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "reference_previous_date": "2026-12-10",
+      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
+      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "title": "EUR/USD: -0.32% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-11",
+      "category": "MARKET_FX_ECB_FIXING",
+      "ccy": "AUD",
+      "confidence": "A",
+      "detail": "1 AUD = 0.93738 CAD al fixing 2026-12-11; variazione vs 2026-12-10. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "importance": "MEDIUM",
+      "pair": "AUDCAD",
+      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "reference_previous_date": "2026-12-10",
+      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
+      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "title": "AUD/CAD: -0.49% fra due fixing BCE"
+    },
     {
       "as_of": "2026-12-10",
       "category": "MARKET_EQUITY_CLOSE",
@@ -67,17 +109,15 @@
     },
     {
       "as_of": "2026-12-10",
-      "category": "MARKET_FX_ECB_FIXING",
+      "category": "MARKET_GOVERNMENT_RATES",
       "ccy": "USD",
       "confidence": "A",
-      "detail": "1 USD = 161.19760 JPY al fixing 2026-12-10; variazione vs 2026-12-09. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "detail": "Fra 2026-12-09 e 2026-12-10; 2Y 4.780%, 10Y 4.930%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
       "importance": "MEDIUM",
-      "pair": "USDJPY",
-      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "quality": "FULL_CURRENT_OFFICIAL",
       "reference_previous_date": "2026-12-09",
-      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
-      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "USD/JPY: +0.00% fra due fixing BCE"
+      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-10",
+      "title": "USD: governativo 2Y +0.0 pb, 10Y +1.0 pb"
     },
     {
       "as_of": "2026-12-10",
@@ -94,17 +134,15 @@
     },
     {
       "as_of": "2026-12-10",
-      "category": "MARKET_FX_ECB_FIXING",
+      "category": "MARKET_GOVERNMENT_RATES",
       "ccy": "EUR",
       "confidence": "A",
-      "detail": "1 EUR = 1.08550 USD al fixing 2026-12-10; variazione vs 2026-12-09. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "detail": "Fra 2026-12-08 e 2026-12-10; 2Y 2.975%, 10Y 3.201%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
       "importance": "MEDIUM",
-      "pair": "EURUSD",
-      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
-      "reference_previous_date": "2026-12-09",
-      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
-      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "EUR/USD: -0.23% fra due fixing BCE"
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-08",
+      "source": "European Central Bank · AAA Svensson spot curve · 2026-12-10",
+      "title": "EUR: governativo 2Y -1.2 pb, 10Y -2.9 pb"
     },
     {
       "as_of": "2026-12-10",
@@ -119,29 +157,15 @@
     },
     {
       "as_of": "2026-12-10",
-      "category": "MARKET_FX_ECB_FIXING",
-      "ccy": "AUD",
-      "confidence": "A",
-      "detail": "1 AUD = 0.94201 CAD al fixing 2026-12-10; variazione vs 2026-12-09. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
-      "importance": "MEDIUM",
-      "pair": "AUDCAD",
-      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
-      "reference_previous_date": "2026-12-09",
-      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
-      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "AUD/CAD: +0.38% fra due fixing BCE"
-    },
-    {
-      "as_of": "2026-12-09",
       "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "USD",
+      "ccy": "JPY",
       "confidence": "A",
-      "detail": "Fra 2026-12-08 e 2026-12-09; 2Y 4.780%, 10Y 4.920%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "detail": "Fra 2026-12-08 e 2026-12-10; 2Y 1.823%, 10Y 2.681%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
       "importance": "MEDIUM",
       "quality": "FULL_CURRENT_OFFICIAL",
       "reference_previous_date": "2026-12-08",
-      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-09",
-      "title": "USD: governativo 2Y -5.0 pb, 10Y -9.0 pb"
+      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-10",
+      "title": "JPY: governativo 2Y -1.4 pb, 10Y -3.9 pb"
     },
     {
       "as_of": "2026-12-09",
@@ -153,33 +177,9 @@
       "quality": "OFFICIAL_CERTIFIED",
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
       "title": "GBP: repricing OIS più dovish (-0.8 bp 12M in 1D)"
-    },
-    {
-      "as_of": "2026-12-08",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "EUR",
-      "confidence": "A",
-      "detail": "Fra 2026-12-07 e 2026-12-08; 2Y 2.987%, 10Y 3.229%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-07",
-      "source": "European Central Bank · AAA Svensson spot curve · 2026-12-08",
-      "title": "EUR: governativo 2Y -1.7 pb, 10Y -2.7 pb"
-    },
-    {
-      "as_of": "2026-12-08",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "JPY",
-      "confidence": "A",
-      "detail": "Fra 2026-12-07 e 2026-12-08; 2Y 1.837%, 10Y 2.720%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-07",
-      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-08",
-      "title": "JPY: governativo 2Y -2.1 pb, 10Y -5.1 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-11T16:14:35.147183Z",
+  "last_checked_at_utc": "2026-12-11T20:59:21.433015Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -396,11 +396,11 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-09",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
             "yield_2y_pct": 4.78
           }
@@ -451,13 +451,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-08",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-08",
+            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.667433998370281
+            "yield_2y_pct": 4.663834645048328
           }
         },
         "source": "Bank of England",
@@ -506,13 +506,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-08",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-08",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.837
+            "yield_2y_pct": 1.823
           }
         },
         "source": "Bank of Japan",
@@ -554,11 +554,11 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-09",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-09",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
             "yield_2y_pct": 4.78
           }
@@ -602,13 +602,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-08",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-08",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.35
+            "yield_2y_pct": 3.19
           }
         },
         "source": "Bank of Canada",
@@ -650,13 +650,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-08",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-08",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.35
+            "yield_2y_pct": 3.19
           }
         },
         "source": "Bank of Canada",
@@ -689,14 +689,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 0.27,
-            "date": "2026-12-10",
-            "event_window_proof": false,
-            "instrument": "FUTURES_IMPLIED",
-            "quality": "ESTIMATED_INFORMATIONAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-            "status": "DAILY_CONTEXT_ONLY"
+            "status": "NOT_VALIDATED_DAILY_CONTEXT"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -760,13 +753,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-08",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-08",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.837
+            "yield_2y_pct": 1.823
           }
         },
         "source": "Bank of Japan",
@@ -815,13 +808,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-08",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-08",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 2.986576681
+            "yield_2y_pct": 2.9745528965
           }
         },
         "source": "Banca centrale europea",
@@ -870,13 +863,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-02",
+            "date": "2026-12-09",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Reserve Bank of Australia · F2 Capital Market Yields – Government Bonds – Daily · 2026-12-02",
+            "source": "Reserve Bank of Australia · F2 Capital Market Yields – Government Bonds – Daily · 2026-12-09",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.668
+            "yield_2y_pct": 4.545
           }
         },
         "source": "Reserve Bank of Australia",
@@ -925,13 +918,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-08",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-08",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 2.986576681
+            "yield_2y_pct": 2.9745528965
           }
         },
         "source": "Banca centrale europea",
@@ -980,13 +973,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-08",
+            "date": "2026-12-10",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-08",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-10",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.667433998370281
+            "yield_2y_pct": 4.663834645048328
           }
         },
         "source": "Bank of England",
