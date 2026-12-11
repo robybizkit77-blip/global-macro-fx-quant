@@ -12474,7 +12474,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "values": [
         2.7626046351,
@@ -12789,13 +12790,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.3089393307,
         3.2650067122,
         3.2558559336,
-        3.2292059518
+        3.2292059518,
+        3.2006675018
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_10Y_history.csv",
-      "last_date": "2026-12-08",
-      "last_value": 3.2292059518,
+      "last_date": "2026-12-10",
+      "last_value": 3.2006675018,
       "approved_ecb_macro_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -12989,7 +12991,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "source": "ECB AAA Svensson spot curve",
         "source_section": "NATIVE_RATES_DATA",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
-        "source_as_of": "2026-12-08",
+        "source_as_of": "2026-12-10",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -13311,7 +13313,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "values": [
         1.9778896988,
@@ -13626,13 +13629,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.0441477283,
         3.013650838,
         3.0037438671,
-        2.986576681
+        2.986576681,
+        2.9745528965
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_2Y_history.csv",
-      "last_date": "2026-12-08",
-      "last_value": 2.986576681,
+      "last_date": "2026-12-10",
+      "last_value": 2.9745528965,
       "approved_ecb_macro_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -13826,7 +13830,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "source": "ECB AAA Svensson spot curve",
         "source_section": "NATIVE_RATES_DATA",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
-        "source_as_of": "2026-12-08",
+        "source_as_of": "2026-12-10",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
