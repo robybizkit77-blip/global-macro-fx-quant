@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-10T09:24:51Z",
-  "evaluation_date_europe_rome": "2026-12-10",
+  "generated_at_utc": "2026-12-11T03:17:24Z",
+  "evaluation_date_europe_rome": "2026-12-11",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -15,7 +15,7 @@
     "ois_official": {
       "USD": {
         "state": "UNAVAILABLE",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "EUR": {
@@ -25,53 +25,53 @@
       },
       "GBP": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
         "policy_rate_pct": 4.0,
         "horizons": {
           "3m": {
-            "rate_pct": 4.3911,
-            "delta_vs_policy_bp": 39.1,
-            "change_1d_bp": 0.6,
-            "change_1w_bp": 1.4
+            "rate_pct": 4.3932,
+            "delta_vs_policy_bp": 39.3,
+            "change_1d_bp": 0.2,
+            "change_1w_bp": 1.6
           },
           "6m": {
-            "rate_pct": 4.6483,
-            "delta_vs_policy_bp": 64.8,
-            "change_1d_bp": 0.9,
-            "change_1w_bp": -3.1
+            "rate_pct": 4.6492,
+            "delta_vs_policy_bp": 64.9,
+            "change_1d_bp": 0.1,
+            "change_1w_bp": -1.2
           },
           "12m": {
-            "rate_pct": 4.8413,
-            "delta_vs_policy_bp": 84.1,
-            "change_1d_bp": 1.9,
-            "change_1w_bp": -10.0
+            "rate_pct": 4.8331,
+            "delta_vs_policy_bp": 83.3,
+            "change_1d_bp": -0.8,
+            "change_1w_bp": -8.4
           }
         }
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "source": "Tokyo Financial Exchange · Three-month TONA Futures",
         "policy_rate_pct": 1.25,
         "horizons": {
           "3m": {
-            "rate_pct": 1.471,
-            "delta_vs_policy_bp": 22.1,
-            "change_1d_bp": 0.0,
-            "change_1w_bp": 0.7
+            "rate_pct": 1.47,
+            "delta_vs_policy_bp": 22.0,
+            "change_1d_bp": -0.1,
+            "change_1w_bp": 0.6
           },
           "6m": {
-            "rate_pct": 1.657,
-            "delta_vs_policy_bp": 40.7,
-            "change_1d_bp": -0.8,
-            "change_1w_bp": -0.1
+            "rate_pct": 1.656,
+            "delta_vs_policy_bp": 40.6,
+            "change_1d_bp": -0.1,
+            "change_1w_bp": -0.2
           },
           "12m": {
-            "rate_pct": 1.821,
-            "delta_vs_policy_bp": 57.1,
-            "change_1d_bp": -3.1,
-            "change_1w_bp": -3.8
+            "rate_pct": 1.82,
+            "delta_vs_policy_bp": 57.0,
+            "change_1d_bp": -0.1,
+            "change_1w_bp": -3.9
           }
         }
       },
@@ -87,7 +87,7 @@
       },
       "AUD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
         "policy_rate_pct": 4.85,
         "horizons": {
@@ -98,16 +98,16 @@
             "change_1w_bp": 0.0
           },
           "6m": {
-            "rate_pct": 4.82,
-            "delta_vs_policy_bp": -3.0,
-            "change_1d_bp": -0.5,
+            "rate_pct": 4.825,
+            "delta_vs_policy_bp": -2.5,
+            "change_1d_bp": 0.5,
             "change_1w_bp": -2.5
           },
           "12m": {
-            "rate_pct": 4.5,
-            "delta_vs_policy_bp": -35.0,
-            "change_1d_bp": -0.5,
-            "change_1w_bp": -11.5
+            "rate_pct": 4.53,
+            "delta_vs_policy_bp": -32.0,
+            "change_1d_bp": 3.0,
+            "change_1w_bp": -7.0
           }
         }
       },
@@ -161,7 +161,7 @@
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 71d exceeds the 3d alert limit."
+        "reason": "Age 72d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "AVAILABLE_CERTIFIED",
@@ -176,7 +176,7 @@
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-02",
-        "reason": "Age 8d exceeds the 3d alert limit."
+        "reason": "Age 9d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -275,123 +275,123 @@
     },
     "fx_ecb_fixing": {
       "state": "AVAILABLE_CERTIFIED",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "ECB euro foreign exchange reference rates",
       "kind": "ECB_EUR_BASED_REFERENCE_FIXINGS_NOT_INTRADAY_SPOT_OR_CLOSE",
-      "prior_fixing_as_of": "2026-12-08",
+      "prior_fixing_as_of": "2026-12-09",
       "note": "Pair quote is units of second currency per one of first; crosses derived from ECB EUR fixing. Invert explicitly if discussing reverse ticker.",
       "pairs": {
         "AUDCAD": {
-          "fixing": 0.93845,
-          "change_since_prior_fixing_pct": 0.027
+          "fixing": 0.94201,
+          "change_since_prior_fixing_pct": 0.379
         },
         "AUDCHF": {
-          "fixing": 0.56358,
-          "change_since_prior_fixing_pct": 0.154
+          "fixing": 0.56557,
+          "change_since_prior_fixing_pct": 0.353
         },
         "AUDJPY": {
-          "fixing": 106.24584,
-          "change_since_prior_fixing_pct": 0.533
+          "fixing": 106.13854,
+          "change_since_prior_fixing_pct": -0.101
         },
         "AUDNZD": {
-          "fixing": 1.21385,
-          "change_since_prior_fixing_pct": -0.289
+          "fixing": 1.21721,
+          "change_since_prior_fixing_pct": 0.277
         },
         "AUDUSD": {
-          "fixing": 0.65911,
-          "change_since_prior_fixing_pct": 0.198
+          "fixing": 0.65844,
+          "change_since_prior_fixing_pct": -0.103
         },
         "CADCHF": {
-          "fixing": 0.60054,
-          "change_since_prior_fixing_pct": 0.127
+          "fixing": 0.60039,
+          "change_since_prior_fixing_pct": -0.026
         },
         "CADJPY": {
-          "fixing": 113.21412,
-          "change_since_prior_fixing_pct": 0.506
+          "fixing": 112.67225,
+          "change_since_prior_fixing_pct": -0.479
         },
         "CHFJPY": {
-          "fixing": 188.51983,
-          "change_since_prior_fixing_pct": 0.378
+          "fixing": 187.66624,
+          "change_since_prior_fixing_pct": -0.453
         },
         "EURAUD": {
-          "fixing": 1.6507,
-          "change_since_prior_fixing_pct": 0.115
+          "fixing": 1.6486,
+          "change_since_prior_fixing_pct": -0.127
         },
         "EURCAD": {
-          "fixing": 1.5491,
-          "change_since_prior_fixing_pct": 0.142
+          "fixing": 1.553,
+          "change_since_prior_fixing_pct": 0.252
         },
         "EURCHF": {
-          "fixing": 0.9303,
-          "change_since_prior_fixing_pct": 0.269
+          "fixing": 0.9324,
+          "change_since_prior_fixing_pct": 0.226
         },
         "EURGBP": {
-          "fixing": 0.8339,
-          "change_since_prior_fixing_pct": -0.12
+          "fixing": 0.83418,
+          "change_since_prior_fixing_pct": 0.034
         },
         "EURJPY": {
-          "fixing": 175.38,
-          "change_since_prior_fixing_pct": 0.648
+          "fixing": 174.98,
+          "change_since_prior_fixing_pct": -0.228
         },
         "EURNZD": {
-          "fixing": 2.0037,
-          "change_since_prior_fixing_pct": -0.174
+          "fixing": 2.0067,
+          "change_since_prior_fixing_pct": 0.15
         },
         "EURUSD": {
-          "fixing": 1.088,
-          "change_since_prior_fixing_pct": 0.313
+          "fixing": 1.0855,
+          "change_since_prior_fixing_pct": -0.23
         },
         "GBPAUD": {
-          "fixing": 1.97949,
-          "change_since_prior_fixing_pct": 0.235
+          "fixing": 1.97631,
+          "change_since_prior_fixing_pct": -0.161
         },
         "GBPCAD": {
-          "fixing": 1.85766,
-          "change_since_prior_fixing_pct": 0.262
+          "fixing": 1.86171,
+          "change_since_prior_fixing_pct": 0.218
         },
         "GBPCHF": {
-          "fixing": 1.1156,
-          "change_since_prior_fixing_pct": 0.39
+          "fixing": 1.11774,
+          "change_since_prior_fixing_pct": 0.192
         },
         "GBPJPY": {
-          "fixing": 210.31299,
-          "change_since_prior_fixing_pct": 0.769
+          "fixing": 209.76288,
+          "change_since_prior_fixing_pct": -0.262
         },
         "GBPNZD": {
-          "fixing": 2.40281,
-          "change_since_prior_fixing_pct": -0.055
+          "fixing": 2.4056,
+          "change_since_prior_fixing_pct": 0.116
         },
         "GBPUSD": {
-          "fixing": 1.30471,
-          "change_since_prior_fixing_pct": 0.434
+          "fixing": 1.30128,
+          "change_since_prior_fixing_pct": -0.263
         },
         "NZDCAD": {
-          "fixing": 0.77312,
-          "change_since_prior_fixing_pct": 0.317
+          "fixing": 0.77391,
+          "change_since_prior_fixing_pct": 0.102
         },
         "NZDCHF": {
-          "fixing": 0.46429,
-          "change_since_prior_fixing_pct": 0.445
+          "fixing": 0.46464,
+          "change_since_prior_fixing_pct": 0.076
         },
         "NZDJPY": {
-          "fixing": 87.52807,
-          "change_since_prior_fixing_pct": 0.824
+          "fixing": 87.19789,
+          "change_since_prior_fixing_pct": -0.377
         },
         "NZDUSD": {
-          "fixing": 0.543,
-          "change_since_prior_fixing_pct": 0.489
+          "fixing": 0.54094,
+          "change_since_prior_fixing_pct": -0.379
         },
         "USDCAD": {
-          "fixing": 1.42381,
-          "change_since_prior_fixing_pct": -0.171
+          "fixing": 1.43068,
+          "change_since_prior_fixing_pct": 0.483
         },
         "USDCHF": {
-          "fixing": 0.85506,
-          "change_since_prior_fixing_pct": -0.044
+          "fixing": 0.85896,
+          "change_since_prior_fixing_pct": 0.457
         },
         "USDJPY": {
-          "fixing": 161.19485,
-          "change_since_prior_fixing_pct": 0.334
+          "fixing": 161.1976,
+          "change_since_prior_fixing_pct": 0.002
         }
       }
     }
