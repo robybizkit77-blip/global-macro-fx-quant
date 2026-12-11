@@ -44740,7 +44740,8 @@
         "2026-11-11",
         "2026-11-18",
         "2026-11-25",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-09"
       ],
       "values": [
         231666.0,
@@ -44835,20 +44836,21 @@
         185950.0,
         188015.0,
         163941.0,
-        157367.0
+        157367.0,
+        161209.0
       ],
       "unit": "AUD millions",
       "frequency": "W",
       "source_file": "AU_EXCHANGE_SETTLEMENT_BALANCES_history.csv",
-      "last_date": "2026-12-02",
-      "last_value": 157367.0,
+      "last_date": "2026-12-09",
+      "last_value": 161209.0,
       "current_vintage_provenance": {
         "status": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.rba.gov.au/statistics/tables/csv/a1-data.csv",
         "source_series_id": "ARBALESBW",
         "source_unit": "$ million",
-        "source_csv_sha256": "b87f6dc12af6590819617fbc6de59c1c6dd70a12e48b41ba597eb05452e34fd5",
-        "runner_first_seen_utc": "2026-12-07T16:20:29.549286+00:00",
+        "source_csv_sha256": "8bf79700badeb4f30056be74459c28b960b252e3b7e663d0dce335f03304a364",
+        "runner_first_seen_utc": "2026-12-11T12:53:36.992921+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
         "stock_level_not_break_adjusted_growth": true,
@@ -44956,7 +44958,8 @@
         "2026-11-11",
         "2026-11-18",
         "2026-11-25",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-09"
       ],
       "values": [
         420483.0,
@@ -45051,20 +45054,21 @@
         351968.0,
         344956.0,
         353482.0,
-        347986.0
+        347986.0,
+        351721.0
       ],
       "unit": "AUD millions",
       "frequency": "W",
       "source_file": "AU_RBA_TOTAL_ASSETS_history.csv",
-      "last_date": "2026-12-02",
-      "last_value": 347986.0,
+      "last_date": "2026-12-09",
+      "last_value": 351721.0,
       "current_vintage_provenance": {
         "status": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.rba.gov.au/statistics/tables/csv/a1-data.csv",
         "source_series_id": "ARBAATAW",
         "source_unit": "$ million",
-        "source_csv_sha256": "b87f6dc12af6590819617fbc6de59c1c6dd70a12e48b41ba597eb05452e34fd5",
-        "runner_first_seen_utc": "2026-12-07T16:20:29.549286+00:00",
+        "source_csv_sha256": "8bf79700badeb4f30056be74459c28b960b252e3b7e663d0dce335f03304a364",
+        "runner_first_seen_utc": "2026-12-11T12:53:36.992921+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
         "stock_level_not_break_adjusted_growth": true,
