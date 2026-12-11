@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-11T16:15:13.376219Z",
-  "edition_time_rome": "2026-12-11 17:15",
-  "material_digest": "10adcb70ccae3b2510a33379c827c8547e9e9ce0da0539b97124b5388cb46bba",
+  "generated_at_utc": "2026-12-11T21:00:15.294783Z",
+  "edition_time_rome": "2026-12-11 22:00",
+  "material_digest": "4b387f042cea03dad5b07369d3f58cd03eefc3b70a2bae207a045c601f74201c",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Volatilità in rialzo, dollaro misto",
-  "lead": "La volatilità azionaria è salita alla chiusura del 10 dicembre. Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "headline": "Dollaro misto",
+  "lead": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "news": [
     {
       "headline": "Dollaro misto",
-      "analysis": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "analysis": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-10",
-      "event_date": "2026-12-10",
+      "published_date": "2026-12-11",
+      "event_date": "2026-12-11",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 10 dicembre, EUR/USD ha segnato −0,23% e USD/JPY +0,00%."
+      "evidence": "Al fixing BCE del 11 dicembre, EUR/USD ha segnato −0,32% e USD/JPY +0,00%."
     },
     {
       "headline": "Azioni in calo e credito più cauto",
@@ -85,9 +85,9 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "La volatilità azionaria è salita alla chiusura del 10 dicembre. Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "desk_judgment": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Nella seduta del 10 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 11 dicembre l’oro sale e il WTI scende.",
+  "what_changed": "Nei proxy futures del 11 dicembre l’oro sale e il WTI scende. Nella seduta del 10 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -104,8 +104,8 @@
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-10",
-      "rss_checked_at_utc": "2026-12-11T16:15:13.376219Z",
+      "news": "2026-12-11",
+      "rss_checked_at_utc": "2026-12-11T21:00:15.294783Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-11T16:15:13.376219Z",
+      "headline": "Volatilità in rialzo, dollaro misto",
+      "material_digest": "10adcb70ccae3b2510a33379c827c8547e9e9ce0da0539b97124b5388cb46bba"
+    },
     {
       "generated_at_utc": "2026-12-11T15:33:21.474597Z",
       "headline": "Volatilità in rialzo, dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-08T15:37:59.062332Z",
       "headline": "Dollaro in calo",
       "material_digest": "e0ab82b6204baa2ef15d9a122756df78ffd40cae63e6120a5c49ea44b5c94ebb"
-    },
-    {
-      "generated_at_utc": "2026-12-08T08:17:32.587959Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "cea072beb34a7d03d54a246be8b30450596aa32615696925300368fe72edf66e"
     }
   ]
 }
