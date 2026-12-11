@@ -11110,7 +11110,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-06T00:00:00Z",
         "2026-12-07T00:00:00Z",
         "2026-12-08T00:00:00Z",
-        "2026-12-09T00:00:00Z"
+        "2026-12-09T00:00:00Z",
+        "2026-12-10T00:00:00Z"
       ],
       "values": [
         2198583.0,
@@ -11273,29 +11274,30 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2035702.0,
         2030279.0,
         2036298.0,
-        2036258.0
+        2036258.0,
+        2034263.0
       ],
       "unit": "EUR millions",
       "frequency": "D",
       "source_file": "EA_EXCESS_LIQUIDITY_history.csv",
-      "last_date": "2026-12-09T00:00:00Z",
-      "last_value": 2036258.0,
+      "last_date": "2026-12-10T00:00:00Z",
+      "last_value": 2034263.0,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/ILM/D.U2.C.EXLIQ.U2.EUR?format=csvdata&startPeriod=2026-07-02",
         "source_series_id": "ILM.D.U2.C.EXLIQ.U2.EUR",
-        "source_csv_sha256": "03eff9f833183dc3f1e213b25ccf65453dbc2fdd693d9c816e069b7cf8467ce2",
-        "historical_overlap_exact": 160,
+        "source_csv_sha256": "b1e08fa5657df55010f02dd9edcf3ec8969b9eff8daf00f137d5a4369e6772fc",
+        "historical_overlap_exact": 161,
         "historical_overlap_audit": {
-          "count": 160,
-          "exact": 160,
+          "count": 161,
+          "exact": 161,
           "median_scaled_error": 0.0,
           "max_scaled_error": 0.0
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-10T12:03:36.810622+00:00"
+        "runner_first_seen_utc": "2026-12-11T12:50:57.922260+00:00"
       }
     },
     {
@@ -11652,7 +11654,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-04 00:00:00+00:00",
         "2026-12-07 00:00:00+00:00",
         "2026-12-08 00:00:00+00:00",
-        "2026-12-09 00:00:00+00:00"
+        "2026-12-09 00:00:00+00:00",
+        "2026-12-10 00:00:00+00:00"
       ],
       "values": [
         0.006625715198128509,
@@ -11793,39 +11796,40 @@ window.__GMFQ_DATA.MACRO_SERIES={
         0.03060158483785114,
         0.03130770750710667,
         0.027034484411420163,
-        0.02524474551467803,
-        0.023051546154822595
+        0.02526617311174356,
+        0.023104345133539737,
+        0.015515333653500466
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_CISS_history.csv",
-      "last_date": "2026-12-09 00:00:00+00:00",
-      "last_value": 0.023051546154822595,
+      "last_date": "2026-12-10 00:00:00+00:00",
+      "last_value": 0.015515333653500466,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&startPeriod=2026-05-28",
         "source_series_id": "CISS.D.U2.Z0Z.4F.EC.SS_CIN.IDX",
-        "source_csv_sha256": "4002bf0217f9f8e4b39b92e01ac20e18e4f025c1737212d3d9f1b13a048ddbc1",
-        "historical_overlap_exact": 139,
+        "source_csv_sha256": "e79704ff8b90edebc346817862bb0daf5d2749dec1168191b2a30ead60008d48",
+        "historical_overlap_exact": 138,
         "historical_overlap_audit": {
-          "count": 139,
-          "exact": 139,
+          "count": 140,
+          "exact": 138,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 0.0,
+          "max_scaled_error": 5.279897871714179e-05,
           "alternative_overlap_count": 0,
           "variant_proof": "POST_LEGACY_TERMINATION_TIGHT_REVISED_OVERLAP",
           "legacy_last_observation": "2025-05-02",
           "legacy_observations": 70,
           "legacy_source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CI.IDX?format=csvdata&startPeriod=2024-01-01",
           "legacy_csv_sha256": "1c2600840461db368e985ff00cb3a27283c2b9664714cec54c67d67d2a5b6743",
-          "same_day_correlation": 1.0,
-          "significant_changes": 103,
-          "direction_matches": 103
+          "same_day_correlation": 0.9999998818474337,
+          "significant_changes": 104,
+          "direction_matches": 104
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-10T23:22:22.288310+00:00"
+        "runner_first_seen_utc": "2026-12-11T12:50:57.922260+00:00"
       }
     },
     {
@@ -16738,7 +16742,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
         104.6,
@@ -16824,13 +16829,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         100.5,
         100.3,
         101.1,
-        101.4
+        101.4,
+        101.7
       ],
       "unit": "Index",
       "frequency": "M",
       "source_file": "UK_PRODUCTION_history.csv",
-      "last_date": "2026-09",
-      "last_value": 101.4,
+      "last_date": "2026-10",
+      "last_value": 101.7,
       "current_vintage_provenance": {
         "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://api.beta.ons.gov.uk/v1/data?uri=%2Feconomy%2Feconomicoutputandproductivity%2Foutput%2Ftimeseries%2Fk222%2Fdiop",
@@ -16841,8 +16847,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
           "title": "IOP: B-E: PRODUCTION: CVMSA",
           "publisher_unit": "Index, base year = 100"
         },
-        "source_json_sha256": "1ef3a3dc41b2eb0dd949689b6f8b1c0ba0740b4357485baa9d0d4e647796958e",
-        "runner_first_seen_utc": "2026-11-26T10:05:40.837129+00:00",
+        "source_json_sha256": "869f426f6e0dc395904c270be3905dbd036773232e65181fca159a4e5a645b09",
+        "runner_first_seen_utc": "2026-12-11T12:50:33.582882+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true
       }
@@ -44792,7 +44798,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-11",
         "2026-11-18",
         "2026-11-25",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-09"
       ],
       "values": [
         231666.0,
@@ -44887,20 +44894,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         185950.0,
         188015.0,
         163941.0,
-        157367.0
+        157367.0,
+        161209.0
       ],
       "unit": "AUD millions",
       "frequency": "W",
       "source_file": "AU_EXCHANGE_SETTLEMENT_BALANCES_history.csv",
-      "last_date": "2026-12-02",
-      "last_value": 157367.0,
+      "last_date": "2026-12-09",
+      "last_value": 161209.0,
       "current_vintage_provenance": {
         "status": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.rba.gov.au/statistics/tables/csv/a1-data.csv",
         "source_series_id": "ARBALESBW",
         "source_unit": "$ million",
-        "source_csv_sha256": "b87f6dc12af6590819617fbc6de59c1c6dd70a12e48b41ba597eb05452e34fd5",
-        "runner_first_seen_utc": "2026-12-07T16:20:29.549286+00:00",
+        "source_csv_sha256": "8bf79700badeb4f30056be74459c28b960b252e3b7e663d0dce335f03304a364",
+        "runner_first_seen_utc": "2026-12-11T12:53:36.992921+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
         "stock_level_not_break_adjusted_growth": true,
@@ -45008,7 +45016,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-11",
         "2026-11-18",
         "2026-11-25",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-09"
       ],
       "values": [
         420483.0,
@@ -45103,20 +45112,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         351968.0,
         344956.0,
         353482.0,
-        347986.0
+        347986.0,
+        351721.0
       ],
       "unit": "AUD millions",
       "frequency": "W",
       "source_file": "AU_RBA_TOTAL_ASSETS_history.csv",
-      "last_date": "2026-12-02",
-      "last_value": 347986.0,
+      "last_date": "2026-12-09",
+      "last_value": 351721.0,
       "current_vintage_provenance": {
         "status": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.rba.gov.au/statistics/tables/csv/a1-data.csv",
         "source_series_id": "ARBAATAW",
         "source_unit": "$ million",
-        "source_csv_sha256": "b87f6dc12af6590819617fbc6de59c1c6dd70a12e48b41ba597eb05452e34fd5",
-        "runner_first_seen_utc": "2026-12-07T16:20:29.549286+00:00",
+        "source_csv_sha256": "8bf79700badeb4f30056be74459c28b960b252e3b7e663d0dce335f03304a364",
+        "runner_first_seen_utc": "2026-12-11T12:53:36.992921+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
         "stock_level_not_break_adjusted_growth": true,
