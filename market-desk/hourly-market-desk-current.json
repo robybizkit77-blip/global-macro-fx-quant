@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-11T11:40:01.137258Z",
-  "edition_time_rome": "2026-12-11 12:40",
-  "material_digest": "0a50dbd8bdc4d675d5397c583ce622f2e334055aaa047eef6f1accf9d178a9f5",
+  "generated_at_utc": "2026-12-11T12:49:05.661412Z",
+  "edition_time_rome": "2026-12-11 13:49",
+  "material_digest": "ff40a0cd1a573a302a5e1e9f1030ff78b6288ed6e2b12baf346f1018c2ad966d",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro misto",
-  "lead": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, il Nasdaq Composite ha perso terreno.",
+  "headline": "Volatilità in rialzo, dollaro misto",
+  "lead": "La volatilità azionaria è salita alla chiusura del 10 dicembre. Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, il Nasdaq Composite ha perso terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -35,8 +35,8 @@
       "evidence": "Alla chiusura del 10 dicembre, Nasdaq Composite −3,03% e VIX +5,50 punti."
     },
     {
-      "headline": "L’oro scende",
-      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
+      "headline": "L’oro sale, il petrolio scende",
+      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-11",
       "event_date": "2026-12-11",
@@ -45,7 +45,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −1,88% al 11 dicembre. WTI +0,46% al 10 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,29% al 11 dicembre. WTI −5,64% al 11 dicembre."
     },
     {
       "headline": "Frank Elderson: Interview with Milano Finanza",
@@ -84,9 +84,9 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, il Nasdaq Composite ha perso terreno.",
+  "desk_judgment": "La volatilità azionaria è salita alla chiusura del 10 dicembre. Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, il Nasdaq Composite ha perso terreno.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 11 dicembre l’oro scende.",
+  "what_changed": "Nei proxy futures del 11 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-10",
-      "rss_checked_at_utc": "2026-12-11T11:40:01.137258Z",
+      "rss_checked_at_utc": "2026-12-11T12:49:05.661412Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-11T11:40:01.137258Z",
+      "headline": "Dollaro misto",
+      "material_digest": "0a50dbd8bdc4d675d5397c583ce622f2e334055aaa047eef6f1accf9d178a9f5"
+    },
     {
       "generated_at_utc": "2026-12-11T08:04:55.729714Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-08T05:00:11.026681Z",
       "headline": "Dollaro in calo",
       "material_digest": "03496ebea60350e0ca3c42735516833598445bdd7ee097ff0378a4f25f881197"
-    },
-    {
-      "generated_at_utc": "2026-12-08T02:10:36.384890Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "461d7d8a4035cf8d9d537327b3b9926e4ef946d493543d5698a4ac2e48865215"
     }
   ]
 }
