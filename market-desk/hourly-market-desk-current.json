@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-10T22:39:54.832325Z",
-  "edition_time_rome": "2026-12-10 23:39",
-  "material_digest": "3c7d010f73241241ce6cf8e799324d85b5875291b2dfd8e5cd22e903ac4415af",
+  "generated_at_utc": "2026-12-11T03:35:31.535450Z",
+  "edition_time_rome": "2026-12-11 04:35",
+  "material_digest": "f566e88807381aefaea1c2a5bd90845f7a3b95aaf041965463d57625dc82e902",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 9 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
+  "lead": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. La volatilità azionaria è salita alla chiusura del 10 dicembre.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -22,18 +22,16 @@
       "evidence": "Al fixing BCE del 10 dicembre, EUR/USD ha segnato −0,23% e USD/JPY +0,00%."
     },
     {
-      "headline": "Più cautela sul credito",
-      "analysis": "Alla chiusura del 9 dicembre, il premio richiesto sul debito più rischioso è aumentato. La volatilità in Borsa è scesa. Da seguire se la cautela nel credito si estende alle prossime sedute.",
+      "headline": "Il quadro del rischio",
+      "analysis": "La volatilità azionaria è salita alla chiusura del 10 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-09",
-      "event_date": "2026-12-09",
+      "published_date": "2026-12-10",
+      "event_date": "2026-12-10",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 9 dicembre, S&P 500 +0,01%, VIX −1,10 punti e spread high yield +5 pb."
+      "evidence": "Alla chiusura del 10 dicembre, VIX +5,50 punti."
     },
     {
       "headline": "L’oro scende, il petrolio sale",
@@ -85,16 +83,14 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 9 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
+  "desk_judgment": "Il 10 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. La volatilità azionaria è salita alla chiusura del 10 dicembre.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 10 dicembre l’oro scende e il WTI sale.",
-  "contrary_evidence": "Il VIX è sceso mentre il credito high yield ha chiesto uno spread più ampio. La tensione nel credito merita una verifica a parte.",
+  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
@@ -105,7 +101,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-10",
-      "rss_checked_at_utc": "2026-12-10T22:39:54.832325Z",
+      "rss_checked_at_utc": "2026-12-11T03:35:31.535450Z",
       "commodities": "2026-12-10"
     },
     "no_paid_api": true,
@@ -113,6 +109,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-10T22:39:54.832325Z",
+      "headline": "Dollaro misto",
+      "material_digest": "3c7d010f73241241ce6cf8e799324d85b5875291b2dfd8e5cd22e903ac4415af"
+    },
     {
       "generated_at_utc": "2026-12-10T19:49:43.583237Z",
       "headline": "Dollaro misto",
@@ -227,11 +228,6 @@
       "generated_at_utc": "2026-12-07T21:02:27.872593Z",
       "headline": "Dollaro in calo",
       "material_digest": "6b0822038cfbd0935841fef3ed7d50c42301a17a91af28675da97ed6dde978dd"
-    },
-    {
-      "generated_at_utc": "2026-12-07T15:38:01.905301Z",
-      "headline": "Volatilità in rialzo, dollaro in rialzo",
-      "material_digest": "4391969ca08d198cbd7791f763974784e82741a530c296aee2cb6420a40dbf2b"
     }
   ]
 }
