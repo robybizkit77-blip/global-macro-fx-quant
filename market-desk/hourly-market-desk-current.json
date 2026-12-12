@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-11T23:27:51.060251Z",
-  "edition_time_rome": "2026-12-12 00:27",
-  "material_digest": "ee76af12efe7e502e3aac139b8409d78672e43e05ec68871024dd9ab39e40c9b",
+  "generated_at_utc": "2026-12-12T08:13:01.420960Z",
+  "edition_time_rome": "2026-12-12 09:13",
+  "material_digest": "2c62ece7d3df6892f635cb500719cfc89325a58737f1d0347eca5e76d5846099",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "lead": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 11 dicembre, Wall Street ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -22,21 +22,20 @@
       "evidence": "Al fixing BCE del 11 dicembre, EUR/USD ha segnato −0,32% e USD/JPY +0,00%."
     },
     {
-      "headline": "Azioni in calo e credito più cauto",
-      "analysis": "Alla chiusura del 10 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Wall Street sale",
+      "analysis": "Alla chiusura del 11 dicembre, Wall Street ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-10",
-      "event_date": "2026-12-10",
+      "published_date": "2026-12-11",
+      "event_date": "2026-12-11",
       "market_area": "RISCHIO",
       "sources": [
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 10 dicembre, S&P 500 −2,91%, VIX +5,50 punti e spread high yield +11 pb."
+      "evidence": "Alla chiusura del 11 dicembre, S&P 500 +0,28% e VIX −2,98 punti."
     },
     {
-      "headline": "L’oro sale, il petrolio scende",
+      "headline": "Oro e petrolio in calo",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-11",
@@ -46,7 +45,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,29% al 11 dicembre. WTI −5,64% al 11 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −0,06% al 11 dicembre. WTI −5,64% al 11 dicembre."
     },
     {
       "headline": "Frank Elderson: Interview with Milano Finanza",
@@ -85,15 +84,14 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 10 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Nella seduta del 10 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
+  "desk_judgment": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 11 dicembre, Wall Street ha guadagnato terreno. Nella seduta del 10 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 11 dicembre l’oro sale e il WTI scende. Nella seduta del 10 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
+  "what_changed": "Nei proxy futures del 11 dicembre l’oro scende e il WTI scende. Nella seduta del 10 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
@@ -105,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-11",
-      "rss_checked_at_utc": "2026-12-11T23:27:51.060251Z",
+      "rss_checked_at_utc": "2026-12-12T08:13:01.420960Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -113,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-11T23:27:51.060251Z",
+      "headline": "Dollaro misto",
+      "material_digest": "ee76af12efe7e502e3aac139b8409d78672e43e05ec68871024dd9ab39e40c9b"
+    },
     {
       "generated_at_utc": "2026-12-11T21:00:15.294783Z",
       "headline": "Dollaro misto",
@@ -227,11 +230,6 @@
       "generated_at_utc": "2026-12-08T18:23:36.394455Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "5ee6d7b3cb3c7df0b777e383bd57cfc3702dc097e6a05e92c48a30147775b77a"
-    },
-    {
-      "generated_at_utc": "2026-12-08T18:22:16.074249Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "844579ec843a40125cce7b740e4f50c857139a1ffb90826d58c297781c0758d8"
     }
   ]
 }
