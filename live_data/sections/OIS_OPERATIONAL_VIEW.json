@@ -69,12 +69,12 @@
       "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
     },
     "CHF": {
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "backtest_eligible_as_official": false,
       "change_1d_available": false,
       "change_1w_available": false,
       "confidence": "B",
-      "direction_vs_policy": null,
+      "direction_vs_policy": "WITHHELD",
       "horizons": {
         "12m": {
           "accrual_start": "2027-12-15",
@@ -91,7 +91,7 @@
           "quote_as_of": "2026-12-11",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 0.375,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": 37.5,
           "symbol": "ICEEUR:SA3Z2027"
@@ -111,7 +111,7 @@
           "quote_as_of": "2026-12-11",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 0.09,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": 9.0,
           "roster_quality": "ICE_LISTED_QUARTER_CALENDAR_DERIVED_UNQUOTED",
@@ -119,22 +119,22 @@
         },
         "6m": {
           "accrual_start": "2027-06-16",
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3M2027",
           "contract_description": "Jun 2027",
           "expiration": "2027-09-14",
-          "futures_price": 99.73,
+          "futures_price": 99.76,
           "mapping": "nearest ICE SARON accrual start to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-10T17:56:51Z",
-          "quote_as_of": "2026-12-10",
+          "price_valid_until": "2026-12-11T17:55:21Z",
+          "quote_as_of": "2026-12-11",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 0.24,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 27.0,
+          "raw_level_minus_spot_policy_bp": 24.0,
           "symbol": "ICEEUR:SA3M2027"
         }
       },
@@ -142,7 +142,7 @@
       "market_direction_proxy": null,
       "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
       "official_status": "WITHHELD",
-      "operational_status": "WITHHELD",
+      "operational_status": "GREEN_ESTIMATED",
       "policy_rate": 0.0,
       "policy_repricing_inference_allowed": false,
       "quality": "ESTIMATED_INFORMATIONAL",
@@ -156,47 +156,15 @@
         "weekly_min_age_days": 5,
         "weekly_reference_captured_at_utc": null
       },
-      "secondary_quote_context": {
-        "backtest_eligible_as_official": false,
-        "cross_date_join_allowed": false,
-        "date_mismatch": true,
-        "full_curve_usable": false,
-        "horizons": {
-          "12m": {
-            "contract": "SA3Z2027",
-            "quote_as_of": "2026-12-11",
-            "rate_indicative": 0.375,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          },
-          "3m": {
-            "contract": "SA3H2027",
-            "quote_as_of": "2026-12-11",
-            "rate_indicative": 0.09,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          },
-          "6m": {
-            "contract": "SA3M2027",
-            "quote_as_of": "2026-12-10",
-            "rate_indicative": 0.27,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          }
-        },
-        "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
-        "policy_delta_allowed": false,
-        "repricing_signal_allowed": false,
-        "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-        "status": "INDICATIVE_OBSERVATIONS_NON_OIS"
-      },
-      "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
+      "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures"
     },
     "EUR": {
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "backtest_eligible_as_official": false,
       "change_1d_available": false,
       "change_1w_available": false,
       "confidence": "B",
-      "direction_vs_policy": null,
+      "direction_vs_policy": "WITHHELD",
       "horizons": {
         "12m": {
           "business_day_lag": 0,
@@ -212,13 +180,13 @@
           "quote_as_of": "2026-12-11",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 2.925,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": 42.5,
           "symbol": "EUREX:FST3U2027"
         },
         "3m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3Z2026",
@@ -227,32 +195,32 @@
           "futures_price": 97.305,
           "mapping": "nearest dated listed contract expiry to today+90d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-10T23:21:39Z",
-          "quote_as_of": "2026-12-10",
+          "price_valid_until": "2026-12-11T22:48:59Z",
+          "quote_as_of": "2026-12-11",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 2.695,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": 19.5,
           "symbol": "EUREX:FST3Z2026"
         },
         "6m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3H2027",
           "contract_description": "Mar 2027",
           "expiration": "2027-06-16",
-          "futures_price": 97.12,
+          "futures_price": 97.145,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-10T23:21:43Z",
-          "quote_as_of": "2026-12-10",
+          "price_valid_until": "2026-12-11T22:48:51Z",
+          "quote_as_of": "2026-12-11",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": null,
+          "rate": 2.855,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 38.0,
+          "raw_level_minus_spot_policy_bp": 35.5,
           "symbol": "EUREX:FST3H2027"
         }
       },
@@ -260,7 +228,7 @@
       "market_direction_proxy": null,
       "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
       "official_status": "WITHHELD",
-      "operational_status": "WITHHELD",
+      "operational_status": "GREEN_ESTIMATED",
       "policy_rate": 2.5,
       "policy_repricing_inference_allowed": false,
       "quality": "ESTIMATED_INFORMATIONAL",
@@ -274,39 +242,7 @@
         "weekly_min_age_days": 5,
         "weekly_reference_captured_at_utc": null
       },
-      "secondary_quote_context": {
-        "backtest_eligible_as_official": false,
-        "cross_date_join_allowed": false,
-        "date_mismatch": true,
-        "full_curve_usable": false,
-        "horizons": {
-          "12m": {
-            "contract": "FST3U2027",
-            "quote_as_of": "2026-12-11",
-            "rate_indicative": 2.925,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          },
-          "3m": {
-            "contract": "FST3Z2026",
-            "quote_as_of": "2026-12-10",
-            "rate_indicative": 2.695,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          },
-          "6m": {
-            "contract": "FST3H2027",
-            "quote_as_of": "2026-12-10",
-            "rate_indicative": 2.88,
-            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
-          }
-        },
-        "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
-        "policy_delta_allowed": false,
-        "repricing_signal_allowed": false,
-        "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-        "status": "INDICATIVE_OBSERVATIONS_NON_OIS"
-      },
-      "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
+      "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures"
     },
     "GBP": {
       "as_of": "2026-12-10",
@@ -570,9 +506,9 @@
   "status": "PARTIAL_WITHHELD",
   "summary": {
     "g8_total": 8,
-    "green_estimated": 1,
+    "green_estimated": 3,
     "green_official": 3,
-    "operational_green": 4,
-    "operational_withheld": 4
+    "operational_green": 6,
+    "operational_withheld": 2
   }
 }
