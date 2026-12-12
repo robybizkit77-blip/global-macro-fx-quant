@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-11",
-  "generated_at_utc": "2026-12-12T11:12:43.410431Z",
+  "generated_at_utc": "2026-12-12T22:08:27.486889Z",
   "items": [
     {
       "as_of": "2026-12-11",
@@ -179,7 +179,7 @@
       "title": "JPY: governativo 2Y -1.4 pb, 10Y -3.9 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-12T11:12:43.410431Z",
+  "last_checked_at_utc": "2026-12-12T22:08:27.486889Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -387,7 +387,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.56,
+            "6m_rate_pct": 4.585,
             "date": "2026-12-11",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
@@ -552,7 +552,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.56,
+            "6m_rate_pct": 4.585,
             "date": "2026-12-11",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
@@ -1210,9 +1210,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 8,
+        "accepted_items": 5,
         "ccy": "EUR",
-        "entries_rejected": 7,
+        "entries_rejected": 10,
         "feed_entries_seen": 15,
         "feed_url": "https://www.ecb.europa.eu/rss/press.html",
         "source": "Banca centrale europea",
@@ -1280,9 +1280,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 5,
+        "accepted_items": 4,
         "ccy": "ENERGY",
-        "entries_rejected": 13,
+        "entries_rejected": 14,
         "feed_entries_seen": 18,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
