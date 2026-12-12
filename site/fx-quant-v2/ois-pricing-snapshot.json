@@ -12,14 +12,14 @@
       "as_of": "2026-12-11",
       "horizons": {
         "3m": {
-          "rate": 4.32,
+          "rate": 4.34,
           "as_of": "2026-12-11",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQG2027"
         },
         "6m": {
-          "rate": 4.56,
+          "rate": 4.585,
           "as_of": "2026-12-11",
           "change_1d_bp": null,
           "change_1w_bp": null,
