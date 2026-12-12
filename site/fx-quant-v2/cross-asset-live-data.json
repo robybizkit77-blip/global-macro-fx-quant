@@ -23,16 +23,12 @@
   "source_errors": {},
   "streams": {
     "SP500": {
-      "date": "2026-12-10",
-      "previous_date": "2026-12-09",
-      "value": 7046.57,
-      "previous": 7258.07,
-      "change_1d_pct": -2.914,
+      "date": "2026-12-11",
+      "previous_date": "2026-12-10",
+      "value": 7066.17,
+      "previous": 7046.57,
+      "change_1d_pct": 0.2781,
       "history": [
-        [
-          "2026-07-22",
-          7498.96
-        ],
         [
           "2026-07-23",
           7408.3
@@ -428,6 +424,10 @@
         [
           "2026-12-10",
           7046.57
+        ],
+        [
+          "2026-12-11",
+          7066.17
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -436,21 +436,17 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "NASDAQCOM": {
-      "date": "2026-12-10",
-      "previous_date": "2026-12-09",
-      "value": 23334.34,
-      "previous": 24063.38,
-      "change_1d_pct": -3.0297,
+      "date": "2026-12-11",
+      "previous_date": "2026-12-10",
+      "value": 23587.96,
+      "previous": 23334.34,
+      "change_1d_pct": 1.0869,
       "history": [
-        [
-          "2026-07-22",
-          25690.9
-        ],
         [
           "2026-07-23",
           25137.69
@@ -846,6 +842,10 @@
         [
           "2026-12-10",
           23334.34
+        ],
+        [
+          "2026-12-11",
+          23587.96
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -854,7 +854,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -1695,16 +1695,12 @@
       "no_core_or_backtest_effect": true
     },
     "VIX": {
-      "date": "2026-12-10",
-      "previous_date": "2026-12-09",
-      "value": 26.23,
-      "previous": 20.73,
-      "change_1d_pct": 26.5316,
+      "date": "2026-12-11",
+      "previous_date": "2026-12-10",
+      "value": 23.25,
+      "previous": 26.23,
+      "change_1d_pct": -11.361,
       "history": [
-        [
-          "2026-07-24",
-          18.58
-        ],
         [
           "2026-07-27",
           18.67
@@ -2100,6 +2096,10 @@
         [
           "2026-12-10",
           26.23
+        ],
+        [
+          "2026-12-11",
+          23.25
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2108,7 +2108,7 @@
       "kind": "VOLATILITY_INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
