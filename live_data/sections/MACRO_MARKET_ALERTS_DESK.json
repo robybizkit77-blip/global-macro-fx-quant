@@ -1,8 +1,51 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-11T20:58:34Z",
+  "generated_at_utc": "2026-12-12T11:12:06Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-7e57df4e90235758c08a",
+      "observed_at_utc": "2026-12-11T20:45:45Z",
+      "headline": "Fed's Cook says central bank has more rate hikes ahead of it",
+      "summary": "Reuters riporta: Fed's Cook says central bank has more rate hikes ahead of it. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-d98df0c1c84e318e08f0",
+      "observed_at_utc": "2026-12-11T12:35:43Z",
+      "headline": "Brazil's annual inflation hits highest level in over a year",
+      "summary": "Reuters riporta: Brazil's annual inflation hits highest level in over a year. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "MACRO",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlpkLWJGTG8zUlAzSlRWRjM2MnpzX0VDSXpqWjEyQ1o4eW84dnlCV1NjTWk4Q3J0MVh2eWVxTW0ya3hqZDR6SldYYjNKZHY5YlZMbXh4dVJCRlNKSzQ4R1RCeWpEbTVhaktGRVp0SEl2cGZHVUtPWmhlTEJDaG5iblM5dklUSFB4QU5tOXA0TC1sLTdKd3FJNDlVSTVJWm44Um1hLXVFZw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-ade9f6c84a3b45dc8737",
+      "observed_at_utc": "2026-12-11T11:19:18Z",
+      "headline": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
+      "summary": "Reuters riporta: Global equity funds see renewed outflows on AI concerns, Fed rate hike bets. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVJLREk3a0VPVlJPMWE2R29CckNfTjFEejVuaXE2U1A3NGRwcEVheW10NHhoNkV4c015N25IaUpHc1piUVJNZHRUNEk0LVRRZ1FIdUNDUjkyNzdOTmJLRUZZVVUwN25wSTVzdE5XdktfUlhPSGhfc24td0tPY0VMRzRR?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-518b345995dbd513e6d0",
       "observed_at_utc": "2026-12-11T18:05:04Z",
@@ -1375,47 +1418,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcldRaUVWak5KdEVRemN1Z3BJUGdUTkpxMkRRWUNTMGVDWVp4RWxGUjdTcGMteW1pN1NkUmRNM0RicWRxSDJNV2kwSmN0RHhRTlNPSTUzcElMTGFMczZ1U1FfYXBJRzc0MkZPbzZVZlFmWVZ1V1RlUlpKNkxhNFhkUlFvbldsMzNNY0ZySlgwZHR3cmtxYXhMZXliZ3pTa013U2F1T1FjN0FvNWRlV3NHX0h4Sm5HLXdLRGN5SWxLai0?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-5e083a52259a5f5b8ee1",
-      "observed_at_utc": "2026-11-24T14:37:09Z",
-      "headline": "Used crude tankers top newbuild prices, CMB.Tech says",
-      "summary": "Reuters riporta: Used crude tankers top newbuild prices, CMB.Tech says. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1R1ZkdZSEIyRmQ5X1A2ZWJqeFZsT1BiOG1aYTZvRVM2eElkVnkxVFRHUDk0b054WUxmcU1VcnBZVFJEbmpIb3BidHVyMWpicXYzWWFJYzZIYThvcV96c0hERTk0bnREUTRLR29MSmJXMHpzR0VMb1ltTGt0VV9fbDV5c2dRdVhZOWlrdGxOX1kzMVZTbGtrZmZEZU9FNlpfTGNETGZ3?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-c3acac7a54602458949c",
-      "observed_at_utc": "2026-11-24T07:39:42Z",
-      "headline": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "summary": "Reuters riporta: British endurance swimmer passes burning ships in Strait of Hormuz. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [
-        "GBP"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMWnQ3NVNULXo1NG9iVE5tdHkyZXJsRXlta05rYlBGbVlvMlZzckowZEdqTmhhUm43UXpkd0pNbzRHa2huRXdLSkNYMDBubmxFRk9kVXVVaUdHdkg0LTFKbWNuSkZ3MXZaLUhic0c2bjgwN3JVdlJ3?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-078c3d9b997bc605b519",
-      "observed_at_utc": "2026-11-24T02:56:00Z",
-      "headline": "Oil settles up $2 as traders weigh continued Hormuz ship attacks",
-      "summary": "Reuters riporta: Oil settles up $2 as traders weigh continued Hormuz ship attacks. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDQ4RU9qMFd6TWl0WkFDUGVsdk5Gb3Q1dURMcjcwbGxUV3ItdjhZUGdQUTBZOVUyZEZlRzdmSEtjM3EwQTNUam1nRVZNdXFRbmNfeHhpUnNVQjNPbjNyOGtSZHVnNEZmbnpJdC1VdVA5X25rWndhMnZqemNGVWdVU1Y5OE8ybExyT2xLelF6dnZsNkM0OU55b1dKc1NuNF9sWkVGSGZJaUNxLXc4eEdGZTl3LUtFTDFuUUE?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
