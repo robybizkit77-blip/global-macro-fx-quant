@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-12T11:13:08.997040Z",
-  "edition_time_rome": "2026-12-12 12:13",
-  "material_digest": "cdd8a24374e24cc7fe33a1b38165de261e845e5fe8c4b609d19a0a8f1698707a",
+  "generated_at_utc": "2026-12-12T11:55:17.427698Z",
+  "edition_time_rome": "2026-12-12 12:55",
+  "material_digest": "cd8ec91de0cb8071057aa72ce9da9fe821e5088c6e0309e0ec40a80ab6c1f64b",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-11",
-      "rss_checked_at_utc": "2026-12-12T11:13:08.997040Z",
+      "rss_checked_at_utc": "2026-12-12T11:55:17.427698Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-12T11:13:08.997040Z",
+      "headline": "Dollaro misto",
+      "material_digest": "cdd8a24374e24cc7fe33a1b38165de261e845e5fe8c4b609d19a0a8f1698707a"
+    },
     {
       "generated_at_utc": "2026-12-12T08:13:01.420960Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-09T00:48:18.869895Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "8cc6ad5e138986c72790cdea16e55ae0f92256ca131c2109c5587021ae8779c5"
-    },
-    {
-      "generated_at_utc": "2026-12-08T20:32:28.786111Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "70b93ab8214349135ca834c6e5fc8a030eb66bb495f4a45a2d15133c677c70b3"
     }
   ]
 }
