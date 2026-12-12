@@ -124,6 +124,11 @@
       "date": "2026-12-10",
       "yield_percent": 0.565,
       "source_sha256": "39054a0e9b6b6ca86bd1f4dab69fdbb86cdbc1bcc6ca9f8e493f3fd20a37d978"
+    },
+    {
+      "date": "2026-12-11",
+      "yield_percent": 0.492,
+      "source_sha256": "fc6ed5a56776c5274eb6d7d853aec8bd592177c9b63150b44d469a606db602ed"
     }
   ],
   "calibration": {
