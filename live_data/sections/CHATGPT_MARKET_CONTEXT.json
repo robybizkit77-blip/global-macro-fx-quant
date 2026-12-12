@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-11T20:42:38Z",
-  "evaluation_date_europe_rome": "2026-12-11",
+  "generated_at_utc": "2026-12-12T10:58:16Z",
+  "evaluation_date_europe_rome": "2026-12-12",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -15,69 +15,69 @@
     "ois_official": {
       "USD": {
         "state": "UNAVAILABLE",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "EUR": {
         "state": "UNAVAILABLE",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "GBP": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-09",
+        "as_of": "2026-12-10",
         "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
         "policy_rate_pct": 4.0,
         "horizons": {
           "3m": {
-            "rate_pct": 4.3932,
-            "delta_vs_policy_bp": 39.3,
-            "change_1d_bp": 0.2,
-            "change_1w_bp": 1.6
+            "rate_pct": 4.3962,
+            "delta_vs_policy_bp": 39.6,
+            "change_1d_bp": 0.3,
+            "change_1w_bp": 0.7
           },
           "6m": {
-            "rate_pct": 4.6492,
-            "delta_vs_policy_bp": 64.9,
-            "change_1d_bp": 0.1,
-            "change_1w_bp": -1.2
+            "rate_pct": 4.654,
+            "delta_vs_policy_bp": 65.4,
+            "change_1d_bp": 0.5,
+            "change_1w_bp": -2.0
           },
           "12m": {
-            "rate_pct": 4.8331,
-            "delta_vs_policy_bp": 83.3,
-            "change_1d_bp": -0.8,
-            "change_1w_bp": -8.4
+            "rate_pct": 4.8213,
+            "delta_vs_policy_bp": 82.1,
+            "change_1d_bp": -1.2,
+            "change_1w_bp": -10.0
           }
         }
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "source": "Tokyo Financial Exchange · Three-month TONA Futures",
         "policy_rate_pct": 1.25,
         "horizons": {
           "3m": {
-            "rate_pct": 1.47,
-            "delta_vs_policy_bp": 22.0,
+            "rate_pct": 1.469,
+            "delta_vs_policy_bp": 21.9,
             "change_1d_bp": -0.1,
-            "change_1w_bp": 0.6
+            "change_1w_bp": 0.5
           },
           "6m": {
-            "rate_pct": 1.656,
-            "delta_vs_policy_bp": 40.6,
+            "rate_pct": 1.655,
+            "delta_vs_policy_bp": 40.5,
             "change_1d_bp": -0.1,
-            "change_1w_bp": -0.2
+            "change_1w_bp": -0.3
           },
           "12m": {
-            "rate_pct": 1.82,
-            "delta_vs_policy_bp": 57.0,
+            "rate_pct": 1.819,
+            "delta_vs_policy_bp": 56.9,
             "change_1d_bp": -0.1,
-            "change_1w_bp": -3.9
+            "change_1w_bp": -4.0
           }
         }
       },
       "CHF": {
         "state": "UNAVAILABLE",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "CAD": {
@@ -87,7 +87,7 @@
       },
       "AUD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-10",
+        "as_of": "2026-12-11",
         "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
         "policy_rate_pct": 4.85,
         "horizons": {
@@ -98,16 +98,16 @@
             "change_1w_bp": 0.0
           },
           "6m": {
-            "rate_pct": 4.825,
-            "delta_vs_policy_bp": -2.5,
-            "change_1d_bp": 0.5,
+            "rate_pct": 4.82,
+            "delta_vs_policy_bp": -3.0,
+            "change_1d_bp": -0.5,
             "change_1w_bp": -2.5
           },
           "12m": {
-            "rate_pct": 4.53,
-            "delta_vs_policy_bp": -32.0,
-            "change_1d_bp": 3.0,
-            "change_1w_bp": -7.0
+            "rate_pct": 4.525,
+            "delta_vs_policy_bp": -32.5,
+            "change_1d_bp": -0.5,
+            "change_1w_bp": -8.0
           }
         }
       },
@@ -120,63 +120,68 @@
     "government_rates": {
       "USD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-09",
-        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-09",
+        "as_of": "2026-12-10",
+        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-10",
         "government_2y_pct": 4.78,
-        "government_10y_pct": 4.92,
-        "10y_minus_2y_bp": 14.0,
-        "change_2y_bp": 4.0,
-        "change_10y_bp": -1.0
+        "government_10y_pct": 4.93,
+        "10y_minus_2y_bp": 15.0,
+        "change_2y_bp": -8.0,
+        "change_10y_bp": -15.0
       },
       "EUR": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-08",
-        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-08",
-        "government_2y_pct": 2.9866,
-        "government_10y_pct": 3.2292,
-        "10y_minus_2y_bp": 24.3,
-        "change_2y_bp": -2.9,
-        "change_10y_bp": -7.6
+        "as_of": "2026-12-10",
+        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-10",
+        "government_2y_pct": 2.9746,
+        "government_10y_pct": 3.2007,
+        "10y_minus_2y_bp": 22.6,
+        "change_2y_bp": -7.0,
+        "change_10y_bp": -10.8
       },
       "GBP": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-08",
-        "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-08",
-        "government_2y_pct": 4.6674,
-        "government_10y_pct": 5.106,
-        "10y_minus_2y_bp": 43.9,
-        "change_2y_bp": 0.1,
-        "change_10y_bp": -5.8
+        "as_of": "2026-12-10",
+        "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-10",
+        "government_2y_pct": 4.6638,
+        "government_10y_pct": 5.0941,
+        "10y_minus_2y_bp": 43.0,
+        "change_2y_bp": -6.4,
+        "change_10y_bp": -14.1
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-08",
-        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-08",
-        "government_2y_pct": 1.837,
-        "government_10y_pct": 2.72,
-        "10y_minus_2y_bp": 88.3,
-        "change_2y_bp": 7.6,
-        "change_10y_bp": 1.1
+        "as_of": "2026-12-10",
+        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-10",
+        "government_2y_pct": 1.823,
+        "government_10y_pct": 2.681,
+        "10y_minus_2y_bp": 85.8,
+        "change_2y_bp": -3.9,
+        "change_10y_bp": -12.9
       },
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 72d exceeds the 3d alert limit."
+        "reason": "Age 73d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-08",
-        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-08",
-        "government_2y_pct": 3.35,
-        "government_10y_pct": 3.71,
-        "10y_minus_2y_bp": 36.0,
-        "change_2y_bp": 8.0,
-        "change_10y_bp": 2.0
+        "as_of": "2026-12-10",
+        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-10",
+        "government_2y_pct": 3.19,
+        "government_10y_pct": 3.59,
+        "10y_minus_2y_bp": 40.0,
+        "change_2y_bp": -26.0,
+        "change_10y_bp": -25.0
       },
       "AUD": {
-        "state": "STALE",
-        "as_of": "2026-12-02",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "state": "AVAILABLE_CERTIFIED",
+        "as_of": "2026-12-09",
+        "source": "Reserve Bank of Australia · F2 Capital Market Yields – Government Bonds – Daily · 2026-12-09",
+        "government_2y_pct": 4.545,
+        "government_10y_pct": 4.762,
+        "10y_minus_2y_bp": 21.7,
+        "change_2y_bp": -12.3,
+        "change_10y_bp": -15.5
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -186,89 +191,89 @@
     },
     "cot_weekly": {
       "state": "AVAILABLE_CERTIFIED",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-08",
       "source": "CFTC Legacy Commitments of Traders (weekly, Tuesday position date)",
       "percentile_rule": "Display rounded integer; classify on rounded percentile: >=80 extreme long, <=20 extreme short.",
       "net_oi_rule": "Display one decimal; alert inclusive if abs(displayed Net/OI)>=30.0%",
       "currencies": {
         "USD": {
-          "net_noncommercial": 12502,
-          "delta_net_1w": -649,
-          "long": 33421,
-          "short": 20919,
-          "net_oi_pct": 23.7,
+          "net_noncommercial": 11746,
+          "delta_net_1w": -756,
+          "long": 30770,
+          "short": 19024,
+          "net_oi_pct": 22.1,
           "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 72,
+          "percentile_104w_rounded": 69,
           "signal": "NEUTRAL"
         },
         "EUR": {
-          "net_noncommercial": -95094,
-          "delta_net_1w": 27810,
-          "long": 237157,
-          "short": 332251,
-          "net_oi_pct": -10.4,
+          "net_noncommercial": -82516,
+          "delta_net_1w": 12578,
+          "long": 216989,
+          "short": 299505,
+          "net_oi_pct": -9.0,
           "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 9,
+          "percentile_104w_rounded": 10,
           "signal": "EXTREME_SHORT"
         },
         "GBP": {
-          "net_noncommercial": -36015,
-          "delta_net_1w": 598,
-          "long": 65930,
-          "short": 101945,
-          "net_oi_pct": -12.8,
+          "net_noncommercial": -10735,
+          "delta_net_1w": 25280,
+          "long": 88842,
+          "short": 99577,
+          "net_oi_pct": -3.3,
           "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 48,
+          "percentile_104w_rounded": 67,
           "signal": "NEUTRAL"
         },
         "JPY": {
-          "net_noncommercial": 90615,
-          "delta_net_1w": -49103,
-          "long": 230603,
-          "short": 139988,
-          "net_oi_pct": 19.8,
+          "net_noncommercial": 40557,
+          "delta_net_1w": -50058,
+          "long": 170962,
+          "short": 130405,
+          "net_oi_pct": 8.8,
           "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 72,
+          "percentile_104w_rounded": 51,
           "signal": "NEUTRAL"
         },
         "CHF": {
-          "net_noncommercial": -8252,
-          "delta_net_1w": -4217,
-          "long": 25171,
-          "short": 33423,
-          "net_oi_pct": -5.9,
+          "net_noncommercial": -20487,
+          "delta_net_1w": -12235,
+          "long": 7764,
+          "short": 28251,
+          "net_oi_pct": -14.5,
           "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 99,
+          "percentile_104w_rounded": 91,
           "signal": "EXTREME_LONG"
         },
         "CAD": {
-          "net_noncommercial": -65095,
-          "delta_net_1w": -30124,
-          "long": 70597,
-          "short": 135692,
-          "net_oi_pct": -18.4,
+          "net_noncommercial": -105031,
+          "delta_net_1w": -39936,
+          "long": 30914,
+          "short": 135945,
+          "net_oi_pct": -29.1,
           "net_oi_alert_abs_ge_30pct": false,
-          "percentile_104w_rounded": 72,
+          "percentile_104w_rounded": 45,
           "signal": "NEUTRAL"
         },
         "AUD": {
-          "net_noncommercial": -167381,
-          "delta_net_1w": 17447,
-          "long": 61477,
-          "short": 228858,
-          "net_oi_pct": -34.0,
-          "net_oi_alert_abs_ge_30pct": true,
-          "percentile_104w_rounded": 3,
+          "net_noncommercial": -95822,
+          "delta_net_1w": 71559,
+          "long": 54173,
+          "short": 149995,
+          "net_oi_pct": -18.6,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 11,
           "signal": "EXTREME_SHORT"
         },
         "NZD": {
-          "net_noncommercial": -58758,
-          "delta_net_1w": 4456,
-          "long": 17914,
-          "short": 76672,
-          "net_oi_pct": -34.8,
-          "net_oi_alert_abs_ge_30pct": true,
-          "percentile_104w_rounded": 7,
+          "net_noncommercial": -52069,
+          "delta_net_1w": 6689,
+          "long": 18575,
+          "short": 70644,
+          "net_oi_pct": -26.1,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 20,
           "signal": "EXTREME_SHORT"
         }
       }
