@@ -71,7 +71,7 @@
           "expiration": "2027-12-15",
           "futures_price": 97.075,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
-          "price_valid_until": "2026-12-11T22:48:55Z",
+          "price_valid_until": "2026-12-11T22:48:56Z",
           "quote_as_of": "2026-12-11",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
@@ -185,7 +185,7 @@
       "status": "LIVE_SECONDARY_CONFLICT_QUARANTINED"
     }
   },
-  "generated_at_utc": "2026-12-12T19:54:25.266583Z",
+  "generated_at_utc": "2026-12-13T02:45:34.806876Z",
   "governance": {
     "backtest_eligible_as_official_ois": false,
     "bias_effect": "NONE",
