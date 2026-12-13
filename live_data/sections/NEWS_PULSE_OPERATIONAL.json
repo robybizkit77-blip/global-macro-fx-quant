@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-11",
-  "generated_at_utc": "2026-12-12T22:08:27.486889Z",
+  "generated_at_utc": "2026-12-13T02:59:55.740121Z",
   "items": [
     {
       "as_of": "2026-12-11",
@@ -179,7 +179,7 @@
       "title": "JPY: governativo 2Y -1.4 pb, 10Y -3.9 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-12T22:08:27.486889Z",
+  "last_checked_at_utc": "2026-12-13T02:59:55.740121Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1185,7 +1185,7 @@
         "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604"
       }
     ],
-    "last_attempt_day_rome": "2026-12-12",
+    "last_attempt_day_rome": "2026-12-13",
     "latest_published_at_utc": "2026-12-11T16:00:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -1230,10 +1230,10 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 16,
+        "accepted_items": 15,
         "ccy": "JPY",
         "entries_rejected": 28,
-        "feed_entries_seen": 44,
+        "feed_entries_seen": 43,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
