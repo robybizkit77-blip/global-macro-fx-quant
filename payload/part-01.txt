@@ -31236,7 +31236,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "values": [
         2.507,
@@ -31375,20 +31376,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.783,
         2.771,
         2.72,
-        2.681
+        2.681,
+        2.586
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-10",
-      "last_value": 2.681,
+      "last_date": "2026-12-11",
+      "last_value": 2.586,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-10",
-        "source_history_sha256": "a9288f67e74119c658185844e9cfd20af98034d6f2071159f1ceb39e7558a1bf",
-        "verified_overlap": 136,
+        "source_as_of": "2026-12-11",
+        "source_history_sha256": "ff20e4a072bce35a53e49ae258df4173380b26032fd93d8964b81c719195e7f6",
+        "verified_overlap": 137,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31535,7 +31537,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "values": [
         1.385,
@@ -31674,20 +31677,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1.852,
         1.858,
         1.837,
-        1.823
+        1.823,
+        1.796
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-10",
-      "last_value": 1.823,
+      "last_date": "2026-12-11",
+      "last_value": 1.796,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-10",
-        "source_history_sha256": "4ec2c4b1edd28be50ab0c573dbc5b082f63817ad5d56a17f4221a13554428bf9",
-        "verified_overlap": 136,
+        "source_as_of": "2026-12-11",
+        "source_history_sha256": "bfff665c9da61bddac58394c9cf48cfcdfdb4c82309f15623003d439d46c6a36",
+        "verified_overlap": 137,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
