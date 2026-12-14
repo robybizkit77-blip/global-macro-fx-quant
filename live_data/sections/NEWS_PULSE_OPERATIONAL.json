@@ -1,7 +1,23 @@
 {
-  "content_as_of": "2026-12-11",
-  "generated_at_utc": "2026-12-14T11:33:00.255622Z",
+  "content_as_of": "2026-12-14",
+  "generated_at_utc": "2026-12-14T14:41:15.155844Z",
   "items": [
+    {
+      "as_of": "2026-12-14",
+      "category": "MACRO_OFFICIAL_ACTUAL",
+      "ccy": "CAD",
+      "confidence": "A",
+      "detail": "Fonte ufficiale per November 2026: +2,4%. Previsione pre-evento con provenienza sufficiente non disponibile. Non attribuiamo causalmente il movimento di tassi, OIS o FX alla pubblicazione senza quotazioni pre/post sincronizzate. Prima osservazione del nostro runner: 2026-12-14T14:41:14Z.",
+      "event_key": "CAD|2026-12-14|INFLATION|Consumer Price Index",
+      "event_type": "INFLATION",
+      "first_runner_observed_at_utc": "2026-12-14T14:41:14Z",
+      "importance": "HIGH",
+      "metric_id": "CA_CPI_HEADLINE_YOY_NSA",
+      "quality": "ISSUER_CPI_FIRST_RUNNER_OBSERVATION_NOT_PUBLISHER_PIT",
+      "source": "Statistics Canada",
+      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+      "title": "Canada · CPI complessivo, anno su anno: +2,4%"
+    },
     {
       "as_of": "2026-12-11",
       "category": "MARKET_FX_ECB_FIXING",
@@ -179,7 +195,7 @@
       "title": "GBP: repricing OIS più dovish (-1.2 bp 12M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-14T11:33:00.255622Z",
+  "last_checked_at_utc": "2026-12-14T14:41:15.155844Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1196,9 +1212,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 4,
+        "accepted_items": 3,
         "ccy": "EUR",
-        "entries_rejected": 11,
+        "entries_rejected": 12,
         "feed_entries_seen": 15,
         "feed_url": "https://www.ecb.europa.eu/rss/press.html",
         "source": "Banca centrale europea",
@@ -1206,9 +1222,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 4,
+        "accepted_items": 3,
         "ccy": "GBP",
-        "entries_rejected": 46,
+        "entries_rejected": 47,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
