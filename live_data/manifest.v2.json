@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "601038377a7f9941ff1ee9721b02ed4fe8f0b513ae305f135a0040f14a3000c7",
-  "runtime_bytes": 3601950,
+  "runtime_sha256": "765f7dc5944390d976c08142cbf22e10d967fcc2496328bbded4e3b966a01fd9",
+  "runtime_bytes": 3601944,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
@@ -61,8 +61,8 @@
       "key": "OIS_DATA",
       "file": "OIS_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 14652,
-      "sha256": "48792e21d9b34383b17bc9155172f22bd8d93a6715dd105a57018439060ea18c",
+      "bytes": 14647,
+      "sha256": "a3334dfebb0a52d19928e9037f95665c7a4874b369906b8a9cbaa01374ac3766",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -91,8 +91,8 @@
       "key": "NATIVE_CB_DATA",
       "file": "NATIVE_CB_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 12051,
-      "sha256": "fa225f91790f47fc2a412836ee78297955c2f7c7a9de712e80deaaeec6cdc064",
+      "bytes": 12050,
+      "sha256": "912dc19eea2c37cda0f7ee116699fd9b811687b8090ca0294ce5dbb6ec9df4d6",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true

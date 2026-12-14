@@ -1,7 +1,7 @@
 {
   "currencies": {
     "AUD": {
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -9,10 +9,10 @@
       "direction_vs_policy": "DOWN",
       "horizons": {
         "12m": {
-          "change_1d_bp": -0.5,
-          "change_1w_bp": -8.0,
-          "policy_delta_bp": -32.5,
-          "rate": 4.525
+          "change_1d_bp": -3.0,
+          "change_1w_bp": -9.0,
+          "policy_delta_bp": -35.5,
+          "rate": 4.495
         },
         "3m": {
           "change_1d_bp": 0.0,
@@ -21,10 +21,10 @@
           "rate": 4.845
         },
         "6m": {
-          "change_1d_bp": -0.5,
-          "change_1w_bp": -2.5,
-          "policy_delta_bp": -3.0,
-          "rate": 4.82
+          "change_1d_bp": -1.0,
+          "change_1w_bp": -3.0,
+          "policy_delta_bp": -4.0,
+          "rate": 4.81
         }
       },
       "official_status": "ACTIVE",
@@ -309,7 +309,7 @@
       "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
     },
     "GBP": {
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -317,25 +317,25 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": -1.2,
-          "change_1w_bp": -10.0,
+          "change_1d_bp": -13.1,
+          "change_1w_bp": -18.3,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 82.1,
-          "rate": 4.8213
+          "policy_delta_bp": 69.0,
+          "rate": 4.69
         },
         "3m": {
-          "change_1d_bp": 0.3,
-          "change_1w_bp": 0.7,
+          "change_1d_bp": -4.3,
+          "change_1w_bp": -3.4,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 39.6,
-          "rate": 4.3962
+          "policy_delta_bp": 35.3,
+          "rate": 4.3531
         },
         "6m": {
-          "change_1d_bp": 0.5,
-          "change_1w_bp": -2.0,
+          "change_1d_bp": -9.5,
+          "change_1w_bp": -9.5,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 65.4,
-          "rate": 4.654
+          "policy_delta_bp": 55.9,
+          "rate": 4.5586
         }
       },
       "official_status": "ACTIVE",
