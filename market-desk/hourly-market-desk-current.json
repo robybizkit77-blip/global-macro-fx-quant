@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-14T15:27:29.542866Z",
-  "edition_time_rome": "2026-12-14 16:27",
-  "material_digest": "8ac15bef21d4f7193475d2809870defe4001352c883d416e7d1fc363a27909cb",
+  "generated_at_utc": "2026-12-14T16:03:44.815793Z",
+  "edition_time_rome": "2026-12-14 17:03",
+  "material_digest": "d1c56443a4947fbdb7fa757a763139fde564e31aea5d29942c5450caca971721",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Sono usciti i dati sui prezzi in Canada",
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-14",
-      "rss_checked_at_utc": "2026-12-14T15:27:29.542866Z",
+      "rss_checked_at_utc": "2026-12-14T16:03:44.815793Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-14T15:27:29.542866Z",
+      "headline": "Sono usciti i dati sui prezzi in Canada",
+      "material_digest": "8ac15bef21d4f7193475d2809870defe4001352c883d416e7d1fc363a27909cb"
+    },
     {
       "generated_at_utc": "2026-12-14T14:41:57.107843Z",
       "headline": "Sono usciti i dati sui prezzi in Canada",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-09T18:00:02.196091Z",
       "headline": "Dollaro misto",
       "material_digest": "246480e1ddbe57ae0cb13a8bd6152bec5a83963594d008f2e65c6bc71b0ec95e"
-    },
-    {
-      "generated_at_utc": "2026-12-09T11:50:27.281018Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "55a150846dffe61241c9675ea224d71bf3459b8b0a553eadd90b08a2dd3e8ae1"
     }
   ]
 }
