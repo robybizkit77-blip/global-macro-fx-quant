@@ -3,28 +3,12 @@
     "cb_schedule_available": 3,
     "consensus_available_events": 0,
     "g8_total": 8,
-    "macro_ccy_coverage": 7,
+    "macro_ccy_coverage": 6,
     "previous_only_events": 0,
-    "upcoming_macro_events": 62,
-    "upcoming_total_events": 65
+    "upcoming_macro_events": 61,
+    "upcoming_total_events": 64
   },
   "events": [
-    {
-      "ccy": "CAD",
-      "consensus_status": "NOT_PRESENT",
-      "date": "2026-12-14",
-      "event_type": "INFLATION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CALENDAR",
-      "reference_period": "November 2026",
-      "source_family": "Statistics Canada",
-      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
-      "source_url": "https://www150.statcan.gc.ca/n1/release-diffusion/2026-eng.pdf",
-      "status": "UPCOMING",
-      "time_local": "08:30",
-      "timezone": "America/Toronto",
-      "title": "Consumer Price Index"
-    },
     {
       "ccy": "GBP",
       "consensus_status": "NOT_PRESENT",
@@ -1043,8 +1027,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-11T03:34:46.169676Z",
-  "last_checked_at_utc": "2026-12-14T08:00:04.120906Z",
+  "generated_at_utc": "2026-12-14T23:14:31.128180Z",
+  "last_checked_at_utc": "2026-12-14T23:14:31.128180Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
@@ -1055,7 +1039,6 @@
     "core_score_impact": 0,
     "macro_release_currencies": [
       "AUD",
-      "CAD",
       "CHF",
       "GBP",
       "JPY",
