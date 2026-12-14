@@ -38059,7 +38059,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         2.1,
@@ -38145,22 +38146,23 @@
         2.0,
         2.0,
         2.0,
+        2.0,
         2.0
       ],
       "unit": "percent YoY",
       "frequency": "M",
       "source_file": "CA_CPI_MEDIAN_YOY_history.csv",
-      "last_date": "2026-10",
+      "last_date": "2026-11",
       "last_value": 2.0,
       "current_vintage_provenance": {
         "status": "STATCAN_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810025601",
         "source_table": "18100256",
         "source_vector": "v108785714",
-        "source_csv_sha256": "d20e343f7365cafaeaff38d5d106ffacffefa298ebdefdfb1207af622f8410cc",
+        "source_csv_sha256": "f5c82d2a085ad824a56c4d5f0867c4a58201aab972e9a52c9cd3c20bd524bffd",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T09:17:05.734749+00:00"
+        "runner_first_seen_utc": "2026-12-14T14:47:03.077344+00:00"
       }
     },
     {
@@ -38251,7 +38253,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         2.2,
@@ -38337,22 +38340,23 @@
         1.9,
         1.9,
         1.9,
-        1.8
+        1.8,
+        1.7
       ],
       "unit": "percent YoY",
       "frequency": "M",
       "source_file": "CA_CPI_TRIM_YOY_history.csv",
-      "last_date": "2026-10",
-      "last_value": 1.8,
+      "last_date": "2026-11",
+      "last_value": 1.7,
       "current_vintage_provenance": {
         "status": "STATCAN_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810025601",
         "source_table": "18100256",
         "source_vector": "v108785715",
-        "source_csv_sha256": "d20e343f7365cafaeaff38d5d106ffacffefa298ebdefdfb1207af622f8410cc",
+        "source_csv_sha256": "f5c82d2a085ad824a56c4d5f0867c4a58201aab972e9a52c9cd3c20bd524bffd",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T09:17:05.734749+00:00"
+        "runner_first_seen_utc": "2026-12-14T14:47:03.077344+00:00"
       }
     },
     {
