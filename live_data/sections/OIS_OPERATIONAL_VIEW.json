@@ -451,9 +451,8 @@
       "backtest_eligible_as_official": false,
       "change_1d_available": false,
       "change_1w_available": false,
-      "confidence": "C",
-      "conflicted_source_eligible_for_repricing": false,
-      "direction_vs_policy": "WITHHELD",
+      "confidence": "B",
+      "direction_vs_policy": null,
       "horizons": {
         "12m": {
           "business_day_lag": 1,
@@ -469,13 +468,13 @@
           "quote_as_of": "2026-12-11",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 4.645,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": null,
+          "raw_level_minus_spot_policy_bp": 77.0,
           "symbol": "CBOT:ZQX2027"
         },
         "3m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQG2027",
@@ -484,41 +483,40 @@
           "futures_price": 95.66,
           "mapping": "nearest dated listed contract expiry to today+90d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-11T21:59:56Z",
-          "quote_as_of": "2026-12-11",
-          "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
-          "quote_timestamp_verified": false,
-          "rate": 4.34,
+          "price_valid_until": "2026-12-14T11:51:52Z",
+          "quote_as_of": "2026-12-14",
+          "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
+          "quote_timestamp_verified": true,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": null,
+          "raw_level_minus_spot_policy_bp": 46.5,
           "symbol": "CBOT:ZQG2027"
         },
         "6m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQK2027",
           "contract_description": "May 2027",
           "expiration": "2027-06-01",
-          "futures_price": 95.415,
+          "futures_price": 95.41,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-11T21:59:45Z",
-          "quote_as_of": "2026-12-11",
-          "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
-          "quote_timestamp_verified": false,
-          "rate": 4.585,
+          "price_valid_until": "2026-12-14T12:34:01Z",
+          "quote_as_of": "2026-12-14",
+          "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
+          "quote_timestamp_verified": true,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": null,
+          "raw_level_minus_spot_policy_bp": 71.5,
           "symbol": "CBOT:ZQK2027"
         }
       },
-      "input_mode": "LIVE_SECONDARY_CONFLICT_INDICATIVE",
+      "input_mode": "LIVE_SECONDARY_OVERLAY",
       "market_direction_proxy": null,
       "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
-      "note": "Indicative secondary futures quotes have unresolved same-contract/same-day source disagreement; first and later prints are preserved separately. Levels may be displayed as provisional estimates only. No official OIS, policy delta or 1D/1W repricing is certified.",
       "official_status": "WITHHELD",
-      "operational_status": "GREEN_ESTIMATED",
+      "operational_status": "WITHHELD",
       "policy_rate": 3.875,
       "policy_repricing_inference_allowed": false,
       "quality": "ESTIMATED_INFORMATIONAL",
@@ -532,23 +530,39 @@
         "weekly_min_age_days": 5,
         "weekly_reference_captured_at_utc": null
       },
-      "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "source_conflict_keys": [
-        {
-          "contract": "ZQG2027",
-          "event_id": "354f65d5b799e113460012769754e5af9c1a46c8affaedd315f29b8320e860de",
-          "horizon": "3m",
-          "observation_date": "2026-12-11"
+      "secondary_quote_context": {
+        "backtest_eligible_as_official": false,
+        "cross_date_join_allowed": false,
+        "date_mismatch": true,
+        "full_curve_usable": false,
+        "horizons": {
+          "12m": {
+            "contract": "ZQX2027",
+            "quote_as_of": "2026-12-11",
+            "rate_indicative": 4.645,
+            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
+          },
+          "3m": {
+            "contract": "ZQG2027",
+            "quote_as_of": "2026-12-14",
+            "rate_indicative": 4.34,
+            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
+          },
+          "6m": {
+            "contract": "ZQK2027",
+            "quote_as_of": "2026-12-14",
+            "rate_indicative": 4.59,
+            "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
+          }
         },
-        {
-          "contract": "ZQK2027",
-          "event_id": "4c2737d6236fe2f4958d2e1c1b40ae6a698a2bb477bd8cf5e8a6daf35036aea7",
-          "horizon": "6m",
-          "observation_date": "2026-12-11"
-        }
-      ],
-      "source_conflict_status": "UNRESOLVED_SECONDARY_SOURCE_SAME_DAY_CONFLICT",
-      "source_quality": "SECONDARY_CONFLICTED_INDICATIVE_NOT_OIS"
+        "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
+        "policy_delta_allowed": false,
+        "repricing_signal_allowed": false,
+        "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+        "status": "INDICATIVE_OBSERVATIONS_NON_OIS"
+      },
+      "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+      "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
     }
   },
   "official_runtime_untouched": true,
@@ -556,9 +570,9 @@
   "status": "PARTIAL_WITHHELD",
   "summary": {
     "g8_total": 8,
-    "green_estimated": 2,
+    "green_estimated": 1,
     "green_official": 3,
-    "operational_green": 5,
-    "operational_withheld": 3
+    "operational_green": 4,
+    "operational_withheld": 4
   }
 }
