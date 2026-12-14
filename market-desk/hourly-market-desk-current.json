@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-14T16:03:44.815793Z",
-  "edition_time_rome": "2026-12-14 17:03",
-  "material_digest": "d1c56443a4947fbdb7fa757a763139fde564e31aea5d29942c5450caca971721",
+  "generated_at_utc": "2026-12-14T21:03:20.891300Z",
+  "edition_time_rome": "2026-12-14 22:03",
+  "material_digest": "3ab1b533aab2f52f41a932dfd248ff72388084fda6f44232f9941e5ca0fa2bfd",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Sono usciti i dati sui prezzi in Canada",
-  "lead": "Sono usciti i dati sui prezzi in Canada. Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 11 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
+  "headline": "Dollaro in rialzo",
+  "lead": "Sono usciti i dati sui prezzi in Canada. Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 11 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
   "news": [
     {
-      "headline": "Dollaro misto",
-      "analysis": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "headline": "Dollaro in rialzo",
+      "analysis": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-11",
-      "event_date": "2026-12-11",
+      "published_date": "2026-12-14",
+      "event_date": "2026-12-14",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 11 dicembre, EUR/USD ha segnato −0,32% e USD/JPY +0,00%."
+      "evidence": "Al fixing BCE del 14 dicembre, EUR/USD ha segnato −0,61% e USD/JPY +0,41%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi in Canada",
@@ -61,18 +61,6 @@
       "evidence": "Proxy futures da fonte secondaria. Oro −0,06% al 11 dicembre. WTI −5,75% al 11 dicembre."
     },
     {
-      "headline": "Frank Elderson: Interview with Milano Finanza",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-10",
-      "event_date": "2026-12-10",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
-      ],
-      "evidence": ""
-    },
-    {
       "headline": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
       "kind": "FOLLOW_UP",
@@ -83,9 +71,21 @@
         "https://www.eia.gov/todayinenergy/detail.php?id=68605"
       ],
       "evidence": ""
+    },
+    {
+      "headline": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
+      "kind": "FOLLOW_UP",
+      "published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "market_area": "ENERGIA",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68604"
+      ],
+      "evidence": ""
     }
   ],
-  "desk_judgment": "Sono usciti i dati sui prezzi in Canada. Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 11 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
+  "desk_judgment": "Sono usciti i dati sui prezzi in Canada. Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 11 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
   "fx_implications": "Il 16 dicembre alle 08:00 italiane è in programma Consumer price inflation, UK (GBP). Da verificare la risposta dei tassi e di GBP.",
   "what_changed": "Nei proxy futures del 11 dicembre l’oro scende e il WTI scende.",
   "contrary_evidence": "Il VIX è sceso mentre il credito high yield ha chiesto uno spread più ampio. La tensione nel credito merita una verifica a parte.",
@@ -97,15 +97,15 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-14",
-      "rss_checked_at_utc": "2026-12-14T16:03:44.815793Z",
+      "rss_checked_at_utc": "2026-12-14T21:03:20.891300Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-14T16:03:44.815793Z",
+      "headline": "Sono usciti i dati sui prezzi in Canada",
+      "material_digest": "d1c56443a4947fbdb7fa757a763139fde564e31aea5d29942c5450caca971721"
+    },
     {
       "generated_at_utc": "2026-12-14T15:27:29.542866Z",
       "headline": "Sono usciti i dati sui prezzi in Canada",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-09T20:55:27.829243Z",
       "headline": "Dollaro misto",
       "material_digest": "d5ac6338ec7e5c2c1253b26446901eec36fb803da17f91932b7252ee384abf2c"
-    },
-    {
-      "generated_at_utc": "2026-12-09T18:00:02.196091Z",
-      "headline": "Dollaro misto",
-      "material_digest": "246480e1ddbe57ae0cb13a8bd6152bec5a83963594d008f2e65c6bc71b0ec95e"
     }
   ]
 }
