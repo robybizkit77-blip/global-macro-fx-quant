@@ -19004,7 +19004,8 @@
         "2026-11-11",
         "2026-11-18",
         "2026-11-25",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-09"
       ],
       "values": [
         654531.0,
@@ -19099,28 +19100,29 @@
         488149.0,
         488149.0,
         488149.0,
+        488149.0,
         488149.0
       ],
       "unit": "GBP millions",
       "frequency": "W",
       "source_file": "UK_BOE_APF_LOAN_history.csv",
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-09",
       "last_value": 488149.0,
       "current_vintage_provenance": {
         "status": "BOE_IADB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "RPWZ4TM",
         "source_url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=26%2FFeb%2F2025&Dateto=now&SeriesCodes=RPWZ4TM&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
-        "source_csv_sha256": "7cef0af4ee4e1e741639adc0ad97266d35b3b05db4bba6ad875ad1d1d309cdf0",
+        "source_csv_sha256": "a025913462b974cecbf9276c67f1ecade7413c424a09c1b3230787f51c0ae6ec",
         "historical_overlap": {
-          "count": 91,
-          "exact": 91,
+          "count": 93,
+          "exact": 93,
           "median_error": 0.0,
           "max_error": 0.0,
           "error_units": "relative"
         },
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-07T16:18:22.260047+00:00"
+        "runner_first_seen_utc": "2026-12-14T11:35:58.293955+00:00"
       }
     },
     {
@@ -19220,7 +19222,8 @@
         "2026-11-11",
         "2026-11-18",
         "2026-11-25",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-09"
       ],
       "values": [
         706745.0,
@@ -19315,28 +19318,29 @@
         646280.0,
         646914.0,
         650276.0,
-        656074.0
+        656074.0,
+        663200.0
       ],
       "unit": "GBP millions",
       "frequency": "W",
       "source_file": "UK_BOE_RESERVE_BALANCES_history.csv",
-      "last_date": "2026-12-02",
-      "last_value": 656074.0,
+      "last_date": "2026-12-09",
+      "last_value": 663200.0,
       "current_vintage_provenance": {
         "status": "BOE_IADB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "RPWB56A",
         "source_url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=26%2FFeb%2F2025&Dateto=now&SeriesCodes=RPWB56A&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
-        "source_csv_sha256": "5fd8ec7207613dad61dc58993800be97619989f92aeb71e02709e8da3ae86233",
+        "source_csv_sha256": "b0c62137afa5c103fbd4d20474d72f07e6ac6e3fb184015f3a26b822ae7134ea",
         "historical_overlap": {
-          "count": 91,
-          "exact": 91,
+          "count": 93,
+          "exact": 93,
           "median_error": 0.0,
           "max_error": 0.0,
           "error_units": "relative"
         },
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-07T16:18:22.260047+00:00"
+        "runner_first_seen_utc": "2026-12-14T11:35:58.293955+00:00"
       }
     },
     {
