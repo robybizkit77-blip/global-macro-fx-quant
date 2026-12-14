@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-14T08:00:50.805308Z",
-  "edition_time_rome": "2026-12-14 09:00",
-  "material_digest": "ad3b360a0758d00a49bb469fccbf0e66c9f04ef437bc7b46232c8fd24012cbe4",
+  "generated_at_utc": "2026-12-14T14:41:57.107843Z",
+  "edition_time_rome": "2026-12-14 15:41",
+  "material_digest": "924810fa5c1738b603e850754126521f42e59c12e5d05132866aea357ab971fc",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro misto",
-  "lead": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 11 dicembre, Wall Street ha guadagnato terreno.",
+  "headline": "Sono usciti i dati sui prezzi in Canada",
+  "lead": "Sono usciti i dati sui prezzi in Canada. Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 11 dicembre, Wall Street ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -20,6 +20,18 @@
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
       "evidence": "Al fixing BCE del 11 dicembre, EUR/USD ha segnato −0,32% e USD/JPY +0,00%."
+    },
+    {
+      "headline": "Sono usciti i dati sui prezzi in Canada",
+      "analysis": "Il punto da seguire è se cambiano le attese sui tassi in Canada.",
+      "kind": "FOLLOW_UP",
+      "published_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "market_area": "MACRO",
+      "sources": [
+        "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+      ],
+      "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
       "headline": "Wall Street sale",
@@ -70,22 +82,10 @@
         "https://www.eia.gov/todayinenergy/detail.php?id=68605"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-08",
-      "event_date": "2026-12-08",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68604"
-      ],
-      "evidence": ""
     }
   ],
-  "desk_judgment": "Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 11 dicembre, Wall Street ha guadagnato terreno.",
-  "fx_implications": "Il 14 dicembre alle 14:30 italiane escono i prezzi al consumo in Canada. Per CAD conta come il dato modifica le attese sui tassi.",
+  "desk_judgment": "Sono usciti i dati sui prezzi in Canada. Il 11 dicembre il dollaro ha guadagnato contro l’euro e tenuto contro lo yen. Alla chiusura del 11 dicembre, Wall Street ha guadagnato terreno.",
+  "fx_implications": "Il 16 dicembre alle 08:00 italiane è in programma Consumer price inflation, UK (GBP). Da verificare la risposta dei tassi e di GBP.",
   "what_changed": "Nei proxy futures del 11 dicembre l’oro scende e il WTI scende.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
@@ -97,13 +97,13 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68605"
+      "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-11",
-      "rss_checked_at_utc": "2026-12-14T08:00:50.805308Z",
+      "news": "2026-12-14",
+      "rss_checked_at_utc": "2026-12-14T14:41:57.107843Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-14T08:00:50.805308Z",
+      "headline": "Dollaro misto",
+      "material_digest": "ad3b360a0758d00a49bb469fccbf0e66c9f04ef437bc7b46232c8fd24012cbe4"
+    },
     {
       "generated_at_utc": "2026-12-12T19:52:39.340968Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-09T08:34:40.770054Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "a4b6ffa6e36f92cfd6117b521fd86b46a2fd841b89edaa959e156d28254f8be0"
-    },
-    {
-      "generated_at_utc": "2026-12-09T06:55:00.694831Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "0bafb13b9065d3b29b7605c5f4f34fba3ab604a00e1e829092c481d6c748627b"
     }
   ]
 }
