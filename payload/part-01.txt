@@ -28160,7 +28160,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
         107.9,
@@ -28246,23 +28247,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         104.6,
         104.4,
         101.9,
-        103.9
+        103.9,
+        102.4
       ],
       "unit": "Index 2020=100",
       "frequency": "M",
       "source_file": "JP_IIP_history.csv",
-      "last_date": "2026-09",
-      "last_value": 103.9,
+      "last_date": "2026-10",
+      "last_value": 102.4,
       "current_vintage_provenance": {
         "status": "METI_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "ESTAT_METI_IIP_1000000000_SA_2020",
         "source_url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040172363",
-        "source_workbook_sha256": "5c04e402354ffb527b4c66d34a79859f270d327a1e7fc100c31a18c5cfc280b4",
-        "historical_overlap": 82,
-        "exact_overlap": 82,
+        "source_workbook_sha256": "bb148b1d8ebe9c0d3d7a06ee82218b9126cdf812d15a0d9e1e3f5728bd6c25ee",
+        "historical_overlap": 84,
+        "exact_overlap": 84,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T18:50:31.765676+00:00"
+        "runner_first_seen_utc": "2026-12-14T08:06:37.059562+00:00"
       }
     },
     {
