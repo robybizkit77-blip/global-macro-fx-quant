@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-11",
-  "generated_at_utc": "2026-12-14T08:00:04.181149Z",
+  "generated_at_utc": "2026-12-14T11:33:00.255622Z",
   "items": [
     {
       "as_of": "2026-12-11",
@@ -179,7 +179,7 @@
       "title": "GBP: repricing OIS più dovish (-1.2 bp 12M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-14T08:00:04.181149Z",
+  "last_checked_at_utc": "2026-12-14T11:33:00.255622Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1196,9 +1196,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 5,
+        "accepted_items": 4,
         "ccy": "EUR",
-        "entries_rejected": 10,
+        "entries_rejected": 11,
         "feed_entries_seen": 15,
         "feed_url": "https://www.ecb.europa.eu/rss/press.html",
         "source": "Banca centrale europea",
