@@ -11617,7 +11617,8 @@
         "2026-12-07 00:00:00+00:00",
         "2026-12-08 00:00:00+00:00",
         "2026-12-09 00:00:00+00:00",
-        "2026-12-10 00:00:00+00:00"
+        "2026-12-10 00:00:00+00:00",
+        "2026-12-11 00:00:00+00:00"
       ],
       "values": [
         0.006625715198128509,
@@ -11746,52 +11747,53 @@
         0.007599585889746129,
         0.008962686736681493,
         0.009512671138536629,
-        0.02256929881225104,
-        0.027665049961300217,
-        0.028954724001515986,
-        0.038119683288000146,
-        0.04249605095033082,
-        0.039417601863817785,
-        0.03432429571957279,
-        0.03469193868092112,
-        0.03274458292849572,
-        0.03060158483785114,
-        0.03130770750710667,
-        0.027034484411420163,
-        0.02526617311174356,
-        0.023104345133539737,
-        0.015515333653500466
+        0.022579942695048108,
+        0.027641258495130223,
+        0.02893804926194414,
+        0.038134181212531044,
+        0.042512027745434944,
+        0.03943040839411172,
+        0.03433877968896478,
+        0.03470026166417658,
+        0.03274869638485017,
+        0.030527281166578074,
+        0.031232009531700484,
+        0.02720330946751408,
+        0.025525971962543074,
+        0.023383173937263982,
+        0.01555193181729991,
+        0.016449985166003288
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_CISS_history.csv",
-      "last_date": "2026-12-10 00:00:00+00:00",
-      "last_value": 0.015515333653500466,
+      "last_date": "2026-12-11 00:00:00+00:00",
+      "last_value": 0.016449985166003288,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&startPeriod=2026-05-28",
         "source_series_id": "CISS.D.U2.Z0Z.4F.EC.SS_CIN.IDX",
-        "source_csv_sha256": "e79704ff8b90edebc346817862bb0daf5d2749dec1168191b2a30ead60008d48",
-        "historical_overlap_exact": 138,
+        "source_csv_sha256": "b1553954d718892a676ec0640ae151356f518e742f58d2271b527301cdcc957b",
+        "historical_overlap_exact": 126,
         "historical_overlap_audit": {
-          "count": 140,
-          "exact": 138,
+          "count": 141,
+          "exact": 126,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 5.279897871714179e-05,
+          "max_scaled_error": 0.0002788288037242452,
           "alternative_overlap_count": 0,
           "variant_proof": "POST_LEGACY_TERMINATION_TIGHT_REVISED_OVERLAP",
           "legacy_last_observation": "2025-05-02",
           "legacy_observations": 70,
           "legacy_source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CI.IDX?format=csvdata&startPeriod=2024-01-01",
           "legacy_csv_sha256": "1c2600840461db368e985ff00cb3a27283c2b9664714cec54c67d67d2a5b6743",
-          "same_day_correlation": 0.9999998818474337,
-          "significant_changes": 104,
-          "direction_matches": 104
+          "same_day_correlation": 0.9999932002971336,
+          "significant_changes": 105,
+          "direction_matches": 105
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-11T12:50:57.922260+00:00"
+        "runner_first_seen_utc": "2026-12-14T14:43:53.746763+00:00"
       }
     },
     {
@@ -37873,7 +37875,8 @@
         "2026-07",
         "2026-08",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         2.1722846441947663,
@@ -37959,13 +37962,14 @@
         3.032140691328089,
         3.033980582524287,
         3.092783505154628,
-        3.085299455535395
+        3.085299455535395,
+        2.3579201934703864
       ],
       "unit": "% YoY",
       "frequency": "M",
       "source_file": "CA_CPI_HEADLINE_YOY_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 3.085299455535395
+      "last_date": "2026-11-01",
+      "last_value": 2.3579201934703864
     },
     {
       "id": "CA_CPI_MEDIAN_YOY_history_value",
@@ -38055,7 +38059,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         2.1,
@@ -38141,22 +38146,23 @@
         2.0,
         2.0,
         2.0,
+        2.0,
         2.0
       ],
       "unit": "percent YoY",
       "frequency": "M",
       "source_file": "CA_CPI_MEDIAN_YOY_history.csv",
-      "last_date": "2026-10",
+      "last_date": "2026-11",
       "last_value": 2.0,
       "current_vintage_provenance": {
         "status": "STATCAN_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810025601",
         "source_table": "18100256",
         "source_vector": "v108785714",
-        "source_csv_sha256": "d20e343f7365cafaeaff38d5d106ffacffefa298ebdefdfb1207af622f8410cc",
+        "source_csv_sha256": "f5c82d2a085ad824a56c4d5f0867c4a58201aab972e9a52c9cd3c20bd524bffd",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T09:17:05.734749+00:00"
+        "runner_first_seen_utc": "2026-12-14T14:47:03.077344+00:00"
       }
     },
     {
@@ -38247,7 +38253,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         2.2,
@@ -38333,22 +38340,23 @@
         1.9,
         1.9,
         1.9,
-        1.8
+        1.8,
+        1.7
       ],
       "unit": "percent YoY",
       "frequency": "M",
       "source_file": "CA_CPI_TRIM_YOY_history.csv",
-      "last_date": "2026-10",
-      "last_value": 1.8,
+      "last_date": "2026-11",
+      "last_value": 1.7,
       "current_vintage_provenance": {
         "status": "STATCAN_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810025601",
         "source_table": "18100256",
         "source_vector": "v108785715",
-        "source_csv_sha256": "d20e343f7365cafaeaff38d5d106ffacffefa298ebdefdfb1207af622f8410cc",
+        "source_csv_sha256": "f5c82d2a085ad824a56c4d5f0867c4a58201aab972e9a52c9cd3c20bd524bffd",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T09:17:05.734749+00:00"
+        "runner_first_seen_utc": "2026-12-14T14:47:03.077344+00:00"
       }
     },
     {

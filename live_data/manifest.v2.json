@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "75d881034a4a0e0babcfffaa42f7042071e0d3278e01f3386380d1954afeacb2",
-  "runtime_bytes": 3601700,
+  "runtime_sha256": "d8417d9352c3a892d7ec3d2216e90a159de6fbf8f6aa92040119350fbb2d64de",
+  "runtime_bytes": 3601896,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
@@ -71,8 +71,8 @@
       "key": "MACRO_THERMOMETER_DATA",
       "file": "MACRO_THERMOMETER_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 17719,
-      "sha256": "aa30c46e4c2d46fc911e96c7efb93da6360c87161bd55770eb98145acd782e0f",
+      "bytes": 17732,
+      "sha256": "fd8fbf9669f8bee72b03546e3d5a6c6c4a1f432a55be87a558a8096105778059",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -131,8 +131,8 @@
       "key": "MACRO_SERIES",
       "file": "MACRO_SERIES.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 1094721,
-      "sha256": "cf739cd3a25bbba19bbcf11dad0efcef99ed7fa1ef25e53ca5de7fefc2e5e094",
+      "bytes": 1094904,
+      "sha256": "7090542b9eadb3e6e4287e4546c8dd17066a8c36863a073dc8de9833df0abe8b",
       "occurrences_in_payload": 1,
       "part": 1,
       "direct_update_allowed": true
