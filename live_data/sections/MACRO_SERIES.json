@@ -31792,7 +31792,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "values": [
         3.706,
@@ -31943,24 +31944,25 @@
         4.019,
         3.959,
         3.951,
-        3.947
+        3.947,
+        3.895
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-10",
-      "last_value": 3.947,
+      "last_date": "2026-12-11",
+      "last_value": 3.895,
       "mof_official_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate",
         "archive_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
         "current_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
         "archive_sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
-        "current_sha256": "46f3f8edfc90d3ff28bbe093fd29ae9d5d699b973a1d82f0bb1fb5f9ba047a80",
+        "current_sha256": "75e33dafbca4f8208f6545cc131615bccfac6bd321b9e5bec8b23fbe71c923c2",
         "archive_end": "2026-11-30",
         "current_start": "2026-12-01",
-        "native_cutoff": "2026-12-10",
-        "exact_overlap": 147,
-        "appended": 2,
+        "native_cutoff": "2026-12-11",
+        "exact_overlap": 149,
+        "appended": 1,
         "first_release_PIT_certified": false,
         "no_interpolation": true
       }
@@ -32118,7 +32120,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "values": [
         1.888,
@@ -32269,24 +32272,25 @@
         2.167,
         2.117,
         2.088,
-        2.086
+        2.086,
+        2.022
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-10",
-      "last_value": 2.086,
+      "last_date": "2026-12-11",
+      "last_value": 2.022,
       "mof_official_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate",
         "archive_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
         "current_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
         "archive_sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
-        "current_sha256": "46f3f8edfc90d3ff28bbe093fd29ae9d5d699b973a1d82f0bb1fb5f9ba047a80",
+        "current_sha256": "75e33dafbca4f8208f6545cc131615bccfac6bd321b9e5bec8b23fbe71c923c2",
         "archive_end": "2026-11-30",
         "current_start": "2026-12-01",
-        "native_cutoff": "2026-12-10",
-        "exact_overlap": 147,
-        "appended": 2,
+        "native_cutoff": "2026-12-11",
+        "exact_overlap": 149,
+        "appended": 1,
         "first_release_PIT_certified": false,
         "no_interpolation": true
       }
