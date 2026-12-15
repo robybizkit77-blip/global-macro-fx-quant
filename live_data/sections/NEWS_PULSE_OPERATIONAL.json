@@ -1,7 +1,29 @@
 {
-  "content_as_of": "2026-12-14",
-  "generated_at_utc": "2026-12-15T05:17:00.593058Z",
+  "content_as_of": "2026-12-15",
+  "generated_at_utc": "2026-12-15T17:37:41.265696Z",
   "items": [
+    {
+      "as_of": "2026-12-15",
+      "category": "FUTURES_IMPLIED_REPRICING",
+      "ccy": "JPY",
+      "confidence": "A",
+      "detail": "Movimento 1D +0.0 bp sul bucket 6M; variazione 1W -0.1 bp. Indicazione tratta da futures: non equivale a una curva OIS osservata.",
+      "importance": "MEDIUM",
+      "quality": "OFFICIAL_CERTIFIED",
+      "source": "Tokyo Financial Exchange · Three-month TONA Futures",
+      "title": "JPY: repricing implicito da futures invariato (+0.0 bp 6M in 1D)"
+    },
+    {
+      "as_of": "2026-12-14",
+      "category": "OIS_REPRICING",
+      "ccy": "GBP",
+      "confidence": "A",
+      "detail": "Movimento 1D -2.3 bp sul bucket 12M; variazione 1W -15.5 bp.",
+      "importance": "HIGH",
+      "quality": "OFFICIAL_CERTIFIED",
+      "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
+      "title": "GBP: repricing OIS più dovish (-2.3 bp 12M in 1D)"
+    },
     {
       "as_of": "2026-12-14",
       "category": "MACRO_OFFICIAL_ACTUAL",
@@ -45,6 +67,31 @@
     },
     {
       "as_of": "2026-12-14",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "USD",
+      "confidence": "A",
+      "detail": "Fra 2026-12-11 e 2026-12-14; 2Y 4.720%, 10Y 4.860%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-11",
+      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-14",
+      "title": "USD: governativo 2Y -2.0 pb, 10Y -2.0 pb"
+    },
+    {
+      "as_of": "2026-12-14",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 23308.75; confronto con chiusura 2026-12-11. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-11",
+      "source": "Nasdaq, Inc. via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "title": "Nasdaq Composite: -1.18% nella chiusura del 2026-12-14"
+    },
+    {
+      "as_of": "2026-12-14",
       "category": "MARKET_VOLATILITY_CLOSE",
       "ccy": "",
       "confidence": "B",
@@ -72,6 +119,18 @@
     },
     {
       "as_of": "2026-12-14",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "JPY",
+      "confidence": "A",
+      "detail": "Fra 2026-12-11 e 2026-12-14; 2Y 1.791%, 10Y 2.591%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-11",
+      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-14",
+      "title": "JPY: governativo 2Y -0.5 pb, 10Y +0.5 pb"
+    },
+    {
+      "as_of": "2026-12-14",
       "category": "MARKET_FX_ECB_FIXING",
       "ccy": "AUD",
       "confidence": "A",
@@ -86,29 +145,6 @@
     },
     {
       "as_of": "2026-12-11",
-      "category": "OIS_REPRICING",
-      "ccy": "GBP",
-      "confidence": "A",
-      "detail": "Movimento 1D -13.1 bp sul bucket 12M; variazione 1W -18.3 bp.",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CERTIFIED",
-      "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
-      "title": "GBP: repricing OIS più dovish (-13.1 bp 12M in 1D)"
-    },
-    {
-      "as_of": "2026-12-11",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "USD",
-      "confidence": "A",
-      "detail": "Fra 2026-12-10 e 2026-12-11; 2Y 4.740%, 10Y 4.880%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-10",
-      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-11",
-      "title": "USD: governativo 2Y -4.0 pb, 10Y -5.0 pb"
-    },
-    {
-      "as_of": "2026-12-11",
       "category": "MARKET_EQUITY_CLOSE",
       "ccy": "",
       "confidence": "B",
@@ -119,19 +155,6 @@
       "source": "S&P Dow Jones Indices via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "title": "S&P 500: +0.28% nella chiusura del 2026-12-11"
-    },
-    {
-      "as_of": "2026-12-11",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 23587.96; confronto con chiusura 2026-12-10. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-10",
-      "source": "Nasdaq, Inc. via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "title": "Nasdaq Composite: +1.09% nella chiusura del 2026-12-11"
     },
     {
       "as_of": "2026-12-11",
@@ -161,41 +184,18 @@
     },
     {
       "as_of": "2026-12-11",
-      "category": "FUTURES_IMPLIED_REPRICING",
-      "ccy": "JPY",
-      "confidence": "A",
-      "detail": "Movimento 1D -0.1 bp sul bucket 6M; variazione 1W -0.3 bp. Indicazione tratta da futures: non equivale a una curva OIS osservata.",
-      "importance": "MEDIUM",
-      "quality": "OFFICIAL_CERTIFIED",
-      "source": "Tokyo Financial Exchange · Three-month TONA Futures",
-      "title": "JPY: repricing implicito da futures più dovish (-0.1 bp 6M in 1D)"
-    },
-    {
-      "as_of": "2026-12-11",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "JPY",
-      "confidence": "A",
-      "detail": "Fra 2026-12-10 e 2026-12-11; 2Y 1.796%, 10Y 2.586%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-10",
-      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-11",
-      "title": "JPY: governativo 2Y -2.7 pb, 10Y -9.5 pb"
-    },
-    {
-      "as_of": "2026-12-10",
       "category": "MARKET_GOVERNMENT_RATES",
       "ccy": "EUR",
       "confidence": "A",
-      "detail": "Fra 2026-12-08 e 2026-12-10; 2Y 2.975%, 10Y 3.201%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "detail": "Fra 2026-12-10 e 2026-12-11; 2Y 2.923%, 10Y 3.166%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
       "importance": "MEDIUM",
       "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-08",
-      "source": "European Central Bank · AAA Svensson spot curve · 2026-12-10",
-      "title": "EUR: governativo 2Y -1.2 pb, 10Y -2.9 pb"
+      "reference_previous_date": "2026-12-10",
+      "source": "European Central Bank · AAA Svensson spot curve · 2026-12-11",
+      "title": "EUR: governativo 2Y -5.2 pb, 10Y -3.5 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-15T05:17:00.593058Z",
+  "last_checked_at_utc": "2026-12-15T17:37:41.265696Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -380,6 +380,102 @@
     "headlines": [
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
+        "ccy": "CAD",
+        "desk_context": {
+          "analysis_basis": "SOURCE_HEADLINE_ONLY",
+          "market_direction": "NOT_DETERMINED",
+          "market_reaction": "NOT_MEASURED",
+          "operational_relevance": "CONTEXT",
+          "topic": "INSTITUTIONAL",
+          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
+          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
+        },
+        "id": "BOC_PRESS:https://www.bankofcanada.ca/multimedia/media-availability-greater-vancouver-board-trade-2026-12-15/",
+        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
+        "published_at_utc": "2026-12-15T16:00:09Z",
+        "quality": "OFFICIAL_RSS_DATED_LINK",
+        "reaction_evidence": {
+          "causal_attribution": "NOT_ESTABLISHED",
+          "direction": "NOT_DETERMINED",
+          "fx": {
+            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
+            "status": "NO_CERTIFIED_EVENT_WINDOW"
+          },
+          "market_reaction": "NOT_MEASURED",
+          "ois_or_futures": {
+            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+          },
+          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
+          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
+          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
+          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
+          "status": "NOT_VERIFIABLE_INTRADAY",
+          "valid_release_timestamp": true,
+          "yield_2y": {
+            "date": "2026-12-11",
+            "event_window_proof": false,
+            "quality": "FULL_CURRENT_OFFICIAL",
+            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-11",
+            "status": "DAILY_CONTEXT_ONLY",
+            "yield_2y_pct": 3.15
+          }
+        },
+        "source": "Bank of Canada",
+        "source_id": "BOC_PRESS",
+        "title": "Media Availability: Greater Vancouver Board of Trade",
+        "url": "https://www.bankofcanada.ca/multimedia/media-availability-greater-vancouver-board-trade-2026-12-15/"
+      },
+      {
+        "category": "OFFICIAL_INSTITUTION_RELEASE",
+        "ccy": "CAD",
+        "desk_context": {
+          "analysis_basis": "SOURCE_HEADLINE_ONLY",
+          "market_direction": "NOT_DETERMINED",
+          "market_reaction": "NOT_MEASURED",
+          "operational_relevance": "REVIEW",
+          "topic": "CB_COMMUNICATION",
+          "verify_next": "Esaminare il testo integrale; identificare eventuali novità rispetto alla posizione precedente e verificare la reazione del mercato.",
+          "why_watch": "Intervento di una banca centrale: il solo titolo non permette di classificare il tono hawkish o dovish."
+        },
+        "id": "BOC_PRESS:https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/",
+        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
+        "published_at_utc": "2026-12-15T14:35:23Z",
+        "quality": "OFFICIAL_RSS_DATED_LINK",
+        "reaction_evidence": {
+          "causal_attribution": "NOT_ESTABLISHED",
+          "direction": "NOT_DETERMINED",
+          "fx": {
+            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
+            "status": "NO_CERTIFIED_EVENT_WINDOW"
+          },
+          "market_reaction": "NOT_MEASURED",
+          "ois_or_futures": {
+            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+          },
+          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
+          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
+          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
+          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
+          "status": "NOT_VERIFIABLE_INTRADAY",
+          "valid_release_timestamp": true,
+          "yield_2y": {
+            "date": "2026-12-11",
+            "event_window_proof": false,
+            "quality": "FULL_CURRENT_OFFICIAL",
+            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-11",
+            "status": "DAILY_CONTEXT_ONLY",
+            "yield_2y_pct": 3.15
+          }
+        },
+        "source": "Bank of Canada",
+        "source_id": "BOC_PRESS",
+        "title": "Speech: Greater Vancouver Board of Trade",
+        "url": "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/"
+      },
+      {
+        "category": "OFFICIAL_INSTITUTION_RELEASE",
         "ccy": "JPY",
         "desk_context": {
           "analysis_basis": "SOURCE_HEADLINE_ONLY",
@@ -404,11 +500,11 @@
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
             "6m_rate_pct": 1.655,
-            "date": "2026-12-11",
+            "date": "2026-12-15",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
             "quality": "OFFICIAL_CERTIFIED",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
             "source": "Tokyo Financial Exchange · Three-month TONA Futures",
             "status": "DAILY_CONTEXT_ONLY"
           },
@@ -419,13 +515,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-11",
+            "date": "2026-12-14",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-11",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-14",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.796
+            "yield_2y_pct": 1.791
           }
         },
         "source": "Bank of Japan",
@@ -467,67 +563,19 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-10",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-11",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 2.9745528965
+            "yield_2y_pct": 2.9226865945
           }
         },
         "source": "Banca centrale europea",
         "source_id": "ECB_PRESS",
         "title": "ECB selects design for new euro banknotes",
         "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
-      },
-      {
-        "category": "OFFICIAL_INSTITUTION_RELEASE",
-        "ccy": "CAD",
-        "desk_context": {
-          "analysis_basis": "SOURCE_HEADLINE_ONLY",
-          "market_direction": "NOT_DETERMINED",
-          "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "CONTEXT",
-          "topic": "INSTITUTIONAL",
-          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
-          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
-        },
-        "id": "BOC_PRESS:https://www.bankofcanada.ca/2026/12/changes-receiver-general-morning-auctions-government-canada-securities-auctions/",
-        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-14T15:30:13Z",
-        "quality": "OFFICIAL_RSS_DATED_LINK",
-        "reaction_evidence": {
-          "causal_attribution": "NOT_ESTABLISHED",
-          "direction": "NOT_DETERMINED",
-          "fx": {
-            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
-            "status": "NO_CERTIFIED_EVENT_WINDOW"
-          },
-          "market_reaction": "NOT_MEASURED",
-          "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
-          },
-          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
-          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
-          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
-          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
-          "status": "NOT_VERIFIABLE_INTRADAY",
-          "valid_release_timestamp": true,
-          "yield_2y": {
-            "date": "2026-12-10",
-            "event_window_proof": false,
-            "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-10",
-            "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.19
-          }
-        },
-        "source": "Bank of Canada",
-        "source_id": "BOC_PRESS",
-        "title": "Changes to the Receiver General morning auctions and Government of Canada securities auctions",
-        "url": "https://www.bankofcanada.ca/2026/12/changes-receiver-general-morning-auctions-government-canada-securities-auctions/"
       },
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
@@ -563,13 +611,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-10",
+            "source": "European Central Bank · AAA Svensson spot curve · 2026-12-11",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 2.9745528965
+            "yield_2y_pct": 2.9226865945
           }
         },
         "source": "Banca centrale europea",
@@ -603,11 +651,11 @@
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
             "6m_rate_pct": 1.655,
-            "date": "2026-12-11",
+            "date": "2026-12-15",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
             "quality": "OFFICIAL_CERTIFIED",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
             "source": "Tokyo Financial Exchange · Three-month TONA Futures",
             "status": "DAILY_CONTEXT_ONLY"
           },
@@ -618,13 +666,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-11",
+            "date": "2026-12-14",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-11",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-14",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.796
+            "yield_2y_pct": 1.791
           }
         },
         "source": "Bank of Japan",
@@ -657,14 +705,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.59,
-            "date": "2026-12-14",
-            "event_window_proof": false,
-            "instrument": "FUTURES_IMPLIED",
-            "quality": "ESTIMATED_INFORMATIONAL",
-            "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-            "status": "DAILY_CONTEXT_ONLY"
+            "status": "NOT_VALIDATED_DAILY_CONTEXT"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -673,13 +714,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-11",
+            "date": "2026-12-14",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-11",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-14",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.74
+            "yield_2y_pct": 4.72
           }
         },
         "source": "Federal Reserve Board",
@@ -712,12 +753,12 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.5586,
-            "date": "2026-12-11",
+            "6m_rate_pct": 4.5436,
+            "date": "2026-12-14",
             "event_window_proof": false,
             "instrument": "OIS_OBSERVED",
             "quality": "OFFICIAL_CERTIFIED",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
             "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
             "status": "DAILY_CONTEXT_ONLY"
           },
@@ -728,13 +769,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-10",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-11",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.663834645048328
+            "yield_2y_pct": 4.558257064295082
           }
         },
         "source": "Bank of England",
@@ -767,61 +808,6 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.59,
-            "date": "2026-12-14",
-            "event_window_proof": false,
-            "instrument": "FUTURES_IMPLIED",
-            "quality": "ESTIMATED_INFORMATIONAL",
-            "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-            "status": "DAILY_CONTEXT_ONLY"
-          },
-          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
-          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
-          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
-          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
-          "status": "NOT_VERIFIABLE_INTRADAY",
-          "valid_release_timestamp": true,
-          "yield_2y": {
-            "date": "2026-12-11",
-            "event_window_proof": false,
-            "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-11",
-            "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.74
-          }
-        },
-        "source": "Federal Reserve Board",
-        "source_id": "FED_PRESS",
-        "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
-      },
-      {
-        "category": "OFFICIAL_INSTITUTION_RELEASE",
-        "ccy": "CAD",
-        "desk_context": {
-          "analysis_basis": "SOURCE_HEADLINE_ONLY",
-          "market_direction": "NOT_DETERMINED",
-          "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "CONTEXT",
-          "topic": "INSTITUTIONAL",
-          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
-          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
-        },
-        "id": "BOC_PRESS:https://www.bankofcanada.ca/2026/12/cimpa-seeking-comments-best-practices-haircuts-non-centrally-cleared-repurchase-transactions/",
-        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-10T14:00:36Z",
-        "quality": "OFFICIAL_RSS_DATED_LINK",
-        "reaction_evidence": {
-          "causal_attribution": "NOT_ESTABLISHED",
-          "direction": "NOT_DETERMINED",
-          "fx": {
-            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
-            "status": "NO_CERTIFIED_EVENT_WINDOW"
-          },
-          "market_reaction": "NOT_MEASURED",
-          "ois_or_futures": {
             "status": "NOT_VALIDATED_DAILY_CONTEXT"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
@@ -831,19 +817,19 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-10",
+            "date": "2026-12-14",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-10",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-14",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.19
+            "yield_2y_pct": 4.72
           }
         },
-        "source": "Bank of Canada",
-        "source_id": "BOC_PRESS",
-        "title": "CIMPA seeking comments on Best Practices for Haircuts in Non-Centrally Cleared Repurchase Transactions",
-        "url": "https://www.bankofcanada.ca/2026/12/cimpa-seeking-comments-best-practices-haircuts-non-centrally-cleared-repurchase-transactions/"
+        "source": "Federal Reserve Board",
+        "source_id": "FED_PRESS",
+        "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
       },
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
@@ -1021,8 +1007,8 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.5586,
-            "date": "2026-12-11",
+            "6m_rate_pct": 4.5436,
+            "date": "2026-12-14",
             "event_window_proof": false,
             "instrument": "OIS_OBSERVED",
             "quality": "OFFICIAL_CERTIFIED",
@@ -1037,13 +1023,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-10",
+            "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-11",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.663834645048328
+            "yield_2y_pct": 4.558257064295082
           }
         },
         "source": "Bank of England",
@@ -1181,7 +1167,7 @@
       }
     ],
     "last_attempt_day_rome": "2026-12-15",
-    "latest_published_at_utc": "2026-12-14T23:50:00Z",
+    "latest_published_at_utc": "2026-12-15T16:00:09Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
       "method": "FAIL_CLOSED_NO_PRE_POST_INTRADAY_SNAPSHOTS",
@@ -1245,9 +1231,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 7,
+        "accepted_items": 10,
         "ccy": "CAD",
-        "entries_rejected": 3,
+        "entries_rejected": 0,
         "feed_entries_seen": 10,
         "feed_url": "https://www.bankofcanada.ca/content_type/press/feed/",
         "source": "Bank of Canada",
