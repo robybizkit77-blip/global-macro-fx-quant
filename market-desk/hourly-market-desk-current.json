@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-15T12:40:09.452226Z",
-  "edition_time_rome": "2026-12-15 13:40",
-  "material_digest": "94da4caf2656c5a7c7c5e1e5acd1d5e58ac12a3a52722d67ea429f2a7dc3210f",
+  "generated_at_utc": "2026-12-15T16:07:54.725419Z",
+  "edition_time_rome": "2026-12-15 17:07",
+  "material_digest": "dbd344f57a17af727bd00a9501527a8a95a7700c99de6266dc1f0129592c4807",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -60,6 +60,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +1,01% al 15 dicembre. WTI −5,75% al 11 dicembre."
     },
     {
+      "headline": "Speech: Greater Vancouver Board of Trade",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "NEWS",
+      "published_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
       "kind": "FOLLOW_UP",
@@ -68,18 +80,6 @@
       "market_area": "ENERGIA",
       "sources": [
         "https://www.eia.gov/todayinenergy/detail.php?id=68605"
-      ],
-      "evidence": ""
-    },
-    {
-      "headline": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-08",
-      "event_date": "2026-12-08",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68604"
       ],
       "evidence": ""
     }
@@ -95,15 +95,15 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
+      "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-14",
-      "rss_checked_at_utc": "2026-12-15T12:40:09.452226Z",
+      "rss_checked_at_utc": "2026-12-15T16:07:54.725419Z",
       "commodities": "2026-12-15"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-15T12:40:09.452226Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "94da4caf2656c5a7c7c5e1e5acd1d5e58ac12a3a52722d67ea429f2a7dc3210f"
+    },
     {
       "generated_at_utc": "2026-12-15T05:18:50.535111Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-10T19:49:43.583237Z",
       "headline": "Dollaro misto",
       "material_digest": "c4524c7559c6c59357dc8946fc6cd8a440ad5fe773d72cc94040a5e3bb75c84b"
-    },
-    {
-      "generated_at_utc": "2026-12-10T12:02:03.120084Z",
-      "headline": "Dollaro misto",
-      "material_digest": "9492ada70ffd921bbd00470fe1c73ffb6ee0bcac962f7e47c6424278c9f3377c"
     }
   ]
 }
