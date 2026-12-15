@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-14T21:03:20.891300Z",
-  "edition_time_rome": "2026-12-14 22:03",
-  "material_digest": "3ab1b533aab2f52f41a932dfd248ff72388084fda6f44232f9941e5ca0fa2bfd",
+  "generated_at_utc": "2026-12-15T01:38:26.126810Z",
+  "edition_time_rome": "2026-12-15 02:38",
+  "material_digest": "2eed7097c9d8df2f5de3387963c0fb3cfced8880b6ae4bec26abc19b3b4dfe76",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Sono usciti i dati sui prezzi in Canada. Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 11 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
+  "lead": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 11 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -85,7 +85,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Sono usciti i dati sui prezzi in Canada. Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 11 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
+  "desk_judgment": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 11 dicembre, il premio richiesto sul debito più rischioso è aumentato.",
   "fx_implications": "Il 16 dicembre alle 08:00 italiane è in programma Consumer price inflation, UK (GBP). Da verificare la risposta dei tassi e di GBP.",
   "what_changed": "Nei proxy futures del 11 dicembre l’oro scende e il WTI scende.",
   "contrary_evidence": "Il VIX è sceso mentre il credito high yield ha chiesto uno spread più ampio. La tensione nel credito merita una verifica a parte.",
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-14",
-      "rss_checked_at_utc": "2026-12-14T21:03:20.891300Z",
+      "rss_checked_at_utc": "2026-12-15T01:38:26.126810Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-14T21:03:20.891300Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "3ab1b533aab2f52f41a932dfd248ff72388084fda6f44232f9941e5ca0fa2bfd"
+    },
     {
       "generated_at_utc": "2026-12-14T16:03:44.815793Z",
       "headline": "Sono usciti i dati sui prezzi in Canada",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-10T04:15:07.365964Z",
       "headline": "Dollaro misto",
       "material_digest": "3c1a9684319eea50920db5d3c41e6bc41ac64fce39af46219c6b716d03b122fe"
-    },
-    {
-      "generated_at_utc": "2026-12-09T20:55:27.829243Z",
-      "headline": "Dollaro misto",
-      "material_digest": "d5ac6338ec7e5c2c1253b26446901eec36fb803da17f91932b7252ee384abf2c"
     }
   ]
 }
