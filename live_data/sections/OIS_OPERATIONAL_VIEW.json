@@ -309,7 +309,7 @@
       "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
     },
     "GBP": {
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -317,25 +317,25 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": -13.1,
-          "change_1w_bp": -18.3,
+          "change_1d_bp": -2.3,
+          "change_1w_bp": -15.5,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 69.0,
-          "rate": 4.69
+          "policy_delta_bp": 66.7,
+          "rate": 4.667
         },
         "3m": {
-          "change_1d_bp": -4.3,
-          "change_1w_bp": -3.4,
+          "change_1d_bp": -0.5,
+          "change_1w_bp": -3.7,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 35.3,
-          "rate": 4.3531
+          "policy_delta_bp": 34.8,
+          "rate": 4.3478
         },
         "6m": {
-          "change_1d_bp": -9.5,
-          "change_1w_bp": -9.5,
+          "change_1d_bp": -1.5,
+          "change_1w_bp": -9.6,
           "policy_comparison_temporally_aligned": true,
-          "policy_delta_bp": 55.9,
-          "rate": 4.5586
+          "policy_delta_bp": 54.4,
+          "rate": 4.5436
         }
       },
       "official_status": "ACTIVE",
@@ -345,7 +345,7 @@
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive"
     },
     "JPY": {
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -353,20 +353,20 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": -0.1,
-          "change_1w_bp": -4.0,
+          "change_1d_bp": 0.0,
+          "change_1w_bp": -0.1,
           "policy_delta_bp": 56.9,
           "rate": 1.819
         },
         "3m": {
-          "change_1d_bp": -0.1,
-          "change_1w_bp": 0.5,
+          "change_1d_bp": 0.0,
+          "change_1w_bp": -0.1,
           "policy_delta_bp": 21.9,
           "rate": 1.469
         },
         "6m": {
-          "change_1d_bp": -0.1,
-          "change_1w_bp": -0.3,
+          "change_1d_bp": 0.0,
+          "change_1w_bp": -0.1,
           "policy_delta_bp": 40.5,
           "rate": 1.655
         }
@@ -525,22 +525,22 @@
           "symbol": "CBOT:ZQG2027"
         },
         "6m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQK2027",
           "contract_description": "May 2027",
           "expiration": "2027-06-01",
-          "futures_price": 95.41,
+          "futures_price": 95.405,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-14T12:34:01Z",
-          "quote_as_of": "2026-12-14",
+          "price_valid_until": "2026-12-15T12:44:35Z",
+          "quote_as_of": "2026-12-15",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 71.5,
+          "raw_level_minus_spot_policy_bp": 72.0,
           "symbol": "CBOT:ZQK2027"
         }
       },
@@ -582,8 +582,8 @@
           },
           "6m": {
             "contract": "ZQK2027",
-            "quote_as_of": "2026-12-14",
-            "rate_indicative": 4.59,
+            "quote_as_of": "2026-12-15",
+            "rate_indicative": 4.595,
             "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
           }
         },
