@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-15",
-  "generated_at_utc": "2026-12-15T17:37:41.265696Z",
+  "generated_at_utc": "2026-12-15T19:44:49.684263Z",
   "items": [
     {
       "as_of": "2026-12-15",
@@ -82,6 +82,19 @@
       "category": "MARKET_EQUITY_CLOSE",
       "ccy": "",
       "confidence": "B",
+      "detail": "Livello 6984.58; confronto con chiusura 2026-12-11. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-11",
+      "source": "S&P Dow Jones Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "title": "S&P 500: -1.15% nella chiusura del 2026-12-14"
+    },
+    {
+      "as_of": "2026-12-14",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
       "detail": "Livello 23308.75; confronto con chiusura 2026-12-11. Dato di mercato storico, non prova di un evento causale o di flussi.",
       "importance": "MEDIUM",
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -102,6 +115,32 @@
       "source": "Cboe Global Markets, VIX daily close",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
       "title": "VIX: +1.36 punti nella chiusura del 2026-12-14"
+    },
+    {
+      "as_of": "2026-12-14",
+      "category": "MARKET_CREDIT_OAS",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 3.85%; confronto con chiusura 2026-12-11. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-11",
+      "source": "ICE Data Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "title": "Credito HY OAS: +5.0 pb nella chiusura del 2026-12-14"
+    },
+    {
+      "as_of": "2026-12-14",
+      "category": "MARKET_CREDIT_OAS",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 1.01%; confronto con chiusura 2026-12-11. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-11",
+      "source": "ICE Data Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
+      "title": "Credito IG OAS: +2.0 pb nella chiusura del 2026-12-14"
     },
     {
       "as_of": "2026-12-14",
@@ -145,45 +184,6 @@
     },
     {
       "as_of": "2026-12-11",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 7066.17; confronto con chiusura 2026-12-10. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-10",
-      "source": "S&P Dow Jones Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "title": "S&P 500: +0.28% nella chiusura del 2026-12-11"
-    },
-    {
-      "as_of": "2026-12-11",
-      "category": "MARKET_CREDIT_OAS",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 3.80%; confronto con chiusura 2026-12-10. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-10",
-      "source": "ICE Data Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "title": "Credito HY OAS: +4.0 pb nella chiusura del 2026-12-11"
-    },
-    {
-      "as_of": "2026-12-11",
-      "category": "MARKET_CREDIT_OAS",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 0.99%; confronto con chiusura 2026-12-10. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-10",
-      "source": "ICE Data Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
-      "title": "Credito IG OAS: +2.0 pb nella chiusura del 2026-12-11"
-    },
-    {
-      "as_of": "2026-12-11",
       "category": "MARKET_GOVERNMENT_RATES",
       "ccy": "EUR",
       "confidence": "A",
@@ -195,7 +195,7 @@
       "title": "EUR: governativo 2Y -5.2 pb, 10Y -3.5 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-15T17:37:41.265696Z",
+  "last_checked_at_utc": "2026-12-15T19:44:49.684263Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
