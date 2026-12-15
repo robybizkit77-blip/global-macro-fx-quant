@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-15T05:17:38.401184Z",
-  "edition_time_rome": "2026-12-15 06:17",
-  "material_digest": "b2c8b74239e030834aedf72e076be84dce731203cec8289139f1e809a0cfe0c9",
+  "generated_at_utc": "2026-12-15T05:18:50.535111Z",
+  "edition_time_rome": "2026-12-15 06:18",
+  "material_digest": "db3bd4bf81a7a86da92515574babd69402248d7811675bca1c4f5f566f8a4fb2",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è salita alla chiusura del 14 dicembre.",
+  "lead": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 14 dicembre, il Nasdaq Composite ha perso terreno.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -34,16 +34,17 @@
       "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
-      "headline": "Il quadro del rischio",
-      "analysis": "La volatilità azionaria è salita alla chiusura del 14 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il Nasdaq Composite scende",
+      "analysis": "Alla chiusura del 14 dicembre, il Nasdaq Composite ha perso terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-14",
       "event_date": "2026-12-14",
       "market_area": "RISCHIO",
       "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
         "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 14 dicembre, VIX +1,36 punti."
+      "evidence": "Alla chiusura del 14 dicembre, Nasdaq Composite −1,18% e VIX +1,36 punti."
     },
     {
       "headline": "Oro e petrolio in calo",
@@ -83,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è salita alla chiusura del 14 dicembre.",
+  "desk_judgment": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 14 dicembre, il Nasdaq Composite ha perso terreno.",
   "fx_implications": "Il 16 dicembre alle 08:00 italiane è in programma Consumer price inflation, UK (GBP). Da verificare la risposta dei tassi e di GBP.",
   "what_changed": "Nei proxy futures del 11 dicembre l’oro scende e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -91,6 +92,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
@@ -101,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-14",
-      "rss_checked_at_utc": "2026-12-15T05:17:38.401184Z",
+      "rss_checked_at_utc": "2026-12-15T05:18:50.535111Z",
       "commodities": "2026-12-11"
     },
     "no_paid_api": true,
@@ -109,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-15T05:17:38.401184Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "b2c8b74239e030834aedf72e076be84dce731203cec8289139f1e809a0cfe0c9"
+    },
     {
       "generated_at_utc": "2026-12-15T04:04:51.106939Z",
       "headline": "Dollaro in rialzo",
@@ -223,11 +230,6 @@
       "generated_at_utc": "2026-12-10T10:35:04.407928Z",
       "headline": "Dollaro misto",
       "material_digest": "98b3bdad7484817b7bf94c039b549dfc60215918ac716e157841875fc5d13cf0"
-    },
-    {
-      "generated_at_utc": "2026-12-10T09:46:01.274836Z",
-      "headline": "Dollaro misto",
-      "material_digest": "9e05f01664752c9df17c08f526ed414d3b947ce4365cb4f3cfaf53d033ef6494"
     }
   ]
 }
