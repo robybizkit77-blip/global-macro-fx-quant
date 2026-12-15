@@ -9,18 +9,18 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "horizons": {
         "3m": {
-          "rate": 4.34,
-          "as_of": "2026-12-14",
+          "rate": 4.35,
+          "as_of": "2026-12-15",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQG2027"
         },
         "6m": {
-          "rate": 4.59,
-          "as_of": "2026-12-14",
+          "rate": 4.595,
+          "as_of": "2026-12-15",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQK2027"
@@ -38,18 +38,18 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "horizons": {
         "3m": {
           "rate": 2.6975,
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3Z2026"
         },
         "6m": {
-          "rate": 2.855,
-          "as_of": "2026-12-11",
+          "rate": 2.865,
+          "as_of": "2026-12-14",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3H2027"
@@ -67,27 +67,27 @@
       "kind": "OIS",
       "quality": "FONTE UFFICIALE",
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "horizons": {
         "3m": {
-          "rate": 4.3531,
-          "as_of": "2026-12-11",
-          "change_1d_bp": -4.3,
-          "change_1w_bp": -3.4,
+          "rate": 4.3478,
+          "as_of": "2026-12-14",
+          "change_1d_bp": -0.5,
+          "change_1w_bp": -3.7,
           "contract": null
         },
         "6m": {
-          "rate": 4.5586,
-          "as_of": "2026-12-11",
-          "change_1d_bp": -9.5,
-          "change_1w_bp": -9.5,
+          "rate": 4.5436,
+          "as_of": "2026-12-14",
+          "change_1d_bp": -1.5,
+          "change_1w_bp": -9.6,
           "contract": null
         },
         "12m": {
-          "rate": 4.69,
-          "as_of": "2026-12-11",
-          "change_1d_bp": -13.1,
-          "change_1w_bp": -18.3,
+          "rate": 4.667,
+          "as_of": "2026-12-14",
+          "change_1d_bp": -2.3,
+          "change_1w_bp": -15.5,
           "contract": null
         }
       }
@@ -96,27 +96,27 @@
       "kind": "FUTURES",
       "quality": "FONTE UFFICIALE",
       "source": "Tokyo Financial Exchange · Three-month TONA Futures",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "horizons": {
         "3m": {
           "rate": 1.469,
-          "as_of": "2026-12-11",
-          "change_1d_bp": -0.1,
-          "change_1w_bp": 0.5,
+          "as_of": "2026-12-15",
+          "change_1d_bp": 0.0,
+          "change_1w_bp": -0.1,
           "contract": null
         },
         "6m": {
           "rate": 1.655,
-          "as_of": "2026-12-11",
-          "change_1d_bp": -0.1,
-          "change_1w_bp": -0.3,
+          "as_of": "2026-12-15",
+          "change_1d_bp": 0.0,
+          "change_1w_bp": -0.1,
           "contract": null
         },
         "12m": {
           "rate": 1.819,
-          "as_of": "2026-12-11",
-          "change_1d_bp": -0.1,
-          "change_1w_bp": -4.0,
+          "as_of": "2026-12-15",
+          "change_1d_bp": 0.0,
+          "change_1w_bp": -0.1,
           "contract": null
         }
       }
@@ -125,7 +125,7 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "horizons": {
         "3m": {
           "rate": 0.07,
@@ -135,8 +135,8 @@
           "contract": "SA3H2027"
         },
         "6m": {
-          "rate": 0.24,
-          "as_of": "2026-12-11",
+          "rate": 0.195,
+          "as_of": "2026-12-15",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3M2027"
