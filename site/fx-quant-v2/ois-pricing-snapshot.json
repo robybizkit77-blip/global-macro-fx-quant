@@ -9,11 +9,11 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "horizons": {
         "3m": {
-          "rate": 4.34,
-          "as_of": "2026-12-14",
+          "rate": 4.35,
+          "as_of": "2026-12-15",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQG2027"
@@ -38,18 +38,18 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "horizons": {
         "3m": {
           "rate": 2.6975,
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3Z2026"
         },
         "6m": {
-          "rate": 2.855,
-          "as_of": "2026-12-11",
+          "rate": 2.865,
+          "as_of": "2026-12-14",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3H2027"
@@ -125,7 +125,7 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "horizons": {
         "3m": {
           "rate": 0.07,
@@ -135,8 +135,8 @@
           "contract": "SA3H2027"
         },
         "6m": {
-          "rate": 0.24,
-          "as_of": "2026-12-11",
+          "rate": 0.195,
+          "as_of": "2026-12-15",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3M2027"
