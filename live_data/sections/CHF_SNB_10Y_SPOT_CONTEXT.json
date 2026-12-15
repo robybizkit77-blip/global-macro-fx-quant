@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "capture_method": "AUTOMATED_PINNED_OFFICIAL_WEBPAGE",
   "currency": "CHF",
   "eligible_for_backtests": false,
@@ -12,10 +12,10 @@
   "provenance": "SNB_PUBLIC_PAGE_DATED_EXACT_10Y",
   "schema": "GMFQ_CHF_SNB_10Y_SPOT_CONTEXT_V1",
   "source": "Swiss National Bank · Current interest rates · Confederation 10Y spot",
-  "source_html_sha256": "fc6ed5a56776c5274eb6d7d853aec8bd592177c9b63150b44d469a606db602ed",
+  "source_html_sha256": "ac0d58d1a625b26f0c760e3260a7e23ebd53750a9dc1ec7d54c33b42baf6864d",
   "source_url": "https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates",
   "status": "OFFICIAL_PUBLISHED_10Y_INFORMATIONAL",
   "tenor": "10Y",
-  "value_percent": 0.492,
+  "value_percent": 0.456,
   "yield_type": "SWISS_CONFEDERATION_ZERO_COUPON_SPOT"
 }
