@@ -17581,7 +17581,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10-01"
+        "2026-10"
       ],
       "values": [
         3.9,
@@ -17674,7 +17674,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "unit": "%",
       "frequency": "M",
       "source_file": "UK_UNEMP_RATE_history.csv",
-      "last_date": "2026-10-01",
+      "last_date": "2026-10",
       "last_value": 4.7,
       "current_vintage_provenance": {
         "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
@@ -17688,8 +17688,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
           "legacy_period_shift_months": 1,
           "period_semantics": "ROLLING_3_MONTH_END"
         },
-        "source_json_sha256": "17dc5bae919c94f0cf44232766a9baecfef00db5ab9f58d1b4c52b62e14053ee",
-        "runner_first_seen_utc": "2026-11-29T23:08:44.518052+00:00",
+        "source_json_sha256": "ce1b2590d157eb638b8b644ed58970825d2292bc5effbea5e7be8ffd4d8267af",
+        "runner_first_seen_utc": "2026-12-15T17:39:46.752139+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true
       }
@@ -17979,7 +17979,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06",
         "2026-07",
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
         76.0,
@@ -18065,13 +18066,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         75.1,
         75.1,
         75.3,
-        75.4
+        75.4,
+        75.3
       ],
       "unit": "Percent",
       "frequency": "M",
       "source_file": "UK_EMPLOYMENT_RATE_history.csv",
-      "last_date": "2026-09",
-      "last_value": 75.4,
+      "last_date": "2026-10",
+      "last_value": 75.3,
       "current_vintage_provenance": {
         "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://api.beta.ons.gov.uk/v1/data?uri=%2Femploymentandlabourmarket%2Fpeopleinwork%2Femploymentandemployeetypes%2Ftimeseries%2Flf24%2Flms",
@@ -18084,8 +18086,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
           "legacy_period_shift_months": 1,
           "period_semantics": "ROLLING_3_MONTH_END"
         },
-        "source_json_sha256": "18cda3fd6ab721fe657822e2b849f5a06fa24a0de6152597c77953f0e56c8f13",
-        "runner_first_seen_utc": "2026-12-07T20:29:10.928238+00:00",
+        "source_json_sha256": "ac58124f7b4581604c595aabca7c89fe7e18eecb6b13eb64bc71db3de7a170f0",
+        "runner_first_seen_utc": "2026-12-15T17:39:46.752139+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true
       },
