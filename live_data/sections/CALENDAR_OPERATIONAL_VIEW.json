@@ -1027,8 +1027,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-15T01:26:21.142310Z",
-  "last_checked_at_utc": "2026-12-15T01:26:21.142310Z",
+  "generated_at_utc": "2026-12-15T01:35:48.469562Z",
+  "last_checked_at_utc": "2026-12-15T01:35:48.469562Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
