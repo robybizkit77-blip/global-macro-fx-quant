@@ -38916,7 +38916,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-10-01"
       ],
       "values": [
         699726.0,
@@ -39003,13 +39004,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1252761.0,
         1254149.0,
         1254963.0,
-        1255300.0
+        1255313.0,
+        1255534.0
       ],
       "unit": "CAD millions",
       "frequency": "M",
       "source_file": "CA_MORTGAGE_OUTSTANDING_UNINSURED_history.csv",
-      "last_date": "2026-09-01",
-      "last_value": 1255300.0,
+      "last_date": "2026-10-01",
+      "last_value": 1255534.0,
       "current_vintage_provenance": {
         "status": "BOC_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.bankofcanada.ca/valet/observations/V122667742/json?start_date=2019-09-01",
@@ -39024,12 +39026,12 @@ window.__GMFQ_DATA.MACRO_SERIES={
           "dateFormat": "monthly",
           "metadata": {}
         },
-        "source_json_sha256": "8712f9dc6bfb707d4b5e528864ded3eaf56d2cfbd3b70b6b81325a2d31b4de25",
-        "historical_overlap_exact": 82,
+        "source_json_sha256": "8f019c170eee4bc2ff34e2a049482a8a1a37df9367d979728d2797e715626107",
+        "historical_overlap_exact": 84,
         "period_semantics": "CALENDAR_MONTH_STORED_FIRST_DAY",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T14:12:58.595564+00:00"
+        "runner_first_seen_utc": "2026-12-15T17:39:57.051943+00:00"
       }
     },
     {
@@ -39234,7 +39236,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-10-01"
       ],
       "values": [
         489280.0,
@@ -39321,13 +39324,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         937138.0,
         941686.0,
         944614.0,
-        949456.0
+        949456.0,
+        952315.0
       ],
       "unit": "CAD millions",
       "frequency": "M",
       "source_file": "CA_BUSINESS_LOANS_OUTSTANDING_history.csv",
-      "last_date": "2026-09-01",
-      "last_value": 949456.0,
+      "last_date": "2026-10-01",
+      "last_value": 952315.0,
       "current_vintage_provenance": {
         "status": "BOC_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.bankofcanada.ca/valet/observations/V122667770/json?start_date=2019-09-01",
@@ -39342,12 +39346,12 @@ window.__GMFQ_DATA.MACRO_SERIES={
           "dateFormat": "monthly",
           "metadata": {}
         },
-        "source_json_sha256": "81a191d2c3b2d329917e901d13a6a2a97b33cd217291c54d807f42864c86728a",
-        "historical_overlap_exact": 74,
+        "source_json_sha256": "16d7825cb916c93fbfaf04e131c7cc5de1d6c8ba907add4b5e0b81679dad5fbd",
+        "historical_overlap_exact": 85,
         "period_semantics": "CALENDAR_MONTH_STORED_FIRST_DAY",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T14:12:58.595564+00:00"
+        "runner_first_seen_utc": "2026-12-15T17:39:57.051943+00:00"
       }
     },
     {
@@ -39560,7 +39564,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-10-01"
       ],
       "values": [
         3.83,
@@ -39647,13 +39652,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         4.47,
         4.54,
         4.48,
-        4.45
+        4.45,
+        4.6
       ],
       "unit": "Percent per annum",
       "frequency": "M",
       "source_file": "CA_BUSINESS_LOAN_RATE_NEW_history.csv",
-      "last_date": "2026-09-01",
-      "last_value": 4.45,
+      "last_date": "2026-10-01",
+      "last_value": 4.6,
       "current_vintage_provenance": {
         "status": "BOC_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.bankofcanada.ca/valet/observations/V122667816/json?start_date=2019-09-01",
@@ -39668,12 +39674,12 @@ window.__GMFQ_DATA.MACRO_SERIES={
           "dateFormat": "monthly",
           "metadata": {}
         },
-        "source_json_sha256": "e4ff254ed829601ce4abb069e280620f0ec08740e1858599cf7106f79356d093",
-        "historical_overlap_exact": 64,
+        "source_json_sha256": "b7183daebfb25aca7ff504583ba5f99539143b23fc175b50c019edbddcb8af00",
+        "historical_overlap_exact": 85,
         "period_semantics": "CALENDAR_MONTH_STORED_FIRST_DAY",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T14:12:58.595564+00:00"
+        "runner_first_seen_utc": "2026-12-15T17:39:57.051943+00:00"
       }
     },
     {
