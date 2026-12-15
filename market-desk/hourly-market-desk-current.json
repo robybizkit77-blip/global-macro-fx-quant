@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-15T05:18:50.535111Z",
-  "edition_time_rome": "2026-12-15 06:18",
-  "material_digest": "db3bd4bf81a7a86da92515574babd69402248d7811675bca1c4f5f566f8a4fb2",
+  "generated_at_utc": "2026-12-15T12:40:09.452226Z",
+  "edition_time_rome": "2026-12-15 13:40",
+  "material_digest": "94da4caf2656c5a7c7c5e1e5acd1d5e58ac12a3a52722d67ea429f2a7dc3210f",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -47,17 +47,17 @@
       "evidence": "Alla chiusura del 14 dicembre, Nasdaq Composite −1,18% e VIX +1,36 punti."
     },
     {
-      "headline": "Oro e petrolio in calo",
-      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
+      "headline": "L’oro sale",
+      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-11",
-      "event_date": "2026-12-11",
+      "published_date": "2026-12-15",
+      "event_date": "2026-12-15",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −0,06% al 11 dicembre. WTI −5,75% al 11 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +1,01% al 15 dicembre. WTI −5,75% al 11 dicembre."
     },
     {
       "headline": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -86,7 +86,7 @@
   ],
   "desk_judgment": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 14 dicembre, il Nasdaq Composite ha perso terreno.",
   "fx_implications": "Il 16 dicembre alle 08:00 italiane è in programma Consumer price inflation, UK (GBP). Da verificare la risposta dei tassi e di GBP.",
-  "what_changed": "Nei proxy futures del 11 dicembre l’oro scende e il WTI scende.",
+  "what_changed": "Nei proxy futures del 15 dicembre l’oro sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -103,14 +103,19 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-14",
-      "rss_checked_at_utc": "2026-12-15T05:18:50.535111Z",
-      "commodities": "2026-12-11"
+      "rss_checked_at_utc": "2026-12-15T12:40:09.452226Z",
+      "commodities": "2026-12-15"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-15T05:18:50.535111Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "db3bd4bf81a7a86da92515574babd69402248d7811675bca1c4f5f566f8a4fb2"
+    },
     {
       "generated_at_utc": "2026-12-15T05:17:38.401184Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-10T12:02:03.120084Z",
       "headline": "Dollaro misto",
       "material_digest": "9492ada70ffd921bbd00470fe1c73ffb6ee0bcac962f7e47c6424278c9f3377c"
-    },
-    {
-      "generated_at_utc": "2026-12-10T10:35:04.407928Z",
-      "headline": "Dollaro misto",
-      "material_digest": "98b3bdad7484817b7bf94c039b549dfc60215918ac716e157841875fc5d13cf0"
     }
   ]
 }
