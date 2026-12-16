@@ -543,7 +543,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         100.845,
@@ -625,28 +626,29 @@ window.__GMFQ_DATA.MACRO_SERIES={
         101.1593,
         101.6393,
         101.7781,
-        101.9827,
-        102.2082,
-        102.0644,
-        102.6785,
-        102.2421
+        101.9524,
+        102.2517,
+        102.236,
+        102.8173,
+        102.4152,
+        102.2902
       ],
       "unit": "Index 2022=100",
       "frequency": "M",
       "source_file": "US_INDPRO_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 102.2421,
+      "last_date": "2026-11-01",
+      "last_value": 102.2902,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "INDPRO",
         "source_url": "https://fred.stlouisfed.org/series/INDPRO",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2019-11-01",
-        "source_csv_sha256": "51980cb09414aeb7ac855e97b909dcc5f1958a8711d661152e24df826d9e77c5",
-        "source_metadata_sha256": "9cc86f12964b212a00298d77d765952892d8b0dd54ab93f3149240ec6d794554",
+        "source_csv_sha256": "7cb9097e80c9aa759c2975aed1569e1125c0a5f393c81a6d354085e4b4a99b51",
+        "source_metadata_sha256": "875b19cb87d6a3317da68e0022179ef95c37fbb4ee27b0d65df2585731498b7f",
         "source_units_verified": "index 2022=100 , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-16T17:30:34.049193+00:00"
       }
     },
     {
@@ -1134,7 +1136,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         198675.0,
@@ -1209,7 +1212,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         216743.0,
         216649.0,
         216075.0,
-        217020.0,
+        216791.0,
         216625.0,
         214907.0,
         216197.0,
@@ -1219,25 +1222,26 @@ window.__GMFQ_DATA.MACRO_SERIES={
         220375.0,
         219317.0,
         221620.0,
-        222016.0,
-        221711.0
+        221992.0,
+        221851.0,
+        222048.0
       ],
       "unit": "Millions of 1982-84 CPI Adjusted Dollars",
       "frequency": "M",
       "source_file": "US_RRSFS_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 221711.0,
+      "last_date": "2026-11-01",
+      "last_value": 222048.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "RRSFS",
         "source_url": "https://fred.stlouisfed.org/series/RRSFS",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRSFS&cosd=2019-10-01",
-        "source_csv_sha256": "135657d277ea7555a625356ec77b6bf1ab0d79b23665f83ed0321b2c94a061e8",
-        "source_metadata_sha256": "9a2e73edbf9cad7c78cda2ef99db333140187f0d9b77f94f9a0123cfd93456fc",
+        "source_csv_sha256": "11e13a004d0c17d829ea5dfda552d0fe4e2273a5ac4373b00dd9be8066ac6d57",
+        "source_metadata_sha256": "81a55540c8bf86c44fdc107bc6487bf8051d36d86b284d0007e911d7702e900a",
         "source_units_verified": "millions of 1982-84 cpi adjusted dollars , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T10:00:13.150485+00:00",
+        "runner_first_seen_utc": "2026-12-16T17:30:34.049193+00:00",
         "official_missing_periods": [
           "2025-10"
         ],
