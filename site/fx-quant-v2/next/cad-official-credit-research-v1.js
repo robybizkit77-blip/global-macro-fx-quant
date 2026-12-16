@@ -18,10 +18,9 @@
  "eligible_for_fx_core": false,
  "eligible_for_backtest": false,
  "observation_is_not_publication_date": true,
- "last_checked_rome": "2026-12-15",
- "latest_observation": "2026-09",
+ "last_checked_rome": "2026-12-16",
+ "latest_observation": "2026-10",
  "dates": [
-  "2024-10",
   "2024-11",
   "2024-12",
   "2025-01",
@@ -44,10 +43,10 @@
   "2026-06",
   "2026-07",
   "2026-08",
-  "2026-09"
+  "2026-09",
+  "2026-10"
  ],
  "values": [
-  864138.0,
   868145.0,
   857824.0,
   858118.0,
@@ -70,7 +69,8 @@
   937138.0,
   941686.0,
   944614.0,
-  949456.0
+  949456.0,
+  952315.0
  ],
  "inference": "Stock bancario, non nuove erogazioni, domanda di prestiti o standard. Serie separata da NATIVE_LIQ_DATA.CAD.credit.",
  "settlement_balances": {
@@ -97,7 +97,8 @@
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "values": [
    70898.0,
@@ -118,9 +119,10 @@
    85949.0,
    82699.0,
    82748.0,
-   81613.0
+   81613.0,
+   76605.0
   ],
-  "latest_observation": "2026-12-14",
+  "latest_observation": "2026-12-15",
   "preliminary_may_be_revised": true,
   "canonical_monthly_equivalence_verified": false,
   "eligible_for_fx_core": false,
