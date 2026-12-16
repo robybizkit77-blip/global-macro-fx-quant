@@ -1,8 +1,47 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-16T12:30:08Z",
+  "generated_at_utc": "2026-12-16T21:46:55Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-c289d333123e4800f4bf",
+      "observed_at_utc": "2026-12-16T20:17:22Z",
+      "headline": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
+      "summary": "Reuters riporta: Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-02991f107dcfe69a7804",
+      "observed_at_utc": "2026-12-16T18:26:27Z",
+      "headline": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
+      "summary": "Reuters riporta: Iran says oil tankers on fire in Hormuz, announces new 'phase of management'. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-d97ea5e7d3ea6441c55d",
+      "observed_at_utc": "2026-12-16T20:07:02Z",
+      "headline": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
+      "summary": "Reuters riporta: Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-e90116520a9f94c88cdd",
       "observed_at_utc": "2026-12-16T05:50:57Z",
@@ -1366,50 +1405,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjAtVm85ZE55RGw0MXhaM3NVV1NlaHdlazNjODRQQjRPOGh2eDQ5aWYzcmxNSHpVWHNacEhhMDFaRDZ3YWIxalJzY3JCTXdjLVE4RXpmbktlZXNZTUc3RlE0LVhtTlo5Rl8xMm9nOXVPZmZ1eEd2XzJjcXQxX2otajdiUHN6djBScGpldmJvUXBIaG9UeUJxeW5kSWtnTTQ?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-15e827eab933a1e32138",
-      "observed_at_utc": "2026-11-26T17:45:38Z",
-      "headline": "Canadian dollar edges lower as investors await key GDP data",
-      "summary": "Reuters riporta: Canadian dollar edges lower as investors await key GDP data. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "MACRO",
-      "currencies": [
-        "USD",
-        "CAD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUc4WG9ENXhCb3pYbkROeHlGUFFQRWVhYzFienJfUDJxSmdJbUsxYjMyVldjMm44ZFNrWW1IVmhvUVBDd3d0ek1fSUpySzgzc19sdE5iZkNBRU5NdmVzaWdRUExsU2pmRVFpbnJBakI3eVdjalhNanVEa3RUZmg0cW5USEE4cWo1Z1psb3otY05ScUpJcG13X1NuSWdfQU1uY0EzTTB3?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-413532ec37b77ef62aa9",
-      "observed_at_utc": "2026-11-26T12:06:18Z",
-      "headline": "Iran's Revolutionary Guards say two oil tankers hit sea mines near Oman’s Khasab",
-      "summary": "Reuters riporta: Iran's Revolutionary Guards say two oil tankers hit sea mines near Oman’s Khasab. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHNnYmJXdWlaS3JfaTRfQUhza0lkR0lSNjhWNVJoY1Mxd3VSVVZyOHV0R0xZbHl2TS1FX2VROGg0bmg1dHFUbG9ZckxfT2lSaFotSmNFczlabFRHWjZZUEYycHA3S0tXN0p4cHFvbjUyam9IcDBwYkFBSTJfbFZwLTVickFLaFU0bTYxeHI3eHVGTmQyV3ozMTQzWm4tWGduQi00RHJoclptRnlsQjJqdTdMTU9yX2w0OXRmanYtUndOZmtaSy1JdmRuRzg?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-8058efb952888046cd8c",
-      "observed_at_utc": "2026-11-26T12:50:56Z",
-      "headline": "ECB already had large support for rate hike in Oct, accounts show",
-      "summary": "Reuters riporta: ECB already had large support for rate hike in Oct, accounts show. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "EUR"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0pwMG9feGVEYVhMdnB4SDFTdFNQV0FtWmt1QWdhS0t4akxqbVJhTW96MXVlU1k2T21mc1VJaVRMM3huQUZLanZrdXVlcTRneXhCUGRpcUJaSEZ2T2VMUTRSR252S2FzYkhkR0wzbHRpQjNhb3kwM09TaVVrUndBaHBBc3BmZXl2TDVVZUxJcTVELWc1WUlJZ0JKNDNOaUxLQldaQWtFTm9CX0p4?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
