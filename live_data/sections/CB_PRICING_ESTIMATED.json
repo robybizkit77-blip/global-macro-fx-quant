@@ -304,20 +304,20 @@
           "symbol": "CBOT:ZQX2027"
         },
         "3m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "contract": "ZQG2027",
           "contract_description": "Feb 2027",
           "expiration": "2027-03-01",
-          "futures_price": 95.65,
+          "futures_price": 95.66,
           "mapping": "nearest dated listed contract expiry to today+90d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-15T11:59:28Z",
-          "quote_as_of": "2026-12-15",
+          "price_valid_until": "2026-12-16T12:02:54Z",
+          "quote_as_of": "2026-12-16",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 4.35,
+          "rate": 4.34,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 47.5,
+          "raw_level_minus_spot_policy_bp": 46.5,
           "symbol": "CBOT:ZQG2027"
         },
         "6m": {
