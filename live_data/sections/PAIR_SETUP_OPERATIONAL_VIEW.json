@@ -666,7 +666,7 @@
           "fav": "—",
           "quality": "NESSUN CONTRASTO",
           "relation": "Macro e Tassi/CB non separano abbastanza le due valute.",
-          "timing": "AUD: TURNING RECENTE · USD: TURNING RECENTE",
+          "timing": "AUD: TURNING RECENTE · USD: NESSUN TIMING CHIARO",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
           "missing": "Serve maggiore differenziazione strutturale tra le due valute.",
@@ -683,7 +683,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -12.5,
+              "bp": -16.500000000000004,
               "material": false,
               "side": "—"
             }
@@ -696,7 +696,7 @@
         "fav": "—",
         "quality": "NESSUN CONTRASTO",
         "relation": "Macro e Tassi/CB non separano abbastanza le due valute.",
-        "timing": "AUD: TURNING RECENTE · USD: TURNING RECENTE",
+        "timing": "AUD: TURNING RECENTE · USD: NESSUN TIMING CHIARO",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
         "missing": "Serve maggiore differenziazione strutturale tra le due valute.",
@@ -713,7 +713,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -12.5,
+            "bp": -16.500000000000004,
             "material": false,
             "side": "—"
           }
@@ -744,12 +744,11 @@
         "B": {
           "positive": 2,
           "negative": 1,
-          "turns": 1,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
             "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Rates: peggiora"
           ],
           "withheld": false
         },
@@ -1979,10 +1978,10 @@
         },
         "timing": {
           "state": "UNCERTAIN",
-          "text": "Timing da monitorare · USD è in possibile svolta · EUR è in possibile svolta",
+          "text": "Timing da monitorare · EUR è in possibile svolta",
           "favChange": {
-            "side": "TRANSITION",
-            "text": "USD è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "USD è stabile"
           },
           "otherChange": {
             "side": "TRANSITION",
@@ -2016,7 +2015,7 @@
           "fav": "USD",
           "quality": "VANTAGGIO RELATIVO PARZIALE",
           "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-          "timing": "EUR: TURNING RECENTE · USD: TURNING RECENTE",
+          "timing": "EUR: TURNING RECENTE · USD: NESSUN TIMING CHIARO",
           "priceReading": "MERCATO GIÀ ALLINEATO",
           "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
           "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -2033,7 +2032,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -174.86025945999998,
+              "bp": -178.86025945999998,
               "material": true,
               "side": "USD"
             }
@@ -2046,7 +2045,7 @@
         "fav": "USD",
         "quality": "VANTAGGIO RELATIVO PARZIALE",
         "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-        "timing": "EUR: TURNING RECENTE · USD: TURNING RECENTE",
+        "timing": "EUR: TURNING RECENTE · USD: NESSUN TIMING CHIARO",
         "priceReading": "MERCATO GIÀ ALLINEATO",
         "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
         "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -2063,7 +2062,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -174.86025945999998,
+            "bp": -178.86025945999998,
             "material": true,
             "side": "USD"
           }
@@ -2093,12 +2092,11 @@
         "B": {
           "positive": 2,
           "negative": 1,
-          "turns": 1,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
             "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Rates: peggiora"
           ],
           "withheld": false
         },
@@ -2796,8 +2794,8 @@
           "state": "ADVERSE",
           "text": "Timing contrario · GBP sta migliorando",
           "favChange": {
-            "side": "TRANSITION",
-            "text": "USD è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "USD è stabile"
           },
           "otherChange": {
             "side": "POS",
@@ -2831,7 +2829,7 @@
           "fav": "USD",
           "quality": "VANTAGGIO RELATIVO PARZIALE",
           "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-          "timing": "GBP: RATES AVANTI · USD: TURNING RECENTE",
+          "timing": "GBP: RATES AVANTI · USD: NESSUN TIMING CHIARO",
           "priceReading": "MERCATO GIÀ ALLINEATO",
           "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
           "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -2848,7 +2846,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -5.751771729519373,
+              "bp": -9.751771729519376,
               "material": false,
               "side": "—"
             }
@@ -2861,7 +2859,7 @@
         "fav": "USD",
         "quality": "VANTAGGIO RELATIVO PARZIALE",
         "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-        "timing": "GBP: RATES AVANTI · USD: TURNING RECENTE",
+        "timing": "GBP: RATES AVANTI · USD: NESSUN TIMING CHIARO",
         "priceReading": "MERCATO GIÀ ALLINEATO",
         "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
         "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -2878,7 +2876,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -5.751771729519373,
+            "bp": -9.751771729519376,
             "material": false,
             "side": "—"
           }
@@ -2910,12 +2908,11 @@
         "B": {
           "positive": 2,
           "negative": 1,
-          "turns": 1,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
             "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Rates: peggiora"
           ],
           "withheld": false
         },
@@ -3341,8 +3338,8 @@
           "state": "ADVERSE",
           "text": "Timing contrario · NZD sta migliorando",
           "favChange": {
-            "side": "TRANSITION",
-            "text": "USD è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "USD è stabile"
           },
           "otherChange": {
             "side": "POS",
@@ -3376,7 +3373,7 @@
           "fav": "USD",
           "quality": "VANTAGGIO RELATIVO PARZIALE",
           "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-          "timing": "NZD: RATES AVANTI · USD: TURNING RECENTE",
+          "timing": "NZD: RATES AVANTI · USD: NESSUN TIMING CHIARO",
           "priceReading": "MERCATO GIÀ ALLINEATO",
           "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
           "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -3393,7 +3390,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -79.99999999999999,
+              "bp": -83.99999999999999,
               "material": true,
               "side": "USD"
             }
@@ -3406,7 +3403,7 @@
         "fav": "USD",
         "quality": "VANTAGGIO RELATIVO PARZIALE",
         "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-        "timing": "NZD: RATES AVANTI · USD: TURNING RECENTE",
+        "timing": "NZD: RATES AVANTI · USD: NESSUN TIMING CHIARO",
         "priceReading": "MERCATO GIÀ ALLINEATO",
         "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
         "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -3423,7 +3420,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -79.99999999999999,
+            "bp": -83.99999999999999,
             "material": true,
             "side": "USD"
           }
@@ -3455,12 +3452,11 @@
         "B": {
           "positive": 2,
           "negative": 1,
-          "turns": 1,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
             "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Rates: peggiora"
           ],
           "withheld": false
         },
@@ -3477,8 +3473,8 @@
         "pair": "USD/CAD",
         "structuralFav": "USD",
         "other": "CAD",
-        "quality": "DA MONITORARE",
-        "qualityCode": "WATCH",
+        "quality": "PULITO",
+        "qualityCode": "CLEAN",
         "price": {
           "state": "GOOD",
           "text": "Prezzo conferma"
@@ -3490,11 +3486,11 @@
           "text": "Estensione non elevata · 1M +1.1% · P70 storico"
         },
         "timing": {
-          "state": "PARTIAL",
-          "text": "Timing da monitorare · CAD sta peggiorando · USD è in possibile svolta",
+          "state": "ALIGNED",
+          "text": "Timing favorevole · CAD sta peggiorando",
           "favChange": {
-            "side": "TRANSITION",
-            "text": "USD è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "USD è stabile"
           },
           "otherChange": {
             "side": "NEG",
@@ -3528,7 +3524,7 @@
           "fav": "USD",
           "quality": "VANTAGGIO RELATIVO PARZIALE",
           "relation": "Tassi/CB favoriscono USD, mentre la Macro non separa le due valute: vantaggio presente ma incompleto.",
-          "timing": "USD: TURNING RECENTE · CAD: RATES AVANTI",
+          "timing": "USD: NESSUN TIMING CHIARO · CAD: RATES AVANTI",
           "priceReading": "MERCATO GIÀ ALLINEATO",
           "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
           "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -3545,7 +3541,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 154,
+              "bp": 158,
               "material": true,
               "side": "USD"
             }
@@ -3558,7 +3554,7 @@
         "fav": "USD",
         "quality": "VANTAGGIO RELATIVO PARZIALE",
         "relation": "Tassi/CB favoriscono USD, mentre la Macro non separa le due valute: vantaggio presente ma incompleto.",
-        "timing": "USD: TURNING RECENTE · CAD: RATES AVANTI",
+        "timing": "USD: NESSUN TIMING CHIARO · CAD: RATES AVANTI",
         "priceReading": "MERCATO GIÀ ALLINEATO",
         "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
         "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -3575,7 +3571,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 154,
+            "bp": 158,
             "material": true,
             "side": "USD"
           }
@@ -3594,12 +3590,11 @@
         "A": {
           "positive": 2,
           "negative": 1,
-          "turns": 1,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
             "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Rates: peggiora"
           ],
           "withheld": false
         },
@@ -3644,10 +3639,10 @@
         },
         "timing": {
           "state": "UNCERTAIN",
-          "text": "Timing da monitorare · USD è in possibile svolta · CHF è in possibile svolta",
+          "text": "Timing da monitorare · CHF è in possibile svolta",
           "favChange": {
-            "side": "TRANSITION",
-            "text": "USD è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "USD è stabile"
           },
           "otherChange": {
             "side": "TRANSITION",
@@ -3681,7 +3676,7 @@
           "fav": "USD",
           "quality": "CONTRASTO STRUTTURALE FORTE",
           "relation": "Macro e Tassi/CB favoriscono entrambi USD: contrasto strutturale pieno.",
-          "timing": "USD: TURNING RECENTE · CHF: TURNING RECENTE",
+          "timing": "USD: NESSUN TIMING CHIARO · CHF: TURNING RECENTE",
           "priceReading": "MERCATO GIÀ ALLINEATO",
           "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
           "missing": "Macro e Tassi/CB sono allineati sulla stessa valuta.",
@@ -3698,7 +3693,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 438.3,
+              "bp": 442.3,
               "material": true,
               "side": "USD"
             }
@@ -3711,7 +3706,7 @@
         "fav": "USD",
         "quality": "CONTRASTO STRUTTURALE FORTE",
         "relation": "Macro e Tassi/CB favoriscono entrambi USD: contrasto strutturale pieno.",
-        "timing": "USD: TURNING RECENTE · CHF: TURNING RECENTE",
+        "timing": "USD: NESSUN TIMING CHIARO · CHF: TURNING RECENTE",
         "priceReading": "MERCATO GIÀ ALLINEATO",
         "priceNote": "Il Prezzo è già dalla parte di USD. È conferma descrittiva, non prova di ulteriore continuazione.",
         "missing": "Macro e Tassi/CB sono allineati sulla stessa valuta.",
@@ -3728,7 +3723,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 438.3,
+            "bp": 442.3,
             "material": true,
             "side": "USD"
           }
@@ -3747,12 +3742,11 @@
         "A": {
           "positive": 2,
           "negative": 1,
-          "turns": 1,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
             "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Rates: peggiora"
           ],
           "withheld": false
         },
@@ -3796,10 +3790,10 @@
         },
         "timing": {
           "state": "UNCERTAIN",
-          "text": "Timing da monitorare · USD è in possibile svolta · JPY è in possibile svolta",
+          "text": "Timing da monitorare · JPY è in possibile svolta",
           "favChange": {
-            "side": "TRANSITION",
-            "text": "USD è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "USD è stabile"
           },
           "otherChange": {
             "side": "TRANSITION",
@@ -3833,7 +3827,7 @@
           "fav": "USD",
           "quality": "VANTAGGIO RELATIVO PARZIALE",
           "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-          "timing": "USD: TURNING RECENTE · JPY: TURNING RECENTE",
+          "timing": "USD: NESSUN TIMING CHIARO · JPY: TURNING RECENTE",
           "priceReading": "DIVERGENZA DA MONITORARE",
           "priceNote": "La struttura Macro + Tassi/CB favorisce USD, ma il Prezzo favorisce JPY.",
           "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -3850,7 +3844,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 285.29999999999995,
+              "bp": 289.29999999999995,
               "material": true,
               "side": "USD"
             }
@@ -3863,7 +3857,7 @@
         "fav": "USD",
         "quality": "VANTAGGIO RELATIVO PARZIALE",
         "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-        "timing": "USD: TURNING RECENTE · JPY: TURNING RECENTE",
+        "timing": "USD: NESSUN TIMING CHIARO · JPY: TURNING RECENTE",
         "priceReading": "DIVERGENZA DA MONITORARE",
         "priceNote": "La struttura Macro + Tassi/CB favorisce USD, ma il Prezzo favorisce JPY.",
         "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -3880,7 +3874,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 285.29999999999995,
+            "bp": 289.29999999999995,
             "material": true,
             "side": "USD"
           }
@@ -3889,9 +3883,9 @@
         "policySide": null
       },
       "transition": {
-        "state": "NESSUNA DIVERGENZA RELATIVA CHIARA",
-        "cls": "transNeutral",
-        "note": "la dinamica relativa non contraddice né rafforza chiaramente il vantaggio strutturale di USD"
+        "state": "DIVERGENZA RELATIVA DA MONITORARE",
+        "cls": "transWatch",
+        "note": "il driver strutturale favorisce USD, ma la dinamica relativa favorisce JPY: divergenza da monitorare, non segnale automatico"
       },
       "relative_dynamics": {
         "a": "USD",
@@ -3899,12 +3893,11 @@
         "A": {
           "positive": 2,
           "negative": 1,
-          "turns": 1,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
             "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Rates: peggiora"
           ],
           "withheld": false
         },
@@ -3922,8 +3915,8 @@
         },
         "aNet": 1,
         "bNet": 1,
-        "state": "MISTO",
-        "fav": "—"
+        "state": "TURNING POINT ASIMMETRICO",
+        "fav": "JPY"
       },
       "price_state": null
     }
@@ -3931,8 +3924,9 @@
   "quality_distribution": {
     "DA CONFERMARE": 3,
     "CON RISCHI": 9,
-    "DA MONITORARE": 5,
-    "NON VALUTABILE": 11
+    "DA MONITORARE": 4,
+    "NON VALUTABILE": 11,
+    "PULITO": 1
   },
   "browser_page_errors": []
 }
