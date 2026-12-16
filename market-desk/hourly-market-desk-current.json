@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-15T19:45:47.267987Z",
-  "edition_time_rome": "2026-12-15 20:45",
-  "material_digest": "3a44b6f68ce2bca9a3f654ffb08440828ff4c8ed051c35ea9a0fd82b6826ce12",
+  "generated_at_utc": "2026-12-16T00:29:16.085150Z",
+  "edition_time_rome": "2026-12-16 01:29",
+  "material_digest": "5f0e2c474590f2a0a76e73fbc64d2e264dd3521ac6dd680524609bc2b0c38a65",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -61,14 +61,14 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +0,76% al 15 dicembre. WTI −1,66% al 15 dicembre."
     },
     {
-      "headline": "Speech: Greater Vancouver Board of Trade",
+      "headline": "Bank of Canada Media Interview – The Globe and Mail",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
+      "kind": "NEWS",
       "published_date": "2026-12-15",
       "event_date": "2026-12-15",
       "market_area": "BANCHE CENTRALI",
       "sources": [
-        "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/"
+        "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/"
       ],
       "evidence": ""
     },
@@ -97,7 +97,7 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.bankofcanada.ca/multimedia/speech-greater-vancouver-board-of-trade-2026-12-15/",
+      "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-15",
-      "rss_checked_at_utc": "2026-12-15T19:45:47.267987Z",
+      "rss_checked_at_utc": "2026-12-16T00:29:16.085150Z",
       "commodities": "2026-12-15"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-15T19:45:47.267987Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "3a44b6f68ce2bca9a3f654ffb08440828ff4c8ed051c35ea9a0fd82b6826ce12"
+    },
     {
       "generated_at_utc": "2026-12-15T17:38:23.912829Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-11T08:04:55.729714Z",
       "headline": "Dollaro misto",
       "material_digest": "10e66f7825c2153e11bf3d746a6f06535fd49d50a2ecca1c90211ea1723f9900"
-    },
-    {
-      "generated_at_utc": "2026-12-11T03:35:31.535450Z",
-      "headline": "Dollaro misto",
-      "material_digest": "f566e88807381aefaea1c2a5bd90845f7a3b95aaf041965463d57625dc82e902"
     }
   ]
 }
