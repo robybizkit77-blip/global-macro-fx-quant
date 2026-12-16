@@ -88,7 +88,7 @@
       "status": "ESTIMATED_ACTIVE"
     },
     "EUR": {
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "change_1d_bp": null,
       "change_1w_bp": null,
       "change_status": "DERIVED_ONLY_FROM_HOMOGENEOUS_SNAPSHOT_HISTORY",
@@ -140,20 +140,20 @@
           "symbol": "EUREX:FST3Z2026"
         },
         "6m": {
-          "business_day_lag": 2,
+          "business_day_lag": 1,
           "contract": "FST3H2027",
           "contract_description": "Mar 2027",
           "expiration": "2027-06-16",
-          "futures_price": 97.135,
+          "futures_price": 97.1275,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-14T22:51:18Z",
-          "quote_as_of": "2026-12-14",
+          "price_valid_until": "2026-12-15T22:27:38Z",
+          "quote_as_of": "2026-12-15",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 2.865,
+          "rate": 2.8725,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 36.5,
+          "raw_level_minus_spot_policy_bp": 37.3,
           "symbol": "EUREX:FST3H2027"
         }
       },
