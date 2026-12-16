@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_G8_SEMAPHORE_SUPPLEMENT_V1",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "source_count": 46,
   "series": [
     {
@@ -229,17 +229,235 @@
       "frequency": "M",
       "unit": "indice SA",
       "dates": [
-        "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
-        101.3567506599,
-        101.426274359
+        101.2477138917,
+        101.185938892
       ],
       "category": "Semaforo supplementare",
       "source_file": "OECD tramite FRED",
       "source_page": "https://fred.stlouisfed.org/series/GBRLOLITOAASTSAM",
       "source_series_id": "GBRLOLITOAASTSAM",
+      "metric_kind": "points",
+      "observation_as_of": "2026-11",
+      "diffusion_threshold": null,
+      "up_good": true,
+      "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
+      "history": {
+        "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
+        "frequency": "M",
+        "dates": [
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "values": [
+          99.4070087503,
+          99.5390289405,
+          99.6898041534,
+          99.8815138613,
+          100.113300933,
+          100.3531004186,
+          100.5458968206,
+          100.6454172674,
+          100.6225643268,
+          100.4957485453,
+          100.3369028166,
+          100.1812744344,
+          100.0506382277,
+          99.9790970298,
+          99.9936974031,
+          100.0680536687,
+          100.1970577123,
+          100.3889495288,
+          100.5739020248,
+          100.7041172658,
+          100.7670278286,
+          100.7604799585,
+          100.7088923152,
+          100.6373022131,
+          100.5720716174,
+          100.5036478545,
+          100.4343809934,
+          100.3834045076,
+          100.3954684849,
+          100.5054741679,
+          100.701772488,
+          100.9462311832,
+          101.1565544992,
+          101.2587394396,
+          101.2477138917,
+          101.185938892
+        ],
+        "observations": 36,
+        "max_observations": 36,
+        "quality": "SINGLE_SOURCE_REVISED_VINTAGE_NOT_PIT",
+        "source_series_id": "GBRLOLITOAASTSAM"
+      }
+    },
+    {
+      "ccy": "JPY",
+      "area": "jobs",
+      "id": "SEM_G8_JPY_JOBS",
+      "label": "Tasso disoccupazione Giappone 15+ SA",
+      "frequency": "M",
+      "unit": "% SA",
+      "dates": [
+        "2026-09",
+        "2026-10"
+      ],
+      "values": [
+        2.4,
+        2.4
+      ],
+      "category": "Semaforo supplementare",
+      "source_file": "OECD tramite FRED",
+      "source_page": "https://fred.stlouisfed.org/series/LRUNTTTTJPM156S",
+      "source_series_id": "LRUNTTTTJPM156S",
+      "metric_kind": "points",
+      "observation_as_of": "2026-10",
+      "diffusion_threshold": null,
+      "up_good": false,
+      "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
+      "history": {
+        "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
+        "frequency": "M",
+        "dates": [
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10"
+        ],
+        "values": [
+          2.6,
+          2.5,
+          2.5,
+          2.6,
+          2.6,
+          2.6,
+          2.6,
+          2.5,
+          2.7,
+          2.5,
+          2.4,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.4,
+          2.5,
+          2.5,
+          2.5,
+          2.5,
+          2.4,
+          2.6,
+          2.6,
+          2.6,
+          2.6,
+          2.6,
+          2.7,
+          2.6,
+          2.7,
+          2.5,
+          2.5,
+          2.5,
+          2.4,
+          2.5,
+          2.4,
+          2.4
+        ],
+        "observations": 36,
+        "max_observations": 36,
+        "quality": "SINGLE_SOURCE_REVISED_VINTAGE_NOT_PIT",
+        "source_series_id": "LRUNTTTTJPM156S"
+      }
+    },
+    {
+      "ccy": "JPY",
+      "area": "industry",
+      "id": "SEM_G8_JPY_INDUSTRY",
+      "label": "Crescita produzione manifatturiera Giappone (SA)",
+      "frequency": "M",
+      "unit": "% m/m SA",
+      "dates": [
+        "2026-09",
+        "2026-10"
+      ],
+      "values": [
+        2.0608439647,
+        -1.6346153846
+      ],
+      "category": "Semaforo supplementare",
+      "source_file": "OECD tramite FRED",
+      "source_page": "https://fred.stlouisfed.org/series/JPNPRMNTO01GPSAM",
+      "source_series_id": "JPNPRMNTO01GPSAM",
       "metric_kind": "points",
       "observation_as_of": "2026-10",
       "diffusion_threshold": null,
@@ -287,225 +505,6 @@
           "2026-10"
         ],
         "values": [
-          99.2973620626,
-          99.4255540724,
-          99.552856606,
-          99.699742278,
-          99.8887121744,
-          100.1188091674,
-          100.3576714769,
-          100.5499438876,
-          100.6490433835,
-          100.6256566791,
-          100.4981481332,
-          100.3385134735,
-          100.1820318379,
-          100.0505229932,
-          99.9782057507,
-          99.9921861708,
-          100.0660581823,
-          100.1947332821,
-          100.3864420432,
-          100.5713299288,
-          100.7014975707,
-          100.7642344325,
-          100.7572044973,
-          100.7045886739,
-          100.6310748043,
-          100.5627138621,
-          100.4897275465,
-          100.4145892443,
-          100.3572342574,
-          100.3641734987,
-          100.4732697475,
-          100.677133264,
-          100.942819416,
-          101.1930552255,
-          101.3567506599,
-          101.426274359
-        ],
-        "observations": 36,
-        "max_observations": 36,
-        "quality": "SINGLE_SOURCE_REVISED_VINTAGE_NOT_PIT",
-        "source_series_id": "GBRLOLITOAASTSAM"
-      }
-    },
-    {
-      "ccy": "JPY",
-      "area": "jobs",
-      "id": "SEM_G8_JPY_JOBS",
-      "label": "Tasso disoccupazione Giappone 15+ SA",
-      "frequency": "M",
-      "unit": "% SA",
-      "dates": [
-        "2026-08",
-        "2026-09"
-      ],
-      "values": [
-        2.5,
-        2.4
-      ],
-      "category": "Semaforo supplementare",
-      "source_file": "OECD tramite FRED",
-      "source_page": "https://fred.stlouisfed.org/series/LRUNTTTTJPM156S",
-      "source_series_id": "LRUNTTTTJPM156S",
-      "metric_kind": "points",
-      "observation_as_of": "2026-09",
-      "diffusion_threshold": null,
-      "up_good": false,
-      "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
-      "history": {
-        "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
-        "frequency": "M",
-        "dates": [
-          "2023-10",
-          "2023-11",
-          "2023-12",
-          "2024-01",
-          "2024-02",
-          "2024-03",
-          "2024-04",
-          "2024-05",
-          "2024-06",
-          "2024-07",
-          "2024-08",
-          "2024-09",
-          "2024-10",
-          "2024-11",
-          "2024-12",
-          "2025-01",
-          "2025-02",
-          "2025-03",
-          "2025-04",
-          "2025-05",
-          "2025-06",
-          "2025-07",
-          "2025-08",
-          "2025-09",
-          "2025-10",
-          "2025-11",
-          "2025-12",
-          "2026-01",
-          "2026-02",
-          "2026-03",
-          "2026-04",
-          "2026-05",
-          "2026-06",
-          "2026-07",
-          "2026-08",
-          "2026-09"
-        ],
-        "values": [
-          2.5,
-          2.6,
-          2.5,
-          2.5,
-          2.6,
-          2.6,
-          2.6,
-          2.6,
-          2.5,
-          2.7,
-          2.5,
-          2.4,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.4,
-          2.5,
-          2.5,
-          2.5,
-          2.5,
-          2.4,
-          2.6,
-          2.6,
-          2.6,
-          2.6,
-          2.6,
-          2.7,
-          2.6,
-          2.7,
-          2.5,
-          2.5,
-          2.5,
-          2.4,
-          2.5,
-          2.4
-        ],
-        "observations": 36,
-        "max_observations": 36,
-        "quality": "SINGLE_SOURCE_REVISED_VINTAGE_NOT_PIT",
-        "source_series_id": "LRUNTTTTJPM156S"
-      }
-    },
-    {
-      "ccy": "JPY",
-      "area": "industry",
-      "id": "SEM_G8_JPY_INDUSTRY",
-      "label": "Crescita produzione manifatturiera Giappone (SA)",
-      "frequency": "M",
-      "unit": "% m/m SA",
-      "dates": [
-        "2026-08",
-        "2026-09"
-      ],
-      "values": [
-        -2.4880382775,
-        2.2571148184
-      ],
-      "category": "Semaforo supplementare",
-      "source_file": "OECD tramite FRED",
-      "source_page": "https://fred.stlouisfed.org/series/JPNPRMNTO01GPSAM",
-      "source_series_id": "JPNPRMNTO01GPSAM",
-      "metric_kind": "points",
-      "observation_as_of": "2026-09",
-      "diffusion_threshold": null,
-      "up_good": true,
-      "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
-      "history": {
-        "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
-        "frequency": "M",
-        "dates": [
-          "2023-10",
-          "2023-11",
-          "2023-12",
-          "2024-01",
-          "2024-02",
-          "2024-03",
-          "2024-04",
-          "2024-05",
-          "2024-06",
-          "2024-07",
-          "2024-08",
-          "2024-09",
-          "2024-10",
-          "2024-11",
-          "2024-12",
-          "2025-01",
-          "2025-02",
-          "2025-03",
-          "2025-04",
-          "2025-05",
-          "2025-06",
-          "2025-07",
-          "2025-08",
-          "2025-09",
-          "2025-10",
-          "2025-11",
-          "2025-12",
-          "2026-01",
-          "2026-02",
-          "2026-03",
-          "2026-04",
-          "2026-05",
-          "2026-06",
-          "2026-07",
-          "2026-08",
-          "2026-09"
-        ],
-        "values": [
-          1.16279069767442,
           -0.478927203065072,
           1.0587102983638,
           -6.57142857142862,
@@ -540,7 +539,8 @@
           1.94931773879137,
           -0.095602294455066,
           -2.4880382775,
-          2.2571148184
+          2.0608439647,
+          -1.6346153846
         ],
         "observations": 36,
         "max_observations": 36,
@@ -678,19 +678,19 @@
       "frequency": "Q",
       "unit": "% q/q SA",
       "dates": [
-        "2026-Q1",
-        "2026-Q2"
+        "2026-Q2",
+        "2026-Q3"
       ],
       "values": [
-        -1.80679785330917,
-        9.61923847695398
+        8.3926800685,
+        -4.3662674651
       ],
       "category": "Semaforo supplementare",
       "source_file": "OECD tramite FRED",
       "source_page": "https://fred.stlouisfed.org/series/PRMNTO01CHQ657S",
       "source_series_id": "PRMNTO01CHQ657S",
       "metric_kind": "points",
-      "observation_as_of": "2026-Q2",
+      "observation_as_of": "2026-Q3",
       "diffusion_threshold": null,
       "up_good": true,
       "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -698,7 +698,6 @@
         "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
         "frequency": "Q",
         "dates": [
-          "2023-Q3",
           "2023-Q4",
           "2024-Q1",
           "2024-Q2",
@@ -709,21 +708,22 @@
           "2025-Q3",
           "2025-Q4",
           "2026-Q1",
-          "2026-Q2"
+          "2026-Q2",
+          "2026-Q3"
         ],
         "values": [
-          4.53058868795693,
-          -0.128830403975366,
-          -0.838477840228424,
-          2.83404571640953,
-          -0.569259962049173,
-          0.717920756088986,
-          6.89344040422228,
-          -3.91660335949997,
-          0.948783273301812,
-          -2.7064659298579,
-          -1.80679785330917,
-          9.61923847695398
+          -0.0553556601,
+          -0.1569279055,
+          2.3021449704,
+          -0.9218255761,
+          0.7935784001,
+          8.1176470588,
+          -4.7794425379,
+          0.4922644163,
+          -2.5804758572,
+          -0.3950794648,
+          8.3926800685,
+          -4.3662674651
         ],
         "observations": 12,
         "max_observations": 12,
@@ -743,8 +743,8 @@
         "2026-Q3"
       ],
       "values": [
-        1.2123197903,
-        0.8416963419
+        1.211922699,
+        0.9385113269
       ],
       "category": "Semaforo supplementare",
       "source_file": "OECD tramite FRED",
@@ -773,18 +773,18 @@
           "2026-Q3"
         ],
         "values": [
-          0.3068530515,
+          0.2385008518,
           0.9517335146,
-          -0.3703703704,
-          1.4531936465,
-          -0.1332445037,
-          1.1007338225,
-          -0.6268558232,
-          0.6640106242,
-          0.9234828496,
-          -0.2614379085,
-          1.2123197903,
-          0.8416963419
+          -0.404040404,
+          1.6227180527,
+          -0.3659347971,
+          1.1686143573,
+          -0.6270627063,
+          0.8635004982,
+          0.6585446164,
+          -0.1308472359,
+          1.211922699,
+          0.9385113269
         ],
         "observations": 12,
         "max_observations": 12,
@@ -800,130 +800,21 @@
       "frequency": "M",
       "unit": "% SA",
       "dates": [
-        "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
-        4.651608,
-        4.718349
+        4.741888,
+        4.864832
       ],
       "category": "Semaforo supplementare",
       "source_file": "OECD tramite FRED",
       "source_page": "https://fred.stlouisfed.org/series/LRUNTTTTAUM156S",
       "source_series_id": "LRUNTTTTAUM156S",
       "metric_kind": "points",
-      "observation_as_of": "2026-09",
-      "diffusion_threshold": null,
-      "up_good": false,
-      "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
-      "history": {
-        "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
-        "frequency": "M",
-        "dates": [
-          "2023-10",
-          "2023-11",
-          "2023-12",
-          "2024-01",
-          "2024-02",
-          "2024-03",
-          "2024-04",
-          "2024-05",
-          "2024-06",
-          "2024-07",
-          "2024-08",
-          "2024-09",
-          "2024-10",
-          "2024-11",
-          "2024-12",
-          "2025-01",
-          "2025-02",
-          "2025-03",
-          "2025-04",
-          "2025-05",
-          "2025-06",
-          "2025-07",
-          "2025-08",
-          "2025-09",
-          "2025-10",
-          "2025-11",
-          "2025-12",
-          "2026-01",
-          "2026-02",
-          "2026-03",
-          "2026-04",
-          "2026-05",
-          "2026-06",
-          "2026-07",
-          "2026-08",
-          "2026-09"
-        ],
-        "values": [
-          3.772777,
-          3.929743,
-          3.988178,
-          4.094151,
-          3.743459,
-          3.905921,
-          4.090302,
-          4.016013,
-          4.049926,
-          4.214837,
-          4.108974,
-          4.005261,
-          4.082573,
-          3.93268,
-          3.998191,
-          4.128545,
-          4.075202,
-          4.084888,
-          4.063986,
-          4.113105,
-          4.337917,
-          4.262689,
-          4.222787,
-          4.426341,
-          4.318726,
-          4.3144,
-          4.115307,
-          4.081658,
-          4.306684,
-          4.290313,
-          4.501485,
-          4.393544,
-          4.44937,
-          4.489178,
-          4.651608,
-          4.718349
-        ],
-        "observations": 36,
-        "max_observations": 36,
-        "quality": "SINGLE_SOURCE_REVISED_VINTAGE_NOT_PIT",
-        "source_series_id": "LRUNTTTTAUM156S"
-      }
-    },
-    {
-      "ccy": "AUD",
-      "area": "leading",
-      "id": "SEM_G8_AUD_LEADING",
-      "label": "OECD CLI Australia (indicatore anticipatore)",
-      "frequency": "M",
-      "unit": "indice SA",
-      "dates": [
-        "2026-09",
-        "2026-10"
-      ],
-      "values": [
-        99.9825749044,
-        99.9723601471
-      ],
-      "category": "Semaforo supplementare",
-      "source_file": "OECD tramite FRED",
-      "source_page": "https://fred.stlouisfed.org/series/AUSLOLITOAASTSAM",
-      "source_series_id": "AUSLOLITOAASTSAM",
-      "metric_kind": "points",
       "observation_as_of": "2026-10",
       "diffusion_threshold": null,
-      "up_good": true,
+      "up_good": false,
       "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
       "history": {
         "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
@@ -967,42 +858,151 @@
           "2026-10"
         ],
         "values": [
-          98.5428259337,
-          98.5820546008,
-          98.6478166624,
-          98.7443033891,
-          98.8839187124,
-          99.0624225584,
-          99.2616574267,
-          99.4613703051,
-          99.6371646661,
-          99.7607710333,
-          99.8132416122,
-          99.8088655836,
-          99.7741112116,
-          99.7401463089,
-          99.7238523113,
-          99.7309854848,
-          99.764216687,
-          99.8198749005,
-          99.90262307,
-          100.0090532118,
-          100.1302873747,
-          100.2604134195,
-          100.4090777299,
-          100.5467589087,
-          100.6507945417,
-          100.6993272276,
-          100.6925401582,
-          100.6290173668,
-          100.5011185867,
-          100.3532367944,
-          100.2156443451,
-          100.1187926929,
-          100.0493244803,
-          100.0050184053,
-          99.9825749044,
-          99.9723601471
+          3.922775,
+          3.981223,
+          4.08967,
+          3.74129,
+          3.904982,
+          4.089771,
+          4.017251,
+          4.052645,
+          4.222819,
+          4.117264,
+          4.020631,
+          4.066587,
+          3.924006,
+          3.990356,
+          4.123379,
+          4.072666,
+          4.083864,
+          4.063878,
+          4.115047,
+          4.340922,
+          4.272617,
+          4.233386,
+          4.4454,
+          4.298728,
+          4.303311,
+          4.106147,
+          4.076085,
+          4.303964,
+          4.289275,
+          4.501624,
+          4.395902,
+          4.453831,
+          4.501278,
+          4.669275,
+          4.741888,
+          4.864832
+        ],
+        "observations": 36,
+        "max_observations": 36,
+        "quality": "SINGLE_SOURCE_REVISED_VINTAGE_NOT_PIT",
+        "source_series_id": "LRUNTTTTAUM156S"
+      }
+    },
+    {
+      "ccy": "AUD",
+      "area": "leading",
+      "id": "SEM_G8_AUD_LEADING",
+      "label": "OECD CLI Australia (indicatore anticipatore)",
+      "frequency": "M",
+      "unit": "indice SA",
+      "dates": [
+        "2026-10",
+        "2026-11"
+      ],
+      "values": [
+        99.9601621102,
+        99.9930163905
+      ],
+      "category": "Semaforo supplementare",
+      "source_file": "OECD tramite FRED",
+      "source_page": "https://fred.stlouisfed.org/series/AUSLOLITOAASTSAM",
+      "source_series_id": "AUSLOLITOAASTSAM",
+      "metric_kind": "points",
+      "observation_as_of": "2026-11",
+      "diffusion_threshold": null,
+      "up_good": true,
+      "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
+      "history": {
+        "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
+        "frequency": "M",
+        "dates": [
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "values": [
+          98.5877310338,
+          98.6527022052,
+          98.748208042,
+          98.8865604856,
+          99.0635327818,
+          99.2610869116,
+          99.4590983929,
+          99.6333174078,
+          99.7556248103,
+          99.8071595436,
+          99.8021159871,
+          99.7668295904,
+          99.732330522,
+          99.7154105452,
+          99.7218076973,
+          99.7542018132,
+          99.8089841362,
+          99.8907888951,
+          99.9962180413,
+          100.1164049908,
+          100.2454331927,
+          100.3928614824,
+          100.5292298525,
+          100.6317707383,
+          100.6788417581,
+          100.6706988642,
+          100.6057569015,
+          100.4761887232,
+          100.3259002722,
+          100.1848230817,
+          100.083420122,
+          100.0101395821,
+          99.9654800062,
+          99.9504355898,
+          99.9601621102,
+          99.9930163905
         ],
         "observations": 36,
         "max_observations": 36,
@@ -1018,19 +1018,19 @@
       "frequency": "Q",
       "unit": "% q/q SA",
       "dates": [
-        "2026-Q1",
-        "2026-Q2"
+        "2026-Q2",
+        "2026-Q3"
       ],
       "values": [
-        1.00908682100809,
-        -0.530781895846399
+        -0.4075518082,
+        2.1621913497
       ],
       "category": "Semaforo supplementare",
       "source_file": "OECD tramite FRED",
       "source_page": "https://fred.stlouisfed.org/series/SLRTTO01NZQ657S",
       "source_series_id": "SLRTTO01NZQ657S",
       "metric_kind": "points",
-      "observation_as_of": "2026-Q2",
+      "observation_as_of": "2026-Q3",
       "diffusion_threshold": null,
       "up_good": true,
       "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -1038,7 +1038,6 @@
         "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
         "frequency": "Q",
         "dates": [
-          "2023-Q3",
           "2023-Q4",
           "2024-Q1",
           "2024-Q2",
@@ -1049,21 +1048,22 @@
           "2025-Q3",
           "2025-Q4",
           "2026-Q1",
-          "2026-Q2"
+          "2026-Q2",
+          "2026-Q3"
         ],
         "values": [
-          -0.935116682874926,
-          -1.99678860431528,
-          0.408792278368564,
-          -0.936636670597679,
-          -0.094590021568741,
-          0.901496508690403,
-          0.813359973468164,
-          0.727361719029163,
-          1.95562990401044,
-          0.77193530744577,
-          1.00908682100809,
-          -0.530781895846399
+          -1.9828069297,
+          0.3357337485,
+          -0.8429917721,
+          -0.1369382881,
+          0.934171326,
+          0.7067795034,
+          0.8495705975,
+          1.9213083688,
+          0.7913784281,
+          0.8913519484,
+          -0.4075518082,
+          2.1621913497
         ],
         "observations": 12,
         "max_observations": 12,
@@ -2287,19 +2287,19 @@
       "frequency": "M",
       "unit": "indice 2021=100 SCA",
       "dates": [
-        "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10"
       ],
       "values": [
-        97.3,
-        97.5
+        97.7,
+        97.9
       ],
       "category": "Semaforo supplementare",
       "source_file": "Eurostat / sts_inpr_m",
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=en",
       "source_series_id": "STS_INPR_M_EA21_PRD_B-D_SCA_I21",
       "metric_kind": "percent",
-      "observation_as_of": "2026-09",
+      "observation_as_of": "2026-10",
       "diffusion_threshold": null,
       "up_good": true,
       "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -2307,7 +2307,6 @@
         "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
         "frequency": "M",
         "dates": [
-          "2023-10",
           "2023-11",
           "2023-12",
           "2024-01",
@@ -2342,10 +2341,10 @@
           "2026-06",
           "2026-07",
           "2026-08",
-          "2026-09"
+          "2026-09",
+          "2026-10"
         ],
         "values": [
-          97.9,
           98.8,
           98.6,
           97.4,
@@ -2354,33 +2353,34 @@
           97.6,
           96.0,
           97.6,
-          96.9,
+          97.0,
           97.6,
           96.8,
-          97.0,
+          96.8,
           96.9,
           96.6,
           98.2,
           98.9,
           101.5,
           97.9,
-          98.8,
-          98.5,
-          98.4,
-          98.3,
-          98.5,
+          98.9,
           98.6,
-          98.8,
+          98.4,
+          98.4,
+          98.6,
+          98.3,
+          98.7,
           98.5,
           97.2,
           97.6,
           98.0,
           98.1,
           98.3,
-          98.1,
-          97.8,
-          97.3,
-          97.5
+          98.2,
+          97.9,
+          97.4,
+          97.7,
+          97.9
         ],
         "observations": 36,
         "max_observations": 36,
@@ -2947,19 +2947,19 @@
       "frequency": "Q",
       "unit": "% QoQ",
       "dates": [
-        "2026-Q1",
-        "2026-Q2"
+        "2026-Q2",
+        "2026-Q3"
       ],
       "values": [
-        1.40122360370967,
-        -1.93794138908947
+        -2.0130079553,
+        1.6319701583
       ],
       "category": "Semaforo supplementare",
       "source_file": "OECD tramite FRED",
       "source_page": "https://fred.stlouisfed.org/series/PRMNTO01AUQ657S",
       "source_series_id": "PRMNTO01AUQ657S",
       "metric_kind": "points",
-      "observation_as_of": "2026-Q2",
+      "observation_as_of": "2026-Q3",
       "diffusion_threshold": null,
       "up_good": true,
       "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -2967,7 +2967,6 @@
         "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
         "frequency": "Q",
         "dates": [
-          "2023-Q3",
           "2023-Q4",
           "2024-Q1",
           "2024-Q2",
@@ -2978,21 +2977,22 @@
           "2025-Q3",
           "2025-Q4",
           "2026-Q1",
-          "2026-Q2"
+          "2026-Q2",
+          "2026-Q3"
         ],
         "values": [
-          -0.951284370973215,
-          -0.791585939662198,
-          -0.011159468809285,
-          1.2053571428567,
-          -0.697507719453105,
-          -2.63749687664799,
-          -0.607374034047192,
-          0.0,
-          1.37996327748469,
-          0.373546141438341,
-          1.40122360370967,
-          -1.93794138908947
+          -0.7215516072,
+          0.1830651111,
+          1.8000327279,
+          0.0830520281,
+          -2.1227614637,
+          -0.5114320096,
+          0.0027489897,
+          1.0748254439,
+          0.103347929,
+          1.0894666775,
+          -2.0130079553,
+          1.6319701583
         ],
         "observations": 12,
         "max_observations": 12,
@@ -4033,7 +4033,7 @@
     "CHF_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-09",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 36,
       "source_page": "https://data.snb.ch/en/topics/banken/cube/bakredinausbm",
       "origin": "Swiss National Bank / bakredinausbm"
@@ -4041,31 +4041,31 @@
     "JPY_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 15,
+      "days_since_period_end": 16,
       "history_observations": 36,
       "source_page": "https://www.stat-search.boj.or.jp/ssi/mtshtml/md13_m_1_en.html",
       "origin": "Bank of Japan / MD13'FAAPOBAL1@"
     },
     "GBP_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "last_observation": "2026-11",
+      "days_since_period_end": 16,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/GBRLOLITOAASTSAM",
       "origin": "OECD tramite FRED"
     },
     "JPY_jobs": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-09",
-      "days_since_period_end": 76,
+      "last_observation": "2026-10",
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/LRUNTTTTJPM156S",
       "origin": "OECD tramite FRED"
     },
     "JPY_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-09",
-      "days_since_period_end": 76,
+      "last_observation": "2026-10",
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/JPNPRMNTO01GPSAM",
       "origin": "OECD tramite FRED"
@@ -4073,7 +4073,7 @@
     "JPY_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 168,
+      "days_since_period_end": 169,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/SLRTTO01JPQ657S",
       "origin": "OECD tramite FRED"
@@ -4081,15 +4081,15 @@
     "CHF_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 168,
+      "days_since_period_end": 169,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/QCHR368BIS",
       "origin": "BIS tramite FRED"
     },
     "CHF_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-Q2",
-      "days_since_period_end": 168,
+      "last_observation": "2026-Q3",
+      "days_since_period_end": 77,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/PRMNTO01CHQ657S",
       "origin": "OECD tramite FRED"
@@ -4097,31 +4097,31 @@
     "CHF_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/SLRTTO01CHQ657S",
       "origin": "OECD tramite FRED"
     },
     "AUD_jobs": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-09",
-      "days_since_period_end": 76,
+      "last_observation": "2026-10",
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/LRUNTTTTAUM156S",
       "origin": "OECD tramite FRED"
     },
     "AUD_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "last_observation": "2026-11",
+      "days_since_period_end": 16,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/AUSLOLITOAASTSAM",
       "origin": "OECD tramite FRED"
     },
     "NZD_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-Q2",
-      "days_since_period_end": 168,
+      "last_observation": "2026-Q3",
+      "days_since_period_end": 77,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/SLRTTO01NZQ657S",
       "origin": "OECD tramite FRED"
@@ -4129,7 +4129,7 @@
     "CAD_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-09",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010006701",
       "origin": "Statistics Canada / 20-10-0067-01"
@@ -4137,7 +4137,7 @@
     "CAD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410015801",
       "origin": "CMHC / Statistics Canada 34-10-0158-01",
@@ -4146,7 +4146,7 @@
     "CAD_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-09",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610064001",
       "origin": "Statistics Canada / 36-10-0640-01"
@@ -4154,7 +4154,7 @@
     "AUD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release",
       "origin": "Australian Bureau of Statistics",
@@ -4163,7 +4163,7 @@
     "AUD_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://www.rba.gov.au/statistics/frequency/fin-agg/",
       "origin": "Reserve Bank of Australia / Financial Aggregates"
@@ -4171,7 +4171,7 @@
     "AUD_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release",
       "origin": "Australian Bureau of Statistics / MHSI",
@@ -4183,7 +4183,7 @@
     "GBP_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/timeseries/k222/diop",
       "origin": "ONS Index of Production"
@@ -4191,7 +4191,7 @@
     "GBP_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 34,
       "source_page": "https://www.bankofengland.co.uk/boeapps/database/BankStats.asp",
       "origin": "Bank of England IADB / LPMVTVX"
@@ -4199,7 +4199,7 @@
     "NZD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 168,
+      "days_since_period_end": 169,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/QNZR368BIS",
       "origin": "Fonti nazionali / BIS Residential Property Price database tramite FRED",
@@ -4210,7 +4210,7 @@
     "USD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/PERMIT",
       "origin": "US Census Bureau via FRED"
@@ -4218,7 +4218,7 @@
     "USD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/INDPRO",
       "origin": "Federal Reserve via FRED"
@@ -4226,7 +4226,7 @@
     "USD_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/UMCSENT",
       "origin": "University of Michigan via FRED"
@@ -4234,7 +4234,7 @@
     "USD_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/PCEC96",
       "origin": "US BEA via FRED"
@@ -4242,15 +4242,15 @@
     "USD_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/DRTSCILM",
       "origin": "Federal Reserve SLOOS via FRED"
     },
     "EUR_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-09",
-      "days_since_period_end": 76,
+      "last_observation": "2026-10",
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=en",
       "origin": "Eurostat / sts_inpr_m"
@@ -4258,7 +4258,7 @@
     "EUR_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 15,
+      "days_since_period_end": 16,
       "history_observations": 12,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/teibs010/default/table?lang=en",
       "origin": "Eurostat / DG ECFIN teibs010"
@@ -4266,7 +4266,7 @@
     "EUR_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table?lang=en",
       "origin": "Eurostat / sts_trtu_m"
@@ -4274,7 +4274,7 @@
     "EUR_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 15,
+      "days_since_period_end": 16,
       "history_observations": 12,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/teibs020/default/table?lang=en",
       "origin": "Eurostat / DG ECFIN teibs020"
@@ -4282,7 +4282,7 @@
     "CHF_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 12,
       "source_page": "https://scheduler.swissdatas.ch/scheduled/ch-seco-gdp.csv",
       "origin": "SECO via Swissdatas / somma contributi settoriali",
@@ -4291,7 +4291,7 @@
     "AUD_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 5,
       "source_page": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
       "origin": "ABS national accounts / ABS published quarterly table (five rounded quarters)",
@@ -4301,7 +4301,7 @@
     "NZD_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 15,
+      "days_since_period_end": 16,
       "history_observations": 2,
       "source_page": "https://www.bnz.co.nz/institutional-banking/research/publications",
       "origin": "BNZ / BusinessNZ · pubblicazione ufficiale coautore",
@@ -4310,7 +4310,7 @@
     "USD_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/PCESC96",
       "origin": "BEA via FRED",
@@ -4319,7 +4319,7 @@
     "GBP_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/timeseries/s2ku/ios1",
       "origin": "UK Office for National Statistics"
@@ -4327,7 +4327,7 @@
     "CAD_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-09",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610043401",
       "origin": "Statistics Canada table 36-10-0434-01"
@@ -4335,7 +4335,7 @@
     "EUR_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 168,
+      "days_since_period_end": 169,
       "history_observations": 12,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/sts_cobp_q/default/table?lang=en",
       "origin": "Eurostat / sts_cobp_q",
@@ -4344,15 +4344,15 @@
     "JPY_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/JPNRGDPPRI",
       "origin": "Cabinet Office tramite FRED"
     },
     "AUD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-Q2",
-      "days_since_period_end": 168,
+      "last_observation": "2026-Q3",
+      "days_since_period_end": 77,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/PRMNTO01AUQ657S",
       "origin": "OECD tramite FRED"
@@ -4360,7 +4360,7 @@
     "NZD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 168,
+      "days_since_period_end": 169,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/PRMNTO01NZQ657S",
       "origin": "OECD tramite FRED"
@@ -4368,7 +4368,7 @@
     "NZD_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 15,
+      "days_since_period_end": 16,
       "history_observations": 2,
       "history_quality": "ROUNDED_RELEASE_SUMMARIES_NOT_SINGLE_VINTAGE",
       "proxy": true,
@@ -4380,7 +4380,7 @@
     "NZD_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 2,
       "source_page": "https://tradingeconomics.com/new-zealand/private-sector-credit",
       "origin": "RBNZ / Trading Economics",
@@ -4390,7 +4390,7 @@
     "CAD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1610001301",
       "origin": "Statistics Canada / 16-10-0013-01",
@@ -4399,19 +4399,19 @@
     "GBP_jobs": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 76,
+      "days_since_period_end": 77,
       "history_observations": 12
     },
     "GBP_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 45,
+      "days_since_period_end": 46,
       "history_observations": 36
     },
     "CAD_jobs": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 15,
+      "days_since_period_end": 16,
       "history_observations": 36,
       "coordinate": "1.7.1.1.1.1.0.0.0.0"
     }
@@ -4428,19 +4428,19 @@
         "frequency": "M",
         "unit": "% a/a",
         "dates": [
-          "2026-08",
-          "2026-09"
+          "2026-09",
+          "2026-10"
         ],
         "values": [
-          3.8,
-          3.6
+          3.7,
+          3.3
         ],
         "category": "Semaforo supplementare",
         "source_file": "ONS / KAC3",
         "source_page": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kac3/lms",
         "source_series_id": "KAC3",
         "metric_kind": "points",
-        "observation_as_of": "2026-09",
+        "observation_as_of": "2026-10",
         "diffusion_threshold": null,
         "up_good": true,
         "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -4448,7 +4448,6 @@
           "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
           "frequency": "M",
           "dates": [
-            "2023-10",
             "2023-11",
             "2023-12",
             "2024-01",
@@ -4483,10 +4482,10 @@
             "2026-06",
             "2026-07",
             "2026-08",
-            "2026-09"
+            "2026-09",
+            "2026-10"
           ],
           "values": [
-            7.1,
             6.6,
             5.8,
             5.8,
@@ -4521,7 +4520,8 @@
             4.2,
             3.9,
             3.8,
-            3.6
+            3.7,
+            3.3
           ],
           "observations": 36,
           "max_observations": 36,
@@ -4646,19 +4646,19 @@
         "frequency": "Q",
         "unit": "% a/a",
         "dates": [
-          "2026-Q1",
-          "2026-Q2"
+          "2026-Q2",
+          "2026-Q3"
         ],
         "values": [
-          4.58083832335252,
-          4.99854693402999
+          4.99854693402999,
+          5.3540081919
         ],
         "category": "Semaforo supplementare",
         "source_file": "OECD tramite FRED / LCEAMN01JPQ659S",
         "source_page": "https://fred.stlouisfed.org/series/LCEAMN01JPQ659S",
         "source_series_id": "LCEAMN01JPQ659S",
         "metric_kind": "points",
-        "observation_as_of": "2026-Q2",
+        "observation_as_of": "2026-Q3",
         "diffusion_threshold": null,
         "up_good": true,
         "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -4666,7 +4666,6 @@
           "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
           "frequency": "Q",
           "dates": [
-            "2023-Q3",
             "2023-Q4",
             "2024-Q1",
             "2024-Q2",
@@ -4677,10 +4676,10 @@
             "2025-Q3",
             "2025-Q4",
             "2026-Q1",
-            "2026-Q2"
+            "2026-Q2",
+            "2026-Q3"
           ],
           "values": [
-            2.11606284065442,
             1.78913738019271,
             1.52332592827691,
             2.27769110764573,
@@ -4691,7 +4690,8 @@
             3.85900941962845,
             4.0687160940325,
             4.58083832335252,
-            4.99854693402999
+            4.99854693402999,
+            5.3540081919
           ],
           "observations": 12,
           "max_observations": 12,
@@ -4793,28 +4793,28 @@
     "audit": {
       "GBP": {
         "status": "READY_DESCRIPTIVE_REVISED",
-        "last_observation": "2026-09",
-        "days_since_period_end": 76,
+        "last_observation": "2026-10",
+        "days_since_period_end": 46,
         "history_observations": 36
       },
       "CAD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-11",
-        "days_since_period_end": 15,
+        "days_since_period_end": 16,
         "history_observations": 36,
         "coordinate": "1.2.1.1.1.1.0.0.0.0"
       },
       "JPY": {
         "status": "READY_DESCRIPTIVE_REVISED",
-        "last_observation": "2026-Q2",
-        "days_since_period_end": 168,
+        "last_observation": "2026-Q3",
+        "days_since_period_end": 77,
         "history_observations": 12,
         "proxy_scope": "manufacturing hourly earnings only"
       },
       "NZD": {
         "status": "READY_MANUAL_VERIFIED_NOT_AUTOMATIC",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 76,
+        "days_since_period_end": 77,
         "history_observations": 12,
         "automatic_fetch": "FAILED"
       },
@@ -4854,7 +4854,7 @@
         ],
         "values": [
           5.83675526074352,
-          1.9555948033
+          2.059269673
         ],
         "category": "Semaforo supplementare",
         "source_file": "OECD tramite FRED / NAEXKP06USQ659S",
@@ -4894,7 +4894,7 @@
             1.29817627463062,
             4.00438293274852,
             5.83675526074352,
-            1.9555948033
+            2.059269673
           ],
           "observations": 12,
           "max_observations": 12,
@@ -4975,8 +4975,8 @@
           "2026-Q3"
         ],
         "values": [
-          2.2804798376,
-          3.6759576797
+          2.4148647975,
+          3.4274020934
         ],
         "category": "Semaforo supplementare",
         "source_file": "OECD tramite FRED / NAEXKP06JPQ659S",
@@ -5005,18 +5005,18 @@
             "2026-Q3"
           ],
           "values": [
-            4.3055685699,
-            2.3287991267,
-            1.7755743863,
-            2.7988025969,
-            1.8226075588,
-            4.2496826318,
-            5.256715131,
-            1.1566131974,
-            0.1304638789,
-            2.5081323146,
-            2.2804798376,
-            3.6759576797
+            4.282485155,
+            2.2715700854,
+            1.8692728666,
+            2.8018393127,
+            1.797225554,
+            4.1836437933,
+            5.4242211272,
+            1.1961207717,
+            0.1543459076,
+            2.5190387512,
+            2.4148647975,
+            3.4274020934
           ],
           "observations": 12,
           "max_observations": 12,
@@ -5032,19 +5032,19 @@
         "frequency": "Q",
         "unit": "% a/a reale",
         "dates": [
-          "2026-Q1",
-          "2026-Q2"
+          "2026-Q2",
+          "2026-Q3"
         ],
         "values": [
-          -7.55448427320686,
-          4.48508327692858
+          3.5891674956,
+          6.6290659721
         ],
         "category": "Semaforo supplementare",
         "source_file": "OECD tramite FRED / NAEXKP06CHQ659S",
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06CHQ659S",
         "source_series_id": "NAEXKP06CHQ659S",
         "metric_kind": "points",
-        "observation_as_of": "2026-Q2",
+        "observation_as_of": "2026-Q3",
         "diffusion_threshold": null,
         "up_good": true,
         "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -5052,7 +5052,6 @@
           "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
           "frequency": "Q",
           "dates": [
-            "2023-Q3",
             "2023-Q4",
             "2024-Q1",
             "2024-Q2",
@@ -5063,21 +5062,22 @@
             "2025-Q3",
             "2025-Q4",
             "2026-Q1",
-            "2026-Q2"
+            "2026-Q2",
+            "2026-Q3"
           ],
           "values": [
-            -8.69820050461573,
-            -7.66199038449586,
-            1.0315577433792,
-            0.608717383449342,
-            0.111742350252686,
-            5.13253177873529,
-            12.1116079116157,
-            1.63170142997779,
-            8.09443541076988,
-            2.21423352206245,
-            -7.55448427320686,
-            4.48508327692858
+            -7.6988690464,
+            0.9910255814,
+            0.6998966269,
+            0.1226827508,
+            5.0930302341,
+            12.0996806876,
+            1.6940886017,
+            8.0538261412,
+            2.2090728465,
+            -7.3018088537,
+            3.5891674956,
+            6.6290659721
           ],
           "observations": 12,
           "max_observations": 12,
@@ -5093,19 +5093,19 @@
         "frequency": "Q",
         "unit": "% a/a reale",
         "dates": [
-          "2026-Q1",
-          "2026-Q2"
+          "2026-Q2",
+          "2026-Q3"
         ],
         "values": [
-          -3.65549859897216,
-          6.67809570760058
+          6.241166623,
+          4.4654374592
         ],
         "category": "Semaforo supplementare",
         "source_file": "OECD tramite FRED / NAEXKP06CAQ659S",
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06CAQ659S",
         "source_series_id": "NAEXKP06CAQ659S",
         "metric_kind": "points",
-        "observation_as_of": "2026-Q2",
+        "observation_as_of": "2026-Q3",
         "diffusion_threshold": null,
         "up_good": true,
         "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -5113,7 +5113,6 @@
           "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
           "frequency": "Q",
           "dates": [
-            "2023-Q3",
             "2023-Q4",
             "2024-Q1",
             "2024-Q2",
@@ -5124,21 +5123,22 @@
             "2025-Q3",
             "2025-Q4",
             "2026-Q1",
-            "2026-Q2"
+            "2026-Q2",
+            "2026-Q3"
           ],
           "values": [
-            4.62382004531334,
-            6.03017336537535,
-            1.83026433530609,
-            0.328612490761548,
-            0.329676972990689,
-            1.25987844162245,
-            2.93400717400332,
-            -3.45878191305202,
-            -2.32988180536298,
-            -2.91588794838766,
-            -3.65549859897216,
-            6.67809570760058
+            6.0885289746,
+            1.6294035819,
+            -0.2477599874,
+            0.6283792482,
+            1.167463709,
+            4.2796089771,
+            -3.2547773008,
+            -2.8925366531,
+            -2.4811860641,
+            -4.3762546381,
+            6.241166623,
+            4.4654374592
           ],
           "observations": 12,
           "max_observations": 12,
@@ -5154,19 +5154,19 @@
         "frequency": "Q",
         "unit": "% a/a reale",
         "dates": [
-          "2026-Q1",
-          "2026-Q2"
+          "2026-Q2",
+          "2026-Q3"
         ],
         "values": [
-          3.46132329144526,
-          2.91444167556658
+          1.6567702097,
+          0.8314154547
         ],
         "category": "Semaforo supplementare",
         "source_file": "OECD tramite FRED / NAEXKP06AUQ659S",
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06AUQ659S",
         "source_series_id": "NAEXKP06AUQ659S",
         "metric_kind": "points",
-        "observation_as_of": "2026-Q2",
+        "observation_as_of": "2026-Q3",
         "diffusion_threshold": null,
         "up_good": true,
         "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -5174,7 +5174,6 @@
           "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
           "frequency": "Q",
           "dates": [
-            "2023-Q3",
             "2023-Q4",
             "2024-Q1",
             "2024-Q2",
@@ -5185,21 +5184,22 @@
             "2025-Q3",
             "2025-Q4",
             "2026-Q1",
-            "2026-Q2"
+            "2026-Q2",
+            "2026-Q3"
           ],
           "values": [
-            8.11052274624415,
-            3.46684468179839,
-            3.78958642075331,
-            0.041315284223753,
-            -0.235853324567037,
-            1.59822542290595,
-            -0.268172110101705,
-            2.35885725391196,
-            3.36961122196022,
-            5.15047416295771,
-            3.46132329144526,
-            2.91444167556658
+            3.4077355597,
+            3.6755272746,
+            0.0786978627,
+            -0.27531089,
+            1.5875128332,
+            -0.2017002215,
+            2.6867292426,
+            3.4374883153,
+            5.0324705706,
+            3.3050216987,
+            1.6567702097,
+            0.8314154547
           ],
           "observations": 12,
           "max_observations": 12,
@@ -5334,56 +5334,56 @@
       "USD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 76,
+        "days_since_period_end": 77,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06USQ659S"
       },
       "GBP": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 76,
+        "days_since_period_end": 77,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06GBQ659S"
       },
       "JPY": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 76,
+        "days_since_period_end": 77,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06JPQ659S"
       },
       "CHF": {
         "status": "READY_DESCRIPTIVE_REVISED",
-        "last_observation": "2026-Q2",
-        "days_since_period_end": 168,
+        "last_observation": "2026-Q3",
+        "days_since_period_end": 77,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06CHQ659S"
       },
       "CAD": {
         "status": "READY_DESCRIPTIVE_REVISED",
-        "last_observation": "2026-Q2",
-        "days_since_period_end": 168,
+        "last_observation": "2026-Q3",
+        "days_since_period_end": 77,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06CAQ659S"
       },
       "AUD": {
         "status": "READY_DESCRIPTIVE_REVISED",
-        "last_observation": "2026-Q2",
-        "days_since_period_end": 168,
+        "last_observation": "2026-Q3",
+        "days_since_period_end": 77,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06AUQ659S"
       },
       "NZD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q2",
-        "days_since_period_end": 168,
+        "days_since_period_end": 169,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06NZQ659S"
       },
       "EUR": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 76,
+        "days_since_period_end": 77,
         "history_observations": 12,
         "source_page": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en"
       }
@@ -6319,7 +6319,7 @@
       "USD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-11",
-        "days_since_period_end": 15,
+        "days_since_period_end": 16,
         "history_observations": 13,
         "latest_index_period": "2026-11",
         "latest_yoy_period": "2026-11",
@@ -6328,27 +6328,27 @@
       "GBP": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-10",
-        "days_since_period_end": 45,
+        "days_since_period_end": 46,
         "history_observations": 36
       },
       "EUR": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-11",
-        "days_since_period_end": 15,
+        "days_since_period_end": 16,
         "history_observations": 36
       },
       "CAD": {
         "STATCAN_18100256_MEDIAN_YOY": {
           "status": "READY_DESCRIPTIVE_REVISED",
           "last_observation": "2026-11",
-          "days_since_period_end": 15,
+          "days_since_period_end": 16,
           "history_observations": 36,
           "vector": "v108785714"
         },
         "STATCAN_18100256_TRIM_YOY": {
           "status": "READY_DESCRIPTIVE_REVISED",
           "last_observation": "2026-11",
-          "days_since_period_end": 15,
+          "days_since_period_end": 16,
           "history_observations": 36,
           "vector": "v108785715"
         }
@@ -6356,25 +6356,25 @@
       "JPY": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-10",
-        "days_since_period_end": 45,
+        "days_since_period_end": 46,
         "history_observations": 36
       },
       "AUD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-10",
-        "days_since_period_end": 45,
+        "days_since_period_end": 46,
         "history_observations": 20
       },
       "CHF": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-10",
-        "days_since_period_end": 45,
+        "days_since_period_end": 46,
         "history_observations": 36
       },
       "NZD": {
         "status": "READY_MANUAL_VERIFIED_NOT_AUTOMATIC",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 76,
+        "days_since_period_end": 77,
         "history_observations": 5,
         "automatic_fetch": "FAILED",
         "reason": "HTTP Error 403: Forbidden",
