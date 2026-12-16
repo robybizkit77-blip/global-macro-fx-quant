@@ -120,7 +120,7 @@
    82699.0,
    82748.0,
    81613.0,
-   76605.0
+   76263.0
   ],
   "latest_observation": "2026-12-15",
   "preliminary_may_be_revised": true,
