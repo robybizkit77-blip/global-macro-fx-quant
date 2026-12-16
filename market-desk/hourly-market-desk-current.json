@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-16T06:37:41.457217Z",
-  "edition_time_rome": "2026-12-16 07:37",
-  "material_digest": "a6eae8d66c26f92649bd008e9bc175604b619400984f9644c01643ffa90fc25e",
+  "generated_at_utc": "2026-12-16T07:42:07.920052Z",
+  "edition_time_rome": "2026-12-16 08:42",
+  "material_digest": "7edfefd0bd0ba05035006f1700d71d2f1f55fe3353b41d4841381635d64796d7",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno.",
+  "lead": "Il 15 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
-      "analysis": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "analysis": "Il 15 dicembre il dollaro ha guadagnato contro euro e yen. Il 18 dicembre alle 00:30 italiane escono i prezzi al consumo in Giappone. Per lo yen conta se il dato sposta le attese sui tassi della BoJ.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-14",
-      "event_date": "2026-12-14",
+      "published_date": "2026-12-15",
+      "event_date": "2026-12-15",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 14 dicembre, EUR/USD ha segnato −0,61% e USD/JPY +0,41%."
+      "evidence": "Al fixing BCE del 15 dicembre, EUR/USD ha segnato −0,20% e USD/JPY +0,11%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi in Canada",
@@ -84,8 +84,8 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno.",
-  "fx_implications": "Il 16 dicembre alle 08:00 italiane è in programma Consumer price inflation, UK (GBP). Da verificare la risposta dei tassi e di GBP.",
+  "desk_judgment": "Il 15 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno.",
+  "fx_implications": "Il 18 dicembre alle 00:30 italiane escono i prezzi al consumo in Giappone. Per lo yen conta se il dato sposta le attese sui tassi della BoJ.",
   "what_changed": "Nei proxy futures del 16 dicembre l’oro scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-15",
-      "rss_checked_at_utc": "2026-12-16T06:37:41.457217Z",
+      "rss_checked_at_utc": "2026-12-16T07:42:07.920052Z",
       "commodities": "2026-12-16"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-16T06:37:41.457217Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "a6eae8d66c26f92649bd008e9bc175604b619400984f9644c01643ffa90fc25e"
+    },
     {
       "generated_at_utc": "2026-12-16T03:13:39.906780Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-11T21:00:15.294783Z",
       "headline": "Dollaro misto",
       "material_digest": "4b387f042cea03dad5b07369d3f58cd03eefc3b70a2bae207a045c601f74201c"
-    },
-    {
-      "generated_at_utc": "2026-12-11T16:15:13.376219Z",
-      "headline": "Volatilità in rialzo, dollaro misto",
-      "material_digest": "10adcb70ccae3b2510a33379c827c8547e9e9ce0da0539b97124b5388cb46bba"
     }
   ]
 }
