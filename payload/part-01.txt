@@ -543,7 +543,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         100.845,
@@ -625,28 +626,29 @@ window.__GMFQ_DATA.MACRO_SERIES={
         101.1593,
         101.6393,
         101.7781,
-        101.9827,
-        102.2082,
-        102.0644,
-        102.6785,
-        102.2421
+        101.9524,
+        102.2517,
+        102.236,
+        102.8173,
+        102.4152,
+        102.2902
       ],
       "unit": "Index 2022=100",
       "frequency": "M",
       "source_file": "US_INDPRO_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 102.2421,
+      "last_date": "2026-11-01",
+      "last_value": 102.2902,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "INDPRO",
         "source_url": "https://fred.stlouisfed.org/series/INDPRO",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2019-11-01",
-        "source_csv_sha256": "51980cb09414aeb7ac855e97b909dcc5f1958a8711d661152e24df826d9e77c5",
-        "source_metadata_sha256": "9cc86f12964b212a00298d77d765952892d8b0dd54ab93f3149240ec6d794554",
+        "source_csv_sha256": "7cb9097e80c9aa759c2975aed1569e1125c0a5f393c81a6d354085e4b4a99b51",
+        "source_metadata_sha256": "875b19cb87d6a3317da68e0022179ef95c37fbb4ee27b0d65df2585731498b7f",
         "source_units_verified": "index 2022=100 , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-16T17:30:34.049193+00:00"
       }
     },
     {
@@ -1134,7 +1136,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         198675.0,
@@ -1209,7 +1212,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         216743.0,
         216649.0,
         216075.0,
-        217020.0,
+        216791.0,
         216625.0,
         214907.0,
         216197.0,
@@ -1219,25 +1222,26 @@ window.__GMFQ_DATA.MACRO_SERIES={
         220375.0,
         219317.0,
         221620.0,
-        222016.0,
-        221711.0
+        221992.0,
+        221851.0,
+        222048.0
       ],
       "unit": "Millions of 1982-84 CPI Adjusted Dollars",
       "frequency": "M",
       "source_file": "US_RRSFS_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 221711.0,
+      "last_date": "2026-11-01",
+      "last_value": 222048.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "RRSFS",
         "source_url": "https://fred.stlouisfed.org/series/RRSFS",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRSFS&cosd=2019-10-01",
-        "source_csv_sha256": "135657d277ea7555a625356ec77b6bf1ab0d79b23665f83ed0321b2c94a061e8",
-        "source_metadata_sha256": "9a2e73edbf9cad7c78cda2ef99db333140187f0d9b77f94f9a0123cfd93456fc",
+        "source_csv_sha256": "11e13a004d0c17d829ea5dfda552d0fe4e2273a5ac4373b00dd9be8066ac6d57",
+        "source_metadata_sha256": "81a55540c8bf86c44fdc107bc6487bf8051d36d86b284d0007e911d7702e900a",
         "source_units_verified": "millions of 1982-84 cpi adjusted dollars , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T10:00:13.150485+00:00",
+        "runner_first_seen_utc": "2026-12-16T17:30:34.049193+00:00",
         "official_missing_periods": [
           "2025-10"
         ],
@@ -5767,7 +5771,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-13",
         "2026-11-20",
         "2026-11-27",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ],
       "values": [
         -0.494,
@@ -5779,14 +5784,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         -0.395,
         -0.385,
         -0.385,
-        -0.392,
+        -0.391,
         -0.405,
         -0.422,
         -0.439,
         -0.454,
         -0.466,
         -0.476,
-        -0.484,
+        -0.483,
         -0.49,
         -0.496,
         -0.503,
@@ -5831,7 +5836,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         -0.465,
         -0.474,
         -0.485,
-        -0.496,
+        -0.495,
         -0.503,
         -0.507,
         -0.508,
@@ -5851,35 +5856,36 @@ window.__GMFQ_DATA.MACRO_SERIES={
         -0.545,
         -0.543,
         -0.538,
-        -0.53,
-        -0.52,
+        -0.531,
+        -0.521,
         -0.508,
         -0.495,
-        -0.484,
-        -0.472,
-        -0.461,
-        -0.45,
-        -0.441,
-        -0.434,
+        -0.483,
+        -0.471,
+        -0.459,
+        -0.449,
+        -0.439,
+        -0.433,
         -0.427,
-        -0.423,
-        -0.422
+        -0.426,
+        -0.429,
+        -0.433
       ],
       "unit": "Index",
       "frequency": "W",
       "source_file": "US_NFCI_history.csv",
-      "last_date": "2026-12-04",
-      "last_value": -0.422,
+      "last_date": "2026-12-11",
+      "last_value": -0.433,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "NFCI",
         "source_url": "https://fred.stlouisfed.org/series/NFCI",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2025-02-21",
-        "source_csv_sha256": "6cca133c25769dc631c16faae78c3f6ec2dd7a5c2de5253d1fecd4a18a8c64b2",
-        "source_metadata_sha256": "caf5253f930a9f88e98e8fd32c50a6f1cc9582915a1c855df439e391112980db",
+        "source_csv_sha256": "c10dd9b075de5f40f412755ebcabdc43dbd78eeab58e52b74d63269ceabe4a2c",
+        "source_metadata_sha256": "8e07d1e3cc7fd7359c4aa2f685798e9dc7abc93e02ae84f3f211e897af0f8c88",
         "source_units_verified": "index , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-09T21:14:38.052424+00:00",
+        "runner_first_seen_utc": "2026-12-16T17:30:54.917604+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -11718,7 +11724,9 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-08 00:00:00+00:00",
         "2026-12-09 00:00:00+00:00",
         "2026-12-10 00:00:00+00:00",
-        "2026-12-11 00:00:00+00:00"
+        "2026-12-11 00:00:00+00:00",
+        "2026-12-14 00:00:00+00:00",
+        "2026-12-15 00:00:00+00:00"
       ],
       "values": [
         0.006625715198128509,
@@ -11851,49 +11859,51 @@ window.__GMFQ_DATA.MACRO_SERIES={
         0.027641258495130223,
         0.02893804926194414,
         0.038134181212531044,
-        0.042512027745434944,
-        0.03943040839411172,
-        0.03433877968896478,
-        0.03470026166417658,
-        0.03274869638485017,
-        0.030527281166578074,
-        0.031232009531700484,
-        0.02720330946751408,
-        0.025525971962543074,
-        0.023383173937263982,
-        0.015761361325273306,
-        0.016461134943108156
+        0.04245272269503226,
+        0.03943471077517306,
+        0.03434411018856227,
+        0.034704862342786594,
+        0.03275226610239816,
+        0.030530102434981946,
+        0.031232657740535106,
+        0.0272054998432763,
+        0.025527955822987686,
+        0.023384918101859574,
+        0.015763040841257042,
+        0.0164626791087391,
+        0.013937142170584917,
+        0.012727638154372703
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_CISS_history.csv",
-      "last_date": "2026-12-11 00:00:00+00:00",
-      "last_value": 0.016461134943108156,
+      "last_date": "2026-12-15 00:00:00+00:00",
+      "last_value": 0.012727638154372703,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&startPeriod=2026-05-28",
         "source_series_id": "CISS.D.U2.Z0Z.4F.EC.SS_CIN.IDX",
-        "source_csv_sha256": "e06179711c8f7d074e82792cb3b3fb472150a2754755a1b0dae4edbc433dbd15",
-        "historical_overlap_exact": 140,
+        "source_csv_sha256": "f87178d44f24e4d84f90ca133b9cb2452e09070bcfb45d5fb7a0c6b816b3a4a7",
+        "historical_overlap_exact": 131,
         "historical_overlap_audit": {
           "count": 142,
-          "exact": 140,
+          "exact": 131,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 0.00020942950797339654,
+          "max_scaled_error": 5.930505040268458e-05,
           "alternative_overlap_count": 0,
           "variant_proof": "POST_LEGACY_TERMINATION_TIGHT_REVISED_OVERLAP",
           "legacy_last_observation": "2025-05-02",
           "legacy_observations": 70,
           "legacy_source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CI.IDX?format=csvdata&startPeriod=2024-01-01",
           "legacy_csv_sha256": "1c2600840461db368e985ff00cb3a27283c2b9664714cec54c67d67d2a5b6743",
-          "same_day_correlation": 0.9999983795992566,
+          "same_day_correlation": 0.9999998692370883,
           "significant_changes": 106,
           "direction_matches": 106
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-15T17:40:12.854568+00:00"
+        "runner_first_seen_utc": "2026-12-16T17:31:30.227143+00:00"
       }
     },
     {
@@ -12042,7 +12052,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-10 00:00:00+00:00",
         "2026-12-11 00:00:00+00:00",
         "2026-12-14 00:00:00+00:00",
-        "2026-12-15 00:00:00+00:00"
+        "2026-12-15 00:00:00+00:00",
+        "2026-12-16 00:00:00+00:00"
       ],
       "values": [
         129.3875,
@@ -12186,29 +12197,30 @@ window.__GMFQ_DATA.MACRO_SERIES={
         125.2193,
         125.0791,
         124.7025,
-        124.6805
+        124.676,
+        124.5935
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_EER40_NOMINAL_history.csv",
-      "last_date": "2026-12-15 00:00:00+00:00",
-      "last_value": 124.6805,
+      "last_date": "2026-12-16 00:00:00+00:00",
+      "last_value": 124.5935,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.E03.EUR.EN00.A?format=csvdata&startPeriod=2026-06-01",
         "source_series_id": "EXR.D.E03.EUR.EN00.A",
-        "source_csv_sha256": "586d47cecea8226ea46341d7fb1d4dbd6fd7fe1c696d31db9f25f5ceda43dc42",
-        "historical_overlap_exact": 140,
+        "source_csv_sha256": "5bc3c465a71a35934300468e7ec327e274a5a291226555a440d411f4789edb39",
+        "historical_overlap_exact": 141,
         "historical_overlap_audit": {
-          "count": 141,
-          "exact": 140,
+          "count": 142,
+          "exact": 141,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 2.4057835035426073e-05
+          "max_scaled_error": 3.6092251795533906e-05
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-15T17:40:12.854568+00:00"
+        "runner_first_seen_utc": "2026-12-16T17:31:30.227143+00:00"
       }
     },
     {
@@ -12530,7 +12542,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-15"
       ],
       "values": [
         2.7626046351,
@@ -12847,13 +12860,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.2558559336,
         3.2292059518,
         3.2006675018,
-        3.1660627265
+        3.1660627265,
+        3.1588528374
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_10Y_history.csv",
-      "last_date": "2026-12-11",
-      "last_value": 3.1660627265,
+      "last_date": "2026-12-15",
+      "last_value": 3.1588528374,
       "approved_ecb_macro_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -13047,7 +13061,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "source": "ECB AAA Svensson spot curve",
         "source_section": "NATIVE_RATES_DATA",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
-        "source_as_of": "2026-12-11",
+        "source_as_of": "2026-12-15",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -13371,7 +13385,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-15"
       ],
       "values": [
         1.9778896988,
@@ -13688,13 +13703,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.0037438671,
         2.986576681,
         2.9745528965,
-        2.9226865945
+        2.9226865945,
+        2.9213974054
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_2Y_history.csv",
-      "last_date": "2026-12-11",
-      "last_value": 2.9226865945,
+      "last_date": "2026-12-15",
+      "last_value": 2.9213974054,
       "approved_ecb_macro_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -13888,7 +13904,7 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "source": "ECB AAA Svensson spot curve",
         "source_section": "NATIVE_RATES_DATA",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
-        "source_as_of": "2026-12-11",
+        "source_as_of": "2026-12-15",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -14140,7 +14156,9 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
       ],
       "values": [
         3.5055081166,
@@ -14385,13 +14403,15 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.5481738693,
         3.5874555417,
         3.5687197106,
-        3.5702849649
+        3.5702849649,
+        3.548050615,
+        3.5662450325
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_30Y_history.csv",
-      "last_date": "2026-12-11",
-      "last_value": 3.5702849649,
+      "last_date": "2026-12-15",
+      "last_value": 3.5662450325,
       "approved_ecb_secondary_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -14569,8 +14589,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "ecb_secondary_history_bridge": {
         "source": "ECB AAA Svensson spot curve",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_30Y",
-        "source_csv_sha256": "d20d6bff3e2ff8f65541f6a450541d85e671a8f18954c779d4a309589efc0a7d",
-        "source_as_of": "2026-12-11",
+        "source_csv_sha256": "6f5bb94b6bb35e3e0fde6ad0185c80c41299c0551a934b68a06d252502262e78",
+        "source_as_of": "2026-12-15",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -14822,7 +14842,9 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
       ],
       "values": [
         2.4594262841,
@@ -15067,13 +15089,15 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.986773328,
         2.9826935741,
         2.9664641565,
-        2.9092991409
+        2.9092991409,
+        2.9134018158,
+        2.906384938
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_5Y_history.csv",
-      "last_date": "2026-12-11",
-      "last_value": 2.9092991409,
+      "last_date": "2026-12-15",
+      "last_value": 2.906384938,
       "approved_ecb_secondary_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -15251,8 +15275,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "ecb_secondary_history_bridge": {
         "source": "ECB AAA Svensson spot curve",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y",
-        "source_csv_sha256": "f04d816bdec6354d1f93f7d9745ed7300edef4b8716348f56b9388987f803925",
-        "source_as_of": "2026-12-11",
+        "source_csv_sha256": "9218faa511522c7574cbc276d4b56b00ceaca2ef9b3ed0e564e0f2b18e7a720e",
+        "source_as_of": "2026-12-15",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -19798,7 +19822,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-15"
       ],
       "values": [
         4.8604,
@@ -19927,20 +19952,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         5.132859116054889,
         5.106013421942555,
         5.094062250862587,
-        5.020008313512263
+        5.020008313512263,
+        4.975227767668642
       ],
       "unit": "",
       "frequency": "",
       "source_file": "GBP_RATES_2016_2026.csv",
-      "last_date": "2026-12-11",
-      "last_value": 5.020008313512263,
+      "last_date": "2026-12-15",
+      "last_value": 4.975227767668642,
       "native_rates_history_bridge": {
         "source": "Bank of England · UK nominal government zero-coupon spot curve ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-11",
-        "source_history_sha256": "114bf04f3d51b2ef9f8229ef3cfed0bc8b04d11f80dad01a4dc81ce9458e014a",
-        "verified_overlap": 126,
+        "source_as_of": "2026-12-15",
+        "source_history_sha256": "62491befd8dad48556015263f78d9e464f6133bf3d539de1c029b592ada5be32",
+        "verified_overlap": 127,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -20255,7 +20281,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-15"
       ],
       "values": [
         4.0905000000000005,
@@ -20384,20 +20411,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         4.65957063435354,
         4.667433998370281,
         4.663834645048328,
-        4.558257064295082
+        4.558257064295082,
+        4.493528248766204
       ],
       "unit": "",
       "frequency": "",
       "source_file": "GBP_RATES_2016_2026.csv",
-      "last_date": "2026-12-11",
-      "last_value": 4.558257064295082,
+      "last_date": "2026-12-15",
+      "last_value": 4.493528248766204,
       "native_rates_history_bridge": {
         "source": "Bank of England · UK nominal government zero-coupon spot curve ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-11",
-        "source_history_sha256": "a4b301676ac96deb3bf61a69dbe1cd5d7c28f2f7f3104c5eee8b3698e5fe481e",
-        "verified_overlap": 126,
+        "source_as_of": "2026-12-15",
+        "source_history_sha256": "454cfa5d161785ce50a52dff1f7f91e5784ecec199c70f8f756fdfb56b822ea0",
+        "verified_overlap": 127,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31322,7 +31350,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "values": [
         2.507,
@@ -31463,20 +31492,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.72,
         2.681,
         2.586,
-        2.591
+        2.591,
+        2.621
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-14",
-      "last_value": 2.591,
+      "last_date": "2026-12-15",
+      "last_value": 2.621,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-14",
-        "source_history_sha256": "eb317516604f9211837c37809727d3615a46b5624bac9ad211fe2f2ec820888b",
-        "verified_overlap": 138,
+        "source_as_of": "2026-12-15",
+        "source_history_sha256": "35b71c2a70049c407f5617502bd4544f7d0e2dfa855fbcd3f5f2a86a7a633817",
+        "verified_overlap": 139,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31625,7 +31655,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "values": [
         1.385,
@@ -31766,20 +31797,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1.837,
         1.823,
         1.796,
-        1.791
+        1.791,
+        1.817
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-14",
-      "last_value": 1.791,
+      "last_date": "2026-12-15",
+      "last_value": 1.817,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-14",
-        "source_history_sha256": "a4b1a3ed18269ac2a6ba455d92e39e3ed69650029d8c8a6d49788fac2b9af3de",
-        "verified_overlap": 138,
+        "source_as_of": "2026-12-15",
+        "source_history_sha256": "314bb55256ae0ceb30fa26c9e79b47236cb2dc56e01f22cdcbd71a8827dbe84f",
+        "verified_overlap": 139,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31940,7 +31972,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "values": [
         3.706,
@@ -32093,23 +32126,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.951,
         3.947,
         3.895,
-        3.883
+        3.883,
+        3.879
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-14",
-      "last_value": 3.883,
+      "last_date": "2026-12-15",
+      "last_value": 3.879,
       "mof_official_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate",
         "archive_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
         "current_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
         "archive_sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
-        "current_sha256": "ee7950ed0ffbe77d8200c411c1b178bb0a842552a29a2f5eb33284475e3e0925",
+        "current_sha256": "155bd9906428ed57a6bfb81d0d5ac69846156e901c75b706df3174182a3bbb9b",
         "archive_end": "2026-11-30",
         "current_start": "2026-12-01",
-        "native_cutoff": "2026-12-14",
-        "exact_overlap": 150,
+        "native_cutoff": "2026-12-15",
+        "exact_overlap": 151,
         "appended": 1,
         "first_release_PIT_certified": false,
         "no_interpolation": true
@@ -32270,7 +32304,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "values": [
         1.888,
@@ -32423,23 +32458,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.088,
         2.086,
         2.022,
-        2.025
+        2.025,
+        2.055
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-14",
-      "last_value": 2.025,
+      "last_date": "2026-12-15",
+      "last_value": 2.055,
       "mof_official_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate",
         "archive_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
         "current_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
         "archive_sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
-        "current_sha256": "ee7950ed0ffbe77d8200c411c1b178bb0a842552a29a2f5eb33284475e3e0925",
+        "current_sha256": "155bd9906428ed57a6bfb81d0d5ac69846156e901c75b706df3174182a3bbb9b",
         "archive_end": "2026-11-30",
         "current_start": "2026-12-01",
-        "native_cutoff": "2026-12-14",
-        "exact_overlap": 150,
+        "native_cutoff": "2026-12-15",
+        "exact_overlap": 151,
         "appended": 1,
         "first_release_PIT_certified": false,
         "no_interpolation": true
@@ -40679,7 +40715,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-15"
       ],
       "values": [
         3.47,
@@ -40807,20 +40844,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.75,
         3.71,
         3.59,
-        3.59
+        3.59,
+        3.56
       ],
       "unit": "",
       "frequency": "",
       "source_file": "CAD_RATES_2016_2026.csv",
-      "last_date": "2026-12-11",
-      "last_value": 3.59,
+      "last_date": "2026-12-15",
+      "last_value": 3.56,
       "native_rates_history_bridge": {
         "source": "Bank of Canada · benchmark Government of Canada bond yields ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-11",
-        "source_history_sha256": "0523ef89619e48c19878a8435f6370e7bb7af2e6f00708545dc7ecd03f9d6be5",
-        "verified_overlap": 125,
+        "source_as_of": "2026-12-15",
+        "source_history_sha256": "bdc858dd7cae98a5193994cee918678b942c8fc24c6018576df3c1e51353939f",
+        "verified_overlap": 126,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -40956,7 +40994,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-15"
       ],
       "values": [
         2.84,
@@ -41084,20 +41123,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.36,
         3.35,
         3.19,
-        3.15
+        3.15,
+        3.13
       ],
       "unit": "",
       "frequency": "",
       "source_file": "CAD_RATES_2016_2026.csv",
-      "last_date": "2026-12-11",
-      "last_value": 3.15,
+      "last_date": "2026-12-15",
+      "last_value": 3.13,
       "native_rates_history_bridge": {
         "source": "Bank of Canada · benchmark Government of Canada bond yields ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-11",
-        "source_history_sha256": "9232b2d2541001aecb023b41c3aa60811a129719c6cab1d593c9a9bc300bfbf9",
-        "verified_overlap": 125,
+        "source_as_of": "2026-12-15",
+        "source_history_sha256": "c2d2da9ea407a6ed729ddc8cb31a466611b503e7c03f4e4e5f09e8141096cd64",
+        "verified_overlap": 126,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
