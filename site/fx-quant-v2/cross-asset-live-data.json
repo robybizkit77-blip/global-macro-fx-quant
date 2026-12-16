@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_FXV2_CROSS_ASSET_SOURCE_OVERLAY_V1",
-  "status": "PARTIAL_SOURCE_SUCCESS",
+  "status": "SEVEN_STREAMS_VERIFIED",
   "collected_on": "2026-12-16",
   "attempted_sources": [
     "DJIA",
@@ -12,6 +12,7 @@
     "VIX"
   ],
   "verified_on_attempt": [
+    "DJIA",
     "SX5E",
     "SP500",
     "NASDAQCOM",
@@ -19,9 +20,7 @@
     "HY_OAS",
     "VIX"
   ],
-  "source_errors": {
-    "DJIA": "<urlopen error [Errno -2] Name or service not known>"
-  },
+  "source_errors": {},
   "streams": {
     "SP500": {
       "date": "2026-12-15",
@@ -860,16 +859,12 @@
       "no_core_or_backtest_effect": true
     },
     "IG_OAS": {
-      "date": "2026-12-14",
-      "previous_date": "2026-12-11",
-      "value": 1.01,
-      "previous": 0.99,
-      "change_1d_pct": 2.0202,
+      "date": "2026-12-15",
+      "previous_date": "2026-12-14",
+      "value": 1.03,
+      "previous": 1.01,
+      "change_1d_pct": 1.9802,
       "history": [
-        [
-          "2026-07-28",
-          0.81
-        ],
         [
           "2026-07-29",
           0.81
@@ -1265,6 +1260,10 @@
         [
           "2026-12-14",
           1.01
+        ],
+        [
+          "2026-12-15",
+          1.03
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -1273,21 +1272,17 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "HY_OAS": {
-      "date": "2026-12-14",
-      "previous_date": "2026-12-11",
-      "value": 3.85,
-      "previous": 3.8,
-      "change_1d_pct": 1.3158,
+      "date": "2026-12-15",
+      "previous_date": "2026-12-14",
+      "value": 3.91,
+      "previous": 3.85,
+      "change_1d_pct": 1.5584,
       "history": [
-        [
-          "2026-07-28",
-          2.84
-        ],
         [
           "2026-07-29",
           2.87
@@ -1683,6 +1678,10 @@
         [
           "2026-12-14",
           3.85
+        ],
+        [
+          "2026-12-15",
+          3.91
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -1691,7 +1690,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
