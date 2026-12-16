@@ -1899,19 +1899,19 @@
       "frequency": "M",
       "unit": "indice 2017=100",
       "dates": [
-        "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
-        102.6785,
-        102.2421
+        102.4152,
+        102.2902
       ],
       "category": "Semaforo supplementare",
       "source_file": "Federal Reserve via FRED",
       "source_page": "https://fred.stlouisfed.org/series/INDPRO",
       "source_series_id": "INDPRO",
       "metric_kind": "percent",
-      "observation_as_of": "2026-10",
+      "observation_as_of": "2026-11",
       "diffusion_threshold": null,
       "up_good": true,
       "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -1919,7 +1919,6 @@
         "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
         "frequency": "M",
         "dates": [
-          "2023-11",
           "2023-12",
           "2024-01",
           "2024-02",
@@ -1954,10 +1953,10 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "values": [
-          100.5026,
           100.2232,
           99.1395,
           99.9593,
@@ -1988,11 +1987,12 @@
           101.1593,
           101.6393,
           101.7781,
-          101.9827,
-          102.2082,
-          102.0644,
-          102.6785,
-          102.2421
+          101.9524,
+          102.2517,
+          102.236,
+          102.8173,
+          102.4152,
+          102.2902
         ],
         "observations": 36,
         "max_observations": 36,
@@ -3648,19 +3648,19 @@
       "frequency": "M",
       "unit": "migliaia abitazioni SAAR",
       "dates": [
-        "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
-        250.072,
-        244.558
+        243.442,
+        258.438
       ],
       "category": "Semaforo supplementare",
       "source_file": "CMHC / Statistics Canada 34-10-0158-01",
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410015801",
       "source_series_id": "STATCAN_34100158_STARTS_SAAR",
       "metric_kind": "percent",
-      "observation_as_of": "2026-10",
+      "observation_as_of": "2026-11",
       "diffusion_threshold": null,
       "up_good": true,
       "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -3668,7 +3668,6 @@
         "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
         "frequency": "M",
         "dates": [
-          "2023-11",
           "2023-12",
           "2024-01",
           "2024-02",
@@ -3703,10 +3702,10 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "values": [
-          207.569,
           253.86,
           228.574,
           263.539,
@@ -3739,9 +3738,10 @@
           254.477,
           239.838,
           246.452,
-          241.991,
-          250.072,
-          244.558
+          241.476,
+          249.652,
+          243.442,
+          258.438
         ],
         "observations": 36,
         "max_observations": 36,
@@ -4136,8 +4136,8 @@
     },
     "CAD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "last_observation": "2026-11",
+      "days_since_period_end": 16,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410015801",
       "origin": "CMHC / Statistics Canada 34-10-0158-01",
@@ -4217,8 +4217,8 @@
     },
     "USD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "last_observation": "2026-11",
+      "days_since_period_end": 16,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/INDPRO",
       "origin": "Federal Reserve via FRED"
@@ -5541,8 +5541,8 @@
         "frequency": "M",
         "unit": "% a/a",
         "dates": [
-          "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "values": [
           2.8,
@@ -5553,7 +5553,7 @@
         "source_page": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/dko8/mm23",
         "source_series_id": "DKO8",
         "metric_kind": "points",
-        "observation_as_of": "2026-10",
+        "observation_as_of": "2026-11",
         "diffusion_threshold": null,
         "up_good": true,
         "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -5561,7 +5561,6 @@
           "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
           "frequency": "M",
           "dates": [
-            "2023-11",
             "2023-12",
             "2024-01",
             "2024-02",
@@ -5596,10 +5595,10 @@
             "2026-07",
             "2026-08",
             "2026-09",
-            "2026-10"
+            "2026-10",
+            "2026-11"
           ],
           "values": [
-            5.1,
             5.1,
             5.1,
             4.5,
@@ -5633,6 +5632,7 @@
             2.6,
             2.6,
             2.6,
+            2.8,
             2.8,
             2.8
           ],
@@ -6327,8 +6327,8 @@
       },
       "GBP": {
         "status": "READY_DESCRIPTIVE_REVISED",
-        "last_observation": "2026-10",
-        "days_since_period_end": 46,
+        "last_observation": "2026-11",
+        "days_since_period_end": 16,
         "history_observations": 36
       },
       "EUR": {
