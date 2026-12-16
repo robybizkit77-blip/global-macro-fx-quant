@@ -3,7 +3,7 @@
   "basis_warning": "Bank-bill/FRA rates contain bank-credit and term/basis components. Do not treat these levels as OCR OIS and do not compute OCR policy deltas from them.",
   "confidence_grade": "B_FOR_DIRECTION_C_FOR_POLICY_LEVEL",
   "currency": "NZD",
-  "generated_at_utc": "2026-12-16T15:28:36.916195Z",
+  "generated_at_utc": "2026-12-16T16:00:22.067878Z",
   "governance": {
     "backtest_eligible_as_official_ois": false,
     "bias_effect": "NONE",
@@ -54,7 +54,7 @@
   "monthly_reference": {
     "as_of": "2026-12-15",
     "current_source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261215ZFT.htm",
-    "decoded_source_sha256": "9b00c2c76a92e9647c94773f738c39e68730b7d0115a86710f282d69d9bae071",
+    "decoded_source_sha256": "5c6477754f47b326e36f1c38d068886bea4660a48b8ce48e73de7dee4f8762da",
     "fx_engine_effect": "NONE",
     "horizons": {
       "12m": {
