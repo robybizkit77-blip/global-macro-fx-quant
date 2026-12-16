@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-16T09:55:31.951839Z",
-  "edition_time_rome": "2026-12-16 10:55",
-  "material_digest": "3c251d06d34fd460bc6344eadccea4f804c3f5ab8b1dea09a512193b59ffa8f8",
+  "generated_at_utc": "2026-12-16T10:35:55.469686Z",
+  "edition_time_rome": "2026-12-16 11:35",
+  "material_digest": "0483b8e7aaa02172cf2c873e286e95feb9da09e636b6cda0109900275d979016",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -47,8 +47,8 @@
       "evidence": "Alla chiusura del 15 dicembre, S&P 500 −1,30% e VIX +0,79 punti."
     },
     {
-      "headline": "L’oro scende",
-      "analysis": "Per capire se il movimento dell’oro dura, vale la pena seguire anche la direzione del dollaro.",
+      "headline": "L’oro scende, il petrolio sale",
+      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-16",
       "event_date": "2026-12-16",
@@ -57,7 +57,19 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −0,89% al 16 dicembre. WTI −1,66% al 15 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −1,52% al 16 dicembre. WTI +0,29% al 16 dicembre."
+    },
+    {
+      "headline": "Announcement of the publication of the Governor's interview transcript",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "NEWS",
+      "published_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
+      ],
+      "evidence": ""
     },
     {
       "headline": "Bank of Canada Media Interview – The Globe and Mail",
@@ -70,23 +82,11 @@
         "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "In-state refineries supply most of the transportation fuels consumed in Alaska",
-      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-09",
-      "event_date": "2026-12-09",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68605"
-      ],
-      "evidence": ""
     }
   ],
   "desk_judgment": "Il 15 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno.",
   "fx_implications": "Il 18 dicembre alle 00:30 italiane escono i prezzi al consumo in Giappone. Per lo yen conta se il dato sposta le attese sui tassi della BoJ.",
-  "what_changed": "Nei proxy futures del 16 dicembre l’oro scende.",
+  "what_changed": "Nei proxy futures del 16 dicembre l’oro scende e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -96,14 +96,14 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
+      "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-15",
-      "rss_checked_at_utc": "2026-12-16T09:55:31.951839Z",
+      "rss_checked_at_utc": "2026-12-16T10:35:55.469686Z",
       "commodities": "2026-12-16"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-16T09:55:31.951839Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "3c251d06d34fd460bc6344eadccea4f804c3f5ab8b1dea09a512193b59ffa8f8"
+    },
     {
       "generated_at_utc": "2026-12-16T07:42:07.920052Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-12T08:13:01.420960Z",
       "headline": "Dollaro misto",
       "material_digest": "2c62ece7d3df6892f635cb500719cfc89325a58737f1d0347eca5e76d5846099"
-    },
-    {
-      "generated_at_utc": "2026-12-11T23:27:51.060251Z",
-      "headline": "Dollaro misto",
-      "material_digest": "ee76af12efe7e502e3aac139b8409d78672e43e05ec68871024dd9ab39e40c9b"
     }
   ]
 }
