@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-16T17:13:40.057440Z",
-  "edition_time_rome": "2026-12-16 18:13",
-  "material_digest": "29f901dc0b7ffd5f10a64fbeb4bc0b50f203bfe4fa180dfdd65a190aa8dccbf5",
+  "generated_at_utc": "2026-12-16T21:48:06.749764Z",
+  "edition_time_rome": "2026-12-16 22:48",
+  "material_digest": "9bc6df694514af8fabe78ea82968e37fcbf5ef9e6aad2e8a462289b4578661bc",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -58,7 +58,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −1,52% al 16 dicembre. WTI +0,29% al 16 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −1,68% al 16 dicembre. WTI +0,29% al 16 dicembre."
     },
     {
       "headline": "Announcement of the publication of the Governor's interview transcript",
@@ -73,14 +73,14 @@
       "evidence": ""
     },
     {
-      "headline": "Bank of Canada Media Interview – The Globe and Mail",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "headline": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-15",
-      "event_date": "2026-12-15",
-      "market_area": "BANCHE CENTRALI",
+      "published_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "market_area": "ENERGIA",
       "sources": [
-        "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/"
+        "https://www.eia.gov/todayinenergy/detail.php?id=68605"
       ],
       "evidence": ""
     }
@@ -97,15 +97,15 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
       "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-16",
-      "rss_checked_at_utc": "2026-12-16T17:13:40.057440Z",
+      "rss_checked_at_utc": "2026-12-16T21:48:06.749764Z",
       "commodities": "2026-12-16"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-16T17:13:40.057440Z",
+      "headline": "Dollaro misto",
+      "material_digest": "29f901dc0b7ffd5f10a64fbeb4bc0b50f203bfe4fa180dfdd65a190aa8dccbf5"
+    },
     {
       "generated_at_utc": "2026-12-16T10:35:55.469686Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-12T11:55:17.427698Z",
       "headline": "Dollaro misto",
       "material_digest": "cd8ec91de0cb8071057aa72ce9da9fe821e5088c6e0309e0ec40a80ab6c1f64b"
-    },
-    {
-      "generated_at_utc": "2026-12-12T11:13:08.997040Z",
-      "headline": "Dollaro misto",
-      "material_digest": "cdd8a24374e24cc7fe33a1b38165de261e845e5fe8c4b609d19a0a8f1698707a"
     }
   ]
 }
