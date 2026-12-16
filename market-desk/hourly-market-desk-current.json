@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-16T21:49:43.674419Z",
-  "edition_time_rome": "2026-12-16 22:49",
-  "material_digest": "b0b6ced66f12b88b447a368af32b780e33f9256f7fc4e345946fff2622c62560",
+  "generated_at_utc": "2026-12-16T23:02:23.135109Z",
+  "edition_time_rome": "2026-12-17 00:02",
+  "material_digest": "d9e27be7013878d5838a8d7948934c06aaaafe3b7cad1c0aed5df0e7a2f1c147",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -75,7 +75,7 @@
     {
       "headline": "Bank of Canada Media Interview – The Globe and Mail",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-15",
       "event_date": "2026-12-15",
       "market_area": "BANCHE CENTRALI",
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-16",
-      "rss_checked_at_utc": "2026-12-16T21:49:43.674419Z",
+      "rss_checked_at_utc": "2026-12-16T23:02:23.135109Z",
       "commodities": "2026-12-16"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-16T21:49:43.674419Z",
+      "headline": "Dollaro misto",
+      "material_digest": "b0b6ced66f12b88b447a368af32b780e33f9256f7fc4e345946fff2622c62560"
+    },
     {
       "generated_at_utc": "2026-12-16T21:48:06.749764Z",
       "headline": "Dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-14T08:00:50.805308Z",
       "headline": "Dollaro misto",
       "material_digest": "ad3b360a0758d00a49bb469fccbf0e66c9f04ef437bc7b46232c8fd24012cbe4"
-    },
-    {
-      "generated_at_utc": "2026-12-12T19:52:39.340968Z",
-      "headline": "Dollaro misto",
-      "material_digest": "825d7ed944c558093af756ad0050f65792b74ca5a9df3b586425be0cc3c04883"
     }
   ]
 }
