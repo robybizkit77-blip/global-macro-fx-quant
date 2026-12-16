@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-16T00:29:16.085150Z",
-  "edition_time_rome": "2026-12-16 01:29",
-  "material_digest": "5f0e2c474590f2a0a76e73fbc64d2e264dd3521ac6dd680524609bc2b0c38a65",
+  "generated_at_utc": "2026-12-16T01:18:30.574614Z",
+  "edition_time_rome": "2026-12-16 02:18",
+  "material_digest": "d9391f4cda04d21b6aa8e484ac1d2f3f3a0d8658a4638905770ce752d8a5f959",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 14 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "lead": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -34,18 +34,16 @@
       "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
-      "headline": "Azioni in calo e credito più cauto",
-      "analysis": "Alla chiusura del 14 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Wall Street scende",
+      "analysis": "Alla chiusura del 15 dicembre, Wall Street ha perso terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-14",
-      "event_date": "2026-12-14",
+      "published_date": "2026-12-15",
+      "event_date": "2026-12-15",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
       ],
-      "evidence": "Alla chiusura del 14 dicembre, S&P 500 −1,15%, VIX +1,36 punti e spread high yield +5 pb."
+      "evidence": "Alla chiusura del 15 dicembre, S&P 500 −1,30%."
     },
     {
       "headline": "L’oro sale, il petrolio scende",
@@ -63,7 +61,7 @@
     {
       "headline": "Bank of Canada Media Interview – The Globe and Mail",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-15",
       "event_date": "2026-12-15",
       "market_area": "BANCHE CENTRALI",
@@ -85,15 +83,13 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 14 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "desk_judgment": "Il 14 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno.",
   "fx_implications": "Il 16 dicembre alle 08:00 italiane è in programma Consumer price inflation, UK (GBP). Da verificare la risposta dei tassi e di GBP.",
   "what_changed": "Nei proxy futures del 15 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
-      "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
@@ -105,7 +101,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-15",
-      "rss_checked_at_utc": "2026-12-16T00:29:16.085150Z",
+      "rss_checked_at_utc": "2026-12-16T01:18:30.574614Z",
       "commodities": "2026-12-15"
     },
     "no_paid_api": true,
@@ -113,6 +109,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-16T00:29:16.085150Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "5f0e2c474590f2a0a76e73fbc64d2e264dd3521ac6dd680524609bc2b0c38a65"
+    },
     {
       "generated_at_utc": "2026-12-15T19:45:47.267987Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +228,6 @@
       "generated_at_utc": "2026-12-11T11:40:01.137258Z",
       "headline": "Dollaro misto",
       "material_digest": "0a50dbd8bdc4d675d5397c583ce622f2e334055aaa047eef6f1accf9d178a9f5"
-    },
-    {
-      "generated_at_utc": "2026-12-11T08:04:55.729714Z",
-      "headline": "Dollaro misto",
-      "material_digest": "10e66f7825c2153e11bf3d746a6f06535fd49d50a2ecca1c90211ea1723f9900"
     }
   ]
 }
