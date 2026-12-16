@@ -1,7 +1,20 @@
 {
   "content_as_of": "2026-12-15",
-  "generated_at_utc": "2026-12-16T00:28:42.006153Z",
+  "generated_at_utc": "2026-12-16T02:18:12.622017Z",
   "items": [
+    {
+      "as_of": "2026-12-15",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 6893.46; confronto con chiusura 2026-12-14. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-14",
+      "source": "S&P Dow Jones Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "title": "S&P 500: -1.30% nella chiusura del 2026-12-15"
+    },
     {
       "as_of": "2026-12-15",
       "category": "FUTURES_IMPLIED_REPRICING",
@@ -76,19 +89,6 @@
       "reference_previous_date": "2026-12-11",
       "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-14",
       "title": "USD: governativo 2Y -2.0 pb, 10Y -2.0 pb"
-    },
-    {
-      "as_of": "2026-12-14",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 6984.58; confronto con chiusura 2026-12-11. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-11",
-      "source": "S&P Dow Jones Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "title": "S&P 500: -1.15% nella chiusura del 2026-12-14"
     },
     {
       "as_of": "2026-12-14",
@@ -195,7 +195,7 @@
       "title": "EUR: governativo 2Y -5.2 pb, 10Y -3.5 pb"
     }
   ],
-  "last_checked_at_utc": "2026-12-16T00:28:42.006153Z",
+  "last_checked_at_utc": "2026-12-16T02:18:12.622017Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
