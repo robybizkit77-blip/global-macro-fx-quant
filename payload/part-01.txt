@@ -14156,7 +14156,9 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
       ],
       "values": [
         3.5055081166,
@@ -14401,13 +14403,15 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.5481738693,
         3.5874555417,
         3.5687197106,
-        3.5702849649
+        3.5702849649,
+        3.548050615,
+        3.5662450325
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_30Y_history.csv",
-      "last_date": "2026-12-11",
-      "last_value": 3.5702849649,
+      "last_date": "2026-12-15",
+      "last_value": 3.5662450325,
       "approved_ecb_secondary_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -14585,8 +14589,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "ecb_secondary_history_bridge": {
         "source": "ECB AAA Svensson spot curve",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_30Y",
-        "source_csv_sha256": "d20d6bff3e2ff8f65541f6a450541d85e671a8f18954c779d4a309589efc0a7d",
-        "source_as_of": "2026-12-11",
+        "source_csv_sha256": "6f5bb94b6bb35e3e0fde6ad0185c80c41299c0551a934b68a06d252502262e78",
+        "source_as_of": "2026-12-15",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -14838,7 +14842,9 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
       ],
       "values": [
         2.4594262841,
@@ -15083,13 +15089,15 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.986773328,
         2.9826935741,
         2.9664641565,
-        2.9092991409
+        2.9092991409,
+        2.9134018158,
+        2.906384938
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_5Y_history.csv",
-      "last_date": "2026-12-11",
-      "last_value": 2.9092991409,
+      "last_date": "2026-12-15",
+      "last_value": 2.906384938,
       "approved_ecb_secondary_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -15267,8 +15275,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "ecb_secondary_history_bridge": {
         "source": "ECB AAA Svensson spot curve",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y",
-        "source_csv_sha256": "f04d816bdec6354d1f93f7d9745ed7300edef4b8716348f56b9388987f803925",
-        "source_as_of": "2026-12-11",
+        "source_csv_sha256": "9218faa511522c7574cbc276d4b56b00ceaca2ef9b3ed0e564e0f2b18e7a720e",
+        "source_as_of": "2026-12-15",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
