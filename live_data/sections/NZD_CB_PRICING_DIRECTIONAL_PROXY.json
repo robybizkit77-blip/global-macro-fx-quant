@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "basis_warning": "Bank-bill/FRA rates contain bank-credit and term/basis components. Do not treat these levels as OCR OIS and do not compute OCR policy deltas from them.",
   "confidence_grade": "B_FOR_DIRECTION_C_FOR_POLICY_LEVEL",
   "currency": "NZD",
-  "generated_at_utc": "2026-12-16T16:00:22.067878Z",
+  "generated_at_utc": "2026-12-16T18:46:40.515290Z",
   "governance": {
     "backtest_eligible_as_official_ois": false,
     "bias_effect": "NONE",
@@ -16,45 +16,45 @@
   },
   "horizons": {
     "12m": {
-      "change_1d_bp": -2.0,
-      "change_1w_bp": -2.0,
+      "change_1d_bp": null,
+      "change_1w_bp": -3.0,
       "expiration": "2027-12-15",
       "expiry_label": "Dec 2027",
       "implied_bank_bill_rate": 3.89,
       "mapping": "nearest listed expiry to trade_date+365d; no interpolation",
-      "settlement_change": 0.02,
+      "settlement_change": null,
       "settlement_price": 96.11,
-      "weekly_reference_trade_date": "2026-12-08"
+      "weekly_reference_trade_date": "2026-12-09"
     },
     "3m": {
       "change_1d_bp": null,
-      "change_1w_bp": 0.0,
+      "change_1w_bp": -1.0,
       "expiration": "2027-03-10",
       "expiry_label": "Mar 2027",
       "implied_bank_bill_rate": 3.55,
       "mapping": "nearest listed expiry to trade_date+90d; no interpolation",
       "settlement_change": null,
       "settlement_price": 96.45,
-      "weekly_reference_trade_date": "2026-12-08"
+      "weekly_reference_trade_date": "2026-12-09"
     },
     "6m": {
-      "change_1d_bp": -1.0,
-      "change_1w_bp": -1.0,
+      "change_1d_bp": null,
+      "change_1w_bp": -2.0,
       "expiration": "2027-06-16",
       "expiry_label": "Jun 2027",
       "implied_bank_bill_rate": 3.75,
       "mapping": "nearest listed expiry to trade_date+180d; no interpolation",
-      "settlement_change": 0.01,
+      "settlement_change": null,
       "settlement_price": 96.25,
-      "weekly_reference_trade_date": "2026-12-08"
+      "weekly_reference_trade_date": "2026-12-09"
     }
   },
   "instrument": "ASX New Zealand 90 Day Bank Accepted Bill Futures (BB)",
   "mapping_policy": "Directional market-rates proxy only; 3M/6M/12M use nearest listed expiry with no interpolation. 1W compares the same contract expiry only.",
   "monthly_reference": {
-    "as_of": "2026-12-15",
-    "current_source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261215ZFT.htm",
-    "decoded_source_sha256": "5c6477754f47b326e36f1c38d068886bea4660a48b8ce48e73de7dee4f8762da",
+    "as_of": "2026-12-16",
+    "current_source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261216ZFT.htm",
+    "decoded_source_sha256": "4522392530ab89bf69b9a539e071d386943bdfdc2511cb81f028aef1deca45e2",
     "fx_engine_effect": "NONE",
     "horizons": {
       "12m": {
@@ -79,25 +79,25 @@
       },
       "6m": {
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS",
-        "change_bp": -4.0,
+        "change_bp": -3.0,
         "contract": "Jun 2027",
         "current_implied_pct": 3.75,
         "current_price": 96.25,
         "expiration": "2027-06-16",
-        "reference_implied_pct": 3.79,
-        "reference_price": 96.21
+        "reference_implied_pct": 3.78,
+        "reference_price": 96.22
       }
     },
     "official_ois_created": false,
-    "reference_date": "2026-11-17",
-    "reference_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261117ZFT.htm",
+    "reference_date": "2026-11-18",
+    "reference_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261118ZFT.htm",
     "schema": "GMFQ_NZD_ASX_EXACT_20_WEEKDAY_REFERENCE_V1",
     "status": "REFERENCE_PARSED"
   },
   "schema": "GMFQ_NZD_CB_PRICING_DIRECTIONAL_PROXY_V1",
   "source": "ASX official NZ futures end-of-day total traded report",
   "source_quality": "OFFICIAL_EXCHANGE_DIRECTIONAL_PROXY",
-  "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261215ZFT.htm",
+  "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261216ZFT.htm",
   "status": "LIVE_DIRECTIONAL_PROXY_READY",
-  "weekly_reference_source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261208ZFT.htm"
+  "weekly_reference_source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261209ZFT.htm"
 }
