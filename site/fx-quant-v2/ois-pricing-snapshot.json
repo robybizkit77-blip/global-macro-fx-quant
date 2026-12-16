@@ -212,27 +212,27 @@
       "kind": "PROXY FUTURES",
       "quality": "PROXY DIREZIONALE",
       "source": "ASX official NZ futures end-of-day total traded report",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "horizons": {
         "3m": {
           "rate": 3.55,
-          "as_of": "2026-12-15",
+          "as_of": "2026-12-16",
           "change_1d_bp": null,
-          "change_1w_bp": 0.0,
+          "change_1w_bp": -1.0,
           "contract": "Mar 2027"
         },
         "6m": {
           "rate": 3.75,
-          "as_of": "2026-12-15",
-          "change_1d_bp": -1.0,
-          "change_1w_bp": -1.0,
+          "as_of": "2026-12-16",
+          "change_1d_bp": null,
+          "change_1w_bp": -2.0,
           "contract": "Jun 2027"
         },
         "12m": {
           "rate": 3.89,
-          "as_of": "2026-12-15",
-          "change_1d_bp": -2.0,
-          "change_1w_bp": -2.0,
+          "as_of": "2026-12-16",
+          "change_1d_bp": null,
+          "change_1w_bp": -3.0,
           "contract": "Dec 2027"
         }
       }
