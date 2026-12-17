@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_G8_SEMAPHORE_SUPPLEMENT_V1",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "source_count": 46,
   "series": [
     {
@@ -1790,19 +1790,19 @@
       "frequency": "M",
       "unit": "migliaia unità SA",
       "dates": [
-        "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
-        1398.0,
-        1297.0
+        1297.0,
+        1191.0
       ],
       "category": "Semaforo supplementare",
       "source_file": "US Census Bureau via FRED",
       "source_page": "https://fred.stlouisfed.org/series/PERMIT",
       "source_series_id": "PERMIT",
       "metric_kind": "percent",
-      "observation_as_of": "2026-10",
+      "observation_as_of": "2026-11",
       "diffusion_threshold": null,
       "up_good": true,
       "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
@@ -1810,7 +1810,6 @@
         "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
         "frequency": "M",
         "dates": [
-          "2023-11",
           "2023-12",
           "2024-01",
           "2024-02",
@@ -1845,10 +1844,10 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "values": [
-          1513.0,
           1501.0,
           1548.0,
           1570.0,
@@ -1883,7 +1882,8 @@
           1433.0,
           1403.0,
           1398.0,
-          1297.0
+          1297.0,
+          1191.0
         ],
         "observations": 36,
         "max_observations": 36,
@@ -4033,7 +4033,7 @@
     "CHF_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-09",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 36,
       "source_page": "https://data.snb.ch/en/topics/banken/cube/bakredinausbm",
       "origin": "Swiss National Bank / bakredinausbm"
@@ -4041,7 +4041,7 @@
     "JPY_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 36,
       "source_page": "https://www.stat-search.boj.or.jp/ssi/mtshtml/md13_m_1_en.html",
       "origin": "Bank of Japan / MD13'FAAPOBAL1@"
@@ -4049,7 +4049,7 @@
     "GBP_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/GBRLOLITOAASTSAM",
       "origin": "OECD tramite FRED"
@@ -4057,7 +4057,7 @@
     "JPY_jobs": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/LRUNTTTTJPM156S",
       "origin": "OECD tramite FRED"
@@ -4065,7 +4065,7 @@
     "JPY_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/JPNPRMNTO01GPSAM",
       "origin": "OECD tramite FRED"
@@ -4073,7 +4073,7 @@
     "JPY_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 169,
+      "days_since_period_end": 170,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/SLRTTO01JPQ657S",
       "origin": "OECD tramite FRED"
@@ -4081,7 +4081,7 @@
     "CHF_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 169,
+      "days_since_period_end": 170,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/QCHR368BIS",
       "origin": "BIS tramite FRED"
@@ -4089,7 +4089,7 @@
     "CHF_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/PRMNTO01CHQ657S",
       "origin": "OECD tramite FRED"
@@ -4097,7 +4097,7 @@
     "CHF_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/SLRTTO01CHQ657S",
       "origin": "OECD tramite FRED"
@@ -4105,7 +4105,7 @@
     "AUD_jobs": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/LRUNTTTTAUM156S",
       "origin": "OECD tramite FRED"
@@ -4113,7 +4113,7 @@
     "AUD_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/AUSLOLITOAASTSAM",
       "origin": "OECD tramite FRED"
@@ -4121,7 +4121,7 @@
     "NZD_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/SLRTTO01NZQ657S",
       "origin": "OECD tramite FRED"
@@ -4129,7 +4129,7 @@
     "CAD_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-09",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010006701",
       "origin": "Statistics Canada / 20-10-0067-01"
@@ -4137,7 +4137,7 @@
     "CAD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410015801",
       "origin": "CMHC / Statistics Canada 34-10-0158-01",
@@ -4146,7 +4146,7 @@
     "CAD_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-09",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610064001",
       "origin": "Statistics Canada / 36-10-0640-01"
@@ -4154,7 +4154,7 @@
     "AUD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release",
       "origin": "Australian Bureau of Statistics",
@@ -4163,7 +4163,7 @@
     "AUD_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://www.rba.gov.au/statistics/frequency/fin-agg/",
       "origin": "Reserve Bank of Australia / Financial Aggregates"
@@ -4171,7 +4171,7 @@
     "AUD_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release",
       "origin": "Australian Bureau of Statistics / MHSI",
@@ -4183,7 +4183,7 @@
     "GBP_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/timeseries/k222/diop",
       "origin": "ONS Index of Production"
@@ -4191,7 +4191,7 @@
     "GBP_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 34,
       "source_page": "https://www.bankofengland.co.uk/boeapps/database/BankStats.asp",
       "origin": "Bank of England IADB / LPMVTVX"
@@ -4199,7 +4199,7 @@
     "NZD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 169,
+      "days_since_period_end": 170,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/QNZR368BIS",
       "origin": "Fonti nazionali / BIS Residential Property Price database tramite FRED",
@@ -4209,8 +4209,8 @@
     },
     "USD_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
-      "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "last_observation": "2026-11",
+      "days_since_period_end": 17,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/PERMIT",
       "origin": "US Census Bureau via FRED"
@@ -4218,7 +4218,7 @@
     "USD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/INDPRO",
       "origin": "Federal Reserve via FRED"
@@ -4226,7 +4226,7 @@
     "USD_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/UMCSENT",
       "origin": "University of Michigan via FRED"
@@ -4234,7 +4234,7 @@
     "USD_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/PCEC96",
       "origin": "US BEA via FRED"
@@ -4242,7 +4242,7 @@
     "USD_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/DRTSCILM",
       "origin": "Federal Reserve SLOOS via FRED"
@@ -4250,7 +4250,7 @@
     "EUR_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=en",
       "origin": "Eurostat / sts_inpr_m"
@@ -4258,7 +4258,7 @@
     "EUR_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 12,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/teibs010/default/table?lang=en",
       "origin": "Eurostat / DG ECFIN teibs010"
@@ -4266,7 +4266,7 @@
     "EUR_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table?lang=en",
       "origin": "Eurostat / sts_trtu_m"
@@ -4274,7 +4274,7 @@
     "EUR_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 12,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/teibs020/default/table?lang=en",
       "origin": "Eurostat / DG ECFIN teibs020"
@@ -4282,7 +4282,7 @@
     "CHF_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 12,
       "source_page": "https://scheduler.swissdatas.ch/scheduled/ch-seco-gdp.csv",
       "origin": "SECO via Swissdatas / somma contributi settoriali",
@@ -4291,7 +4291,7 @@
     "AUD_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 5,
       "source_page": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
       "origin": "ABS national accounts / ABS published quarterly table (five rounded quarters)",
@@ -4301,7 +4301,7 @@
     "NZD_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 2,
       "source_page": "https://www.bnz.co.nz/institutional-banking/research/publications",
       "origin": "BNZ / BusinessNZ · pubblicazione ufficiale coautore",
@@ -4310,7 +4310,7 @@
     "USD_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://fred.stlouisfed.org/series/PCESC96",
       "origin": "BEA via FRED",
@@ -4319,7 +4319,7 @@
     "GBP_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/timeseries/s2ku/ios1",
       "origin": "UK Office for National Statistics"
@@ -4327,7 +4327,7 @@
     "CAD_services": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-09",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610043401",
       "origin": "Statistics Canada table 36-10-0434-01"
@@ -4335,7 +4335,7 @@
     "EUR_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 169,
+      "days_since_period_end": 170,
       "history_observations": 12,
       "source_page": "https://ec.europa.eu/eurostat/databrowser/view/sts_cobp_q/default/table?lang=en",
       "origin": "Eurostat / sts_cobp_q",
@@ -4344,7 +4344,7 @@
     "JPY_house": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/JPNRGDPPRI",
       "origin": "Cabinet Office tramite FRED"
@@ -4352,7 +4352,7 @@
     "AUD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/PRMNTO01AUQ657S",
       "origin": "OECD tramite FRED"
@@ -4360,7 +4360,7 @@
     "NZD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q2",
-      "days_since_period_end": 169,
+      "days_since_period_end": 170,
       "history_observations": 12,
       "source_page": "https://fred.stlouisfed.org/series/PRMNTO01NZQ657S",
       "origin": "OECD tramite FRED"
@@ -4368,7 +4368,7 @@
     "NZD_leading": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 2,
       "history_quality": "ROUNDED_RELEASE_SUMMARIES_NOT_SINGLE_VINTAGE",
       "proxy": true,
@@ -4380,7 +4380,7 @@
     "NZD_credit": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 2,
       "source_page": "https://tradingeconomics.com/new-zealand/private-sector-credit",
       "origin": "RBNZ / Trading Economics",
@@ -4390,7 +4390,7 @@
     "CAD_industry": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36,
       "source_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1610001301",
       "origin": "Statistics Canada / 16-10-0013-01",
@@ -4399,19 +4399,19 @@
     "GBP_jobs": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-Q3",
-      "days_since_period_end": 77,
+      "days_since_period_end": 78,
       "history_observations": 12
     },
     "GBP_demand": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-10",
-      "days_since_period_end": 46,
+      "days_since_period_end": 47,
       "history_observations": 36
     },
     "CAD_jobs": {
       "status": "READY_DESCRIPTIVE_REVISED",
       "last_observation": "2026-11",
-      "days_since_period_end": 16,
+      "days_since_period_end": 17,
       "history_observations": 36,
       "coordinate": "1.7.1.1.1.1.0.0.0.0"
     }
@@ -4794,27 +4794,27 @@
       "GBP": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-10",
-        "days_since_period_end": 46,
+        "days_since_period_end": 47,
         "history_observations": 36
       },
       "CAD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-11",
-        "days_since_period_end": 16,
+        "days_since_period_end": 17,
         "history_observations": 36,
         "coordinate": "1.2.1.1.1.1.0.0.0.0"
       },
       "JPY": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "proxy_scope": "manufacturing hourly earnings only"
       },
       "NZD": {
         "status": "READY_MANUAL_VERIFIED_NOT_AUTOMATIC",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "automatic_fetch": "FAILED"
       },
@@ -4825,16 +4825,8 @@
         "scope": "ANNUAL_ACTUAL_NOT_QUARTERLY"
       },
       "CHF_estimate": {
-        "status": "SCHEMA_INSPECTION_ONLY",
-        "source_page": "https://statistik.admin.ch/en/asset/36791145",
-        "header": "\"PERIOD\",\"WAGE_TYPE\",\"VALUE_P\",\"STATUS_VALUE_P\"",
-        "sample": "\"1991-Q1\",\"N\",\"7.8\",\"A\"",
-        "last_rows": [
-          "\"2025-Q4\",\"N\",\"1.8\",\"A\"",
-          "\"2026-Q1\",\"N\",,\"S\"",
-          "\"2026-Q2\",\"N\",\"0.4\",\"U\""
-        ],
-        "rows": 143
+        "status": "WITHHELD_FETCH_OR_VALIDATION",
+        "reason": "<urlopen error timed out>"
       }
     }
   },
@@ -5334,56 +5326,56 @@
       "USD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06USQ659S"
       },
       "GBP": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06GBQ659S"
       },
       "JPY": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06JPQ659S"
       },
       "CHF": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06CHQ659S"
       },
       "CAD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06CAQ659S"
       },
       "AUD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06AUQ659S"
       },
       "NZD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q2",
-        "days_since_period_end": 169,
+        "days_since_period_end": 170,
         "history_observations": 12,
         "source_page": "https://fred.stlouisfed.org/series/NAEXKP06NZQ659S"
       },
       "EUR": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
+        "days_since_period_end": 78,
         "history_observations": 12,
         "source_page": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en"
       }
@@ -6154,172 +6146,13 @@
           "quality": "SINGLE_SOURCE_REVISED_VINTAGE_NOT_PIT",
           "source_series_id": "ABS_MONTHLY_TRIMMED_MEAN_YOY"
         }
-      },
-      {
-        "ccy": "CHF",
-        "area": "core",
-        "id": "SEM_G8_CHF_CORE",
-        "label": "FSO / LIK25B25 / 1170_103",
-        "frequency": "M",
-        "unit": "% a/a",
-        "dates": [
-          "2026-09",
-          "2026-10"
-        ],
-        "values": [
-          0.5,
-          0.5
-        ],
-        "category": "Semaforo supplementare",
-        "source_file": "FSO / LIK25B25 / 1170_103",
-        "source_page": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36970583/master",
-        "source_series_id": "FSO_LIK25B25_CORE1_YOY",
-        "metric_kind": "points",
-        "observation_as_of": "2026-10",
-        "diffusion_threshold": null,
-        "up_good": true,
-        "quality": "SOURCE_REVISED_RESEARCH_NOT_PIT",
-        "history": {
-          "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
-          "frequency": "M",
-          "dates": [
-            "2023-11",
-            "2023-12",
-            "2024-01",
-            "2024-02",
-            "2024-03",
-            "2024-04",
-            "2024-05",
-            "2024-06",
-            "2024-07",
-            "2024-08",
-            "2024-09",
-            "2024-10",
-            "2024-11",
-            "2024-12",
-            "2025-01",
-            "2025-02",
-            "2025-03",
-            "2025-04",
-            "2025-05",
-            "2025-06",
-            "2025-07",
-            "2025-08",
-            "2025-09",
-            "2025-10",
-            "2025-11",
-            "2025-12",
-            "2026-01",
-            "2026-02",
-            "2026-03",
-            "2026-04",
-            "2026-05",
-            "2026-06",
-            "2026-07",
-            "2026-08",
-            "2026-09",
-            "2026-10"
-          ],
-          "values": [
-            1.3,
-            1.4,
-            1.2,
-            1.1,
-            1.0,
-            1.2,
-            1.1,
-            1.0,
-            1.0,
-            1.1,
-            1.0,
-            0.9,
-            0.9,
-            0.7,
-            0.8,
-            0.8,
-            1.0,
-            0.8,
-            0.7,
-            0.8,
-            0.8,
-            0.6,
-            0.6,
-            0.5,
-            0.4,
-            0.5,
-            0.5,
-            0.4,
-            0.4,
-            0.3,
-            0.3,
-            0.3,
-            0.3,
-            0.4,
-            0.5,
-            0.5
-          ],
-          "observations": 36,
-          "max_observations": 36,
-          "quality": "SINGLE_SOURCE_REVISED_VINTAGE_NOT_PIT",
-          "source_series_id": "FSO_LIK25B25_CORE1_YOY"
-        }
-      },
-      {
-        "ccy": "NZD",
-        "area": "core",
-        "id": "SEM_G8_NZD_CORE",
-        "label": "RBNZ sectoral factor model (verifica manuale)",
-        "frequency": "Q",
-        "unit": "% a/a",
-        "dates": [
-          "2026-Q2",
-          "2026-Q3"
-        ],
-        "values": [
-          2.8,
-          2.8
-        ],
-        "category": "Semaforo supplementare",
-        "source_file": "RBNZ M1 / verifica manuale 25 novembre 2026",
-        "source_page": "https://www.rbnz.govt.nz/statistics/series/economic-indicators/prices",
-        "source_series_id": "RBNZ_M1_SFM_YOY",
-        "metric_kind": "points",
-        "observation_as_of": "2026-Q3",
-        "diffusion_threshold": null,
-        "up_good": true,
-        "quality": "SOURCE_VERIFIED_MANUAL_NONPIT",
-        "history": {
-          "schema": "GMFQ_SEMAPHORE_CONTIGUOUS_HISTORY_V1",
-          "frequency": "Q",
-          "dates": [
-            "2025-Q3",
-            "2025-Q4",
-            "2026-Q1",
-            "2026-Q2",
-            "2026-Q3"
-          ],
-          "values": [
-            2.7,
-            2.7,
-            2.7,
-            2.8,
-            2.8
-          ],
-          "observations": 5,
-          "max_observations": 12,
-          "quality": "MANUALLY_VERIFIED_SNAPSHOT_NOT_PIT",
-          "source_series_id": "RBNZ_M1_SFM_YOY"
-        },
-        "manual_verified_on": "2026-11-25",
-        "official_release_date": "2026-11-18",
-        "manual_expires_on": "2026-12-17"
       }
     ],
     "audit": {
       "USD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-11",
-        "days_since_period_end": 16,
+        "days_since_period_end": 17,
         "history_observations": 13,
         "latest_index_period": "2026-11",
         "latest_yoy_period": "2026-11",
@@ -6328,27 +6161,27 @@
       "GBP": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-11",
-        "days_since_period_end": 16,
+        "days_since_period_end": 17,
         "history_observations": 36
       },
       "EUR": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-11",
-        "days_since_period_end": 16,
+        "days_since_period_end": 17,
         "history_observations": 36
       },
       "CAD": {
         "STATCAN_18100256_MEDIAN_YOY": {
           "status": "READY_DESCRIPTIVE_REVISED",
           "last_observation": "2026-11",
-          "days_since_period_end": 16,
+          "days_since_period_end": 17,
           "history_observations": 36,
           "vector": "v108785714"
         },
         "STATCAN_18100256_TRIM_YOY": {
           "status": "READY_DESCRIPTIVE_REVISED",
           "last_observation": "2026-11",
-          "days_since_period_end": 16,
+          "days_since_period_end": 17,
           "history_observations": 36,
           "vector": "v108785715"
         }
@@ -6356,30 +6189,22 @@
       "JPY": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-10",
-        "days_since_period_end": 46,
+        "days_since_period_end": 47,
         "history_observations": 36
       },
       "AUD": {
         "status": "READY_DESCRIPTIVE_REVISED",
         "last_observation": "2026-10",
-        "days_since_period_end": 46,
+        "days_since_period_end": 47,
         "history_observations": 20
       },
       "CHF": {
-        "status": "READY_DESCRIPTIVE_REVISED",
-        "last_observation": "2026-10",
-        "days_since_period_end": 46,
-        "history_observations": 36
+        "status": "WITHHELD_FETCH_OR_VALIDATION",
+        "reason": "<urlopen error timed out>"
       },
       "NZD": {
-        "status": "READY_MANUAL_VERIFIED_NOT_AUTOMATIC",
-        "last_observation": "2026-Q3",
-        "days_since_period_end": 77,
-        "history_observations": 5,
-        "automatic_fetch": "FAILED",
-        "reason": "HTTP Error 403: Forbidden",
-        "manual_expires_on": "2026-12-17",
-        "source_page": "https://www.rbnz.govt.nz/statistics/series/economic-indicators/prices"
+        "status": "WITHHELD_FETCH_OR_VALIDATION",
+        "reason": "HTTP Error 403: Forbidden"
       }
     }
   }
