@@ -31305,7 +31305,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         2.507,
@@ -31447,20 +31448,21 @@
         2.681,
         2.586,
         2.591,
-        2.621
+        2.621,
+        2.614
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-15",
-      "last_value": 2.621,
+      "last_date": "2026-12-16",
+      "last_value": 2.614,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-15",
-        "source_history_sha256": "35b71c2a70049c407f5617502bd4544f7d0e2dfa855fbcd3f5f2a86a7a633817",
-        "verified_overlap": 139,
+        "source_as_of": "2026-12-16",
+        "source_history_sha256": "504fd58c18fc2f1c1f6830efa98eb26413bbfcf9e32720034e5d80df0f1011c3",
+        "verified_overlap": 140,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31610,7 +31612,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         1.385,
@@ -31752,20 +31755,21 @@
         1.823,
         1.796,
         1.791,
-        1.817
+        1.817,
+        1.822
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-15",
-      "last_value": 1.817,
+      "last_date": "2026-12-16",
+      "last_value": 1.822,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-15",
-        "source_history_sha256": "314bb55256ae0ceb30fa26c9e79b47236cb2dc56e01f22cdcbd71a8827dbe84f",
-        "verified_overlap": 139,
+        "source_as_of": "2026-12-16",
+        "source_history_sha256": "01d850375687bd539b2c68d7be726795ce798624b30468224a6720087617ccb8",
+        "verified_overlap": 140,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
