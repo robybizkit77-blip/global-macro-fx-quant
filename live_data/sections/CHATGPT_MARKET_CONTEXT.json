@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-17T02:14:31Z",
+  "generated_at_utc": "2026-12-17T09:37:13Z",
   "evaluation_date_europe_rome": "2026-12-17",
   "reference_only": true,
   "policy": {
@@ -77,7 +77,7 @@
       },
       "CHF": {
         "state": "UNAVAILABLE",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "CAD": {
@@ -87,7 +87,7 @@
       },
       "AUD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
         "policy_rate_pct": 4.85,
         "horizons": {
@@ -100,14 +100,14 @@
           "6m": {
             "rate_pct": 4.805,
             "delta_vs_policy_bp": -4.5,
-            "change_1d_bp": -0.5,
-            "change_1w_bp": -2.0
+            "change_1d_bp": 0.0,
+            "change_1w_bp": -1.5
           },
           "12m": {
-            "rate_pct": 4.47,
-            "delta_vs_policy_bp": -38.0,
-            "change_1d_bp": -2.5,
-            "change_1w_bp": -3.5
+            "rate_pct": 4.44,
+            "delta_vs_policy_bp": -41.0,
+            "change_1d_bp": -3.0,
+            "change_1w_bp": -6.0
           }
         }
       },
