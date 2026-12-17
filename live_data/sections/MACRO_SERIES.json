@@ -12031,7 +12031,8 @@
         "2026-12-11 00:00:00+00:00",
         "2026-12-14 00:00:00+00:00",
         "2026-12-15 00:00:00+00:00",
-        "2026-12-16 00:00:00+00:00"
+        "2026-12-16 00:00:00+00:00",
+        "2026-12-17 00:00:00+00:00"
       ],
       "values": [
         129.3875,
@@ -12176,29 +12177,30 @@
         125.0791,
         124.7025,
         124.676,
-        124.5935
+        124.5959,
+        124.5009
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_EER40_NOMINAL_history.csv",
-      "last_date": "2026-12-16 00:00:00+00:00",
-      "last_value": 124.5935,
+      "last_date": "2026-12-17 00:00:00+00:00",
+      "last_value": 124.5009,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.E03.EUR.EN00.A?format=csvdata&startPeriod=2026-06-01",
         "source_series_id": "EXR.D.E03.EUR.EN00.A",
-        "source_csv_sha256": "5bc3c465a71a35934300468e7ec327e274a5a291226555a440d411f4789edb39",
-        "historical_overlap_exact": 141,
+        "source_csv_sha256": "dca2fc33e1d5a5e24422ca92e0d5665292e3338fedc0311fa01a05555dac2c46",
+        "historical_overlap_exact": 142,
         "historical_overlap_audit": {
-          "count": 142,
-          "exact": 141,
+          "count": 143,
+          "exact": 142,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 3.6092251795533906e-05
+          "max_scaled_error": 1.9262642112103814e-05
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-16T17:31:30.227143+00:00"
+        "runner_first_seen_utc": "2026-12-17T21:19:41.851354+00:00"
       }
     },
     {
