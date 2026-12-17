@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-16T23:02:23.135109Z",
-  "edition_time_rome": "2026-12-17 00:02",
-  "material_digest": "d9e27be7013878d5838a8d7948934c06aaaafe3b7cad1c0aed5df0e7a2f1c147",
+  "generated_at_utc": "2026-12-17T02:31:14.983486Z",
+  "edition_time_rome": "2026-12-17 03:31",
+  "material_digest": "2b07d50c95fa512d458e25e7a3e80df6fea5ae664cbd8a436e4ab1a0352bf45a",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 16 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "lead": "Il 16 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -34,18 +34,17 @@
       "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
-      "headline": "Azioni in calo e credito più cauto",
-      "analysis": "Alla chiusura del 15 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Wall Street sale",
+      "analysis": "Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-15",
-      "event_date": "2026-12-15",
+      "published_date": "2026-12-16",
+      "event_date": "2026-12-16",
       "market_area": "RISCHIO",
       "sources": [
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 15 dicembre, S&P 500 −1,30%, VIX +0,79 punti e spread high yield +6 pb."
+      "evidence": "Alla chiusura del 16 dicembre, S&P 500 +1,17% e VIX −1,63 punti."
     },
     {
       "headline": "L’oro scende, il petrolio sale",
@@ -85,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 16 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 15 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "desk_judgment": "Il 16 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno.",
   "fx_implications": "Il 18 dicembre alle 00:30 italiane escono i prezzi al consumo in Giappone. Per lo yen conta se il dato sposta le attese sui tassi della BoJ.",
   "what_changed": "Nei proxy futures del 16 dicembre l’oro scende e il WTI sale.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
@@ -93,7 +92,6 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
@@ -105,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-16",
-      "rss_checked_at_utc": "2026-12-16T23:02:23.135109Z",
+      "rss_checked_at_utc": "2026-12-17T02:31:14.983486Z",
       "commodities": "2026-12-16"
     },
     "no_paid_api": true,
@@ -113,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-16T23:02:23.135109Z",
+      "headline": "Dollaro misto",
+      "material_digest": "d9e27be7013878d5838a8d7948934c06aaaafe3b7cad1c0aed5df0e7a2f1c147"
+    },
     {
       "generated_at_utc": "2026-12-16T21:49:43.674419Z",
       "headline": "Dollaro misto",
@@ -227,11 +230,6 @@
       "generated_at_utc": "2026-12-14T14:41:57.107843Z",
       "headline": "Sono usciti i dati sui prezzi in Canada",
       "material_digest": "924810fa5c1738b603e850754126521f42e59c12e5d05132866aea357ab971fc"
-    },
-    {
-      "generated_at_utc": "2026-12-14T08:00:50.805308Z",
-      "headline": "Dollaro misto",
-      "material_digest": "ad3b360a0758d00a49bb469fccbf0e66c9f04ef437bc7b46232c8fd24012cbe4"
     }
   ]
 }
