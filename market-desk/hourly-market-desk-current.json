@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-17T07:00:31.821970Z",
-  "edition_time_rome": "2026-12-17 08:00",
-  "material_digest": "53d6972c9cd04b189d56658070682e1bb3202c18627f1c7dfff90e9f643daa3b",
+  "generated_at_utc": "2026-12-17T13:00:52.992904Z",
+  "edition_time_rome": "2026-12-17 14:00",
+  "material_digest": "31619d162c7d71faca6695570803955761ebdebf174e79f05d10cc11bcb3e161",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -60,18 +60,6 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +1,72% al 17 dicembre. WTI +1,34% al 17 dicembre."
     },
     {
-      "headline": "Announcement of the publication of the Governor's interview transcript",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-16",
-      "event_date": "2026-12-16",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
-      ],
-      "evidence": ""
-    },
-    {
       "headline": "Bank of Canada Media Interview – The Globe and Mail",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
       "kind": "FOLLOW_UP",
@@ -96,14 +84,13 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
-      "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-16",
-      "rss_checked_at_utc": "2026-12-17T07:00:31.821970Z",
+      "news": "2026-12-17",
+      "rss_checked_at_utc": "2026-12-17T13:00:52.992904Z",
       "commodities": "2026-12-17"
     },
     "no_paid_api": true,
@@ -111,6 +98,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-17T07:00:31.821970Z",
+      "headline": "Dollaro misto",
+      "material_digest": "53d6972c9cd04b189d56658070682e1bb3202c18627f1c7dfff90e9f643daa3b"
+    },
     {
       "generated_at_utc": "2026-12-17T06:20:20.812176Z",
       "headline": "Dollaro misto",
@@ -225,11 +217,6 @@
       "generated_at_utc": "2026-12-15T01:38:26.126810Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "2eed7097c9d8df2f5de3387963c0fb3cfced8880b6ae4bec26abc19b3b4dfe76"
-    },
-    {
-      "generated_at_utc": "2026-12-14T21:03:20.891300Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "3ab1b533aab2f52f41a932dfd248ff72388084fda6f44232f9941e5ca0fa2bfd"
     }
   ]
 }
