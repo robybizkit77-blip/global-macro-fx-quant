@@ -3502,7 +3502,8 @@
         "2026-11-07",
         "2026-11-14",
         "2026-11-21",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-05"
       ],
       "values": [
         1849000.0,
@@ -3598,23 +3599,24 @@
         1792000.0,
         1686000.0,
         1712000.0,
-        1661000.0
+        1653000.0,
+        1683000.0
       ],
       "unit": "Number",
       "frequency": "W",
       "source_file": "US_CCSA_history.csv",
-      "last_date": "2026-11-28",
-      "last_value": 1661000.0,
+      "last_date": "2026-12-05",
+      "last_value": 1683000.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "CCSA",
         "source_url": "https://fred.stlouisfed.org/series/CCSA",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA&cosd=2025-02-15",
-        "source_csv_sha256": "3c376abe047564143348ea04789b445c0d781b99e00392740b55ff66b063e94a",
-        "source_metadata_sha256": "6d9bd6a677378cfe400e10d7e8b4b1a3b600a7164a37d4c44fa3cebbeef5d2ca",
+        "source_csv_sha256": "07a2a3fc22e2498a0e479654558edd5d171b966c1039d077990ba625c2303f15",
+        "source_metadata_sha256": "ea404783c97af226764bc9fcb1cbf4f49b38a3481b5ebed5e6e2d229a4dadcc0",
         "source_units_verified": "number , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-10T14:44:44.432908+00:00",
+        "runner_first_seen_utc": "2026-12-17T13:40:29.959795+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
