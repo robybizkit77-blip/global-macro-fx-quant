@@ -3502,7 +3502,8 @@
         "2026-11-07",
         "2026-11-14",
         "2026-11-21",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-05"
       ],
       "values": [
         1849000.0,
@@ -3598,23 +3599,24 @@
         1792000.0,
         1686000.0,
         1712000.0,
-        1661000.0
+        1653000.0,
+        1683000.0
       ],
       "unit": "Number",
       "frequency": "W",
       "source_file": "US_CCSA_history.csv",
-      "last_date": "2026-11-28",
-      "last_value": 1661000.0,
+      "last_date": "2026-12-05",
+      "last_value": 1683000.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "CCSA",
         "source_url": "https://fred.stlouisfed.org/series/CCSA",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA&cosd=2025-02-15",
-        "source_csv_sha256": "3c376abe047564143348ea04789b445c0d781b99e00392740b55ff66b063e94a",
-        "source_metadata_sha256": "6d9bd6a677378cfe400e10d7e8b4b1a3b600a7164a37d4c44fa3cebbeef5d2ca",
+        "source_csv_sha256": "07a2a3fc22e2498a0e479654558edd5d171b966c1039d077990ba625c2303f15",
+        "source_metadata_sha256": "ea404783c97af226764bc9fcb1cbf4f49b38a3481b5ebed5e6e2d229a4dadcc0",
         "source_units_verified": "number , seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-10T14:44:44.432908+00:00",
+        "runner_first_seen_utc": "2026-12-17T13:40:29.959795+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -3716,7 +3718,8 @@
         "2026-11-14",
         "2026-11-21",
         "2026-11-28",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-12"
       ],
       "values": [
         241000.0,
@@ -3812,19 +3815,20 @@
         202000.0,
         191000.0,
         181000.0,
-        193000.0
+        195000.0,
+        181000.0
       ],
       "unit": "Persons",
       "frequency": "W",
       "source_file": "US_ICSA_history.csv",
-      "last_date": "2026-12-05",
-      "last_value": 193000.0,
+      "last_date": "2026-12-12",
+      "last_value": 181000.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "ICSA",
         "source_url": "https://fred.stlouisfed.org/series/ICSA",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2025-02-08",
-        "source_csv_sha256": "79cdfa5a07ecb34ebed6567afe2dc5b39f011e7ca410d24342c7572c7050415d",
+        "source_csv_sha256": "85d0f3580fa6aeee1f3bb4f4efdaf6e70b8e676bd3fb9e4d775d9e047cf9b403",
         "source_units_verified": "number , seasonally adjusted",
         "legacy_calendar_migration": {
           "legacy_weekday": "Friday",
@@ -3837,7 +3841,7 @@
         },
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-10T14:45:15.327453+00:00"
+        "runner_first_seen_utc": "2026-12-17T13:40:59.839415+00:00"
       }
     },
     {
@@ -3928,7 +3932,8 @@
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         1353.0,
@@ -4013,25 +4018,26 @@
         1439.0,
         1369.0,
         1280.0,
-        1191.0,
-        1309.0
+        1197.0,
+        1282.0,
+        1191.0
       ],
       "unit": "Thousands of Units",
       "frequency": "M",
       "source_file": "US_HOUST_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 1309.0,
+      "last_date": "2026-11-01",
+      "last_value": 1191.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "HOUST",
         "source_url": "https://fred.stlouisfed.org/series/HOUST",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST&cosd=2019-11-01",
-        "source_csv_sha256": "1a3441e918dca631c45b82d43b8d814796979d9153daab1fdadea4bf7c3fc102",
-        "source_metadata_sha256": "45e957987c0ba478aa7580ff46ff5e110966c290c21ed2d39e2d1cc211dfc1f1",
+        "source_csv_sha256": "64e02ac7e8a50ff18c8eb1712537253e3e5683ad2205f3ad04ec909d799e9a21",
+        "source_metadata_sha256": "0b67580fcdbee063db7c4f94538dd313ec807a221df2c6119337dd71564ccfed",
         "source_units_verified": "thousands of units , seasonally adjusted annual rate",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-17T13:40:12.820362+00:00"
       }
     },
     {
@@ -4336,7 +4342,8 @@
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         1535.0,
@@ -4422,24 +4429,25 @@
         1433.0,
         1403.0,
         1398.0,
-        1297.0
+        1297.0,
+        1191.0
       ],
       "unit": "Thousands of Units",
       "frequency": "M",
       "source_file": "US_PERMIT_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 1297.0,
+      "last_date": "2026-11-01",
+      "last_value": 1191.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "PERMIT",
         "source_url": "https://fred.stlouisfed.org/series/PERMIT",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PERMIT&cosd=2019-11-01",
-        "source_csv_sha256": "40b5f054434b2f1fdc12d35f40db45696bc169d95d2724e0c73d0a9ba0bf8fd7",
-        "source_metadata_sha256": "0fea5e06bd9415fe199bb001e1cfa7fa80a9ec3ee6cdd6662f14c525345ed546",
+        "source_csv_sha256": "933e105c90e750512e93068e06998668f51e28cf57feab2595efa4f81caea558",
+        "source_metadata_sha256": "eaf47ea96249448c7059a8a21b2e2ae93ac10c3ba1949b76d593594a6b272461",
         "source_units_verified": "thousands of units , seasonally adjusted annual rate",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-17T13:40:12.820362+00:00"
       }
     },
     {
@@ -11128,7 +11136,8 @@
         "2026-12-12T00:00:00Z",
         "2026-12-13T00:00:00Z",
         "2026-12-14T00:00:00Z",
-        "2026-12-15T00:00:00Z"
+        "2026-12-15T00:00:00Z",
+        "2026-12-16T00:00:00Z"
       ],
       "values": [
         2198583.0,
@@ -11297,29 +11306,30 @@
         2025869.0,
         2025869.0,
         2007282.0,
-        1989388.0
+        1989388.0,
+        1972132.0
       ],
       "unit": "EUR millions",
       "frequency": "D",
       "source_file": "EA_EXCESS_LIQUIDITY_history.csv",
-      "last_date": "2026-12-15T00:00:00Z",
-      "last_value": 1989388.0,
+      "last_date": "2026-12-16T00:00:00Z",
+      "last_value": 1972132.0,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/ILM/D.U2.C.EXLIQ.U2.EUR?format=csvdata&startPeriod=2026-07-02",
         "source_series_id": "ILM.D.U2.C.EXLIQ.U2.EUR",
-        "source_csv_sha256": "602c19e4862b639998c0ac9594a28b59b62e6fafe66b756d5a624d561196054e",
-        "historical_overlap_exact": 166,
+        "source_csv_sha256": "66f84b3a768a06c05e44ff7e3fb8de9a29a75bcce70a0371eeb7dc34543ab379",
+        "historical_overlap_exact": 167,
         "historical_overlap_audit": {
-          "count": 166,
-          "exact": 166,
+          "count": 167,
+          "exact": 167,
           "median_scaled_error": 0.0,
           "max_scaled_error": 0.0
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-16T10:37:28.969135+00:00"
+        "runner_first_seen_utc": "2026-12-17T13:41:07.490140+00:00"
       }
     },
     {
