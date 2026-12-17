@@ -365,8 +365,8 @@
             "text": "AUD sta peggiorando"
           },
           "otherChange": {
-            "side": "TRANSITION",
-            "text": "JPY è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "JPY è stabile"
           }
         },
         "cot": {
@@ -396,7 +396,7 @@
           "fav": "AUD",
           "quality": "VANTAGGIO RELATIVO PARZIALE",
           "relation": "La Macro favorisce AUD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-          "timing": "AUD: TURNING RECENTE · JPY: TURNING RECENTE",
+          "timing": "AUD: TURNING RECENTE · JPY: NESSUN TIMING CHIARO",
           "priceReading": "DIVERGENZA DA MONITORARE",
           "priceNote": "La struttura Macro + Tassi/CB favorisce AUD, ma il Prezzo favorisce JPY.",
           "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -413,7 +413,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 272.79999999999995,
+              "bp": 272.3,
               "material": true,
               "side": "AUD"
             }
@@ -426,7 +426,7 @@
         "fav": "AUD",
         "quality": "VANTAGGIO RELATIVO PARZIALE",
         "relation": "La Macro favorisce AUD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-        "timing": "AUD: TURNING RECENTE · JPY: TURNING RECENTE",
+        "timing": "AUD: TURNING RECENTE · JPY: NESSUN TIMING CHIARO",
         "priceReading": "DIVERGENZA DA MONITORARE",
         "priceNote": "La struttura Macro + Tassi/CB favorisce AUD, ma il Prezzo favorisce JPY.",
         "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -443,7 +443,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 272.79999999999995,
+            "bp": 272.3,
             "material": true,
             "side": "AUD"
           }
@@ -473,18 +473,16 @@
         },
         "B": {
           "positive": 2,
-          "negative": 1,
-          "turns": 1,
+          "negative": 0,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
-            "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Lavoro: migliora"
           ],
           "withheld": false
         },
         "aNet": -3,
-        "bNet": 1,
+        "bNet": 2,
         "state": "DINAMICA FAVOREVOLE B",
         "fav": "JPY"
       },
@@ -937,7 +935,7 @@
           "fav": "—",
           "quality": "PILASTRI DIVISI",
           "relation": "Macro e Tassi/CB favoriscono valute opposte: nessun vantaggio strutturale pulito.",
-          "timing": "CAD: RATES AVANTI · JPY: TURNING RECENTE",
+          "timing": "CAD: RATES AVANTI · JPY: NESSUN TIMING CHIARO",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
           "missing": "Macro e Tassi/CB sono in conflitto: serve convergenza prima di promuovere il pair.",
@@ -954,7 +952,7 @@
               "side": "B"
             },
             "ratesGap": {
-              "bp": 131.29999999999998,
+              "bp": 130.79999999999998,
               "material": true,
               "side": "CAD"
             }
@@ -967,7 +965,7 @@
         "fav": "—",
         "quality": "PILASTRI DIVISI",
         "relation": "Macro e Tassi/CB favoriscono valute opposte: nessun vantaggio strutturale pulito.",
-        "timing": "CAD: RATES AVANTI · JPY: TURNING RECENTE",
+        "timing": "CAD: RATES AVANTI · JPY: NESSUN TIMING CHIARO",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
         "missing": "Macro e Tassi/CB sono in conflitto: serve convergenza prima di promuovere il pair.",
@@ -984,7 +982,7 @@
             "side": "B"
           },
           "ratesGap": {
-            "bp": 131.29999999999998,
+            "bp": 130.79999999999998,
             "material": true,
             "side": "CAD"
           }
@@ -1016,18 +1014,16 @@
         },
         "B": {
           "positive": 2,
-          "negative": 1,
-          "turns": 1,
+          "negative": 0,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
-            "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Lavoro: migliora"
           ],
           "withheld": false
         },
         "aNet": -1,
-        "bNet": 1,
+        "bNet": 2,
         "state": "DINAMICA FAVOREVOLE B",
         "fav": "JPY"
       },
@@ -1053,10 +1049,10 @@
         },
         "timing": {
           "state": "UNCERTAIN",
-          "text": "Timing da monitorare · JPY è in possibile svolta · CHF è in possibile svolta",
+          "text": "Timing da monitorare · CHF è in possibile svolta",
           "favChange": {
-            "side": "TRANSITION",
-            "text": "JPY è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "JPY è stabile"
           },
           "otherChange": {
             "side": "TRANSITION",
@@ -1090,7 +1086,7 @@
           "fav": "JPY",
           "quality": "VANTAGGIO RELATIVO PARZIALE",
           "relation": "Tassi/CB favoriscono JPY, mentre la Macro non separa le due valute: vantaggio presente ma incompleto.",
-          "timing": "CHF: TURNING RECENTE · JPY: TURNING RECENTE",
+          "timing": "CHF: TURNING RECENTE · JPY: NESSUN TIMING CHIARO",
           "priceReading": "MERCATO GIÀ ALLINEATO",
           "priceNote": "Il Prezzo è già dalla parte di JPY. È conferma descrittiva, non prova di ulteriore continuazione.",
           "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -1107,7 +1103,7 @@
               "side": "B"
             },
             "ratesGap": {
-              "bp": -153,
+              "bp": -153.5,
               "material": true,
               "side": "JPY"
             }
@@ -1120,7 +1116,7 @@
         "fav": "JPY",
         "quality": "VANTAGGIO RELATIVO PARZIALE",
         "relation": "Tassi/CB favoriscono JPY, mentre la Macro non separa le due valute: vantaggio presente ma incompleto.",
-        "timing": "CHF: TURNING RECENTE · JPY: TURNING RECENTE",
+        "timing": "CHF: TURNING RECENTE · JPY: NESSUN TIMING CHIARO",
         "priceReading": "MERCATO GIÀ ALLINEATO",
         "priceNote": "Il Prezzo è già dalla parte di JPY. È conferma descrittiva, non prova di ulteriore continuazione.",
         "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -1137,7 +1133,7 @@
             "side": "B"
           },
           "ratesGap": {
-            "bp": -153,
+            "bp": -153.5,
             "material": true,
             "side": "JPY"
           }
@@ -1146,9 +1142,9 @@
         "policySide": "JPY"
       },
       "transition": {
-        "state": "DIVERGENZA RELATIVA DA MONITORARE",
-        "cls": "transWatch",
-        "note": "il driver strutturale favorisce JPY, ma la dinamica relativa favorisce CHF: divergenza da monitorare, non segnale automatico"
+        "state": "DINAMICA RELATIVA ALLINEATA",
+        "cls": "transConfirm",
+        "note": "la dinamica relativa è allineata al driver strutturale (JPY); il backtest la mantiene diagnostica, non autonoma"
       },
       "relative_dynamics": {
         "a": "CHF",
@@ -1168,20 +1164,18 @@
         },
         "B": {
           "positive": 2,
-          "negative": 1,
-          "turns": 1,
+          "negative": 0,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
-            "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Lavoro: migliora"
           ],
           "withheld": false
         },
         "aNet": 1,
-        "bNet": 1,
-        "state": "TURNING POINT ASIMMETRICO",
-        "fav": "CHF"
+        "bNet": 2,
+        "state": "DINAMICA FAVOREVOLE B",
+        "fav": "JPY"
       },
       "price_state": null
     },
@@ -1747,7 +1741,7 @@
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
           "relation": "Il differenziale 2Y osservato è +110 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
-          "timing": "EUR: TURNING RECENTE · JPY: TURNING RECENTE",
+          "timing": "EUR: TURNING RECENTE · JPY: NESSUN TIMING CHIARO",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
           "missing": "Serve maggiore differenziazione strutturale tra le due valute.",
@@ -1764,7 +1758,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 110.43974054,
+              "bp": 109.93974054,
               "material": true,
               "side": "EUR"
             }
@@ -1777,7 +1771,7 @@
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
         "relation": "Il differenziale 2Y osservato è +110 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
-        "timing": "EUR: TURNING RECENTE · JPY: TURNING RECENTE",
+        "timing": "EUR: TURNING RECENTE · JPY: NESSUN TIMING CHIARO",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
         "missing": "Serve maggiore differenziazione strutturale tra le due valute.",
@@ -1794,7 +1788,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 110.43974054,
+            "bp": 109.93974054,
             "material": true,
             "side": "EUR"
           }
@@ -1823,18 +1817,16 @@
         },
         "B": {
           "positive": 2,
-          "negative": 1,
-          "turns": 1,
+          "negative": 0,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
-            "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Lavoro: migliora"
           ],
           "withheld": false
         },
         "aNet": 0,
-        "bNet": 1,
+        "bNet": 2,
         "state": "DINAMICA FAVOREVOLE B",
         "fav": "JPY"
       },
@@ -2556,8 +2548,8 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è +280 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
-          "timing": "GBP: RATES AVANTI · JPY: TURNING RECENTE",
+          "relation": "Il differenziale 2Y osservato è +279 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "timing": "GBP: RATES AVANTI · JPY: NESSUN TIMING CHIARO",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
           "missing": "Serve maggiore differenziazione strutturale tra le due valute.",
@@ -2574,7 +2566,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 279.5482282704806,
+              "bp": 279.0482282704806,
               "material": true,
               "side": "GBP"
             }
@@ -2586,8 +2578,8 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è +280 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
-        "timing": "GBP: RATES AVANTI · JPY: TURNING RECENTE",
+        "relation": "Il differenziale 2Y osservato è +279 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "timing": "GBP: RATES AVANTI · JPY: NESSUN TIMING CHIARO",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
         "missing": "Serve maggiore differenziazione strutturale tra le due valute.",
@@ -2604,7 +2596,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 279.5482282704806,
+            "bp": 279.0482282704806,
             "material": true,
             "side": "GBP"
           }
@@ -2635,20 +2627,18 @@
         },
         "B": {
           "positive": 2,
-          "negative": 1,
-          "turns": 1,
+          "negative": 0,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
-            "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Lavoro: migliora"
           ],
           "withheld": false
         },
         "aNet": 1,
-        "bNet": 1,
-        "state": "TURNING POINT ASIMMETRICO",
-        "fav": "GBP"
+        "bNet": 2,
+        "state": "DINAMICA FAVOREVOLE B",
+        "fav": "JPY"
       },
       "price_state": null
     },
@@ -3221,7 +3211,7 @@
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
           "relation": "Il differenziale 2Y osservato è +205 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
-          "timing": "NZD: RATES AVANTI · JPY: TURNING RECENTE",
+          "timing": "NZD: RATES AVANTI · JPY: NESSUN TIMING CHIARO",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
           "missing": "Serve maggiore differenziazione strutturale tra le due valute.",
@@ -3238,7 +3228,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 205.29999999999998,
+              "bp": 204.8,
               "material": true,
               "side": "NZD"
             }
@@ -3251,7 +3241,7 @@
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
         "relation": "Il differenziale 2Y osservato è +205 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
-        "timing": "NZD: RATES AVANTI · JPY: TURNING RECENTE",
+        "timing": "NZD: RATES AVANTI · JPY: NESSUN TIMING CHIARO",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
         "missing": "Serve maggiore differenziazione strutturale tra le due valute.",
@@ -3268,7 +3258,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 205.29999999999998,
+            "bp": 204.8,
             "material": true,
             "side": "NZD"
           }
@@ -3299,20 +3289,18 @@
         },
         "B": {
           "positive": 2,
-          "negative": 1,
-          "turns": 1,
+          "negative": 0,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
-            "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Lavoro: migliora"
           ],
           "withheld": false
         },
         "aNet": 1,
-        "bNet": 1,
-        "state": "TURNING POINT ASIMMETRICO",
-        "fav": "NZD"
+        "bNet": 2,
+        "state": "DINAMICA FAVOREVOLE B",
+        "fav": "JPY"
       },
       "price_state": null
     },
@@ -3789,15 +3777,15 @@
           "text": "Estensione non elevata · 1M +1.5% · P73 storico"
         },
         "timing": {
-          "state": "UNCERTAIN",
-          "text": "Timing da monitorare · JPY è in possibile svolta",
+          "state": "NEUTRAL",
+          "text": "Timing recente neutro",
           "favChange": {
             "side": "NEUTRAL",
             "text": "USD è stabile"
           },
           "otherChange": {
-            "side": "TRANSITION",
-            "text": "JPY è in possibile svolta"
+            "side": "NEUTRAL",
+            "text": "JPY è stabile"
           }
         },
         "cot": {
@@ -3827,7 +3815,7 @@
           "fav": "USD",
           "quality": "VANTAGGIO RELATIVO PARZIALE",
           "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-          "timing": "USD: NESSUN TIMING CHIARO · JPY: TURNING RECENTE",
+          "timing": "USD: NESSUN TIMING CHIARO · JPY: NESSUN TIMING CHIARO",
           "priceReading": "DIVERGENZA DA MONITORARE",
           "priceNote": "La struttura Macro + Tassi/CB favorisce USD, ma il Prezzo favorisce JPY.",
           "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -3844,7 +3832,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 289.29999999999995,
+              "bp": 288.8,
               "material": true,
               "side": "USD"
             }
@@ -3857,7 +3845,7 @@
         "fav": "USD",
         "quality": "VANTAGGIO RELATIVO PARZIALE",
         "relation": "La Macro favorisce USD, mentre Tassi/CB non separano le due valute: vantaggio presente ma incompleto.",
-        "timing": "USD: NESSUN TIMING CHIARO · JPY: TURNING RECENTE",
+        "timing": "USD: NESSUN TIMING CHIARO · JPY: NESSUN TIMING CHIARO",
         "priceReading": "DIVERGENZA DA MONITORARE",
         "priceNote": "La struttura Macro + Tassi/CB favorisce USD, ma il Prezzo favorisce JPY.",
         "missing": "Solo uno dei due pilastri strutturali separa chiaramente le valute.",
@@ -3874,7 +3862,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 289.29999999999995,
+            "bp": 288.8,
             "material": true,
             "side": "USD"
           }
@@ -3903,19 +3891,17 @@
         },
         "B": {
           "positive": 2,
-          "negative": 1,
-          "turns": 1,
+          "negative": 0,
+          "turns": 0,
           "details": [
             "Crescita: migliora",
-            "Lavoro: migliora",
-            "Rates: peggiora",
-            "Rates: turning point"
+            "Lavoro: migliora"
           ],
           "withheld": false
         },
         "aNet": 1,
-        "bNet": 1,
-        "state": "TURNING POINT ASIMMETRICO",
+        "bNet": 2,
+        "state": "DINAMICA FAVOREVOLE B",
         "fav": "JPY"
       },
       "price_state": null
