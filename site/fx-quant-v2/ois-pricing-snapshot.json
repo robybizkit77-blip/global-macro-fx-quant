@@ -67,27 +67,27 @@
       "kind": "OIS",
       "quality": "FONTE UFFICIALE",
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "horizons": {
         "3m": {
-          "rate": 4.3544,
-          "as_of": "2026-12-15",
-          "change_1d_bp": 0.7,
-          "change_1w_bp": -3.7,
+          "rate": 4.3245,
+          "as_of": "2026-12-16",
+          "change_1d_bp": -3.0,
+          "change_1w_bp": -6.9,
           "contract": null
         },
         "6m": {
-          "rate": 4.531,
-          "as_of": "2026-12-15",
-          "change_1d_bp": -1.3,
-          "change_1w_bp": -11.7,
+          "rate": 4.4798,
+          "as_of": "2026-12-16",
+          "change_1d_bp": -5.1,
+          "change_1w_bp": -16.9,
           "contract": null
         },
         "12m": {
-          "rate": 4.6209,
-          "as_of": "2026-12-15",
-          "change_1d_bp": -4.6,
-          "change_1w_bp": -22.0,
+          "rate": 4.5645,
+          "as_of": "2026-12-16",
+          "change_1d_bp": -5.6,
+          "change_1w_bp": -26.9,
           "contract": null
         }
       }
@@ -96,26 +96,26 @@
       "kind": "FUTURES",
       "quality": "FONTE UFFICIALE",
       "source": "Tokyo Financial Exchange · Three-month TONA Futures",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "horizons": {
         "3m": {
           "rate": 1.48,
-          "as_of": "2026-12-16",
-          "change_1d_bp": 1.1,
+          "as_of": "2026-12-17",
+          "change_1d_bp": 0.0,
           "change_1w_bp": 1.1,
           "contract": null
         },
         "6m": {
           "rate": 1.666,
-          "as_of": "2026-12-16",
-          "change_1d_bp": 1.1,
+          "as_of": "2026-12-17",
+          "change_1d_bp": 0.0,
           "change_1w_bp": 1.1,
           "contract": null
         },
         "12m": {
           "rate": 1.83,
-          "as_of": "2026-12-16",
-          "change_1d_bp": 1.1,
+          "as_of": "2026-12-17",
+          "change_1d_bp": 0.0,
           "change_1w_bp": 1.1,
           "contract": null
         }
