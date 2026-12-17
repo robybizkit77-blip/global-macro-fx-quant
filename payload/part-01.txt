@@ -3986,7 +3986,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         1353.0,
@@ -4071,25 +4072,26 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1439.0,
         1369.0,
         1280.0,
-        1191.0,
-        1309.0
+        1197.0,
+        1282.0,
+        1191.0
       ],
       "unit": "Thousands of Units",
       "frequency": "M",
       "source_file": "US_HOUST_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 1309.0,
+      "last_date": "2026-11-01",
+      "last_value": 1191.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "HOUST",
         "source_url": "https://fred.stlouisfed.org/series/HOUST",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST&cosd=2019-11-01",
-        "source_csv_sha256": "1a3441e918dca631c45b82d43b8d814796979d9153daab1fdadea4bf7c3fc102",
-        "source_metadata_sha256": "45e957987c0ba478aa7580ff46ff5e110966c290c21ed2d39e2d1cc211dfc1f1",
+        "source_csv_sha256": "64e02ac7e8a50ff18c8eb1712537253e3e5683ad2205f3ad04ec909d799e9a21",
+        "source_metadata_sha256": "0b67580fcdbee063db7c4f94538dd313ec807a221df2c6119337dd71564ccfed",
         "source_units_verified": "thousands of units , seasonally adjusted annual rate",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-17T13:40:12.820362+00:00"
       }
     },
     {
@@ -4394,7 +4396,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07-01",
         "2026-08-01",
         "2026-09-01",
-        "2026-10-01"
+        "2026-10-01",
+        "2026-11-01"
       ],
       "values": [
         1535.0,
@@ -4480,24 +4483,25 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1433.0,
         1403.0,
         1398.0,
-        1297.0
+        1297.0,
+        1191.0
       ],
       "unit": "Thousands of Units",
       "frequency": "M",
       "source_file": "US_PERMIT_history.csv",
-      "last_date": "2026-10-01",
-      "last_value": 1297.0,
+      "last_date": "2026-11-01",
+      "last_value": 1191.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "PERMIT",
         "source_url": "https://fred.stlouisfed.org/series/PERMIT",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PERMIT&cosd=2019-11-01",
-        "source_csv_sha256": "40b5f054434b2f1fdc12d35f40db45696bc169d95d2724e0c73d0a9ba0bf8fd7",
-        "source_metadata_sha256": "0fea5e06bd9415fe199bb001e1cfa7fa80a9ec3ee6cdd6662f14c525345ed546",
+        "source_csv_sha256": "933e105c90e750512e93068e06998668f51e28cf57feab2595efa4f81caea558",
+        "source_metadata_sha256": "eaf47ea96249448c7059a8a21b2e2ae93ac10c3ba1949b76d593594a6b272461",
         "source_units_verified": "thousands of units , seasonally adjusted annual rate",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T08:45:34.515093+00:00"
+        "runner_first_seen_utc": "2026-12-17T13:40:12.820362+00:00"
       }
     },
     {
