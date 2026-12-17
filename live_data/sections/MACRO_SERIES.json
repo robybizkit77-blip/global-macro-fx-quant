@@ -4138,7 +4138,8 @@
         "2026-11-19",
         "2026-11-25",
         "2026-12-03",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-17"
       ],
       "values": [
         6.76,
@@ -4234,23 +4235,24 @@
         7.28,
         7.21,
         7.21,
-        7.23
+        7.23,
+        7.15
       ],
       "unit": "Percent",
       "frequency": "W",
       "source_file": "US_MORTGAGE30US_history.csv",
-      "last_date": "2026-12-10",
-      "last_value": 7.23,
+      "last_date": "2026-12-17",
+      "last_value": 7.15,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "MORTGAGE30US",
         "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2025-02-27",
-        "source_csv_sha256": "76e531a95eea586691926df30d13cdf68973d25cdc0efdab0b35921759490c9d",
-        "source_metadata_sha256": "7b036b04a279b1c00f252fe50b6302a2ea5c46a8c812465762ba673b43d9a455",
+        "source_csv_sha256": "a592b21b65d1a4a4bbe75372107fe9d21ffffebe2b761a1270241809a959cebd",
+        "source_metadata_sha256": "5e736fd624f77c5de940f60ad8bf6920d37715774ab90b090d197f1866ec96d6",
         "source_units_verified": "percent , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-10T23:21:47.772755+00:00",
+        "runner_first_seen_utc": "2026-12-17T21:19:06.512966+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -6593,7 +6595,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         2.1,
@@ -6735,23 +6738,24 @@
         2.8,
         2.79,
         2.78,
-        2.77
+        2.77,
+        2.81
       ],
       "unit": "Percent",
       "frequency": "D",
       "source_file": "US_DFII10_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 2.77,
+      "last_date": "2026-12-16",
+      "last_value": 2.81,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "DFII10",
         "source_url": "https://fred.stlouisfed.org/series/DFII10",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-05-26",
-        "source_csv_sha256": "7370d40f10b7fb65627e2057bd87815fb349771307924a467134c877d9b78f8b",
-        "source_metadata_sha256": "e126eb623ceec5aec5d5a5026c389fde7b9eb6a6dfb763df34c1300fa34bb493",
+        "source_csv_sha256": "ab1ca3f573c4357b85a006260531f1b1678849e59f5402a54b5e6f53b321e7ee",
+        "source_metadata_sha256": "8c9b53f614e01d07e30ddeb19338a84e9c6ccfa725c016ad2d64afcdd0890416",
         "source_units_verified": "percent , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-17T02:32:38.647737+00:00",
+        "runner_first_seen_utc": "2026-12-17T21:19:06.512966+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -7182,7 +7186,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.48,
@@ -7323,23 +7328,24 @@
         4.93,
         4.88,
         4.86,
-        4.84
+        4.84,
+        4.9
       ],
       "unit": "Percent",
       "frequency": "D",
       "source_file": "US_DGS10_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 4.84,
+      "last_date": "2026-12-16",
+      "last_value": 4.9,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "DGS10",
         "source_url": "https://fred.stlouisfed.org/series/DGS10",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-05-27",
-        "source_csv_sha256": "96f8c9c89bdfc202afdca941a70dc8ce03692268440d99878c83029eec0f6d28",
-        "source_metadata_sha256": "bbf9b03a3d71cedafc14660c86e3a69098dd79a7bf10a8c723dfe9c074b6e874",
+        "source_csv_sha256": "96ecb1b020e92e9f0c16be5b7aade3e7c1a3267e3f1449b57ff949d999c6152c",
+        "source_metadata_sha256": "fdce6799469523bb4b5f74dba172f1f6ad16f06be4eb3626bea98e2631893e32",
         "source_units_verified": "percent , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-17T02:32:38.647737+00:00",
+        "runner_first_seen_utc": "2026-12-17T21:19:06.512966+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -7486,7 +7492,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.0,
@@ -7627,23 +7634,24 @@
         4.78,
         4.74,
         4.72,
-        4.67
+        4.67,
+        4.71
       ],
       "unit": "Percent",
       "frequency": "D",
       "source_file": "US_DGS2_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 4.67,
+      "last_date": "2026-12-16",
+      "last_value": 4.71,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "DGS2",
         "source_url": "https://fred.stlouisfed.org/series/DGS2",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-05-27",
-        "source_csv_sha256": "d8fa8d4a2eb36777120f6e3872d62d391464d7a8796ae138fd91674cce381df1",
-        "source_metadata_sha256": "78cac926eb5639721963f3f00f84c9df28d0bd272bc1ce71f6108f93b45446ef",
+        "source_csv_sha256": "849fba7d0229dd906252b226b0f4633e531796d427640db6227f60a968f9a97e",
+        "source_metadata_sha256": "4e655d7bee7db4fcf971e675cd35e94e46494c41919ccdf6c4bfcf1c01bb77d4",
         "source_units_verified": "percent , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-17T02:32:38.647737+00:00",
+        "runner_first_seen_utc": "2026-12-17T21:19:06.512966+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -7791,7 +7799,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         5.03,
@@ -7933,23 +7942,24 @@
         5.3,
         5.26,
         5.24,
-        5.24
+        5.24,
+        5.3
       ],
       "unit": "Percent",
       "frequency": "D",
       "source_file": "US_DGS30_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 5.24,
+      "last_date": "2026-12-16",
+      "last_value": 5.3,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "DGS30",
         "source_url": "https://fred.stlouisfed.org/series/DGS30",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2026-05-26",
-        "source_csv_sha256": "73d8eefab5f30b31d940baa1c6c120368d06abb29271b2bea7d29134a5997c8e",
-        "source_metadata_sha256": "0b47dc9cb41ca39dd9022aca5b6a86400ab450dac9bff8d391df02fa89433106",
+        "source_csv_sha256": "1b0627439c2269ec019072795f44f084142a47af2bd0926b50e1dd9d1d4b7ee8",
+        "source_metadata_sha256": "8b228e6e0adc77a30bb405047afdc898e36f355e1f122d811fa683dc774392df",
         "source_units_verified": "percent , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-17T02:32:38.647737+00:00",
+        "runner_first_seen_utc": "2026-12-17T21:19:06.512966+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -8097,7 +8107,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.19,
@@ -8239,23 +8250,24 @@
         4.78,
         4.73,
         4.7,
-        4.66
+        4.66,
+        4.73
       ],
       "unit": "Percent",
       "frequency": "D",
       "source_file": "US_DGS5_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 4.66,
+      "last_date": "2026-12-16",
+      "last_value": 4.73,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "DGS5",
         "source_url": "https://fred.stlouisfed.org/series/DGS5",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS5&cosd=2026-05-26",
-        "source_csv_sha256": "aeaf46615d1871c367927ade188b83fe48d14b47dd7e4a310ef92ccb86cca0ed",
-        "source_metadata_sha256": "ee67b6e8868bf0083b300b41bdaeb6b296b8e9ed88df6a99843b4bf3ab88cc21",
+        "source_csv_sha256": "830738f3aa77d9553fdbbc080cb8a892c42fbe109a4f414413f09254d509a053",
+        "source_metadata_sha256": "5418751dcf458b84e94455a78d6fb2e2ee43876f827dce6128b2c12c3718d8d3",
         "source_units_verified": "percent , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-17T02:32:38.647737+00:00",
+        "runner_first_seen_utc": "2026-12-17T21:19:06.512966+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -12019,7 +12031,8 @@
         "2026-12-11 00:00:00+00:00",
         "2026-12-14 00:00:00+00:00",
         "2026-12-15 00:00:00+00:00",
-        "2026-12-16 00:00:00+00:00"
+        "2026-12-16 00:00:00+00:00",
+        "2026-12-17 00:00:00+00:00"
       ],
       "values": [
         129.3875,
@@ -12164,29 +12177,30 @@
         125.0791,
         124.7025,
         124.676,
-        124.5935
+        124.5959,
+        124.5009
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_EER40_NOMINAL_history.csv",
-      "last_date": "2026-12-16 00:00:00+00:00",
-      "last_value": 124.5935,
+      "last_date": "2026-12-17 00:00:00+00:00",
+      "last_value": 124.5009,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.E03.EUR.EN00.A?format=csvdata&startPeriod=2026-06-01",
         "source_series_id": "EXR.D.E03.EUR.EN00.A",
-        "source_csv_sha256": "5bc3c465a71a35934300468e7ec327e274a5a291226555a440d411f4789edb39",
-        "historical_overlap_exact": 141,
+        "source_csv_sha256": "dca2fc33e1d5a5e24422ca92e0d5665292e3338fedc0311fa01a05555dac2c46",
+        "historical_overlap_exact": 142,
         "historical_overlap_audit": {
-          "count": 142,
-          "exact": 141,
+          "count": 143,
+          "exact": 142,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 3.6092251795533906e-05
+          "max_scaled_error": 1.9262642112103814e-05
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-16T17:31:30.227143+00:00"
+        "runner_first_seen_utc": "2026-12-17T21:19:41.851354+00:00"
       }
     },
     {
@@ -12509,7 +12523,8 @@
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         2.7626046351,
@@ -12827,13 +12842,14 @@
         3.2292059518,
         3.2006675018,
         3.1660627265,
-        3.1588528374
+        3.1588528374,
+        3.1523735295
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_10Y_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 3.1588528374,
+      "last_date": "2026-12-16",
+      "last_value": 3.1523735295,
       "approved_ecb_macro_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -13027,7 +13043,7 @@
         "source": "ECB AAA Svensson spot curve",
         "source_section": "NATIVE_RATES_DATA",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
-        "source_as_of": "2026-12-15",
+        "source_as_of": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -13352,7 +13368,8 @@
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         1.9778896988,
@@ -13670,13 +13687,14 @@
         2.986576681,
         2.9745528965,
         2.9226865945,
-        2.9213974054
+        2.9213974054,
+        2.8671340957
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_2Y_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 2.9213974054,
+      "last_date": "2026-12-16",
+      "last_value": 2.8671340957,
       "approved_ecb_macro_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -13870,7 +13888,7 @@
         "source": "ECB AAA Svensson spot curve",
         "source_section": "NATIVE_RATES_DATA",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
-        "source_as_of": "2026-12-15",
+        "source_as_of": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -14124,7 +14142,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         3.5055081166,
@@ -14371,13 +14390,14 @@
         3.5687197106,
         3.5702849649,
         3.548050615,
-        3.5662450325
+        3.5662450325,
+        3.5584486434
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_30Y_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 3.5662450325,
+      "last_date": "2026-12-16",
+      "last_value": 3.5584486434,
       "approved_ecb_secondary_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -14555,8 +14575,8 @@
       "ecb_secondary_history_bridge": {
         "source": "ECB AAA Svensson spot curve",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_30Y",
-        "source_csv_sha256": "6f5bb94b6bb35e3e0fde6ad0185c80c41299c0551a934b68a06d252502262e78",
-        "source_as_of": "2026-12-15",
+        "source_csv_sha256": "778bd104d8163db7e07b625baab5f3c0408da52ac68bdfaa7cc317a220047821",
+        "source_as_of": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -14810,7 +14830,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         2.4594262841,
@@ -15057,13 +15078,14 @@
         2.9664641565,
         2.9092991409,
         2.9134018158,
-        2.906384938
+        2.906384938,
+        2.8671268996
       ],
       "unit": "",
       "frequency": "",
       "source_file": "EA_ZC_5Y_history.csv",
-      "last_date": "2026-12-15",
-      "last_value": 2.906384938,
+      "last_date": "2026-12-16",
+      "last_value": 2.8671268996,
       "approved_ecb_secondary_rebase": {
         "previous_dates": [
           "2026-06-01",
@@ -15241,8 +15263,8 @@
       "ecb_secondary_history_bridge": {
         "source": "ECB AAA Svensson spot curve",
         "source_key": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y",
-        "source_csv_sha256": "9218faa511522c7574cbc276d4b56b00ceaca2ef9b3ed0e564e0f2b18e7a720e",
-        "source_as_of": "2026-12-15",
+        "source_csv_sha256": "45e5370fb035ea3a6b4ccbc68c94cdb6a1bd5a995755e37ee62508730bb14897",
+        "source_as_of": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false
       }
@@ -19789,7 +19811,8 @@
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.8604,
@@ -19919,20 +19942,21 @@
         5.106013421942555,
         5.094062250862587,
         5.020008313512263,
-        4.975227767668642
+        4.975227767668642,
+        4.971357034495806
       ],
       "unit": "",
       "frequency": "",
       "source_file": "GBP_RATES_2016_2026.csv",
-      "last_date": "2026-12-15",
-      "last_value": 4.975227767668642,
+      "last_date": "2026-12-16",
+      "last_value": 4.971357034495806,
       "native_rates_history_bridge": {
         "source": "Bank of England · UK nominal government zero-coupon spot curve ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-15",
-        "source_history_sha256": "62491befd8dad48556015263f78d9e464f6133bf3d539de1c029b592ada5be32",
-        "verified_overlap": 127,
+        "source_as_of": "2026-12-16",
+        "source_history_sha256": "ce632cc3fb37a92d531c1518d70ab43133e348890eec7596e82ecda83bce2c40",
+        "verified_overlap": 128,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -20248,7 +20272,8 @@
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.0905000000000005,
@@ -20378,20 +20403,21 @@
         4.667433998370281,
         4.663834645048328,
         4.558257064295082,
-        4.493528248766204
+        4.493528248766204,
+        4.436286924947882
       ],
       "unit": "",
       "frequency": "",
       "source_file": "GBP_RATES_2016_2026.csv",
-      "last_date": "2026-12-15",
-      "last_value": 4.493528248766204,
+      "last_date": "2026-12-16",
+      "last_value": 4.436286924947882,
       "native_rates_history_bridge": {
         "source": "Bank of England · UK nominal government zero-coupon spot curve ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-15",
-        "source_history_sha256": "454cfa5d161785ce50a52dff1f7f91e5784ecec199c70f8f756fdfb56b822ea0",
-        "verified_overlap": 127,
+        "source_as_of": "2026-12-16",
+        "source_history_sha256": "4dfde20270c5c1c16ac3930c4ec332c13dd99bec99c31673d82dac3f99a4162e",
+        "verified_overlap": 128,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31067,7 +31093,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         99.76,
@@ -31154,23 +31181,24 @@
         67.57,
         68.46,
         69.49,
-        69.25
+        69.25,
+        69.1
       ],
       "unit": "Index 2020=100",
       "frequency": "M",
       "source_file": "JP_YEN_BROAD_NEER_history.csv",
-      "last_date": "2026-10",
-      "last_value": 69.25,
+      "last_date": "2026-11",
+      "last_value": 69.1,
       "current_vintage_provenance": {
         "status": "FRED_BIS_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "NBJPBIS",
         "source_url": "https://fred.stlouisfed.org/series/NBJPBIS",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NBJPBIS&cosd=2019-10-01",
-        "source_csv_sha256": "071c7603a15dc83924e2c1290384354f358d749a03b7fe2a22ac22203bb8955f",
-        "historical_overlap": 82,
+        "source_csv_sha256": "3809ea6bab451aaf056e64b4da9a937841d21b476ad533fe289d62d6be4090b6",
+        "historical_overlap": 85,
         "max_absolute_revision": 0.0,
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-11-26T13:51:39.772181+00:00"
+        "runner_first_seen_utc": "2026-12-17T21:21:56.396363+00:00"
       }
     },
     {
@@ -40690,7 +40718,8 @@
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         3.47,
@@ -40819,20 +40848,21 @@
         3.71,
         3.59,
         3.59,
-        3.56
+        3.56,
+        3.58
       ],
       "unit": "",
       "frequency": "",
       "source_file": "CAD_RATES_2016_2026.csv",
-      "last_date": "2026-12-15",
-      "last_value": 3.56,
+      "last_date": "2026-12-16",
+      "last_value": 3.58,
       "native_rates_history_bridge": {
         "source": "Bank of Canada · benchmark Government of Canada bond yields ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-15",
-        "source_history_sha256": "bdc858dd7cae98a5193994cee918678b942c8fc24c6018576df3c1e51353939f",
-        "verified_overlap": 126,
+        "source_as_of": "2026-12-16",
+        "source_history_sha256": "e4f99b3f03b94a4e2067b53e605f54d75fbbf6f9edf92a66638169b9f75bb96e",
+        "verified_overlap": 127,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -40969,7 +40999,8 @@
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         2.84,
@@ -41098,20 +41129,21 @@
         3.35,
         3.19,
         3.15,
+        3.13,
         3.13
       ],
       "unit": "",
       "frequency": "",
       "source_file": "CAD_RATES_2016_2026.csv",
-      "last_date": "2026-12-15",
+      "last_date": "2026-12-16",
       "last_value": 3.13,
       "native_rates_history_bridge": {
         "source": "Bank of Canada · benchmark Government of Canada bond yields ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-15",
-        "source_history_sha256": "c2d2da9ea407a6ed729ddc8cb31a466611b503e7c03f4e4e5f09e8141096cd64",
-        "verified_overlap": 126,
+        "source_as_of": "2026-12-16",
+        "source_history_sha256": "6de6b93ccd22293e49d353cfaa51062ba6b50287c9952ecfd65721ab5bf80527",
+        "verified_overlap": 127,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
