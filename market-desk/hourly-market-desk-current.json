@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-17T16:40:13.620087Z",
-  "edition_time_rome": "2026-12-17 17:40",
-  "material_digest": "2cbda4627bd83ae50410bb54175109a7dbc800c7c3c9bb5eed29a054bc539898",
+  "generated_at_utc": "2026-12-17T18:30:52.376743Z",
+  "edition_time_rome": "2026-12-17 19:30",
+  "material_digest": "94ee03282e0b4aaeffc306f36b668f6a6f963379e04de618b8cc361c582d2e7c",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in calo",
@@ -58,12 +58,12 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +1,72% al 17 dicembre. WTI +1,34% al 17 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +2,49% al 17 dicembre. WTI +1,34% al 17 dicembre."
     },
     {
       "headline": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-17",
       "event_date": "2026-12-17",
       "market_area": "BANCHE CENTRALI",
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-17T16:40:13.620087Z",
+      "rss_checked_at_utc": "2026-12-17T18:30:52.376743Z",
       "commodities": "2026-12-17"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-17T16:40:13.620087Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "2cbda4627bd83ae50410bb54175109a7dbc800c7c3c9bb5eed29a054bc539898"
+    },
     {
       "generated_at_utc": "2026-12-17T14:38:52.907051Z",
       "headline": "Dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-15T05:18:50.535111Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "db3bd4bf81a7a86da92515574babd69402248d7811675bca1c4f5f566f8a4fb2"
-    },
-    {
-      "generated_at_utc": "2026-12-15T05:17:38.401184Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "b2c8b74239e030834aedf72e076be84dce731203cec8289139f1e809a0cfe0c9"
     }
   ]
 }
