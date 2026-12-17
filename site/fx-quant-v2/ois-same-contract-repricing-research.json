@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_FXV2_SAME_CONTRACT_FUTURES_MOVES_V1",
   "data_as_of": "2026-12-17",
-  "source_capture_at_utc": "2026-12-17T09:38:34.971503Z",
+  "source_capture_at_utc": "2026-12-17T11:38:45.583455Z",
   "source_description": "Secondary source daily futures bars · immutable same-listed-contract archive",
-  "source_archive_rows": 363,
+  "source_archive_rows": 364,
   "unresolved_source_conflict_events": 28,
   "source_conflict_lineage_verified": 28,
   "snapshot_research_only": true,
@@ -21,24 +21,34 @@
   "summary": {
     "currencies": 3,
     "horizons": 9,
-    "with_verified_1d": 8,
+    "with_verified_1d": 9,
     "with_verified_1w": 8,
-    "withheld_or_unmatched": 1,
+    "withheld_or_unmatched": 0,
     "generated_ois_signals": 0,
     "generated_fx_signals": 0
   },
   "currencies": {
     "USD": {
       "3m": {
-        "status": "VERIFIED_CONTRACT_NO_MATCHED_REFERENCE",
+        "status": "VERIFIED_SAME_CONTRACT_PRICE_CHANGE",
         "contract": "ZQH2027",
         "symbol": "CBOT:ZQH2027",
         "expiration": "2027-04-01",
-        "as_of": "2026-12-16",
-        "rate_pct": 4.42,
-        "change_1d_bp": null,
+        "as_of": "2026-12-17",
+        "rate_pct": 4.43,
+        "change_1d_bp": 1.0,
         "change_1w_bp": null,
-        "one_day": null,
+        "one_day": {
+          "from_date": "2026-12-16",
+          "to_date": "2026-12-17",
+          "change_bp": 1.0,
+          "same_contract": true,
+          "same_expiration": true,
+          "observation_gap_calendar_days": 1,
+          "reference_rate_pct": 4.42,
+          "current_rate_pct": 4.43,
+          "not_policy_rate": true
+        },
         "one_week": null,
         "source_type": "SECONDARY_LISTED_FUTURES_NOT_OIS",
         "source_method": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
