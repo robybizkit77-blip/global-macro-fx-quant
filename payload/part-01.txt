@@ -31151,7 +31151,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         99.76,
@@ -31238,23 +31239,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         67.57,
         68.46,
         69.49,
-        69.25
+        69.25,
+        69.1
       ],
       "unit": "Index 2020=100",
       "frequency": "M",
       "source_file": "JP_YEN_BROAD_NEER_history.csv",
-      "last_date": "2026-10",
-      "last_value": 69.25,
+      "last_date": "2026-11",
+      "last_value": 69.1,
       "current_vintage_provenance": {
         "status": "FRED_BIS_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "NBJPBIS",
         "source_url": "https://fred.stlouisfed.org/series/NBJPBIS",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NBJPBIS&cosd=2019-10-01",
-        "source_csv_sha256": "071c7603a15dc83924e2c1290384354f358d749a03b7fe2a22ac22203bb8955f",
-        "historical_overlap": 82,
+        "source_csv_sha256": "3809ea6bab451aaf056e64b4da9a937841d21b476ad533fe289d62d6be4090b6",
+        "historical_overlap": 85,
         "max_absolute_revision": 0.0,
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-11-26T13:51:39.772181+00:00"
+        "runner_first_seen_utc": "2026-12-17T21:21:56.396363+00:00"
       }
     },
     {
