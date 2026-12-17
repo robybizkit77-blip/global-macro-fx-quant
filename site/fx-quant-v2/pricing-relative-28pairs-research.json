@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_FXV2_RELATIVE_PRICING_28PAIR_RESEARCH_V1",
   "pricing_source_schema": "GMFQ_FXV2_PRICING_SNAPSHOT_V1",
-  "pricing_source_content_sha256": "6eaa6083fff6f4f4441c284b9a960b323c294c80ba6c4447c9e88de9d1b2acfe",
+  "pricing_source_content_sha256": "2b33a39cfd38c25d34889db78a3c0d6a2de1600a564846896a06bae29cf3379f",
   "pricing_source_snapshot_date": "2026-12-17",
   "calculation": "100 * (base rate percent - quote rate percent) per labeled 3m/6m/12m bucket",
   "comparability": "ARITHMETIC_ONLY_MIXED_OVERNIGHT_FUTURES_BANK_BILL_BASIS_AND_EXPIRIES",
@@ -308,9 +308,9 @@
       "quote": "USD",
       "horizons": {
         "3m": {
-          "spread_bp": 50.5,
+          "spread_bp": 42.5,
           "base_rate_pct": 4.845,
-          "quote_rate_pct": 4.34,
+          "quote_rate_pct": 4.42,
           "base_as_of": "2026-12-15",
           "quote_as_of": "2026-12-16",
           "date_gap_days": 1,
@@ -320,7 +320,7 @@
           "base_quality": "FONTE UFFICIALE",
           "quote_quality": "STIMA INDICATIVA",
           "base_contract": null,
-          "quote_contract": "ZQG2027",
+          "quote_contract": "ZQH2027",
           "estimate_involved": true,
           "proxy_involved": false,
           "same_named_family": false,
@@ -998,9 +998,9 @@
       "quote": "USD",
       "horizons": {
         "3m": {
-          "spread_bp": -163.75,
+          "spread_bp": -171.75,
           "base_rate_pct": 2.7025,
-          "quote_rate_pct": 4.34,
+          "quote_rate_pct": 4.42,
           "base_as_of": "2026-12-16",
           "quote_as_of": "2026-12-16",
           "date_gap_days": 0,
@@ -1010,7 +1010,7 @@
           "base_quality": "STIMA INDICATIVA",
           "quote_quality": "STIMA INDICATIVA",
           "base_contract": "FST3Z2026",
-          "quote_contract": "ZQG2027",
+          "quote_contract": "ZQH2027",
           "estimate_involved": true,
           "proxy_involved": false,
           "same_named_family": true,
@@ -1412,9 +1412,9 @@
       "quote": "USD",
       "horizons": {
         "3m": {
-          "spread_bp": 1.44,
+          "spread_bp": -6.56,
           "base_rate_pct": 4.3544,
-          "quote_rate_pct": 4.34,
+          "quote_rate_pct": 4.42,
           "base_as_of": "2026-12-15",
           "quote_as_of": "2026-12-16",
           "date_gap_days": 1,
@@ -1424,7 +1424,7 @@
           "base_quality": "FONTE UFFICIALE",
           "quote_quality": "STIMA INDICATIVA",
           "base_contract": null,
-          "quote_contract": "ZQG2027",
+          "quote_contract": "ZQH2027",
           "estimate_involved": true,
           "proxy_involved": false,
           "same_named_family": false,
@@ -1688,9 +1688,9 @@
       "quote": "USD",
       "horizons": {
         "3m": {
-          "spread_bp": -79.0,
+          "spread_bp": -87.0,
           "base_rate_pct": 3.55,
-          "quote_rate_pct": 4.34,
+          "quote_rate_pct": 4.42,
           "base_as_of": "2026-12-16",
           "quote_as_of": "2026-12-16",
           "date_gap_days": 0,
@@ -1700,7 +1700,7 @@
           "base_quality": "PROXY DIREZIONALE",
           "quote_quality": "STIMA INDICATIVA",
           "base_contract": "Mar 2027",
-          "quote_contract": "ZQG2027",
+          "quote_contract": "ZQH2027",
           "estimate_involved": true,
           "proxy_involved": true,
           "same_named_family": false,
@@ -1757,8 +1757,8 @@
       "quote": "CAD",
       "horizons": {
         "3m": {
-          "spread_bp": 152.5,
-          "base_rate_pct": 4.34,
+          "spread_bp": 160.5,
+          "base_rate_pct": 4.42,
           "quote_rate_pct": 2.815,
           "base_as_of": "2026-12-16",
           "quote_as_of": "2026-11-25",
@@ -1768,7 +1768,7 @@
           "quote_kind": "FUTURES",
           "base_quality": "STIMA INDICATIVA",
           "quote_quality": "FONTE UFFICIALE",
-          "base_contract": "ZQG2027",
+          "base_contract": "ZQH2027",
           "quote_contract": null,
           "estimate_involved": true,
           "proxy_involved": false,
@@ -1826,8 +1826,8 @@
       "quote": "CHF",
       "horizons": {
         "3m": {
-          "spread_bp": 429.0,
-          "base_rate_pct": 4.34,
+          "spread_bp": 437.0,
+          "base_rate_pct": 4.42,
           "quote_rate_pct": 0.05,
           "base_as_of": "2026-12-16",
           "quote_as_of": "2026-12-15",
@@ -1837,7 +1837,7 @@
           "quote_kind": "FUTURES SECONDARI",
           "base_quality": "STIMA INDICATIVA",
           "quote_quality": "STIMA INDICATIVA",
-          "base_contract": "ZQG2027",
+          "base_contract": "ZQH2027",
           "quote_contract": "SA3H2027",
           "estimate_involved": true,
           "proxy_involved": false,
@@ -1895,8 +1895,8 @@
       "quote": "JPY",
       "horizons": {
         "3m": {
-          "spread_bp": 286.0,
-          "base_rate_pct": 4.34,
+          "spread_bp": 294.0,
+          "base_rate_pct": 4.42,
           "quote_rate_pct": 1.48,
           "base_as_of": "2026-12-16",
           "quote_as_of": "2026-12-16",
@@ -1906,7 +1906,7 @@
           "quote_kind": "FUTURES",
           "base_quality": "STIMA INDICATIVA",
           "quote_quality": "FONTE UFFICIALE",
-          "base_contract": "ZQG2027",
+          "base_contract": "ZQH2027",
           "quote_contract": null,
           "estimate_involved": true,
           "proxy_involved": false,
