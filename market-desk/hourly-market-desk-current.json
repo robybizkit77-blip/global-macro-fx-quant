@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-17T13:00:52.992904Z",
-  "edition_time_rome": "2026-12-17 14:00",
-  "material_digest": "31619d162c7d71faca6695570803955761ebdebf174e79f05d10cc11bcb3e161",
+  "generated_at_utc": "2026-12-17T14:38:52.907051Z",
+  "edition_time_rome": "2026-12-17 15:38",
+  "material_digest": "31f0a7e996048e53b2c6317df741776c0e29017a9dd1ab71378aad58c92f1e70",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -60,14 +60,26 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +1,72% al 17 dicembre. WTI +1,34% al 17 dicembre."
     },
     {
-      "headline": "Bank of Canada Media Interview – The Globe and Mail",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-15",
-      "event_date": "2026-12-15",
+      "headline": "Global seaborne diesel exports recovered in October",
+      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
+      "kind": "NEWS",
+      "published_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "market_area": "ENERGIA",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+      ],
+      "evidence": ""
+    },
+    {
+      "headline": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
+      "kind": "NEWS",
+      "published_date": "2026-12-17",
+      "event_date": "2026-12-17",
       "market_area": "BANCHE CENTRALI",
       "sources": [
-        "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/"
+        "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
       ],
       "evidence": ""
     }
@@ -83,14 +95,15 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
+      "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-17T13:00:52.992904Z",
+      "rss_checked_at_utc": "2026-12-17T14:38:52.907051Z",
       "commodities": "2026-12-17"
     },
     "no_paid_api": true,
@@ -98,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-17T13:00:52.992904Z",
+      "headline": "Dollaro misto",
+      "material_digest": "31619d162c7d71faca6695570803955761ebdebf174e79f05d10cc11bcb3e161"
+    },
     {
       "generated_at_utc": "2026-12-17T07:00:31.821970Z",
       "headline": "Dollaro misto",
@@ -212,11 +230,6 @@
       "generated_at_utc": "2026-12-15T04:04:51.106939Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "88b51dab7db01c2f422d3bad19b3618e7d989eb59be5a718600555f0a20b0764"
-    },
-    {
-      "generated_at_utc": "2026-12-15T01:38:26.126810Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "2eed7097c9d8df2f5de3387963c0fb3cfced8880b6ae4bec26abc19b3b4dfe76"
     }
   ]
 }
