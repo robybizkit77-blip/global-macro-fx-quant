@@ -32,7 +32,7 @@
         "separate_10y_snb_as_of": "2026-12-16"
       },
       "indicative_quote_dates": {
-        "12m": "2026-12-15",
+        "12m": "2026-12-16",
         "3m": "2026-12-15",
         "6m": "2026-12-16"
       },
@@ -51,7 +51,7 @@
       "currency": "EUR",
       "dates_joinable": false,
       "indicative_quote_dates": {
-        "12m": "2026-12-15",
+        "12m": "2026-12-16",
         "3m": "2026-12-16",
         "6m": "2026-12-15"
       },
@@ -66,7 +66,7 @@
         "kind": "DATED_ESTR_FUTURES_QUOTES_NOT_OIS",
         "policy_delta_allowed": false,
         "quote_dates": {
-          "12m": "2026-12-15",
+          "12m": "2026-12-16",
           "3m": "2026-12-16",
           "6m": "2026-12-15"
         },
