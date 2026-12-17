@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-17T02:31:14.983486Z",
-  "edition_time_rome": "2026-12-17 03:31",
-  "material_digest": "2b07d50c95fa512d458e25e7a3e80df6fea5ae664cbd8a436e4ab1a0352bf45a",
+  "generated_at_utc": "2026-12-17T03:54:33.818985Z",
+  "edition_time_rome": "2026-12-17 04:54",
+  "material_digest": "87de7fad38162105be00e2c796001339bcbf9e7f59b911b194f2f729af54a92b",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -47,17 +47,17 @@
       "evidence": "Alla chiusura del 16 dicembre, S&P 500 +1,17% e VIX −1,63 punti."
     },
     {
-      "headline": "L’oro scende, il petrolio sale",
+      "headline": "Oro e petrolio in rialzo",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-16",
-      "event_date": "2026-12-16",
+      "published_date": "2026-12-17",
+      "event_date": "2026-12-17",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −1,68% al 16 dicembre. WTI +0,29% al 16 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +1,72% al 17 dicembre. WTI +1,34% al 17 dicembre."
     },
     {
       "headline": "Announcement of the publication of the Governor's interview transcript",
@@ -86,7 +86,7 @@
   ],
   "desk_judgment": "Il 16 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno.",
   "fx_implications": "Il 18 dicembre alle 00:30 italiane escono i prezzi al consumo in Giappone. Per lo yen conta se il dato sposta le attese sui tassi della BoJ.",
-  "what_changed": "Nei proxy futures del 16 dicembre l’oro scende e il WTI sale.",
+  "what_changed": "Nei proxy futures del 17 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -103,14 +103,19 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-16",
-      "rss_checked_at_utc": "2026-12-17T02:31:14.983486Z",
-      "commodities": "2026-12-16"
+      "rss_checked_at_utc": "2026-12-17T03:54:33.818985Z",
+      "commodities": "2026-12-17"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-17T02:31:14.983486Z",
+      "headline": "Dollaro misto",
+      "material_digest": "2b07d50c95fa512d458e25e7a3e80df6fea5ae664cbd8a436e4ab1a0352bf45a"
+    },
     {
       "generated_at_utc": "2026-12-16T23:02:23.135109Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-14T15:27:29.542866Z",
       "headline": "Sono usciti i dati sui prezzi in Canada",
       "material_digest": "8ac15bef21d4f7193475d2809870defe4001352c883d416e7d1fc363a27909cb"
-    },
-    {
-      "generated_at_utc": "2026-12-14T14:41:57.107843Z",
-      "headline": "Sono usciti i dati sui prezzi in Canada",
-      "material_digest": "924810fa5c1738b603e850754126521f42e59c12e5d05132866aea357ab971fc"
     }
   ]
 }
