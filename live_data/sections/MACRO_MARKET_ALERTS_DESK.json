@@ -1,8 +1,49 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-17T16:39:04Z",
+  "generated_at_utc": "2026-12-17T21:16:38Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-2fd32e8447d5d3e166c3",
+      "observed_at_utc": "2026-12-17T11:53:16Z",
+      "headline": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire",
+      "summary": "Reuters riporta: Djibouti says 19 rescued, 7 missing after oil tanker catches fire. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-221b03e188654686d3b3",
+      "observed_at_utc": "2026-12-17T08:20:00Z",
+      "headline": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+      "summary": "AP News riporta: A Saudi-linked oil tanker sank off Djibouti and 7 people are missing. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "AP News · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYWhBdzlxV1Z2UWVIRThycnl4U1dPOEd6ZElVTE1PZHh0SHVfMXhQRjhfZUNGWlhUZG9lM19MRUxkbklKUVZwck5fMGZITDI0X0xSLXlwVklZdkhRQmcyX1p6cG12OHZrR3dxQ24xaUdUUExqd20xUzZCSWhuOVFiYklRWmJ4dnpaeEFVUHEybjZiOVRVTnFuY2pwMFR4ajNrSjZvaEU4aG1sMEF2NWEzaTZfcmFFWkM3anlUekkzYTlqeVRwOVZtU0ljZFJzWXc?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-6335c55231f61ad7eee2",
+      "observed_at_utc": "2026-12-17T10:22:58Z",
+      "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh",
+      "summary": "Reuters riporta: Indian shares end flat as higher crude, Fed rate hike worries weigh. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-c63462fd2f541b1e120a",
       "observed_at_utc": "2026-12-17T15:05:36Z",
@@ -1367,45 +1408,6 @@
       "related_pairs": [],
       "source_label": "AP News · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3hvSHlmM1QwQVMyanhDWEpTak5ZZkVwd2RBck9ObnBheXJoYWQxcUxMYXJqb2VhdWRiUVM2ZlNrSmNTYlZVZ1JmYXlRZ0lvclBleFJzRGZjUktHREZkY1JjOS15OVdGdmN5SVRmZUN2T1RVNTR2bnJwWjhfQnR5S015XzZtNmpNd19xbHFUbExjQk1OUTdPRDFxcUotZEZn?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-0819e3be12a1b7d65129",
-      "observed_at_utc": "2026-11-27T20:29:00Z",
-      "headline": "Relatives and locals mourn victims of crash involving fuel tanker on major highway surrounding Cairo",
-      "summary": "AP News riporta: Relatives and locals mourn victims of crash involving fuel tanker on major highway surrounding Cairo. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "AP News · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX3pnczhpZDZJMlEyMEs3Yk1sZHZlZGU5OFdJa3lWVHZKY2tnc3VZaGlPdVoyWFFJRmtjVWcyUVgwY3hLdHBHREl4aWszX0xZLUJOdllwSUZaMjUyc2xRblBuN0lRTnlMendrQzktRTh1QzVmWmhyamNuNjlsWlFpUU8wdTFpZk9oTVJHWUZESjJwbmdQcmFQdGRyeUpQSHhZVVUyRFZIaWx2SUJQLTdZcjhNajlnV092X0hUXzNFVkNfWHdiOTctYk8zVWFoajNxNUZ5LXFvcjk1X0x2RDd1WkxTZHV5R1p5ZHdoejlUTQ?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-54843a73c7aa6e055e3a",
-      "observed_at_utc": "2026-11-28T09:05:43Z",
-      "headline": "Weather, supply uncertainties may accelerate India inflation, report says",
-      "summary": "Reuters riporta: Weather, supply uncertainties may accelerate India inflation, report says. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "MACRO",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-f3117fce8eaabddc527d",
-      "observed_at_utc": "2026-11-27T11:12:49Z",
-      "headline": "Zambia central bank holds key rate as inflation expected to stay within target",
-      "summary": "Reuters riporta: Zambia central bank holds key rate as inflation expected to stay within target. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0pjaHRyOXVRQTNuSWVtOWlTdGVqY1NqazM0MmxtaF9ZWXhRdUdqeUx5WC1TZzVqc0FFQURQWUhTNmMzYm43LWU2ZVBTcWZXaUZVVFktVXAxMnBKRGpmbGpXUjdtZGxOZ0ZCMnNyS0VLdU5MRTlZa0JxNXNNQkVJX3d4QldWamh6SjVWdW53bmpXQmltR21icTRZWU1UTTlybFNkZjJJNks2azN6S3BXMXI2UEdyZw?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
