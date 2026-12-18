@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-18T02:25:49.805251Z",
-  "edition_time_rome": "2026-12-18 03:25",
-  "material_digest": "318771bba404080bb37b05d4d86e2e94c66419571356985c0aac062317f1e5e8",
+  "generated_at_utc": "2026-12-18T03:12:14.965502Z",
+  "edition_time_rome": "2026-12-18 04:12",
+  "material_digest": "d80c23f6ea833af587e866bfc83cad4a8a26b41b978f3bdd465c9a71947d4118",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in calo",
-  "lead": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "lead": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. La volatilità azionaria è scesa alla chiusura del 17 dicembre.",
   "news": [
     {
       "headline": "Dollaro in calo",
@@ -34,18 +34,16 @@
       "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
-      "headline": "Si riduce il premio sul debito più rischioso",
-      "analysis": "Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il quadro del rischio",
+      "analysis": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-16",
-      "event_date": "2026-12-16",
+      "published_date": "2026-12-17",
+      "event_date": "2026-12-17",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 16 dicembre, S&P 500 +1,17%, VIX −1,63 punti e spread high yield −2 pb."
+      "evidence": "Alla chiusura del 17 dicembre, VIX −3,39 punti."
     },
     {
       "headline": "Oro e petrolio in rialzo",
@@ -61,6 +59,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +2,36% al 18 dicembre. WTI +2,74% al 18 dicembre."
     },
     {
+      "headline": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
+      "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
+      "kind": "NEWS",
+      "published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
       "kind": "FOLLOW_UP",
@@ -71,21 +81,9 @@
         "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "Global seaborne diesel exports recovered in October",
-      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-17",
-      "event_date": "2026-12-17",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68624"
-      ],
-      "evidence": ""
     }
   ],
-  "desk_judgment": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "desk_judgment": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. La volatilità azionaria è scesa alla chiusura del 17 dicembre.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
   "what_changed": "Nei proxy futures del 18 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -93,19 +91,17 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-18T02:25:49.805251Z",
+      "rss_checked_at_utc": "2026-12-18T03:12:14.965502Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -113,6 +109,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-18T02:25:49.805251Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "318771bba404080bb37b05d4d86e2e94c66419571356985c0aac062317f1e5e8"
+    },
     {
       "generated_at_utc": "2026-12-18T01:37:10.276453Z",
       "headline": "Dollaro in calo",
@@ -227,11 +228,6 @@
       "generated_at_utc": "2026-12-16T00:29:16.085150Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "5f0e2c474590f2a0a76e73fbc64d2e264dd3521ac6dd680524609bc2b0c38a65"
-    },
-    {
-      "generated_at_utc": "2026-12-15T19:45:47.267987Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "3a44b6f68ce2bca9a3f654ffb08440828ff4c8ed051c35ea9a0fd82b6826ce12"
     }
   ]
 }
