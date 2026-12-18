@@ -11155,7 +11155,8 @@
         "2026-12-13T00:00:00Z",
         "2026-12-14T00:00:00Z",
         "2026-12-15T00:00:00Z",
-        "2026-12-16T00:00:00Z"
+        "2026-12-16T00:00:00Z",
+        "2026-12-17T00:00:00Z"
       ],
       "values": [
         2198583.0,
@@ -11325,29 +11326,30 @@
         2025869.0,
         2007282.0,
         1989388.0,
-        1972132.0
+        1972132.0,
+        1965360.0
       ],
       "unit": "EUR millions",
       "frequency": "D",
       "source_file": "EA_EXCESS_LIQUIDITY_history.csv",
-      "last_date": "2026-12-16T00:00:00Z",
-      "last_value": 1972132.0,
+      "last_date": "2026-12-17T00:00:00Z",
+      "last_value": 1965360.0,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/ILM/D.U2.C.EXLIQ.U2.EUR?format=csvdata&startPeriod=2026-07-02",
         "source_series_id": "ILM.D.U2.C.EXLIQ.U2.EUR",
-        "source_csv_sha256": "66f84b3a768a06c05e44ff7e3fb8de9a29a75bcce70a0371eeb7dc34543ab379",
-        "historical_overlap_exact": 167,
+        "source_csv_sha256": "c00233f7a64a9ef9bb07e859999e0e2949d8b049f4dfa96e0d94c1ed0c61a6a7",
+        "historical_overlap_exact": 168,
         "historical_overlap_audit": {
-          "count": 167,
-          "exact": 167,
+          "count": 168,
+          "exact": 168,
           "median_scaled_error": 0.0,
           "max_scaled_error": 0.0
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-17T13:41:07.490140+00:00"
+        "runner_first_seen_utc": "2026-12-18T13:14:41.878738+00:00"
       }
     },
     {
@@ -11709,7 +11711,8 @@
         "2026-12-11 00:00:00+00:00",
         "2026-12-14 00:00:00+00:00",
         "2026-12-15 00:00:00+00:00",
-        "2026-12-16 00:00:00+00:00"
+        "2026-12-16 00:00:00+00:00",
+        "2026-12-17 00:00:00+00:00"
       ],
       "values": [
         0.006625715198128509,
@@ -11844,50 +11847,51 @@
         0.038134181212531044,
         0.04245272269503226,
         0.03937141839976974,
-        0.034343461864631636,
-        0.0347084945687216,
-        0.03275497184250646,
-        0.03053053561054011,
-        0.03123461467889859,
-        0.0272002453191136,
-        0.025525890400967234,
-        0.02338435015594789,
-        0.015764700839772737,
-        0.016462598460751453,
-        0.01393671506602849,
-        0.012729872248848112,
-        0.009719486085761524
+        0.034348221381482476,
+        0.03471184254701444,
+        0.03275734033201844,
+        0.030533784473218282,
+        0.031235801269941136,
+        0.02720818203865036,
+        0.02553038181328441,
+        0.02338538493971464,
+        0.01576503838340975,
+        0.01646287815288057,
+        0.013938347443092415,
+        0.012730386122414674,
+        0.00971955360565466,
+        0.015334562500739701
       ],
       "unit": "Index",
       "frequency": "D",
       "source_file": "EA_CISS_history.csv",
-      "last_date": "2026-12-16 00:00:00+00:00",
-      "last_value": 0.009719486085761524,
+      "last_date": "2026-12-17 00:00:00+00:00",
+      "last_value": 0.015334562500739701,
       "current_vintage_provenance": {
         "status": "ECB_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&startPeriod=2026-05-28",
         "source_series_id": "CISS.D.U2.Z0Z.4F.EC.SS_CIN.IDX",
-        "source_csv_sha256": "ad5f3ea15c99bee12cb3cc5336ce251f0aa79fea7dca549b12eb0f25050e9dff",
+        "source_csv_sha256": "bb3d8cb984f620ebc97d993acd7e864dba00431483f4d386ca62dbf079d4e92a",
         "historical_overlap_exact": 136,
         "historical_overlap_audit": {
-          "count": 144,
+          "count": 145,
           "exact": 136,
           "median_scaled_error": 0.0,
-          "max_scaled_error": 6.329237540331906e-05,
+          "max_scaled_error": 7.93671953676009e-06,
           "alternative_overlap_count": 0,
           "variant_proof": "POST_LEGACY_TERMINATION_TIGHT_REVISED_OVERLAP",
           "legacy_last_observation": "2025-05-02",
           "legacy_observations": 70,
           "legacy_source_url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CI.IDX?format=csvdata&startPeriod=2024-01-01",
           "legacy_csv_sha256": "1c2600840461db368e985ff00cb3a27283c2b9664714cec54c67d67d2a5b6743",
-          "same_day_correlation": 0.9999998557897763,
-          "significant_changes": 108,
-          "direction_matches": 108
+          "same_day_correlation": 0.9999999955699141,
+          "significant_changes": 109,
+          "direction_matches": 109
         },
         "no_synthetic_dates": true,
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-12-17T10:01:16.792753+00:00"
+        "runner_first_seen_utc": "2026-12-18T13:14:41.878738+00:00"
       }
     },
     {
