@@ -45715,7 +45715,12 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.887,
@@ -45858,13 +45863,18 @@
         4.887,
         4.868,
         4.788,
-        4.762
+        4.762,
+        4.742,
+        4.692,
+        4.669,
+        4.668,
+        4.668
       ],
       "unit": "",
       "frequency": "",
       "source_file": "AU_FCMYGBAG10D_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 4.762,
+      "last_date": "2026-12-16",
+      "last_value": 4.668,
       "reviewed_rba_f2_transitions": [
         {
           "previous_source_file": "AU_FCMYGBAG10D_history.csv",
@@ -46088,11 +46098,11 @@
       "rba_f2_official_history_bridge": {
         "csv_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "xlsx_url": "https://www.rba.gov.au/statistics/tables/xls/f02d.xlsx",
-        "csv_sha256": "d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731",
-        "xlsx_sha256": "08bd8fb9538a276fcb429719c4e98b4d3355ada142f10179edc8db57c78a7040",
+        "csv_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+        "xlsx_sha256": "9ea65a1ee70e38a2128fd2ecf45e57565149058791b456d29f4dc7f99e7cc488",
         "series_id": "FCMYGBAG10D",
-        "publication_date": "2026-12-11",
-        "observation_date": "2026-12-09",
+        "publication_date": "2026-12-18",
+        "observation_date": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false,
         "current_market_quote": false
@@ -46242,7 +46252,12 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.588,
@@ -46384,13 +46399,18 @@
         4.658,
         4.633,
         4.553,
-        4.545
+        4.545,
+        4.544,
+        4.512,
+        4.483,
+        4.461,
+        4.465
       ],
       "unit": "",
       "frequency": "",
       "source_file": "RBA F-series · Fcmygbag2D · synced to canonical rates snapshot",
-      "last_date": "2026-12-09",
-      "last_value": 4.545,
+      "last_date": "2026-12-16",
+      "last_value": 4.465,
       "reviewed_rba_f2_transitions": [
         {
           "previous_source_file": "RBA F-series · Fcmygbag2D · synced to canonical rates snapshot",
@@ -46681,11 +46701,11 @@
       "rba_f2_official_history_bridge": {
         "csv_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "xlsx_url": "https://www.rba.gov.au/statistics/tables/xls/f02d.xlsx",
-        "csv_sha256": "d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731",
-        "xlsx_sha256": "08bd8fb9538a276fcb429719c4e98b4d3355ada142f10179edc8db57c78a7040",
+        "csv_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+        "xlsx_sha256": "9ea65a1ee70e38a2128fd2ecf45e57565149058791b456d29f4dc7f99e7cc488",
         "series_id": "FCMYGBAG2D",
-        "publication_date": "2026-12-11",
-        "observation_date": "2026-12-09",
+        "publication_date": "2026-12-18",
+        "observation_date": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false,
         "current_market_quote": false
@@ -46836,7 +46856,12 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.562,
@@ -46979,13 +47004,18 @@
         4.569,
         4.543,
         4.459,
-        4.442
+        4.442,
+        4.434,
+        4.395,
+        4.371,
+        4.344,
+        4.34
       ],
       "unit": "",
       "frequency": "",
       "source_file": "AU_FCMYGBAG5D_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 4.442,
+      "last_date": "2026-12-16",
+      "last_value": 4.34,
       "reviewed_rba_f2_transitions": [
         {
           "previous_source_file": "AU_FCMYGBAG5D_history.csv",
@@ -47239,11 +47269,11 @@
       "rba_f2_official_history_bridge": {
         "csv_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "xlsx_url": "https://www.rba.gov.au/statistics/tables/xls/f02d.xlsx",
-        "csv_sha256": "d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731",
-        "xlsx_sha256": "08bd8fb9538a276fcb429719c4e98b4d3355ada142f10179edc8db57c78a7040",
+        "csv_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+        "xlsx_sha256": "9ea65a1ee70e38a2128fd2ecf45e57565149058791b456d29f4dc7f99e7cc488",
         "series_id": "FCMYGBAG5D",
-        "publication_date": "2026-12-11",
-        "observation_date": "2026-12-09",
+        "publication_date": "2026-12-18",
+        "observation_date": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false,
         "current_market_quote": false
@@ -47394,7 +47424,12 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         2.491,
@@ -47537,13 +47572,18 @@
         2.653,
         2.648,
         2.613,
-        2.643
+        2.643,
+        2.663,
+        2.645,
+        2.645,
+        2.561,
+        2.541
       ],
       "unit": "",
       "frequency": "",
       "source_file": "AU_FCMYGBAGID_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 2.643,
+      "last_date": "2026-12-16",
+      "last_value": 2.541,
       "reviewed_rba_f2_transitions": [
         {
           "previous_source_file": "AU_FCMYGBAGID_history.csv",
@@ -47757,11 +47797,11 @@
       "rba_f2_official_history_bridge": {
         "csv_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "xlsx_url": "https://www.rba.gov.au/statistics/tables/xls/f02d.xlsx",
-        "csv_sha256": "d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731",
-        "xlsx_sha256": "08bd8fb9538a276fcb429719c4e98b4d3355ada142f10179edc8db57c78a7040",
+        "csv_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+        "xlsx_sha256": "9ea65a1ee70e38a2128fd2ecf45e57565149058791b456d29f4dc7f99e7cc488",
         "series_id": "FCMYGBAGID",
-        "publication_date": "2026-12-11",
-        "observation_date": "2026-12-09",
+        "publication_date": "2026-12-18",
+        "observation_date": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false,
         "current_market_quote": false
