@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-18T01:37:10.276453Z",
-  "edition_time_rome": "2026-12-18 02:37",
-  "material_digest": "c318d3cc4266b76b85446f9370f122dd378f7b01e4605bc6b7a5d43073288600",
+  "generated_at_utc": "2026-12-18T02:25:49.805251Z",
+  "edition_time_rome": "2026-12-18 03:25",
+  "material_digest": "318771bba404080bb37b05d4d86e2e94c66419571356985c0aac062317f1e5e8",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in calo",
@@ -51,14 +51,14 @@
       "headline": "Oro e petrolio in rialzo",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-17",
-      "event_date": "2026-12-17",
+      "published_date": "2026-12-18",
+      "event_date": "2026-12-18",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +2,49% al 17 dicembre. WTI +1,34% al 17 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +2,36% al 18 dicembre. WTI +2,74% al 18 dicembre."
     },
     {
       "headline": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
@@ -87,7 +87,7 @@
   ],
   "desk_judgment": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
-  "what_changed": "Nei proxy futures del 17 dicembre l’oro sale e il WTI sale.",
+  "what_changed": "Nei proxy futures del 18 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -105,14 +105,19 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-18T01:37:10.276453Z",
-      "commodities": "2026-12-17"
+      "rss_checked_at_utc": "2026-12-18T02:25:49.805251Z",
+      "commodities": "2026-12-18"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-18T01:37:10.276453Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "c318d3cc4266b76b85446f9370f122dd378f7b01e4605bc6b7a5d43073288600"
+    },
     {
       "generated_at_utc": "2026-12-18T00:43:41.062922Z",
       "headline": "Dollaro in calo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-15T19:45:47.267987Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "3a44b6f68ce2bca9a3f654ffb08440828ff4c8ed051c35ea9a0fd82b6826ce12"
-    },
-    {
-      "generated_at_utc": "2026-12-15T17:38:23.912829Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "7fa949274a36191bf058df2ad80a4fb2f891a5c659e706b1383dec7ec5162e3e"
     }
   ]
 }
