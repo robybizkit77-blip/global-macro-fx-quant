@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-18T00:28:48Z",
+  "generated_at_utc": "2026-12-18T06:27:27Z",
   "evaluation_date_europe_rome": "2026-12-18",
   "reference_only": true,
   "policy": {
@@ -15,7 +15,7 @@
     "ois_official": {
       "USD": {
         "state": "UNAVAILABLE",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "EUR": {
@@ -150,13 +150,13 @@
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-16",
-        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-16",
-        "government_2y_pct": 1.822,
-        "government_10y_pct": 2.614,
-        "10y_minus_2y_bp": 79.2,
-        "change_2y_bp": -1.5,
-        "change_10y_bp": -10.6
+        "as_of": "2026-12-17",
+        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-17",
+        "government_2y_pct": 1.865,
+        "government_10y_pct": 2.701,
+        "10y_minus_2y_bp": 83.6,
+        "change_2y_bp": 4.2,
+        "change_10y_bp": 2.0
       },
       "CHF": {
         "state": "STALE",
@@ -174,9 +174,14 @@
         "change_10y_bp": -13.0
       },
       "AUD": {
-        "state": "STALE",
-        "as_of": "2026-12-09",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "state": "AVAILABLE_CERTIFIED",
+        "as_of": "2026-12-16",
+        "source": "Reserve Bank of Australia · F2 Capital Market Yields – Government Bonds – Daily · 2026-12-16",
+        "government_2y_pct": 4.465,
+        "government_10y_pct": 4.668,
+        "10y_minus_2y_bp": 20.3,
+        "change_2y_bp": -8.0,
+        "change_10y_bp": -9.4
       },
       "NZD": {
         "state": "UNAVAILABLE",
