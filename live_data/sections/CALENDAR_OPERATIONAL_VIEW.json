@@ -1,44 +1,14 @@
 {
   "coverage": {
-    "cb_schedule_available": 1,
+    "cb_schedule_available": 0,
     "consensus_available_events": 0,
     "g8_total": 8,
     "macro_ccy_coverage": 5,
     "previous_only_events": 0,
-    "upcoming_macro_events": 59,
-    "upcoming_total_events": 60
+    "upcoming_macro_events": 58,
+    "upcoming_total_events": 58
   },
   "events": [
-    {
-      "bank": "Bank of Japan",
-      "ccy": "JPY",
-      "consensus_status": "NOT_APPLICABLE",
-      "current_rate": 1.25,
-      "date": "2026-12-18",
-      "event_type": "CENTRAL_BANK_DECISION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_SCHEDULE_FROM_CERTIFIED_CB_LAYER",
-      "source_layer": "NATIVE_CB_DATA",
-      "stance": "INVARIATA · rischio hawkish",
-      "status": "UPCOMING",
-      "title": "BoJ · decisione di politica monetaria"
-    },
-    {
-      "ccy": "JPY",
-      "consensus_status": "NOT_PRESENT",
-      "date": "2026-12-18",
-      "event_type": "INFLATION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CONFIRMED",
-      "reference_period": "November 2026",
-      "source_family": "Statistics Bureau of Japan",
-      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
-      "source_url": "https://www.stat.go.jp/english/data/cpi/1582.html",
-      "status": "UPCOMING",
-      "time_local": "08:30",
-      "timezone": "Asia/Tokyo",
-      "title": "Japan Consumer Price Index"
-    },
     {
       "ccy": "USD",
       "consensus_status": "NOT_PRESENT",
@@ -968,8 +938,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-18T00:43:02.107328Z",
-  "last_checked_at_utc": "2026-12-18T00:43:02.107328Z",
+  "generated_at_utc": "2026-12-18T23:54:50.390262Z",
+  "last_checked_at_utc": "2026-12-18T23:54:50.390262Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
