@@ -142,8 +142,8 @@
           "contract": "SA3M2027"
         },
         "12m": {
-          "rate": 0.28,
-          "as_of": "2026-12-16",
+          "rate": 0.385,
+          "as_of": "2026-12-17",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3Z2027"
