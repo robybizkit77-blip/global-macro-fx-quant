@@ -112,7 +112,7 @@
       "dates_joinable": false,
       "indicative_quote_dates": {
         "12m": "2026-12-18",
-        "3m": "2026-12-17",
+        "3m": "2026-12-18",
         "6m": "2026-12-17"
       },
       "obstacle": "Settlement CME Fed Funds incompleti (manca una serie storica sincronizzata con diritti d'uso verificati).",
