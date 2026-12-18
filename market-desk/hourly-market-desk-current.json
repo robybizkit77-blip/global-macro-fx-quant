@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-18T16:18:30.421383Z",
-  "edition_time_rome": "2026-12-18 17:18",
-  "material_digest": "00c6ec7f67c5351a2f75b01a2bf6c178f1131ad635294bc14f5926c8fea6762a",
+  "generated_at_utc": "2026-12-18T18:59:52.424070Z",
+  "edition_time_rome": "2026-12-18 19:59",
+  "material_digest": "5e3019e1854a59c1daf829c26d63e4641e8288380f3780bdcc0fd4ce41e8c507",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Volatilità in calo, dollaro in calo",
-  "lead": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Il 17 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 17 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "headline": "Dollaro in rialzo",
+  "lead": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 17 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "news": [
     {
-      "headline": "Dollaro in calo",
-      "analysis": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
+      "headline": "Dollaro in rialzo",
+      "analysis": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-17",
-      "event_date": "2026-12-17",
+      "published_date": "2026-12-18",
+      "event_date": "2026-12-18",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 17 dicembre, EUR/USD ha segnato +0,07% e USD/JPY −0,51%."
+      "evidence": "Al fixing BCE del 18 dicembre, EUR/USD ha segnato −0,07% e USD/JPY +0,19%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi in Canada",
@@ -47,7 +47,7 @@
       "evidence": "Alla chiusura del 17 dicembre, Nasdaq Composite +4,14% e VIX −3,39 punti."
     },
     {
-      "headline": "Oro e petrolio in rialzo",
+      "headline": "L’oro scende, il petrolio sale",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-18",
@@ -57,12 +57,12 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +2,36% al 18 dicembre. WTI +2,74% al 18 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −1,64% al 18 dicembre. WTI +2,74% al 18 dicembre."
     },
     {
       "headline": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-18",
       "event_date": "2026-12-18",
       "market_area": "ENERGIA",
@@ -72,21 +72,21 @@
       "evidence": ""
     },
     {
-      "headline": "Change in the Guideline for Money Market Operations",
-      "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
-      "kind": "FOLLOW_UP",
+      "headline": "Bank of Canada Media Interview – Global National News",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "NEWS",
       "published_date": "2026-12-18",
       "event_date": "2026-12-18",
       "market_area": "BANCHE CENTRALI",
       "sources": [
-        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/"
       ],
       "evidence": ""
     }
   ],
-  "desk_judgment": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Il 17 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 17 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "desk_judgment": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 17 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
-  "what_changed": "Nei proxy futures del 18 dicembre l’oro sale e il WTI sale.",
+  "what_changed": "Nei proxy futures del 18 dicembre l’oro scende e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -95,15 +95,15 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www.eia.gov/todayinenergy/detail.php?id=68644",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-18T16:18:30.421383Z",
+      "news": "2026-12-18",
+      "rss_checked_at_utc": "2026-12-18T18:59:52.424070Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-18T16:18:30.421383Z",
+      "headline": "Volatilità in calo, dollaro in calo",
+      "material_digest": "00c6ec7f67c5351a2f75b01a2bf6c178f1131ad635294bc14f5926c8fea6762a"
+    },
     {
       "generated_at_utc": "2026-12-18T14:26:17.609821Z",
       "headline": "Volatilità in calo, dollaro in calo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-16T21:48:06.749764Z",
       "headline": "Dollaro misto",
       "material_digest": "9bc6df694514af8fabe78ea82968e37fcbf5ef9e6aad2e8a462289b4578661bc"
-    },
-    {
-      "generated_at_utc": "2026-12-16T17:13:40.057440Z",
-      "headline": "Dollaro misto",
-      "material_digest": "29f901dc0b7ffd5f10a64fbeb4bc0b50f203bfe4fa180dfdd65a190aa8dccbf5"
     }
   ]
 }
