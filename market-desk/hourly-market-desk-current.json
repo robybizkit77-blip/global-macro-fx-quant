@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-18T05:44:06.135909Z",
-  "edition_time_rome": "2026-12-18 06:44",
-  "material_digest": "682cabc5c31bdc44ff9958e55b3fb24059209de90cd1af98cd16a18f3207bee2",
+  "generated_at_utc": "2026-12-18T05:45:51.843692Z",
+  "edition_time_rome": "2026-12-18 06:45",
+  "material_digest": "deb87c40603286380aa261aa35ae5578ec920cca167b3d366f7ce8394826d156",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Volatilità in calo, dollaro in calo",
-  "lead": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Il 17 dicembre il dollaro ha ceduto contro euro e yen.",
+  "lead": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Il 17 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 17 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro in calo",
@@ -34,16 +34,17 @@
       "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
-      "headline": "Il quadro del rischio",
-      "analysis": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il Nasdaq Composite sale",
+      "analysis": "Alla chiusura del 17 dicembre, il Nasdaq Composite ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-17",
       "event_date": "2026-12-17",
       "market_area": "RISCHIO",
       "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
         "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 17 dicembre, VIX −3,39 punti."
+      "evidence": "Alla chiusura del 17 dicembre, Nasdaq Composite +4,14% e VIX −3,39 punti."
     },
     {
       "headline": "Oro e petrolio in rialzo",
@@ -61,7 +62,7 @@
     {
       "headline": "Change in the Guideline for Money Market Operations",
       "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-18",
       "event_date": "2026-12-18",
       "market_area": "BANCHE CENTRALI",
@@ -83,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Il 17 dicembre il dollaro ha ceduto contro euro e yen.",
+  "desk_judgment": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Il 17 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 17 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
   "what_changed": "Nei proxy futures del 18 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -91,6 +92,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
@@ -101,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-18T05:44:06.135909Z",
+      "rss_checked_at_utc": "2026-12-18T05:45:51.843692Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -109,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-18T05:44:06.135909Z",
+      "headline": "Volatilità in calo, dollaro in calo",
+      "material_digest": "682cabc5c31bdc44ff9958e55b3fb24059209de90cd1af98cd16a18f3207bee2"
+    },
     {
       "generated_at_utc": "2026-12-18T03:12:14.965502Z",
       "headline": "Dollaro in calo",
@@ -223,11 +230,6 @@
       "generated_at_utc": "2026-12-16T02:19:00.133880Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "8b4ce0ccd47d1965bba39a7ed4f33d483f662aff61c402506ae7641384afed1b"
-    },
-    {
-      "generated_at_utc": "2026-12-16T01:18:30.574614Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "d9391f4cda04d21b6aa8e484ac1d2f3f3a0d8658a4638905770ce752d8a5f959"
     }
   ]
 }
