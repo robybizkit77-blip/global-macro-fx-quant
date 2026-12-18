@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-17T21:17:49.234195Z",
-  "edition_time_rome": "2026-12-17 22:17",
-  "material_digest": "c7a17b1f67d9e10b78b87c98bb85be65fba2cacf6e122b91c0ca921905973e00",
+  "generated_at_utc": "2026-12-18T00:43:41.062922Z",
+  "edition_time_rome": "2026-12-18 01:43",
+  "material_digest": "8323665bc83fc31f6fcdba31f45ce233fee8dba82dec4dcaa4d01cbc6300b0a0",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in calo",
@@ -11,7 +11,7 @@
   "news": [
     {
       "headline": "Dollaro in calo",
-      "analysis": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. Il 18 dicembre alle 00:30 italiane escono i prezzi al consumo in Giappone. Per lo yen conta se il dato sposta le attese sui tassi della BoJ.",
+      "analysis": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-17",
       "event_date": "2026-12-17",
@@ -86,7 +86,7 @@
     }
   ],
   "desk_judgment": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. Alla chiusura del 16 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
-  "fx_implications": "Il 18 dicembre alle 00:30 italiane escono i prezzi al consumo in Giappone. Per lo yen conta se il dato sposta le attese sui tassi della BoJ.",
+  "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
   "what_changed": "Nei proxy futures del 17 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-17T21:17:49.234195Z",
+      "rss_checked_at_utc": "2026-12-18T00:43:41.062922Z",
       "commodities": "2026-12-17"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-17T21:17:49.234195Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "c7a17b1f67d9e10b78b87c98bb85be65fba2cacf6e122b91c0ca921905973e00"
+    },
     {
       "generated_at_utc": "2026-12-17T18:30:52.376743Z",
       "headline": "Dollaro in calo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-15T16:07:54.725419Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "dbd344f57a17af727bd00a9501527a8a95a7700c99de6266dc1f0129592c4807"
-    },
-    {
-      "generated_at_utc": "2026-12-15T12:40:09.452226Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "94da4caf2656c5a7c7c5e1e5acd1d5e58ac12a3a52722d67ea429f2a7dc3210f"
     }
   ]
 }
