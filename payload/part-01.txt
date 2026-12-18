@@ -5159,7 +5159,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-18",
         "2026-11-25",
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-16"
       ],
       "values": [
         6766101.0,
@@ -5255,23 +5256,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         6741452.0,
         6732044.0,
         6737773.0,
-        6743107.0
+        6743107.0,
+        6749679.0
       ],
       "unit": "Millions of U.S. Dollars",
       "frequency": "W",
       "source_file": "US_WALCL_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 6743107.0,
+      "last_date": "2026-12-16",
+      "last_value": 6749679.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "WALCL",
         "source_url": "https://fred.stlouisfed.org/series/WALCL",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2025-02-26",
-        "source_csv_sha256": "396fe7001d7df20ef4a1143230a06700bcd902dad761134cfc140bd60e15f55c",
-        "source_metadata_sha256": "5546b72493212af081a9713d3b255ada02b8105204f1700494ed87670feb8e22",
+        "source_csv_sha256": "0232197e5ed1148da391b28b77d28f8371a85a7d367b1b71199ea5bba1125832",
+        "source_metadata_sha256": "0f83990cafcc4063e9b2bf67551da6dfce7bf2f4930e69356ddcb7dce1431957",
         "source_units_verified": "millions of u.s. dollars , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-10T23:21:47.772755+00:00",
+        "runner_first_seen_utc": "2026-12-18T05:45:31.608740+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -5567,7 +5569,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-18",
         "2026-11-25",
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-16"
       ],
       "values": [
         3327249.0,
@@ -5663,23 +5666,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2979656.0,
         2963667.0,
         2905422.0,
-        2992295.0
+        2992295.0,
+        2995713.0
       ],
       "unit": "Millions of U.S. Dollars",
       "frequency": "W",
       "source_file": "US_WRESBAL_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 2992295.0,
+      "last_date": "2026-12-16",
+      "last_value": 2995713.0,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "WRESBAL",
         "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL&cosd=2025-02-26",
-        "source_csv_sha256": "3b5c076f5f8f7d83be1ea825c1b8be4671b5ae04cfd3606f1eb3b2f5e25cd780",
-        "source_metadata_sha256": "a62f30d86a9c0fdaa4ef50af0996b8b0cc8b256d3759c34e6d56f42d69669d61",
+        "source_csv_sha256": "4ce5ac2fb3ee17b9d1591989acd8c2fbaafce40638f7141299f04e8ba6a5d277",
+        "source_metadata_sha256": "d4cb25e80fde1b85aab7c71a5d99ebf39c24ae9ea5039987b118e7c00c0c1209",
         "source_units_verified": "millions of u.s. dollars , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-10T23:21:47.772755+00:00",
+        "runner_first_seen_utc": "2026-12-18T05:45:31.608740+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -6347,7 +6351,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "values": [
         2.39,
@@ -6489,23 +6494,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.09,
         2.08,
         2.07,
-        2.09
+        2.09,
+        2.13
       ],
       "unit": "Percent",
       "frequency": "D",
       "source_file": "US_T10YIE_history.csv",
-      "last_date": "2026-12-16",
-      "last_value": 2.09,
+      "last_date": "2026-12-17",
+      "last_value": 2.13,
       "current_vintage_provenance": {
         "status": "FRED_PUBLISHED_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "T10YIE",
         "source_url": "https://fred.stlouisfed.org/series/T10YIE",
         "source_csv_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-05-27",
-        "source_csv_sha256": "f896316f4e11b857494ca9ce6dd2e61f3c66844c2f5d2d90f2a537dfb7cb1f97",
-        "source_metadata_sha256": "2a8416537f69d78428ff50c6ccdae7c1c228419ca1f3581dd296743ad552f00a",
+        "source_csv_sha256": "761fa8b49df3ddf3173e3c3515cf941fb305ab1b591501206b4e281bbb97988f",
+        "source_metadata_sha256": "17196ab0e3137cb93154d80218a228d60e3a53e4090acb726ec7493734446b24",
         "source_units_verified": "percent , not seasonally adjusted",
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-12-17T02:32:38.647737+00:00",
+        "runner_first_seen_utc": "2026-12-18T05:45:31.608740+00:00",
         "historical_levels_may_be_revised_again": true
       }
     },
@@ -28708,7 +28714,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         0.5,
@@ -28794,22 +28801,23 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1.8,
         1.7,
         2.1,
-        2.2
+        2.2,
+        2.6
       ],
       "unit": "Percent YoY",
       "frequency": "M",
       "source_file": "JP_CPI_CORE_YOY_history.csv",
-      "last_date": "2026-10",
-      "last_value": 2.2,
+      "last_date": "2026-11",
+      "last_value": 2.6,
       "current_vintage_provenance": {
         "status": "OFFICIAL_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_series_id": "ESTAT_JP_2025_CORE_0161_YOY",
         "source_url": "https://www.e-stat.go.jp/en/stat-search/file-download?fileKind=1&statInfId=000040482953",
-        "source_sha256": "bff8cb2c35514f2f1ec7302a82636692436a7a1ed6ed7cbdcb94d65ddf11e040",
-        "historical_overlap": 82,
-        "exact_overlap": 82,
+        "source_sha256": "9251c85b7feb00670a23fd9a9b43948ed9fa8a172f3437cf043b59c8acac4938",
+        "historical_overlap": 84,
+        "exact_overlap": 84,
         "source_series_first_release_PIT_certified": false,
-        "runner_first_seen_utc": "2026-11-26T17:20:12.943285+00:00"
+        "runner_first_seen_utc": "2026-12-18T05:46:54.924875+00:00"
       }
     },
     {
@@ -28900,7 +28908,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
       "values": [
         0.5,
@@ -28986,13 +28995,14 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1.9,
         1.9,
         2.1,
-        2.3
+        2.3,
+        2.5
       ],
       "unit": "Percent YoY",
       "frequency": "M",
       "source_file": "JP_CPI_HEADLINE_YOY_history.csv",
-      "last_date": "2026-10",
-      "last_value": 2.3
+      "last_date": "2026-11",
+      "last_value": 2.5
     },
     {
       "id": "JP_UNEMP_RATE_history_value",
@@ -31404,7 +31414,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "values": [
         2.507,
@@ -31547,20 +31558,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.586,
         2.591,
         2.621,
-        2.614
+        2.614,
+        2.701
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-16",
-      "last_value": 2.614,
+      "last_date": "2026-12-17",
+      "last_value": 2.701,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-16",
-        "source_history_sha256": "504fd58c18fc2f1c1f6830efa98eb26413bbfcf9e32720034e5d80df0f1011c3",
-        "verified_overlap": 140,
+        "source_as_of": "2026-12-17",
+        "source_history_sha256": "99e8ed4859b172aa572fe9866a1fda584f9ee9181c7e434258f51acb2b6cecb9",
+        "verified_overlap": 141,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -31711,7 +31723,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "values": [
         1.385,
@@ -31854,20 +31867,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         1.796,
         1.791,
         1.817,
-        1.822
+        1.822,
+        1.865
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-16",
-      "last_value": 1.822,
+      "last_date": "2026-12-17",
+      "last_value": 1.865,
       "native_rates_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-16",
-        "source_history_sha256": "01d850375687bd539b2c68d7be726795ce798624b30468224a6720087617ccb8",
-        "verified_overlap": 140,
+        "source_as_of": "2026-12-17",
+        "source_history_sha256": "c23bf9fcbd5f9510095b7f04b115798fc5389567d344edd5093b0eff39b0046f",
+        "verified_overlap": 141,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -32030,7 +32044,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "values": [
         3.706,
@@ -32185,23 +32200,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         3.895,
         3.883,
         3.879,
-        3.867
+        3.867,
+        3.939
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-16",
-      "last_value": 3.867,
+      "last_date": "2026-12-17",
+      "last_value": 3.939,
       "mof_official_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate",
         "archive_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
         "current_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
         "archive_sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
-        "current_sha256": "0fdde0989e6eef508c8e8186bc65fbd625f0ab3a0996e13c5420427dcd0b7488",
+        "current_sha256": "2463a6167fbe67183f680d5557a4a8ed656210d0c86b8b76ca8a0dc199f2096a",
         "archive_end": "2026-11-30",
         "current_start": "2026-12-01",
-        "native_cutoff": "2026-12-16",
-        "exact_overlap": 152,
+        "native_cutoff": "2026-12-17",
+        "exact_overlap": 153,
         "appended": 1,
         "first_release_PIT_certified": false,
         "no_interpolation": true
@@ -32364,7 +32380,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "values": [
         1.888,
@@ -32519,23 +32536,24 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.022,
         2.025,
         2.055,
-        2.056
+        2.056,
+        2.141
       ],
       "unit": "",
       "frequency": "",
       "source_file": "JPY_RATES_2016_2026.csv",
-      "last_date": "2026-12-16",
-      "last_value": 2.056,
+      "last_date": "2026-12-17",
+      "last_value": 2.141,
       "mof_official_history_bridge": {
         "source": "Japan Ministry of Finance · JGB Interest Rate",
         "archive_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
         "current_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
         "archive_sha256": "85710e5037db557a8e1a81455f477c0e07738e3b041c7dda6d7c8248eda15908",
-        "current_sha256": "0fdde0989e6eef508c8e8186bc65fbd625f0ab3a0996e13c5420427dcd0b7488",
+        "current_sha256": "2463a6167fbe67183f680d5557a4a8ed656210d0c86b8b76ca8a0dc199f2096a",
         "archive_end": "2026-11-30",
         "current_start": "2026-12-01",
-        "native_cutoff": "2026-12-16",
-        "exact_overlap": 152,
+        "native_cutoff": "2026-12-17",
+        "exact_overlap": 153,
         "appended": 1,
         "first_release_PIT_certified": false,
         "no_interpolation": true
@@ -45071,7 +45089,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-18",
         "2026-11-25",
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-16"
       ],
       "values": [
         231666.0,
@@ -45167,20 +45186,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         188015.0,
         163941.0,
         157367.0,
-        161209.0
+        161209.0,
+        163207.0
       ],
       "unit": "AUD millions",
       "frequency": "W",
       "source_file": "AU_EXCHANGE_SETTLEMENT_BALANCES_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 161209.0,
+      "last_date": "2026-12-16",
+      "last_value": 163207.0,
       "current_vintage_provenance": {
         "status": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.rba.gov.au/statistics/tables/csv/a1-data.csv",
         "source_series_id": "ARBALESBW",
         "source_unit": "$ million",
-        "source_csv_sha256": "8bf79700badeb4f30056be74459c28b960b252e3b7e663d0dce335f03304a364",
-        "runner_first_seen_utc": "2026-12-11T12:53:36.992921+00:00",
+        "source_csv_sha256": "ce98d38882e4a0a5a272ac897e84ebfc26e4e8989f566d1bf87e347d53ef8c90",
+        "runner_first_seen_utc": "2026-12-18T05:49:07.073519+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
         "stock_level_not_break_adjusted_growth": true,
@@ -45289,7 +45309,8 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-11-18",
         "2026-11-25",
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-16"
       ],
       "values": [
         420483.0,
@@ -45385,20 +45406,21 @@ window.__GMFQ_DATA.MACRO_SERIES={
         344956.0,
         353482.0,
         347986.0,
-        351721.0
+        351721.0,
+        356324.0
       ],
       "unit": "AUD millions",
       "frequency": "W",
       "source_file": "AU_RBA_TOTAL_ASSETS_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 351721.0,
+      "last_date": "2026-12-16",
+      "last_value": 356324.0,
       "current_vintage_provenance": {
         "status": "RBA_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.rba.gov.au/statistics/tables/csv/a1-data.csv",
         "source_series_id": "ARBAATAW",
         "source_unit": "$ million",
-        "source_csv_sha256": "8bf79700badeb4f30056be74459c28b960b252e3b7e663d0dce335f03304a364",
-        "runner_first_seen_utc": "2026-12-11T12:53:36.992921+00:00",
+        "source_csv_sha256": "ce98d38882e4a0a5a272ac897e84ebfc26e4e8989f566d1bf87e347d53ef8c90",
+        "runner_first_seen_utc": "2026-12-18T05:49:07.073519+00:00",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
         "stock_level_not_break_adjusted_growth": true,
@@ -45755,7 +45777,12 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.887,
@@ -45898,13 +45925,18 @@ window.__GMFQ_DATA.MACRO_SERIES={
         4.887,
         4.868,
         4.788,
-        4.762
+        4.762,
+        4.742,
+        4.692,
+        4.669,
+        4.668,
+        4.668
       ],
       "unit": "",
       "frequency": "",
       "source_file": "AU_FCMYGBAG10D_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 4.762,
+      "last_date": "2026-12-16",
+      "last_value": 4.668,
       "reviewed_rba_f2_transitions": [
         {
           "previous_source_file": "AU_FCMYGBAG10D_history.csv",
@@ -46128,11 +46160,11 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "rba_f2_official_history_bridge": {
         "csv_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "xlsx_url": "https://www.rba.gov.au/statistics/tables/xls/f02d.xlsx",
-        "csv_sha256": "d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731",
-        "xlsx_sha256": "08bd8fb9538a276fcb429719c4e98b4d3355ada142f10179edc8db57c78a7040",
+        "csv_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+        "xlsx_sha256": "9ea65a1ee70e38a2128fd2ecf45e57565149058791b456d29f4dc7f99e7cc488",
         "series_id": "FCMYGBAG10D",
-        "publication_date": "2026-12-11",
-        "observation_date": "2026-12-09",
+        "publication_date": "2026-12-18",
+        "observation_date": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false,
         "current_market_quote": false
@@ -46282,7 +46314,12 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.588,
@@ -46424,13 +46461,18 @@ window.__GMFQ_DATA.MACRO_SERIES={
         4.658,
         4.633,
         4.553,
-        4.545
+        4.545,
+        4.544,
+        4.512,
+        4.483,
+        4.461,
+        4.465
       ],
       "unit": "",
       "frequency": "",
       "source_file": "RBA F-series · Fcmygbag2D · synced to canonical rates snapshot",
-      "last_date": "2026-12-09",
-      "last_value": 4.545,
+      "last_date": "2026-12-16",
+      "last_value": 4.465,
       "reviewed_rba_f2_transitions": [
         {
           "previous_source_file": "RBA F-series · Fcmygbag2D · synced to canonical rates snapshot",
@@ -46721,11 +46763,11 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "rba_f2_official_history_bridge": {
         "csv_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "xlsx_url": "https://www.rba.gov.au/statistics/tables/xls/f02d.xlsx",
-        "csv_sha256": "d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731",
-        "xlsx_sha256": "08bd8fb9538a276fcb429719c4e98b4d3355ada142f10179edc8db57c78a7040",
+        "csv_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+        "xlsx_sha256": "9ea65a1ee70e38a2128fd2ecf45e57565149058791b456d29f4dc7f99e7cc488",
         "series_id": "FCMYGBAG2D",
-        "publication_date": "2026-12-11",
-        "observation_date": "2026-12-09",
+        "publication_date": "2026-12-18",
+        "observation_date": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false,
         "current_market_quote": false
@@ -46876,7 +46918,12 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         4.562,
@@ -47019,13 +47066,18 @@ window.__GMFQ_DATA.MACRO_SERIES={
         4.569,
         4.543,
         4.459,
-        4.442
+        4.442,
+        4.434,
+        4.395,
+        4.371,
+        4.344,
+        4.34
       ],
       "unit": "",
       "frequency": "",
       "source_file": "AU_FCMYGBAG5D_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 4.442,
+      "last_date": "2026-12-16",
+      "last_value": 4.34,
       "reviewed_rba_f2_transitions": [
         {
           "previous_source_file": "AU_FCMYGBAG5D_history.csv",
@@ -47279,11 +47331,11 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "rba_f2_official_history_bridge": {
         "csv_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "xlsx_url": "https://www.rba.gov.au/statistics/tables/xls/f02d.xlsx",
-        "csv_sha256": "d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731",
-        "xlsx_sha256": "08bd8fb9538a276fcb429719c4e98b4d3355ada142f10179edc8db57c78a7040",
+        "csv_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+        "xlsx_sha256": "9ea65a1ee70e38a2128fd2ecf45e57565149058791b456d29f4dc7f99e7cc488",
         "series_id": "FCMYGBAG5D",
-        "publication_date": "2026-12-11",
-        "observation_date": "2026-12-09",
+        "publication_date": "2026-12-18",
+        "observation_date": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false,
         "current_market_quote": false
@@ -47434,7 +47486,12 @@ window.__GMFQ_DATA.MACRO_SERIES={
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "values": [
         2.491,
@@ -47577,13 +47634,18 @@ window.__GMFQ_DATA.MACRO_SERIES={
         2.653,
         2.648,
         2.613,
-        2.643
+        2.643,
+        2.663,
+        2.645,
+        2.645,
+        2.561,
+        2.541
       ],
       "unit": "",
       "frequency": "",
       "source_file": "AU_FCMYGBAGID_history.csv",
-      "last_date": "2026-12-09",
-      "last_value": 2.643,
+      "last_date": "2026-12-16",
+      "last_value": 2.541,
       "reviewed_rba_f2_transitions": [
         {
           "previous_source_file": "AU_FCMYGBAGID_history.csv",
@@ -47797,11 +47859,11 @@ window.__GMFQ_DATA.MACRO_SERIES={
       "rba_f2_official_history_bridge": {
         "csv_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "xlsx_url": "https://www.rba.gov.au/statistics/tables/xls/f02d.xlsx",
-        "csv_sha256": "d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731",
-        "xlsx_sha256": "08bd8fb9538a276fcb429719c4e98b4d3355ada142f10179edc8db57c78a7040",
+        "csv_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+        "xlsx_sha256": "9ea65a1ee70e38a2128fd2ecf45e57565149058791b456d29f4dc7f99e7cc488",
         "series_id": "FCMYGBAGID",
-        "publication_date": "2026-12-11",
-        "observation_date": "2026-12-09",
+        "publication_date": "2026-12-18",
+        "observation_date": "2026-12-16",
         "no_interpolation": true,
         "first_release_PIT_certified": false,
         "current_market_quote": false

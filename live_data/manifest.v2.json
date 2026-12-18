@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "7e7b2fb45cc8ae0031dbc002c177759a739659ef5fbd38cdebde22740d703b2c",
-  "runtime_bytes": 3606898,
+  "runtime_sha256": "590dc1507870f4cb12476295f39c8b57cc5f2adbdb6de491d2d57c292dfc860e",
+  "runtime_bytes": 3608111,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
@@ -51,8 +51,8 @@
       "key": "NATIVE_RATES_DATA",
       "file": "NATIVE_RATES_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 144920,
-      "sha256": "bd1aa37ea290c3ee7595d811d7caf2f699693a959f3ad61155f7751e62a31e8e",
+      "bytes": 144954,
+      "sha256": "fc40f06987dec0a07c14af764fe8c22206c8c9626264a03bec6ed258063e1ccc",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -61,8 +61,8 @@
       "key": "OIS_DATA",
       "file": "OIS_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 14605,
-      "sha256": "259c83288706fa234cd49c0848652244737869c5180d5125e2a209dcc4b8c5ed",
+      "bytes": 14592,
+      "sha256": "d4238970847ccdc782bea091fc1b7f43e493f6575d49461530a36de690f5d6bd",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -72,7 +72,7 @@
       "file": "MACRO_THERMOMETER_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
       "bytes": 17730,
-      "sha256": "880bfa6aaec303949ef478cb28b19df7ca67deda7ae2fd968205a6180c9ae2d8",
+      "sha256": "030aaece5de23c27106d4fcf03ac50cbc1668b6209d261f451edf99a3157b27f",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -81,8 +81,8 @@
       "key": "NATIVE_LIQ_DATA",
       "file": "NATIVE_LIQ_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 148620,
-      "sha256": "36727a8850b869188d0c328c3595d98f3f1ac37ca11343ffb02899d7f08d606b",
+      "bytes": 148660,
+      "sha256": "1f8f546e35720c5e4bdfaac82bc6c913939d96fcd5f5b5c70d51ca10f74eeb32",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -92,7 +92,7 @@
       "file": "NATIVE_CB_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
       "bytes": 12050,
-      "sha256": "ec7a5b7b89b953a161a02251b34c1faaa83d8dd7a598aadef3a654bbf8ea907a",
+      "sha256": "87970ff2ec759b87af414bd6fc9795355c15a56c6c659867a14776ed153daa66",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -131,8 +131,8 @@
       "key": "MACRO_SERIES",
       "file": "MACRO_SERIES.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 1098871,
-      "sha256": "337cebb619ab6c5e74d83d90284c23bd580d7504fdd185e9351524efa3dc8c23",
+      "bytes": 1100019,
+      "sha256": "ff9d3f72b3482ed7aa1bd6038b6e001b10178e8343b1d73b3c196ea8ead46793",
       "occurrences_in_payload": 1,
       "part": 1,
       "direct_update_allowed": true
@@ -141,8 +141,8 @@
       "key": "RATES_AUDIT_METADATA",
       "file": "RATES_AUDIT_METADATA.json",
       "mode": "DERIVED_BUILDER_REQUIRED",
-      "bytes": 3013,
-      "sha256": "3f0c176aebdac2f9e0699077bdab18a4ea294b413834bd63448dde72846d5d1c",
+      "bytes": 3017,
+      "sha256": "c15c2adae2c44ecdd67e14ec56de9dacf712dfd36a57baa5b25e94fce5836b68",
       "occurrences_in_payload": 0,
       "part": null,
       "direct_update_allowed": false
