@@ -108,7 +108,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 141.5,
+              "bp": 133.5,
               "material": true,
               "side": "AUD"
             }
@@ -138,7 +138,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 141.5,
+            "bp": 133.5,
             "material": true,
             "side": "AUD"
           }
@@ -261,7 +261,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 425.8,
+              "bp": 417.8,
               "material": true,
               "side": "AUD"
             }
@@ -291,7 +291,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 425.8,
+            "bp": 417.8,
             "material": true,
             "side": "AUD"
           }
@@ -414,7 +414,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 268,
+              "bp": 259.99999999999994,
               "material": true,
               "side": "AUD"
             }
@@ -444,7 +444,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 268,
+            "bp": 259.99999999999994,
             "material": true,
             "side": "AUD"
           }
@@ -566,7 +566,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 67.49999999999999,
+              "bp": 59.49999999999997,
               "material": false,
               "side": "—"
             }
@@ -596,7 +596,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 67.49999999999999,
+            "bp": 59.49999999999997,
             "material": false,
             "side": "—"
           }
@@ -686,7 +686,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -26.499999999999968,
+              "bp": -34.49999999999997,
               "material": false,
               "side": "—"
             }
@@ -716,7 +716,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -26.499999999999968,
+            "bp": -34.49999999999997,
             "material": false,
             "side": "—"
           }
@@ -1262,7 +1262,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -167.78659043,
+              "bp": -159.78659043,
               "material": true,
               "side": "AUD"
             }
@@ -1292,7 +1292,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -167.78659043,
+            "bp": -159.78659043,
             "material": true,
             "side": "AUD"
           }
@@ -2185,7 +2185,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 6.748228270480627,
+              "bp": 14.748228270480634,
               "material": false,
               "side": "—"
             }
@@ -2215,7 +2215,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 6.748228270480627,
+            "bp": 14.748228270480634,
             "material": false,
             "side": "—"
           }
