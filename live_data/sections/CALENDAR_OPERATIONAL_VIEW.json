@@ -1,57 +1,14 @@
 {
   "coverage": {
-    "cb_schedule_available": 3,
+    "cb_schedule_available": 1,
     "consensus_available_events": 0,
     "g8_total": 8,
-    "macro_ccy_coverage": 6,
+    "macro_ccy_coverage": 5,
     "previous_only_events": 0,
-    "upcoming_macro_events": 60,
-    "upcoming_total_events": 63
+    "upcoming_macro_events": 59,
+    "upcoming_total_events": 60
   },
   "events": [
-    {
-      "bank": "ECB",
-      "ccy": "EUR",
-      "consensus_status": "NOT_APPLICABLE",
-      "current_rate": 2.5,
-      "date": "2026-12-17",
-      "event_type": "CENTRAL_BANK_DECISION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_SCHEDULE_FROM_CERTIFIED_CB_LAYER",
-      "source_layer": "NATIVE_CB_DATA",
-      "stance": "INVARIATA · dati dipendenti",
-      "status": "UPCOMING",
-      "title": "ECB · decisione di politica monetaria"
-    },
-    {
-      "bank": "Bank of England",
-      "ccy": "GBP",
-      "consensus_status": "NOT_APPLICABLE",
-      "current_rate": 4.0,
-      "date": "2026-12-17",
-      "event_type": "CENTRAL_BANK_DECISION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_SCHEDULE_FROM_CERTIFIED_CB_LAYER",
-      "source_layer": "NATIVE_CB_DATA",
-      "stance": "HAWKISH · aumento Bank Rate al 4,00%, percorso dipendente dai dati",
-      "status": "UPCOMING",
-      "title": "BoE · decisione di politica monetaria"
-    },
-    {
-      "ccy": "NZD",
-      "consensus_status": "NOT_PRESENT",
-      "date": "2026-12-17",
-      "event_type": "GROWTH",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CONFIRMED",
-      "reference_period": "September 2026 quarter",
-      "source_family": "Stats NZ",
-      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
-      "status": "UPCOMING",
-      "time_local": null,
-      "timezone": "Pacific/Auckland",
-      "title": "Gross domestic product"
-    },
     {
       "bank": "Bank of Japan",
       "ccy": "JPY",
@@ -1011,8 +968,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-17T02:30:31.756383Z",
-  "last_checked_at_utc": "2026-12-17T02:30:31.756383Z",
+  "generated_at_utc": "2026-12-18T00:30:00.792341Z",
+  "last_checked_at_utc": "2026-12-18T00:30:00.792341Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
@@ -1026,7 +983,6 @@
       "CHF",
       "GBP",
       "JPY",
-      "NZD",
       "USD"
     ],
     "macro_release_schedule": "ACTIVE_OFFICIAL_VERIFIED_SEED"
