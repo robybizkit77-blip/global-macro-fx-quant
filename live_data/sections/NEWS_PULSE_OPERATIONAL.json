@@ -1,7 +1,20 @@
 {
   "content_as_of": "2026-12-17",
-  "generated_at_utc": "2026-12-18T05:43:30.643351Z",
+  "generated_at_utc": "2026-12-18T06:23:36.355502Z",
   "items": [
+    {
+      "as_of": "2026-12-17",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 24420.18; confronto con chiusura 2026-12-16. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "HIGH",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-16",
+      "source": "Nasdaq, Inc. via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "title": "Nasdaq Composite: +4.14% nella chiusura del 2026-12-17"
+    },
     {
       "as_of": "2026-12-17",
       "category": "MARKET_VOLATILITY_CLOSE",
@@ -129,19 +142,6 @@
     },
     {
       "as_of": "2026-12-16",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 23448.50; confronto con chiusura 2026-12-15. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-15",
-      "source": "Nasdaq, Inc. via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "title": "Nasdaq Composite: +1.48% nella chiusura del 2026-12-16"
-    },
-    {
-      "as_of": "2026-12-16",
       "category": "MARKET_CREDIT_OAS",
       "ccy": "",
       "confidence": "B",
@@ -195,7 +195,7 @@
       "title": "Canada · CPI complessivo, anno su anno: +2,4%"
     }
   ],
-  "last_checked_at_utc": "2026-12-18T05:43:30.643351Z",
+  "last_checked_at_utc": "2026-12-18T06:23:36.355502Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1173,13 +1173,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-09",
+            "date": "2026-12-16",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Reserve Bank of Australia · F2 Capital Market Yields – Government Bonds – Daily · 2026-12-09",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "Reserve Bank of Australia · F2 Capital Market Yields – Government Bonds – Daily · 2026-12-16",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.545
+            "yield_2y_pct": 4.465
           }
         },
         "source": "Reserve Bank of Australia",
