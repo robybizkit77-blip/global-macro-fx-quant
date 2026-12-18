@@ -55,8 +55,8 @@
           "contract": "FST3H2027"
         },
         "12m": {
-          "rate": 2.8725,
-          "as_of": "2026-12-16",
+          "rate": 2.9825,
+          "as_of": "2026-12-17",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3U2027"
@@ -183,27 +183,27 @@
       "kind": "FUTURES",
       "quality": "FONTE UFFICIALE",
       "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "horizons": {
         "3m": {
           "rate": 4.845,
-          "as_of": "2026-12-16",
+          "as_of": "2026-12-17",
           "change_1d_bp": 0.0,
           "change_1w_bp": 0.0,
           "contract": null
         },
         "6m": {
-          "rate": 4.805,
-          "as_of": "2026-12-16",
-          "change_1d_bp": 0.0,
+          "rate": 4.81,
+          "as_of": "2026-12-17",
+          "change_1d_bp": 0.5,
           "change_1w_bp": -1.5,
           "contract": null
         },
         "12m": {
-          "rate": 4.44,
-          "as_of": "2026-12-16",
-          "change_1d_bp": -3.0,
-          "change_1w_bp": -6.0,
+          "rate": 4.475,
+          "as_of": "2026-12-17",
+          "change_1d_bp": 3.5,
+          "change_1w_bp": -5.5,
           "contract": null
         }
       }

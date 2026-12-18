@@ -1,7 +1,7 @@
 {
   "currencies": {
     "AUD": {
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -9,10 +9,10 @@
       "direction_vs_policy": "DOWN",
       "horizons": {
         "12m": {
-          "change_1d_bp": -3.0,
-          "change_1w_bp": -6.0,
-          "policy_delta_bp": -41.0,
-          "rate": 4.44
+          "change_1d_bp": 3.5,
+          "change_1w_bp": -5.5,
+          "policy_delta_bp": -37.5,
+          "rate": 4.475
         },
         "3m": {
           "change_1d_bp": 0.0,
@@ -21,10 +21,10 @@
           "rate": 4.845
         },
         "6m": {
-          "change_1d_bp": 0.0,
+          "change_1d_bp": 0.5,
           "change_1w_bp": -1.5,
-          "policy_delta_bp": -4.5,
-          "rate": 4.805
+          "policy_delta_bp": -4.0,
+          "rate": 4.81
         }
       },
       "official_status": "ACTIVE",
@@ -199,22 +199,22 @@
       "direction_vs_policy": null,
       "horizons": {
         "12m": {
-          "business_day_lag": 2,
+          "business_day_lag": 1,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3U2027",
           "contract_description": "Sep 2027",
           "expiration": "2027-12-15",
-          "futures_price": 97.1275,
+          "futures_price": 97.0175,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-16T22:14:14Z",
-          "quote_as_of": "2026-12-16",
+          "price_valid_until": "2026-12-17T22:09:42Z",
+          "quote_as_of": "2026-12-17",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 37.3,
+          "raw_level_minus_spot_policy_bp": 48.2,
           "symbol": "EUREX:FST3U2027"
         },
         "3m": {
@@ -282,8 +282,8 @@
         "horizons": {
           "12m": {
             "contract": "FST3U2027",
-            "quote_as_of": "2026-12-16",
-            "rate_indicative": 2.8725,
+            "quote_as_of": "2026-12-17",
+            "rate_indicative": 2.9825,
             "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
           },
           "3m": {
