@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-17T21:07:13Z",
-  "evaluation_date_europe_rome": "2026-12-17",
+  "generated_at_utc": "2026-12-18T00:28:48Z",
+  "evaluation_date_europe_rome": "2026-12-18",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -120,33 +120,33 @@
     "government_rates": {
       "USD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-16",
-        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-16",
-        "government_2y_pct": 4.71,
-        "government_10y_pct": 4.9,
-        "10y_minus_2y_bp": 19.0,
-        "change_2y_bp": -7.0,
-        "change_10y_bp": -2.0
+        "as_of": "2026-12-17",
+        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-17",
+        "government_2y_pct": 4.81,
+        "government_10y_pct": 4.99,
+        "10y_minus_2y_bp": 18.0,
+        "change_2y_bp": 3.0,
+        "change_10y_bp": 6.0
       },
       "EUR": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-15",
-        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-15",
-        "government_2y_pct": 2.9214,
-        "government_10y_pct": 3.1589,
-        "10y_minus_2y_bp": 23.7,
-        "change_2y_bp": -6.5,
-        "change_10y_bp": -7.0
+        "as_of": "2026-12-16",
+        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-16",
+        "government_2y_pct": 2.8671,
+        "government_10y_pct": 3.1524,
+        "10y_minus_2y_bp": 28.5,
+        "change_2y_bp": -11.9,
+        "change_10y_bp": -7.7
       },
       "GBP": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-15",
-        "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-15",
-        "government_2y_pct": 4.4935,
-        "government_10y_pct": 4.9752,
-        "10y_minus_2y_bp": 48.2,
-        "change_2y_bp": -17.4,
-        "change_10y_bp": -13.1
+        "as_of": "2026-12-16",
+        "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-16",
+        "government_2y_pct": 4.4363,
+        "government_10y_pct": 4.9714,
+        "10y_minus_2y_bp": 53.5,
+        "change_2y_bp": -23.1,
+        "change_10y_bp": -13.5
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
@@ -161,22 +161,22 @@
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 78d exceeds the 3d alert limit."
+        "reason": "Age 79d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-15",
-        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-15",
+        "as_of": "2026-12-16",
+        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-16",
         "government_2y_pct": 3.13,
-        "government_10y_pct": 3.56,
-        "10y_minus_2y_bp": 43.0,
+        "government_10y_pct": 3.58,
+        "10y_minus_2y_bp": 45.0,
         "change_2y_bp": -22.0,
-        "change_10y_bp": -15.0
+        "change_10y_bp": -13.0
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-09",
-        "reason": "Age 8d exceeds the 3d alert limit."
+        "reason": "Age 9d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
