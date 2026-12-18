@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-18T06:42:06.205559Z",
-  "edition_time_rome": "2026-12-18 07:42",
-  "material_digest": "f40756ee79e5bf1e7c52e20e1bc1ed018af8e96958acf332b8a1791f33921b76",
+  "generated_at_utc": "2026-12-18T12:44:07.255500Z",
+  "edition_time_rome": "2026-12-18 13:44",
+  "material_digest": "ce56916209b1ad52b1a3914953bd9cd02d879f6030e19f3bb77071f690eb7a38",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Volatilità in calo, dollaro in calo",
@@ -60,18 +60,6 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +2,36% al 18 dicembre. WTI +2,74% al 18 dicembre."
     },
     {
-      "headline": "Change in the Guideline for Money Market Operations",
-      "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-18",
-      "event_date": "2026-12-18",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-      ],
-      "evidence": ""
-    },
-    {
       "headline": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
       "kind": "FOLLOW_UP",
@@ -80,6 +68,18 @@
       "market_area": "BANCHE CENTRALI",
       "sources": [
         "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026"
+      ],
+      "evidence": ""
+    },
+    {
+      "headline": "Global seaborne diesel exports recovered in October",
+      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
+      "kind": "NEWS",
+      "published_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "market_area": "ENERGIA",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68624"
       ],
       "evidence": ""
     }
@@ -96,14 +96,14 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-      "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-18T06:42:06.205559Z",
+      "rss_checked_at_utc": "2026-12-18T12:44:07.255500Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-18T06:42:06.205559Z",
+      "headline": "Volatilità in calo, dollaro in calo",
+      "material_digest": "f40756ee79e5bf1e7c52e20e1bc1ed018af8e96958acf332b8a1791f33921b76"
+    },
     {
       "generated_at_utc": "2026-12-18T06:24:17.117853Z",
       "headline": "Volatilità in calo, dollaro in calo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-16T07:42:07.920052Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "7edfefd0bd0ba05035006f1700d71d2f1f55fe3353b41d4841381635d64796d7"
-    },
-    {
-      "generated_at_utc": "2026-12-16T06:37:41.457217Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "a6eae8d66c26f92649bd008e9bc175604b619400984f9644c01643ffa90fc25e"
     }
   ]
 }
