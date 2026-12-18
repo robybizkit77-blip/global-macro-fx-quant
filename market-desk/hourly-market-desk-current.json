@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-18T13:58:54.631380Z",
-  "edition_time_rome": "2026-12-18 14:58",
-  "material_digest": "86c53931b0c01e5b44ecdc7da44eef1ed85bf6ed4dd15bde63b700fb92e7ee75",
+  "generated_at_utc": "2026-12-18T14:26:17.609821Z",
+  "edition_time_rome": "2026-12-18 15:26",
+  "material_digest": "1b0ed72952790ec37e7b518c56b15973167dbd9be84e748e265b8a9eb87b25aa",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Volatilità in calo, dollaro in calo",
@@ -62,7 +62,7 @@
     {
       "headline": "Change in the Guideline for Money Market Operations",
       "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-18",
       "event_date": "2026-12-18",
       "market_area": "BANCHE CENTRALI",
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-18T13:58:54.631380Z",
+      "rss_checked_at_utc": "2026-12-18T14:26:17.609821Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-18T13:58:54.631380Z",
+      "headline": "Volatilità in calo, dollaro in calo",
+      "material_digest": "86c53931b0c01e5b44ecdc7da44eef1ed85bf6ed4dd15bde63b700fb92e7ee75"
+    },
     {
       "generated_at_utc": "2026-12-18T12:44:07.255500Z",
       "headline": "Volatilità in calo, dollaro in calo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-16T10:35:55.469686Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "0483b8e7aaa02172cf2c873e286e95feb9da09e636b6cda0109900275d979016"
-    },
-    {
-      "generated_at_utc": "2026-12-16T09:55:31.951839Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "3c251d06d34fd460bc6344eadccea4f804c3f5ab8b1dea09a512193b59ffa8f8"
     }
   ]
 }
