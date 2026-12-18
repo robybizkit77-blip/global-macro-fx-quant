@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-17",
-  "generated_at_utc": "2026-12-17T21:17:12.611501Z",
+  "generated_at_utc": "2026-12-18T00:43:02.203365Z",
   "items": [
     {
       "as_of": "2026-12-17",
@@ -52,6 +52,18 @@
       "quality": "OFFICIAL_CERTIFIED",
       "source": "Tokyo Financial Exchange · Three-month TONA Futures",
       "title": "JPY: repricing implicito da futures invariato (+0.0 bp 6M in 1D)"
+    },
+    {
+      "as_of": "2026-12-17",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "JPY",
+      "confidence": "A",
+      "detail": "Fra 2026-12-16 e 2026-12-17; 2Y 1.865%, 10Y 2.701%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-16",
+      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-17",
+      "title": "JPY: governativo 2Y +4.3 pb, 10Y +8.7 pb"
     },
     {
       "as_of": "2026-12-17",
@@ -167,18 +179,6 @@
       "title": "EUR: governativo 2Y -5.4 pb, 10Y -0.6 pb"
     },
     {
-      "as_of": "2026-12-16",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "JPY",
-      "confidence": "A",
-      "detail": "Fra 2026-12-15 e 2026-12-16; 2Y 1.822%, 10Y 2.614%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-15",
-      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-16",
-      "title": "JPY: governativo 2Y +0.5 pb, 10Y -0.7 pb"
-    },
-    {
       "as_of": "2026-12-14",
       "category": "MACRO_OFFICIAL_ACTUAL",
       "ccy": "CAD",
@@ -195,7 +195,7 @@
       "title": "Canada · CPI complessivo, anno su anno: +2,4%"
     }
   ],
-  "last_checked_at_utc": "2026-12-17T21:17:12.611501Z",
+  "last_checked_at_utc": "2026-12-18T00:43:02.203365Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -403,7 +403,14 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+            "6m_rate_pct": 4.59,
+            "date": "2026-12-17",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -451,7 +458,14 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+            "6m_rate_pct": 4.59,
+            "date": "2026-12-17",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -761,13 +775,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-16",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-17",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.822
+            "yield_2y_pct": 1.865
           }
         },
         "source": "Bank of Japan",
@@ -816,13 +830,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-16",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-17",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.822
+            "yield_2y_pct": 1.865
           }
         },
         "source": "Bank of Japan",
@@ -1214,7 +1228,7 @@
         "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/reserve-bank-confirms-acting-assistant-governor-appointments"
       }
     ],
-    "last_attempt_day_rome": "2026-12-17",
+    "last_attempt_day_rome": "2026-12-18",
     "latest_published_at_utc": "2026-12-17T20:30:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -1259,9 +1273,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 16,
+        "accepted_items": 15,
         "ccy": "JPY",
-        "entries_rejected": 27,
+        "entries_rejected": 28,
         "feed_entries_seen": 43,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
