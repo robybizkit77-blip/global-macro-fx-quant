@@ -67,27 +67,27 @@
       "kind": "OIS",
       "quality": "FONTE UFFICIALE",
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "horizons": {
         "3m": {
-          "rate": 4.3245,
-          "as_of": "2026-12-16",
-          "change_1d_bp": -3.0,
-          "change_1w_bp": -6.9,
+          "rate": 4.2344,
+          "as_of": "2026-12-17",
+          "change_1d_bp": -9.0,
+          "change_1w_bp": -16.2,
           "contract": null
         },
         "6m": {
-          "rate": 4.4798,
-          "as_of": "2026-12-16",
-          "change_1d_bp": -5.1,
-          "change_1w_bp": -16.9,
+          "rate": 4.4451,
+          "as_of": "2026-12-17",
+          "change_1d_bp": -3.5,
+          "change_1w_bp": -20.9,
           "contract": null
         },
         "12m": {
-          "rate": 4.5645,
-          "as_of": "2026-12-16",
-          "change_1d_bp": -5.6,
-          "change_1w_bp": -26.9,
+          "rate": 4.6354,
+          "as_of": "2026-12-17",
+          "change_1d_bp": 7.1,
+          "change_1w_bp": -18.6,
           "contract": null
         }
       }
