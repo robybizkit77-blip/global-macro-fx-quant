@@ -560,6 +560,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-17T12:51:24.319477Z"
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 4.605,
+            "contract": "ZQK2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-18T13:01:08.344091Z"
           }
         ],
         "12m": [
@@ -5693,7 +5701,7 @@
         "current_rate": 3.73,
         "change_bp": 0.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261119ZFT.htm",
-        "source_sha256": "3326c8402dfd7b3150c3d443c67897cf5587d99a41b02a1fdb538d100df72933",
+        "source_sha256": "37ac2378e81e032b663fa92d9165f67ee95f258e8331fe4b79c8929d9d1c1173",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
