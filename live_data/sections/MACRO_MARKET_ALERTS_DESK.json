@@ -1,8 +1,54 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-18T00:42:21Z",
+  "generated_at_utc": "2026-12-18T06:40:58Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-c8a24ee6b78f7b2b2304",
+      "observed_at_utc": "2026-12-18T03:03:58Z",
+      "headline": "BOJ raises interest rates to 31-year high",
+      "summary": "Reuters riporta: BOJ raises interest rates to 31-year high. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "JPY"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFQwaFZrcVN3Yk0wTXpJRzZzMlNvdDFqRXUtMnhzMWx3Nzc5R0NsWnZDQVNGUk1feGc5Tl93NWs4SGV0bU5MUEJGbXNqc2lQUFhXOFYzdTUxXzlPVENWRTVOTkgzeTgwNWprMWducU1uVWk2NktIVVpTN2dKQUIxRGU4bWpFUktSM04wYWJoa08?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-ea2534b67eb8160d6180",
+      "observed_at_utc": "2026-12-18T00:19:59Z",
+      "headline": "Japan's core consumer inflation jumps in November",
+      "summary": "Reuters riporta: Japan's core consumer inflation jumps in November. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "MACRO",
+      "currencies": [
+        "JPY"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUdHMDllZGxsZVpqcWd1bi1uZEs1YUlvRVZpNFh1bmp1cVQ5QXN5WG5nX3JIOUNkanVpS2RORXMzOWppckttenZaNm9oLVNrTHBTUUQ0UjlTT21HbGl4Y3dGdk9SZnBZNmxqYk1maFhza0VPU0R0OEZJMkMwOThvNHFwejVDWW82N1NQbU9YWVpleVlZ?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-7e62d635c723f7ebe58e",
+      "observed_at_utc": "2026-12-17T17:12:52Z",
+      "headline": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
+      "summary": "Reuters riporta: Traders brace for more rate hikes as ECB and BoE flag inflation risks. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "EUR",
+        "GBP"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-50f87f8bfe7f450f8319",
       "observed_at_utc": "2026-12-17T22:16:06Z",
@@ -1369,47 +1415,6 @@
       "related_pairs": [],
       "source_label": "AP News · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3djRjhuU192NkxUZnpVb1A5d0JocEdOU19rd3F1ZVpLYmpQWGQ3bTgxeTRVbmNqdlZsdWNYdkNVMDE1bUNseGVpYmt4cVhfRjBma2NfRVg1RjJhZUNmVUJjQzhsaWs0N1hJX1NONWhleW5TVzM2MlkydWxucnYtUzY1bDcydXpOVXh1UF9NTjRpaUZHYVVtN3ZyRkc?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-8abb31c9031e61d19d00",
-      "observed_at_utc": "2026-11-29T17:26:56Z",
-      "headline": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-      "summary": "Reuters riporta: OPEC+ fails to make progress on key 2027 decisions as rifts emerge. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "COMMODITIES",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-af2e043ffb3f903d4d95",
-      "observed_at_utc": "2026-11-29T08:28:33Z",
-      "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-      "summary": "Reuters riporta: OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-668e4e2d991e9b46743c",
-      "observed_at_utc": "2026-11-28T19:34:42Z",
-      "headline": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
-      "summary": "Reuters riporta: Iran rial hits record low near 3 million per dollar as inflation, sanctions bite. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
