@@ -287,20 +287,20 @@
       },
       "horizons": {
         "12m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "contract": "ZQZ2027",
           "contract_description": "Dec 2027",
           "expiration": "2028-01-03",
-          "futures_price": 95.435,
+          "futures_price": 95.37,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-17T10:38:23Z",
-          "quote_as_of": "2026-12-17",
+          "price_valid_until": "2026-12-18T10:23:52Z",
+          "quote_as_of": "2026-12-18",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 4.565,
+          "rate": 4.63,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 69.0,
+          "raw_level_minus_spot_policy_bp": 75.5,
           "symbol": "CBOT:ZQZ2027"
         },
         "3m": {
