@@ -1262,7 +1262,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -159.78659043,
+              "bp": -149.55614981999997,
               "material": true,
               "side": "AUD"
             }
@@ -1292,7 +1292,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -159.78659043,
+            "bp": -149.55614981999997,
             "material": true,
             "side": "AUD"
           }
@@ -1310,12 +1310,11 @@
         "b": "AUD",
         "A": {
           "positive": 1,
-          "negative": 1,
+          "negative": 0,
           "turns": 1,
           "details": [
             "Crescita: migliora",
-            "Crescita: turning point",
-            "Rates: peggiora"
+            "Crescita: turning point"
           ],
           "withheld": false
         },
@@ -1332,7 +1331,7 @@
           ],
           "withheld": false
         },
-        "aNet": 0,
+        "aNet": 1,
         "bNet": -1,
         "state": "DINAMICA FAVOREVOLE A",
         "fav": "EUR"
@@ -1380,7 +1379,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": -26.28659042999999,
+              "bp": -16.056149819999987,
               "material": false,
               "side": "—"
             }
@@ -1410,7 +1409,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": -26.28659042999999,
+            "bp": -16.056149819999987,
             "material": false,
             "side": "—"
           }
@@ -1428,12 +1427,11 @@
         "b": "CAD",
         "A": {
           "positive": 1,
-          "negative": 1,
+          "negative": 0,
           "turns": 1,
           "details": [
             "Crescita: migliora",
-            "Crescita: turning point",
-            "Rates: peggiora"
+            "Crescita: turning point"
           ],
           "withheld": false
         },
@@ -1450,7 +1448,7 @@
           ],
           "withheld": false
         },
-        "aNet": 0,
+        "aNet": 1,
         "bNet": -1,
         "state": "DINAMICA FAVOREVOLE A",
         "fav": "EUR"
@@ -1531,7 +1529,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 258.01340957,
+              "bp": 268.24385018,
               "material": true,
               "side": "EUR"
             }
@@ -1561,7 +1559,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 258.01340957,
+            "bp": 268.24385018,
             "material": true,
             "side": "EUR"
           }
@@ -1579,12 +1577,11 @@
         "b": "CHF",
         "A": {
           "positive": 1,
-          "negative": 1,
+          "negative": 0,
           "turns": 1,
           "details": [
             "Crescita: migliora",
-            "Crescita: turning point",
-            "Rates: peggiora"
+            "Crescita: turning point"
           ],
           "withheld": false
         },
@@ -1601,9 +1598,9 @@
           ],
           "withheld": false
         },
-        "aNet": 0,
+        "aNet": 1,
         "bNet": 1,
-        "state": "DINAMICA FAVOREVOLE B",
+        "state": "TURNING POINT ASIMMETRICO",
         "fav": "CHF"
       },
       "price_state": null
@@ -1631,7 +1628,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è -175 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è -164 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · GBP: RATES AVANTI",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1649,7 +1646,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -174.53481870048063,
+              "bp": -164.3043780904806,
               "material": true,
               "side": "GBP"
             }
@@ -1661,7 +1658,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è -175 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è -164 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · GBP: RATES AVANTI",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1679,7 +1676,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -174.53481870048063,
+            "bp": -164.3043780904806,
             "material": true,
             "side": "GBP"
           }
@@ -1697,12 +1694,11 @@
         "b": "GBP",
         "A": {
           "positive": 1,
-          "negative": 1,
+          "negative": 0,
           "turns": 1,
           "details": [
             "Crescita: migliora",
-            "Crescita: turning point",
-            "Rates: peggiora"
+            "Crescita: turning point"
           ],
           "withheld": false
         },
@@ -1718,10 +1714,10 @@
           ],
           "withheld": false
         },
-        "aNet": 0,
+        "aNet": 1,
         "bNet": 1,
-        "state": "DINAMICA FAVOREVOLE B",
-        "fav": "GBP"
+        "state": "MISTO",
+        "fav": "—"
       },
       "price_state": null
     },
@@ -1748,7 +1744,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è +100 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è +110 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · JPY: TURNING RECENTE",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1766,7 +1762,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 100.21340957,
+              "bp": 110.44385018,
               "material": true,
               "side": "EUR"
             }
@@ -1778,7 +1774,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è +100 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è +110 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · JPY: TURNING RECENTE",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1796,7 +1792,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 100.21340957,
+            "bp": 110.44385018,
             "material": true,
             "side": "EUR"
           }
@@ -1814,12 +1810,11 @@
         "b": "JPY",
         "A": {
           "positive": 1,
-          "negative": 1,
+          "negative": 0,
           "turns": 1,
           "details": [
             "Crescita: migliora",
-            "Crescita: turning point",
-            "Rates: peggiora"
+            "Crescita: turning point"
           ],
           "withheld": false
         },
@@ -1835,7 +1830,7 @@
           ],
           "withheld": false
         },
-        "aNet": 0,
+        "aNet": 1,
         "bNet": 3,
         "state": "DINAMICA FAVOREVOLE B",
         "fav": "JPY"
@@ -1865,7 +1860,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è -100 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è -90 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · NZD: RATES AVANTI",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1883,7 +1878,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -100.28659043000002,
+              "bp": -90.05614982,
               "material": true,
               "side": "NZD"
             }
@@ -1895,7 +1890,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è -100 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è -90 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · NZD: RATES AVANTI",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1913,7 +1908,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -100.28659043000002,
+            "bp": -90.05614982,
             "material": true,
             "side": "NZD"
           }
@@ -1931,12 +1926,11 @@
         "b": "NZD",
         "A": {
           "positive": 1,
-          "negative": 1,
+          "negative": 0,
           "turns": 1,
           "details": [
             "Crescita: migliora",
-            "Crescita: turning point",
-            "Rates: peggiora"
+            "Crescita: turning point"
           ],
           "withheld": false
         },
@@ -1953,9 +1947,9 @@
           ],
           "withheld": false
         },
-        "aNet": 0,
+        "aNet": 1,
         "bNet": 1,
-        "state": "DINAMICA FAVOREVOLE B",
+        "state": "TURNING POINT ASIMMETRICO",
         "fav": "NZD"
       },
       "price_state": null
@@ -2034,7 +2028,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -194.28659042999996,
+              "bp": -184.05614981999997,
               "material": true,
               "side": "USD"
             }
@@ -2064,7 +2058,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -194.28659042999996,
+            "bp": -184.05614981999997,
             "material": true,
             "side": "USD"
           }
@@ -2082,12 +2076,11 @@
         "b": "USD",
         "A": {
           "positive": 1,
-          "negative": 1,
+          "negative": 0,
           "turns": 1,
           "details": [
             "Crescita: migliora",
-            "Crescita: turning point",
-            "Rates: peggiora"
+            "Crescita: turning point"
           ],
           "withheld": false
         },
@@ -2103,7 +2096,7 @@
           ],
           "withheld": false
         },
-        "aNet": 0,
+        "aNet": 1,
         "bNet": 3,
         "state": "DINAMICA FAVOREVOLE B",
         "fav": "USD"
