@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-18T03:12:14.965502Z",
-  "edition_time_rome": "2026-12-18 04:12",
-  "material_digest": "d80c23f6ea833af587e866bfc83cad4a8a26b41b978f3bdd465c9a71947d4118",
+  "generated_at_utc": "2026-12-18T05:44:06.135909Z",
+  "edition_time_rome": "2026-12-18 06:44",
+  "material_digest": "682cabc5c31bdc44ff9958e55b3fb24059209de90cd1af98cd16a18f3207bee2",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro in calo",
-  "lead": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. La volatilità azionaria è scesa alla chiusura del 17 dicembre.",
+  "headline": "Volatilità in calo, dollaro in calo",
+  "lead": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Il 17 dicembre il dollaro ha ceduto contro euro e yen.",
   "news": [
     {
       "headline": "Dollaro in calo",
@@ -59,14 +59,14 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +2,36% al 18 dicembre. WTI +2,74% al 18 dicembre."
     },
     {
-      "headline": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
+      "headline": "Change in the Guideline for Money Market Operations",
       "analysis": "Da capire se il messaggio cambia le attese sui tassi e come risponde la valuta.",
       "kind": "NEWS",
       "published_date": "2026-12-18",
       "event_date": "2026-12-18",
       "market_area": "BANCHE CENTRALI",
       "sources": [
-        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf"
+        "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
       ],
       "evidence": ""
     },
@@ -83,7 +83,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 17 dicembre il dollaro ha ceduto contro euro e yen. La volatilità azionaria è scesa alla chiusura del 17 dicembre.",
+  "desk_judgment": "La volatilità azionaria è scesa alla chiusura del 17 dicembre. Il 17 dicembre il dollaro ha ceduto contro euro e yen.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
   "what_changed": "Nei proxy futures del 18 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -94,14 +94,14 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-      "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-17",
-      "rss_checked_at_utc": "2026-12-18T03:12:14.965502Z",
+      "rss_checked_at_utc": "2026-12-18T05:44:06.135909Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -109,6 +109,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-18T03:12:14.965502Z",
+      "headline": "Dollaro in calo",
+      "material_digest": "d80c23f6ea833af587e866bfc83cad4a8a26b41b978f3bdd465c9a71947d4118"
+    },
     {
       "generated_at_utc": "2026-12-18T02:25:49.805251Z",
       "headline": "Dollaro in calo",
@@ -223,11 +228,6 @@
       "generated_at_utc": "2026-12-16T01:18:30.574614Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "d9391f4cda04d21b6aa8e484ac1d2f3f3a0d8658a4638905770ce752d8a5f959"
-    },
-    {
-      "generated_at_utc": "2026-12-16T00:29:16.085150Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "5f0e2c474590f2a0a76e73fbc64d2e264dd3521ac6dd680524609bc2b0c38a65"
     }
   ]
 }
