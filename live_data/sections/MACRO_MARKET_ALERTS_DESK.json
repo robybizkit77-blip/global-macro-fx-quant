@@ -1,8 +1,52 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-18T22:51:07Z",
+  "generated_at_utc": "2026-12-19T02:15:46Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-0b9e218cabbf513c7909",
+      "observed_at_utc": "2026-12-18T12:26:52Z",
+      "headline": "Wall Street brokerages shift BoE rate hike bets to February",
+      "summary": "Reuters riporta: Wall Street brokerages shift BoE rate hike bets to February. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD",
+        "GBP"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQektmZk1sX2ljZzAtT1ZSajRZMWE3NGMtVW5IUXVMdDM5UFpISGt6dmhnRVNUY1ZsRk5UaDdDMktvQVpkRmhXdUNmcnhWVnN3STlsLTdFb1BsZlA1cm9yb1pXZWExNUZnWlQ5NGpSTFhrVUpIN3dHT3FrRUs0ZzJhUVMwamdoU3dQbTh2Tml4TWdITDQ1RjdHUTNxci1STGNtVC0xcnVCelZfcVY0U3hmNkpldjFlSTVoQUF0eDl3?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-f2f9ecc618993bd465b1",
+      "observed_at_utc": "2026-12-18T07:43:00Z",
+      "headline": "Japan’s central bank raises its benchmark interest rate to around 1.5%",
+      "summary": "AP News riporta: Japan’s central bank raises its benchmark interest rate to around 1.5%. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "JPY"
+      ],
+      "related_pairs": [],
+      "source_label": "AP News · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-9984b72ba6fbde694cc4",
+      "observed_at_utc": "2026-12-19T00:26:16Z",
+      "headline": "Stocks close higher for third day but Micron weighs on chip rally",
+      "summary": "Reuters riporta: Stocks close higher for third day but Micron weighs on chip rally. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "EQUITY",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-f77ab3606f5eb2b0937a",
       "observed_at_utc": "2026-12-18T13:27:43Z",
@@ -1375,49 +1419,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-0864de6851f852684cf4",
-      "observed_at_utc": "2026-12-02T03:14:00Z",
-      "headline": "Gold rises with US payrolls in focus; strong dollar limits gains",
-      "summary": "Reuters riporta: Gold rises with US payrolls in focus; strong dollar limits gains. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "MACRO",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-487dc41d46787efcf56d",
-      "observed_at_utc": "2026-12-01T11:32:05Z",
-      "headline": "Iran says three tankers hit naval mines near the Strait of Hormuz",
-      "summary": "Reuters riporta: Iran says three tankers hit naval mines near the Strait of Hormuz. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0F2OTdEd21jeGJpVHFLWjZ5YkE1UG5iVEtlVEVlNDBWT2V1b0JPS3N0SWlxbzdjbmtpLWNtc0hEZzM2bHBGdUw5aHQ3TnRSdXJlRnNmYk5sVVRLLUpPTnhJTHJLME9UeExXcmRUUDgzX215cEk0OWFGOXM2WkRxNmtSSHFNbWJ1UnctdFpQRm9WNUJUZ1UzeXZIemJYeFcwZm1RSzJ3bEJpYVhJRXBuaDJ3?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-2535e3d9e64e625990f9",
-      "observed_at_utc": "2026-12-01T10:50:51Z",
-      "headline": "Euro zone inflation eases but December rate hike still likely",
-      "summary": "Reuters riporta: Euro zone inflation eases but December rate hike still likely. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "EUR"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1ZBSUxIak1DQWlUZGowbHVrM0dsQXJFLXoxLVY4Q0JXeS1UTFBjaC1tN1o2dmU1RUdVTWRmV3hKVTdKOVR5MFRqaDNud2p1SHFyOFE1V2p2cWtxREpRd01mZWdfN0plU0pfVFpLX1dWYW9oblpoRFlkM1FhaERfZUVSc3RmMWJPM2xvbFhERDVsdFdfR3BwSVV3RjB5UzF3ZDJHNlFwTDh2MG8z?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
