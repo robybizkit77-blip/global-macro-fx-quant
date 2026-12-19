@@ -19828,7 +19828,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "values": [
         4.8604,
@@ -19959,20 +19960,21 @@
         5.094062250862587,
         5.020008313512263,
         4.975227767668642,
-        4.971357034495806
+        4.971357034495806,
+        5.040203576958196
       ],
       "unit": "",
       "frequency": "",
       "source_file": "GBP_RATES_2016_2026.csv",
-      "last_date": "2026-12-16",
-      "last_value": 4.971357034495806,
+      "last_date": "2026-12-17",
+      "last_value": 5.040203576958196,
       "native_rates_history_bridge": {
         "source": "Bank of England · UK nominal government zero-coupon spot curve ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history10",
-        "source_as_of": "2026-12-16",
-        "source_history_sha256": "ce632cc3fb37a92d531c1518d70ab43133e348890eec7596e82ecda83bce2c40",
-        "verified_overlap": 128,
+        "source_as_of": "2026-12-17",
+        "source_history_sha256": "2c7f49e2b97380a2889c083dd121edbd05858db869c36e5ae5a85ae85c836e53",
+        "verified_overlap": 129,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
@@ -20289,7 +20291,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "values": [
         4.0905000000000005,
@@ -20420,20 +20423,21 @@
         4.663834645048328,
         4.558257064295082,
         4.493528248766204,
-        4.436286924947882
+        4.436286924947882,
+        4.482756590478949
       ],
       "unit": "",
       "frequency": "",
       "source_file": "GBP_RATES_2016_2026.csv",
-      "last_date": "2026-12-16",
-      "last_value": 4.436286924947882,
+      "last_date": "2026-12-17",
+      "last_value": 4.482756590478949,
       "native_rates_history_bridge": {
         "source": "Bank of England · UK nominal government zero-coupon spot curve ·",
         "source_section": "NATIVE_RATES_DATA",
         "source_history": "history2",
-        "source_as_of": "2026-12-16",
-        "source_history_sha256": "4dfde20270c5c1c16ac3930c4ec332c13dd99bec99c31673d82dac3f99a4162e",
-        "verified_overlap": 128,
+        "source_as_of": "2026-12-17",
+        "source_history_sha256": "c51d6d2ccea800e0495e0d5d990c58517acb9c7fb23a171819bf6af1d828a340",
+        "verified_overlap": 129,
         "appended_count": 1,
         "coverage": "OBSERVED_NATIVE_DATES_ONLY_NO_INTERPOLATION",
         "first_release_PIT_certified": false
