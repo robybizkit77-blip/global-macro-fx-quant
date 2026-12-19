@@ -19,7 +19,7 @@
           "contract": "ZQH2027"
         },
         "6m": {
-          "rate": 4.665,
+          "rate": 4.67,
           "as_of": "2026-12-18",
           "change_1d_bp": null,
           "change_1w_bp": null,
@@ -55,8 +55,8 @@
           "contract": "FST3H2027"
         },
         "12m": {
-          "rate": 2.9825,
-          "as_of": "2026-12-17",
+          "rate": 2.945,
+          "as_of": "2026-12-18",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3U2027"
