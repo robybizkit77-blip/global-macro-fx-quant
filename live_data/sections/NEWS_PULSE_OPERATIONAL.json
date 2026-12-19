@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-18",
-  "generated_at_utc": "2026-12-19T02:16:21.917339Z",
+  "generated_at_utc": "2026-12-19T07:59:43.079318Z",
   "items": [
     {
       "as_of": "2026-12-18",
@@ -27,6 +27,19 @@
       "reference_previous_date": "2026-12-17",
       "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-18",
       "title": "USD: governativo 2Y +0.0 pb, 10Y -1.0 pb"
+    },
+    {
+      "as_of": "2026-12-18",
+      "category": "MARKET_VOLATILITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 17.39; confronto con chiusura 2026-12-17. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-17",
+      "source": "Cboe Global Markets, VIX daily close",
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "title": "VIX: -2.99 punti nella chiusura del 2026-12-18"
     },
     {
       "as_of": "2026-12-18",
@@ -81,19 +94,6 @@
       "source": "Nasdaq, Inc. via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "title": "Nasdaq Composite: +4.14% nella chiusura del 2026-12-17"
-    },
-    {
-      "as_of": "2026-12-17",
-      "category": "MARKET_VOLATILITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 20.38; confronto con chiusura 2026-12-16. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "HIGH",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-16",
-      "source": "Cboe Global Markets, VIX daily close",
-      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "title": "VIX: -3.39 punti nella chiusura del 2026-12-17"
     },
     {
       "as_of": "2026-12-17",
@@ -195,7 +195,7 @@
       "title": "Canada · CPI complessivo, anno su anno: +2,4%"
     }
   ],
-  "last_checked_at_utc": "2026-12-19T02:16:21.917339Z",
+  "last_checked_at_utc": "2026-12-19T07:59:43.079318Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -443,7 +443,14 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+            "6m_rate_pct": 2.8775,
+            "date": "2026-12-18",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -594,7 +601,14 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+            "6m_rate_pct": 2.8775,
+            "date": "2026-12-18",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -752,7 +766,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.665,
+            "6m_rate_pct": 4.67,
             "date": "2026-12-18",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
@@ -807,7 +821,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.665,
+            "6m_rate_pct": 4.67,
             "date": "2026-12-18",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
@@ -1005,7 +1019,14 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+            "6m_rate_pct": 0.2,
+            "date": "2026-12-18",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -1149,7 +1170,14 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+            "6m_rate_pct": 0.2,
+            "date": "2026-12-18",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "ESTIMATED_INFORMATIONAL",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+            "status": "DAILY_CONTEXT_ONLY"
           },
           "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
           "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
@@ -1273,9 +1301,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 16,
+        "accepted_items": 15,
         "ccy": "JPY",
-        "entries_rejected": 28,
+        "entries_rejected": 29,
         "feed_entries_seen": 44,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
