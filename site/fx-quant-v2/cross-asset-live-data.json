@@ -13,14 +13,14 @@
   ],
   "verified_on_attempt": [
     "SX5E",
-    "SP500",
-    "IG_OAS",
+    "NASDAQCOM",
+    "HY_OAS",
     "VIX"
   ],
   "source_errors": {
     "DJIA": "HTTP Error 403: Forbidden",
-    "NASDAQCOM": "HTTP Error 403: Forbidden",
-    "HY_OAS": "HTTP Error 403: Forbidden"
+    "SP500": "HTTP Error 403: Forbidden",
+    "IG_OAS": "HTTP Error 403: Forbidden"
   },
   "streams": {
     "SP500": {
@@ -855,7 +855,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 1,
+      "source_age_calendar_days": 2,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -1691,21 +1691,17 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 1,
+      "source_age_calendar_days": 2,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "VIX": {
-      "date": "2026-12-17",
-      "previous_date": "2026-12-16",
-      "value": 20.38,
-      "previous": 23.77,
-      "change_1d_pct": -14.2617,
+      "date": "2026-12-18",
+      "previous_date": "2026-12-17",
+      "value": 17.39,
+      "previous": 20.38,
+      "change_1d_pct": -14.6712,
       "history": [
-        [
-          "2026-07-31",
-          15.99
-        ],
         [
           "2026-08-03",
           15.86
@@ -2101,6 +2097,10 @@
         [
           "2026-12-17",
           20.38
+        ],
+        [
+          "2026-12-18",
+          17.39
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2109,7 +2109,7 @@
       "kind": "VOLATILITY_INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
