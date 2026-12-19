@@ -40085,7 +40085,8 @@
         "2026-06-01",
         "2026-07-01",
         "2026-08-01",
-        "2026-09-01"
+        "2026-09-01",
+        "2026-10-01"
       ],
       "values": [
         3444760.0,
@@ -40157,27 +40158,28 @@
         4956455.0,
         4976026.0,
         4992251.0,
-        5000693.0,
-        5029770.0,
-        5040662.0,
-        5078120.0,
-        5096432.0,
-        5189977.0,
-        5198371.0,
-        5212192.0,
-        5228480.0,
-        5252291.0,
-        5272193.0,
-        5302653.0,
-        5324983.0,
-        5347141.0,
-        5354309.0
+        5002087.0,
+        5032556.0,
+        5044798.0,
+        5082701.0,
+        5101445.0,
+        5195436.0,
+        5203965.0,
+        5217908.0,
+        5234332.0,
+        5257793.0,
+        5277337.0,
+        5307449.0,
+        5325365.0,
+        5343107.0,
+        5346004.0,
+        5373594.0
       ],
       "unit": "CAD millions",
       "frequency": "M",
       "source_file": "CA_M2PP_SA_history.csv",
-      "last_date": "2026-09-01",
-      "last_value": 5354309.0,
+      "last_date": "2026-10-01",
+      "last_value": 5373594.0,
       "current_vintage_provenance": {
         "status": "BOC_CURRENT_REVISED_HISTORY_NOT_PIT",
         "source_url": "https://www.bankofcanada.ca/valet/observations/V41552801/json?start_date=2019-10-01",
@@ -40192,12 +40194,12 @@
           "dateFormat": "monthly",
           "metadata": {}
         },
-        "source_json_sha256": "4e2708dcd0cf95bf58a132254b0722ab65252bdf56014a64662d4a0540593db2",
-        "historical_overlap_exact": 65,
+        "source_json_sha256": "2904f9f3ba300f21f69449a35664159c758484d393f5c616bc86c506a96946b2",
+        "historical_overlap_exact": 69,
         "period_semantics": "CALENDAR_MONTH_STORED_FIRST_DAY",
         "source_series_first_release_PIT_certified": false,
         "historical_levels_may_be_revised_again": true,
-        "runner_first_seen_utc": "2026-11-26T10:05:46.564014+00:00"
+        "runner_first_seen_utc": "2026-12-19T02:18:21.055064+00:00"
       }
     },
     {
