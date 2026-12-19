@@ -12,7 +12,7 @@
       "as_of": "2026-12-18",
       "horizons": {
         "3m": {
-          "rate": 4.435,
+          "rate": 4.43,
           "as_of": "2026-12-18",
           "change_1d_bp": null,
           "change_1w_bp": null,
@@ -26,7 +26,7 @@
           "contract": "ZQM2027"
         },
         "12m": {
-          "rate": 4.63,
+          "rate": 4.665,
           "as_of": "2026-12-18",
           "change_1d_bp": null,
           "change_1w_bp": null,
@@ -41,7 +41,7 @@
       "as_of": "2026-12-18",
       "horizons": {
         "3m": {
-          "rate": 2.7,
+          "rate": 2.695,
           "as_of": "2026-12-18",
           "change_1d_bp": null,
           "change_1w_bp": null,
@@ -135,7 +135,7 @@
           "contract": "SA3H2027"
         },
         "6m": {
-          "rate": 0.2,
+          "rate": 0.21,
           "as_of": "2026-12-18",
           "change_1d_bp": null,
           "change_1w_bp": null,
