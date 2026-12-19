@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_FXV2_RELATIVE_PRICING_28PAIR_RESEARCH_V1",
   "pricing_source_schema": "GMFQ_FXV2_PRICING_SNAPSHOT_V1",
-  "pricing_source_content_sha256": "a654e1b0bad45007267624f9385248d5a8a71fddb3beaf394441119a6c063392",
+  "pricing_source_content_sha256": "7e95818caf555846f2e0bd7cde82fe1f4c19db99a148908791b9bc5cd7e38aff",
   "pricing_source_snapshot_date": "2026-12-19",
   "calculation": "100 * (base rate percent - quote rate percent) per labeled 3m/6m/12m bucket",
   "comparability": "ARITHMETIC_ONLY_MIXED_OVERNIGHT_FUTURES_BANK_BILL_BASIS_AND_EXPIRIES",
@@ -121,9 +121,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 461.0,
+          "spread_bp": 460.0,
           "base_rate_pct": 4.81,
-          "quote_rate_pct": 0.2,
+          "quote_rate_pct": 0.21,
           "base_as_of": "2026-12-17",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 1,
@@ -308,9 +308,9 @@
       "quote": "USD",
       "horizons": {
         "3m": {
-          "spread_bp": 41.0,
+          "spread_bp": 41.5,
           "base_rate_pct": 4.845,
-          "quote_rate_pct": 4.435,
+          "quote_rate_pct": 4.43,
           "base_as_of": "2026-12-17",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 1,
@@ -348,9 +348,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -15.5,
+          "spread_bp": -19.0,
           "base_rate_pct": 4.475,
-          "quote_rate_pct": 4.63,
+          "quote_rate_pct": 4.665,
           "base_as_of": "2026-12-17",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 1,
@@ -397,9 +397,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 278.5,
+          "spread_bp": 277.5,
           "base_rate_pct": 2.985,
-          "quote_rate_pct": 0.2,
+          "quote_rate_pct": 0.21,
           "base_as_of": "2026-11-25",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 23,
@@ -535,8 +535,8 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": -146.6,
-          "base_rate_pct": 0.2,
+          "spread_bp": -145.6,
+          "base_rate_pct": 0.21,
           "quote_rate_pct": 1.666,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-17",
@@ -584,8 +584,8 @@
       "quote": "AUD",
       "horizons": {
         "3m": {
-          "spread_bp": -214.5,
-          "base_rate_pct": 2.7,
+          "spread_bp": -215.0,
+          "base_rate_pct": 2.695,
           "quote_rate_pct": 4.845,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-17",
@@ -653,8 +653,8 @@
       "quote": "CAD",
       "horizons": {
         "3m": {
-          "spread_bp": -11.5,
-          "base_rate_pct": 2.7,
+          "spread_bp": -12.0,
+          "base_rate_pct": 2.695,
           "quote_rate_pct": 2.815,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-11-25",
@@ -722,8 +722,8 @@
       "quote": "CHF",
       "horizons": {
         "3m": {
-          "spread_bp": 262.5,
-          "base_rate_pct": 2.7,
+          "spread_bp": 262.0,
+          "base_rate_pct": 2.695,
           "quote_rate_pct": 0.075,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
@@ -742,9 +742,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 267.75,
+          "spread_bp": 266.75,
           "base_rate_pct": 2.8775,
-          "quote_rate_pct": 0.2,
+          "quote_rate_pct": 0.21,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 0,
@@ -791,8 +791,8 @@
       "quote": "GBP",
       "horizons": {
         "3m": {
-          "spread_bp": -153.44,
-          "base_rate_pct": 2.7,
+          "spread_bp": -153.94,
+          "base_rate_pct": 2.695,
           "quote_rate_pct": 4.2344,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-17",
@@ -860,8 +860,8 @@
       "quote": "JPY",
       "horizons": {
         "3m": {
-          "spread_bp": 122.0,
-          "base_rate_pct": 2.7,
+          "spread_bp": 121.5,
+          "base_rate_pct": 2.695,
           "quote_rate_pct": 1.48,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-17",
@@ -929,8 +929,8 @@
       "quote": "NZD",
       "horizons": {
         "3m": {
-          "spread_bp": -82.0,
-          "base_rate_pct": 2.7,
+          "spread_bp": -82.5,
+          "base_rate_pct": 2.695,
           "quote_rate_pct": 3.52,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
@@ -999,8 +999,8 @@
       "horizons": {
         "3m": {
           "spread_bp": -173.5,
-          "base_rate_pct": 2.7,
-          "quote_rate_pct": 4.435,
+          "base_rate_pct": 2.695,
+          "quote_rate_pct": 4.43,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 0,
@@ -1038,9 +1038,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -168.5,
+          "spread_bp": -172.0,
           "base_rate_pct": 2.945,
-          "quote_rate_pct": 4.63,
+          "quote_rate_pct": 4.665,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 0,
@@ -1225,9 +1225,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 424.51,
+          "spread_bp": 423.51,
           "base_rate_pct": 4.4451,
-          "quote_rate_pct": 0.2,
+          "quote_rate_pct": 0.21,
           "base_as_of": "2026-12-17",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 1,
@@ -1412,9 +1412,9 @@
       "quote": "USD",
       "horizons": {
         "3m": {
-          "spread_bp": -20.06,
+          "spread_bp": -19.56,
           "base_rate_pct": 4.2344,
-          "quote_rate_pct": 4.435,
+          "quote_rate_pct": 4.43,
           "base_as_of": "2026-12-17",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 1,
@@ -1452,9 +1452,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 0.54,
+          "spread_bp": -2.96,
           "base_rate_pct": 4.6354,
-          "quote_rate_pct": 4.63,
+          "quote_rate_pct": 4.665,
           "base_as_of": "2026-12-17",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 1,
@@ -1570,9 +1570,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 356.0,
+          "spread_bp": 355.0,
           "base_rate_pct": 3.76,
-          "quote_rate_pct": 0.2,
+          "quote_rate_pct": 0.21,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 0,
@@ -1688,9 +1688,9 @@
       "quote": "USD",
       "horizons": {
         "3m": {
-          "spread_bp": -91.5,
+          "spread_bp": -91.0,
           "base_rate_pct": 3.52,
-          "quote_rate_pct": 4.435,
+          "quote_rate_pct": 4.43,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 0,
@@ -1728,9 +1728,9 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": -71.0,
+          "spread_bp": -74.5,
           "base_rate_pct": 3.92,
-          "quote_rate_pct": 4.63,
+          "quote_rate_pct": 4.665,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 0,
@@ -1757,8 +1757,8 @@
       "quote": "CAD",
       "horizons": {
         "3m": {
-          "spread_bp": 162.0,
-          "base_rate_pct": 4.435,
+          "spread_bp": 161.5,
+          "base_rate_pct": 4.43,
           "quote_rate_pct": 2.815,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-11-25",
@@ -1797,8 +1797,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 145.0,
-          "base_rate_pct": 4.63,
+          "spread_bp": 148.5,
+          "base_rate_pct": 4.665,
           "quote_rate_pct": 3.18,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-11-25",
@@ -1826,8 +1826,8 @@
       "quote": "CHF",
       "horizons": {
         "3m": {
-          "spread_bp": 436.0,
-          "base_rate_pct": 4.435,
+          "spread_bp": 435.5,
+          "base_rate_pct": 4.43,
           "quote_rate_pct": 0.075,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
@@ -1846,9 +1846,9 @@
           "fx_signal": null
         },
         "6m": {
-          "spread_bp": 447.0,
+          "spread_bp": 446.0,
           "base_rate_pct": 4.67,
-          "quote_rate_pct": 0.2,
+          "quote_rate_pct": 0.21,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
           "date_gap_days": 0,
@@ -1866,8 +1866,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 425.5,
-          "base_rate_pct": 4.63,
+          "spread_bp": 429.0,
+          "base_rate_pct": 4.665,
           "quote_rate_pct": 0.375,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-18",
@@ -1895,8 +1895,8 @@
       "quote": "JPY",
       "horizons": {
         "3m": {
-          "spread_bp": 295.5,
-          "base_rate_pct": 4.435,
+          "spread_bp": 295.0,
+          "base_rate_pct": 4.43,
           "quote_rate_pct": 1.48,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-17",
@@ -1935,8 +1935,8 @@
           "fx_signal": null
         },
         "12m": {
-          "spread_bp": 280.0,
-          "base_rate_pct": 4.63,
+          "spread_bp": 283.5,
+          "base_rate_pct": 4.665,
           "quote_rate_pct": 1.83,
           "base_as_of": "2026-12-18",
           "quote_as_of": "2026-12-17",
