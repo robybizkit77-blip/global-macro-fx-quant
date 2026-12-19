@@ -78,22 +78,22 @@
       "horizons": {
         "12m": {
           "accrual_start": "2027-12-15",
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3Z2027",
           "contract_description": "Dec 2027",
           "expiration": "2028-03-14",
-          "futures_price": 99.615,
+          "futures_price": 99.625,
           "mapping": "nearest ICE SARON accrual start to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-17T17:50:23Z",
-          "quote_as_of": "2026-12-17",
+          "price_valid_until": "2026-12-18T17:58:00Z",
+          "quote_as_of": "2026-12-18",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": null,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 38.5,
+          "raw_level_minus_spot_policy_bp": 37.5,
           "symbol": "ICEEUR:SA3Z2027"
         },
         "3m": {
@@ -164,8 +164,8 @@
         "horizons": {
           "12m": {
             "contract": "SA3Z2027",
-            "quote_as_of": "2026-12-17",
-            "rate_indicative": 0.385,
+            "quote_as_of": "2026-12-18",
+            "rate_indicative": 0.375,
             "source_quality": "SECONDARY_VERIFIED_DAILY_BAR"
           },
           "3m": {
