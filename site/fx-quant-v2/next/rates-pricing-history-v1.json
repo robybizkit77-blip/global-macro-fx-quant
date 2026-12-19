@@ -5,7 +5,7 @@
   "eligible_for_backtests_as_official_ois": false,
   "official_ois_created": false,
   "date_gaps_interpolated": false,
-  "excluded_conflicted_contract_days": 29,
+  "excluded_conflicted_contract_days": 33,
   "excluded_nzd_conflicted_contract_days": 0,
   "note": "Archive quotes have source dates but may be collected later. Official published 3M/6M/12M futures tenor series can rotate contracts. Secondary rates always retain their listed contract identity; NZD archived ASX bank-bill settlements are observed proxy levels; only explicitly marked delta references are reconstructed. No meeting probabilities or signals.",
   "currencies": {
@@ -286,14 +286,6 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-17T11:38:45.583455Z"
-          },
-          {
-            "date": "2026-12-18",
-            "rate": 4.435,
-            "contract": "ZQH2027",
-            "source_class": "SECONDARY_SAME_CONTRACT",
-            "derived": false,
-            "captured_at_utc": "2026-12-18T11:34:02.495492Z"
           }
         ],
         "6m": [
@@ -866,14 +858,6 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-18T00:29:35.143640Z"
-          },
-          {
-            "date": "2026-12-18",
-            "rate": 4.63,
-            "contract": "ZQZ2027",
-            "source_class": "SECONDARY_SAME_CONTRACT",
-            "derived": false,
-            "captured_at_utc": "2026-12-18T10:41:12.682268Z"
           }
         ]
       },
@@ -1198,14 +1182,6 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-17T09:38:34.971503Z"
-          },
-          {
-            "date": "2026-12-18",
-            "rate": 2.7,
-            "contract": "FST3Z2026",
-            "source_class": "SECONDARY_SAME_CONTRACT",
-            "derived": false,
-            "captured_at_utc": "2026-12-18T09:45:54.478441Z"
           }
         ],
         "6m": [
@@ -4039,14 +4015,6 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-17T09:38:00.723030Z"
-          },
-          {
-            "date": "2026-12-18",
-            "rate": 0.2,
-            "contract": "SA3M2027",
-            "source_class": "SECONDARY_SAME_CONTRACT",
-            "derived": false,
-            "captured_at_utc": "2026-12-18T09:45:54.478441Z"
           }
         ],
         "12m": [
@@ -5757,7 +5725,7 @@
         "current_rate": 3.76,
         "change_bp": 4.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261120ZFT.htm",
-        "source_sha256": "65a8b7ab3ac1b1e1b3b1dd3ee26daf20f1b66aa0858b7d1c53b8af1ba2ae1884",
+        "source_sha256": "e0d96dc589453bdc61160ccb97ff21a2ecb8e0983561900e3ed21d2c129dd79c",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
