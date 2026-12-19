@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-19T14:16:48.559532Z",
-  "edition_time_rome": "2026-12-19 15:16",
-  "material_digest": "684be1a8e3bf3dda36dbae167dfa9a4881329ee27c18aa06494a3a62e27da160",
+  "generated_at_utc": "2026-12-19T18:29:26.131270Z",
+  "edition_time_rome": "2026-12-19 19:29",
+  "material_digest": "dbdb75d8dcd5c0f91bc786101457d6622b730c811e4cc73dd07253846f55345d",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -57,7 +57,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −1,59% al 18 dicembre. WTI −0,56% al 18 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −1,52% al 18 dicembre. WTI −0,56% al 18 dicembre."
     },
     {
       "headline": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-18",
-      "rss_checked_at_utc": "2026-12-19T14:16:48.559532Z",
+      "rss_checked_at_utc": "2026-12-19T18:29:26.131270Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-19T14:16:48.559532Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "684be1a8e3bf3dda36dbae167dfa9a4881329ee27c18aa06494a3a62e27da160"
+    },
     {
       "generated_at_utc": "2026-12-19T08:00:15.532951Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-17T13:00:52.992904Z",
       "headline": "Dollaro misto",
       "material_digest": "31619d162c7d71faca6695570803955761ebdebf174e79f05d10cc11bcb3e161"
-    },
-    {
-      "generated_at_utc": "2026-12-17T07:00:31.821970Z",
-      "headline": "Dollaro misto",
-      "material_digest": "53d6972c9cd04b189d56658070682e1bb3202c18627f1c7dfff90e9f643daa3b"
     }
   ]
 }
