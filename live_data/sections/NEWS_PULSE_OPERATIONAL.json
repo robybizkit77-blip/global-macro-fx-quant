@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-18",
-  "generated_at_utc": "2026-12-19T12:01:54.051570Z",
+  "generated_at_utc": "2026-12-19T14:16:19.742566Z",
   "items": [
     {
       "as_of": "2026-12-18",
@@ -195,7 +195,7 @@
       "title": "Canada · CPI complessivo, anno su anno: +2,4%"
     }
   ],
-  "last_checked_at_utc": "2026-12-19T12:01:54.051570Z",
+  "last_checked_at_utc": "2026-12-19T14:16:19.742566Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1019,7 +1019,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 0.2,
+            "6m_rate_pct": 0.21,
             "date": "2026-12-18",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
@@ -1170,7 +1170,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 0.2,
+            "6m_rate_pct": 0.21,
             "date": "2026-12-18",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
@@ -1351,9 +1351,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 3,
+        "accepted_items": 2,
         "ccy": "ENERGY",
-        "entries_rejected": 17,
+        "entries_rejected": 18,
         "feed_entries_seen": 20,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
