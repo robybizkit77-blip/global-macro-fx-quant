@@ -5,7 +5,7 @@
   "eligible_for_backtests_as_official_ois": false,
   "official_ois_created": false,
   "date_gaps_interpolated": false,
-  "excluded_conflicted_contract_days": 28,
+  "excluded_conflicted_contract_days": 29,
   "excluded_nzd_conflicted_contract_days": 0,
   "note": "Archive quotes have source dates but may be collected later. Official published 3M/6M/12M futures tenor series can rotate contracts. Secondary rates always retain their listed contract identity; NZD archived ASX bank-bill settlements are observed proxy levels; only explicitly marked delta references are reconstructed. No meeting probabilities or signals.",
   "currencies": {
@@ -560,6 +560,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-17T12:51:24.319477Z"
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 4.605,
+            "contract": "ZQK2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-18T13:01:08.344091Z"
           }
         ],
         "12m": [
@@ -1802,6 +1810,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-18T06:29:11.145358Z"
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 2.945,
+            "contract": "FST3U2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-19T06:22:47.333296Z"
           }
         ]
       },
@@ -5725,7 +5741,7 @@
         "current_rate": 3.76,
         "change_bp": 4.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261120ZFT.htm",
-        "source_sha256": "97e1c5a905cd21152414019f28b9f3ea33cef8d39b26b06945a9e58c148c050f",
+        "source_sha256": "0a945b8609ee628774e3782cf7496a5d972df590e950055c48948483df03bfc9",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
