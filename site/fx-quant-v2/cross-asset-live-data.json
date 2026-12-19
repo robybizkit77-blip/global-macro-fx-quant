@@ -14,13 +14,13 @@
   "verified_on_attempt": [
     "DJIA",
     "SX5E",
-    "HY_OAS",
+    "SP500",
+    "NASDAQCOM",
+    "IG_OAS",
     "VIX"
   ],
   "source_errors": {
-    "SP500": "HTTP Error 403: Forbidden",
-    "NASDAQCOM": "HTTP Error 403: Forbidden",
-    "IG_OAS": "HTTP Error 403: Forbidden"
+    "HY_OAS": "HTTP Error 403: Forbidden"
   },
   "streams": {
     "SP500": {
@@ -442,16 +442,12 @@
       "no_core_or_backtest_effect": true
     },
     "NASDAQCOM": {
-      "date": "2026-12-17",
-      "previous_date": "2026-12-16",
-      "value": 24420.18,
-      "previous": 23448.5,
-      "change_1d_pct": 4.1439,
+      "date": "2026-12-18",
+      "previous_date": "2026-12-17",
+      "value": 24888.18,
+      "previous": 24420.18,
+      "change_1d_pct": 1.9164,
       "history": [
-        [
-          "2026-07-29",
-          24442.94
-        ],
         [
           "2026-07-30",
           25122.18
@@ -847,6 +843,10 @@
         [
           "2026-12-17",
           24420.18
+        ],
+        [
+          "2026-12-18",
+          24888.18
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -855,7 +855,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
