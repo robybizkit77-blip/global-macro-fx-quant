@@ -40,8 +40,8 @@
         "pair": "AUD/CAD",
         "structuralFav": "AUD",
         "other": "CAD",
-        "quality": "DA CONFERMARE",
-        "qualityCode": "NEEDS_CONFIRMATION",
+        "quality": "CON RISCHI",
+        "qualityCode": "RISKY",
         "price": {
           "state": "NEUTRAL",
           "text": "Prezzo non conferma ancora"
@@ -65,21 +65,21 @@
           }
         },
         "cot": {
-          "state": "DIVERGENT",
-          "kind": "EXTREME_POSITIONING_AGAINST_TRADE",
-          "text": "AUD: COT estremo · P11 · posizionamento contro il trade",
+          "state": "HIGH",
+          "kind": "CROWDED_WITH_TRADE",
+          "text": "CAD: COT affollato · Net/OI -42.0% · già allineato al trade",
           "legs": [
             {
               "level": "HIGH",
-              "source": "PERCENTILE_EXTREME",
+              "source": "CONCENTRATION",
               "relation": "AGAINST_TRADE",
-              "text": "AUD: COT estremo · P11 · posizionamento contro il trade"
+              "text": "AUD: COT affollato · Net/OI -30.2% · posizionamento contro il trade"
             },
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "CAD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "WITH_TRADE",
+              "text": "CAD: COT affollato · Net/OI -42.0% · già allineato al trade"
             }
           ]
         },
@@ -220,19 +220,19 @@
         "cot": {
           "state": "HIGH",
           "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "CHF: COT estremo · P91 · già allineato al trade",
+          "text": "CHF: COT estremo · P90 · già allineato al trade",
           "legs": [
             {
               "level": "HIGH",
-              "source": "PERCENTILE_EXTREME",
+              "source": "CONCENTRATION",
               "relation": "AGAINST_TRADE",
-              "text": "AUD: COT estremo · P11 · posizionamento contro il trade"
+              "text": "AUD: COT affollato · Net/OI -30.2% · posizionamento contro il trade"
             },
             {
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "CHF: COT estremo · P91 · già allineato al trade"
+              "text": "CHF: COT estremo · P90 · già allineato al trade"
             }
           ]
         },
@@ -372,14 +372,14 @@
         },
         "cot": {
           "state": "DIVERGENT",
-          "kind": "EXTREME_POSITIONING_AGAINST_TRADE",
-          "text": "AUD: COT estremo · P11 · posizionamento contro il trade",
+          "kind": "CROWDED_AGAINST_TRADE",
+          "text": "AUD: COT affollato · Net/OI -30.2% · posizionamento contro il trade",
           "legs": [
             {
               "level": "HIGH",
-              "source": "PERCENTILE_EXTREME",
+              "source": "CONCENTRATION",
               "relation": "AGAINST_TRADE",
-              "text": "AUD: COT estremo · P11 · posizionamento contro il trade"
+              "text": "AUD: COT affollato · Net/OI -30.2% · posizionamento contro il trade"
             },
             {
               "level": "LOW",
@@ -498,8 +498,8 @@
         "pair": "AUD/NZD",
         "structuralFav": "AUD",
         "other": "NZD",
-        "quality": "DA MONITORARE",
-        "qualityCode": "WATCH",
+        "quality": "CON RISCHI",
+        "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
           "text": "Prezzo conferma"
@@ -523,21 +523,21 @@
           }
         },
         "cot": {
-          "state": "DIVERGENT",
-          "kind": "EXTREME_POSITIONING_AGAINST_TRADE",
-          "text": "AUD: COT estremo · P11 · posizionamento contro il trade",
+          "state": "HIGH",
+          "kind": "CROWDED_WITH_TRADE",
+          "text": "NZD: COT affollato · Net/OI -34.5% · già allineato al trade",
           "legs": [
             {
               "level": "HIGH",
-              "source": "PERCENTILE_EXTREME",
+              "source": "CONCENTRATION",
               "relation": "AGAINST_TRADE",
-              "text": "AUD: COT estremo · P11 · posizionamento contro il trade"
+              "text": "AUD: COT affollato · Net/OI -30.2% · posizionamento contro il trade"
             },
             {
-              "level": "MEDIUM",
-              "source": "PERCENTILE_WARNING",
+              "level": "HIGH",
+              "source": "CONCENTRATION",
               "relation": "WITH_TRADE",
-              "text": "NZD: COT da monitorare · P20 · già allineato al trade"
+              "text": "NZD: COT affollato · Net/OI -34.5% · già allineato al trade"
             }
           ]
         },
@@ -797,19 +797,19 @@
         "cot": {
           "state": "HIGH",
           "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "CHF: COT estremo · P91 · già allineato al trade",
+          "text": "CHF: COT estremo · P90 · già allineato al trade",
           "legs": [
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "CAD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "AGAINST_TRADE",
+              "text": "CAD: COT affollato · Net/OI -42.0% · posizionamento contro il trade"
             },
             {
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "CHF: COT estremo · P91 · già allineato al trade"
+              "text": "CHF: COT estremo · P90 · già allineato al trade"
             }
           ]
         },
@@ -1069,7 +1069,7 @@
         "cot": {
           "state": "HIGH",
           "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "CHF: COT estremo · P91 · già allineato al trade",
+          "text": "CHF: COT estremo · P90 · già allineato al trade",
           "legs": [
             {
               "level": "LOW",
@@ -1081,7 +1081,7 @@
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "CHF: COT estremo · P91 · già allineato al trade"
+              "text": "CHF: COT estremo · P90 · già allineato al trade"
             }
           ]
         },
@@ -1221,19 +1221,19 @@
         "cot": {
           "state": "HIGH",
           "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "EUR: COT estremo · P10 · già allineato al trade",
+          "text": "EUR: COT estremo · P11 · già allineato al trade",
           "legs": [
             {
               "level": "HIGH",
-              "source": "PERCENTILE_EXTREME",
+              "source": "CONCENTRATION",
               "relation": "AGAINST_TRADE",
-              "text": "AUD: COT estremo · P11 · posizionamento contro il trade"
+              "text": "AUD: COT affollato · Net/OI -30.2% · posizionamento contro il trade"
             },
             {
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "EUR: COT estremo · P10 · già allineato al trade"
+              "text": "EUR: COT estremo · P11 · già allineato al trade"
             }
           ]
         },
@@ -1488,19 +1488,19 @@
         "cot": {
           "state": "HIGH",
           "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "CHF: COT estremo · P91 · già allineato al trade",
+          "text": "CHF: COT estremo · P90 · già allineato al trade",
           "legs": [
             {
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "AGAINST_TRADE",
-              "text": "EUR: COT estremo · P10 · posizionamento contro il trade"
+              "text": "EUR: COT estremo · P11 · posizionamento contro il trade"
             },
             {
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "CHF: COT estremo · P91 · già allineato al trade"
+              "text": "CHF: COT estremo · P90 · già allineato al trade"
             }
           ]
         },
@@ -1986,20 +1986,20 @@
         },
         "cot": {
           "state": "HIGH",
-          "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "EUR: COT estremo · P10 · già allineato al trade",
+          "kind": "CROWDED_WITH_TRADE",
+          "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade · EUR: COT estremo · P11 · già allineato al trade",
           "legs": [
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "USD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "WITH_TRADE",
+              "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade"
             },
             {
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "EUR: COT estremo · P10 · già allineato al trade"
+              "text": "EUR: COT estremo · P11 · già allineato al trade"
             }
           ]
         },
@@ -2135,14 +2135,14 @@
         },
         "cot": {
           "state": "DIVERGENT",
-          "kind": "EXTREME_POSITIONING_AGAINST_TRADE",
-          "text": "AUD: COT estremo · P11 · posizionamento contro il trade",
+          "kind": "CROWDED_AGAINST_TRADE",
+          "text": "AUD: COT affollato · Net/OI -30.2% · posizionamento contro il trade",
           "legs": [
             {
               "level": "HIGH",
-              "source": "PERCENTILE_EXTREME",
+              "source": "CONCENTRATION",
               "relation": "AGAINST_TRADE",
-              "text": "AUD: COT estremo · P11 · posizionamento contro il trade"
+              "text": "AUD: COT affollato · Net/OI -30.2% · posizionamento contro il trade"
             },
             {
               "level": "LOW",
@@ -2407,7 +2407,7 @@
         "cot": {
           "state": "HIGH",
           "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "CHF: COT estremo · P91 · già allineato al trade",
+          "text": "CHF: COT estremo · P90 · già allineato al trade",
           "legs": [
             {
               "level": "LOW",
@@ -2419,7 +2419,7 @@
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "CHF: COT estremo · P91 · già allineato al trade"
+              "text": "CHF: COT estremo · P90 · già allineato al trade"
             }
           ]
         },
@@ -2769,8 +2769,8 @@
         "pair": "GBP/USD",
         "structuralFav": "USD",
         "other": "GBP",
-        "quality": "DA MONITORARE",
-        "qualityCode": "WATCH",
+        "quality": "CON RISCHI",
+        "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
           "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +2.8% · P94 storico"
@@ -2794,15 +2794,15 @@
           }
         },
         "cot": {
-          "state": "LOW",
-          "kind": "NEUTRAL",
-          "text": "COT non estremo",
+          "state": "HIGH",
+          "kind": "CROWDED_WITH_TRADE",
+          "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade",
           "legs": [
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "USD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "WITH_TRADE",
+              "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade"
             },
             {
               "level": "LOW",
@@ -3067,19 +3067,19 @@
         "cot": {
           "state": "HIGH",
           "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "CHF: COT estremo · P91 · già allineato al trade",
+          "text": "CHF: COT estremo · P90 · già allineato al trade",
           "legs": [
             {
-              "level": "MEDIUM",
-              "source": "PERCENTILE_WARNING",
+              "level": "HIGH",
+              "source": "CONCENTRATION",
               "relation": "AGAINST_TRADE",
-              "text": "NZD: COT da monitorare · P20 · posizionamento contro il trade"
+              "text": "NZD: COT affollato · Net/OI -34.5% · posizionamento contro il trade"
             },
             {
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "CHF: COT estremo · P91 · già allineato al trade"
+              "text": "CHF: COT estremo · P90 · già allineato al trade"
             }
           ]
         },
@@ -3312,8 +3312,8 @@
         "pair": "NZD/USD",
         "structuralFav": "USD",
         "other": "NZD",
-        "quality": "DA MONITORARE",
-        "qualityCode": "WATCH",
+        "quality": "CON RISCHI",
+        "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
           "text": "Prezzo conferma"
@@ -3337,21 +3337,21 @@
           }
         },
         "cot": {
-          "state": "MEDIUM",
-          "kind": "WATCH_POSITIONING_WITH_TRADE",
-          "text": "NZD: COT da monitorare · P20 · già allineato al trade",
+          "state": "HIGH",
+          "kind": "CROWDED_WITH_TRADE",
+          "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade · NZD: COT affollato · Net/OI -34.5% · già allineato al trade",
           "legs": [
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "USD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "WITH_TRADE",
+              "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade"
             },
             {
-              "level": "MEDIUM",
-              "source": "PERCENTILE_WARNING",
+              "level": "HIGH",
+              "source": "CONCENTRATION",
               "relation": "WITH_TRADE",
-              "text": "NZD: COT da monitorare · P20 · già allineato al trade"
+              "text": "NZD: COT affollato · Net/OI -34.5% · già allineato al trade"
             }
           ]
         },
@@ -3464,8 +3464,8 @@
         "pair": "USD/CAD",
         "structuralFav": "USD",
         "other": "CAD",
-        "quality": "PULITO",
-        "qualityCode": "CLEAN",
+        "quality": "CON RISCHI",
+        "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
           "text": "Prezzo conferma"
@@ -3489,21 +3489,21 @@
           }
         },
         "cot": {
-          "state": "LOW",
-          "kind": "NEUTRAL",
-          "text": "COT non estremo",
+          "state": "HIGH",
+          "kind": "CROWDED_WITH_TRADE",
+          "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade · CAD: COT affollato · Net/OI -42.0% · già allineato al trade",
           "legs": [
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "USD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "WITH_TRADE",
+              "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade"
             },
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "CAD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "WITH_TRADE",
+              "text": "CAD: COT affollato · Net/OI -42.0% · già allineato al trade"
             }
           ]
         },
@@ -3642,20 +3642,20 @@
         },
         "cot": {
           "state": "HIGH",
-          "kind": "EXTREME_POSITIONING_WITH_TRADE",
-          "text": "CHF: COT estremo · P91 · già allineato al trade",
+          "kind": "CROWDED_WITH_TRADE",
+          "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade · CHF: COT estremo · P90 · già allineato al trade",
           "legs": [
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "USD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "WITH_TRADE",
+              "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade"
             },
             {
               "level": "HIGH",
               "source": "PERCENTILE_EXTREME",
               "relation": "WITH_TRADE",
-              "text": "CHF: COT estremo · P91 · già allineato al trade"
+              "text": "CHF: COT estremo · P90 · già allineato al trade"
             }
           ]
         },
@@ -3768,8 +3768,8 @@
         "pair": "USD/JPY",
         "structuralFav": "USD",
         "other": "JPY",
-        "quality": "DA CONFERMARE",
-        "qualityCode": "NEEDS_CONFIRMATION",
+        "quality": "CON RISCHI",
+        "qualityCode": "RISKY",
         "price": {
           "state": "BAD",
           "text": "Prezzo diverge"
@@ -3793,15 +3793,15 @@
           }
         },
         "cot": {
-          "state": "LOW",
-          "kind": "NEUTRAL",
-          "text": "COT non estremo",
+          "state": "HIGH",
+          "kind": "CROWDED_WITH_TRADE",
+          "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade",
           "legs": [
             {
-              "level": "LOW",
-              "source": "NONE",
-              "relation": "NEUTRAL",
-              "text": "USD: COT non estremo"
+              "level": "HIGH",
+              "source": "CONCENTRATION",
+              "relation": "WITH_TRADE",
+              "text": "USD: COT affollato · Net/OI +32.7% · già allineato al trade"
             },
             {
               "level": "LOW",
@@ -3915,11 +3915,10 @@
     }
   },
   "quality_distribution": {
-    "DA CONFERMARE": 3,
-    "CON RISCHI": 9,
-    "DA MONITORARE": 4,
+    "CON RISCHI": 15,
+    "DA CONFERMARE": 1,
     "NON VALUTABILE": 11,
-    "PULITO": 1
+    "DA MONITORARE": 1
   },
   "browser_page_errors": []
 }
