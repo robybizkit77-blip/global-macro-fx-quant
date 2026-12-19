@@ -322,20 +322,20 @@
         },
         "6m": {
           "business_day_lag": 0,
-          "contract": "ZQK2027",
-          "contract_description": "May 2027",
-          "expiration": "2027-06-01",
-          "futures_price": 95.395,
+          "contract": "ZQM2027",
+          "contract_description": "Jun 2027",
+          "expiration": "2027-07-01",
+          "futures_price": 95.335,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-18T12:53:33Z",
+          "price_valid_until": "2026-12-18T03:04:59Z",
           "quote_as_of": "2026-12-18",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 4.605,
+          "rate": 4.665,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 73.0,
-          "symbol": "CBOT:ZQK2027"
+          "raw_level_minus_spot_policy_bp": 79.0,
+          "symbol": "CBOT:ZQM2027"
         }
       },
       "input_mode": "LIVE_SECONDARY_OVERLAY",
