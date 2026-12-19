@@ -12,12 +12,12 @@
     "VIX"
   ],
   "verified_on_attempt": [
+    "DJIA",
     "SX5E",
     "HY_OAS",
     "VIX"
   ],
   "source_errors": {
-    "DJIA": "HTTP Error 403: Forbidden",
     "SP500": "HTTP Error 403: Forbidden",
     "NASDAQCOM": "HTTP Error 403: Forbidden",
     "IG_OAS": "HTTP Error 403: Forbidden"
@@ -2114,16 +2114,12 @@
       "no_core_or_backtest_effect": true
     },
     "DJIA": {
-      "date": "2026-12-17",
-      "previous_date": "2026-12-16",
-      "value": 48973.79,
-      "previous": 47916.42,
-      "change_1d_pct": 2.2067,
+      "date": "2026-12-18",
+      "previous_date": "2026-12-17",
+      "value": 49574.63,
+      "previous": 48973.79,
+      "change_1d_pct": 1.2269,
       "history": [
-        [
-          "2026-07-29",
-          51594.14
-        ],
         [
           "2026-07-30",
           52208.06
@@ -2519,6 +2515,10 @@
         [
           "2026-12-17",
           48973.79
+        ],
+        [
+          "2026-12-18",
+          49574.63
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
