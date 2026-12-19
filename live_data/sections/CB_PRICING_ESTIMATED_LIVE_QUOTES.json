@@ -3,7 +3,7 @@
     "CHF": {
       "as_of": "2026-12-18",
       "confidence_grade": "B",
-      "freshness_status": "LIVE_OR_RECENT_SESSION",
+      "freshness_status": "SOURCE_CONFLICT_NOT_CERTIFIED",
       "horizons": {
         "12m": {
           "accrual_start": "2027-12-15",
@@ -42,27 +42,36 @@
           "contract": "SA3M2027",
           "contract_description": "Jun 2027",
           "expiration": "2027-09-14",
-          "futures_price": 99.8,
+          "futures_price": 99.79,
           "mapping": "nearest ICE SARON accrual start to today+180d; no interpolation",
-          "price_valid_until": "2026-12-18T09:45:03Z",
+          "price_valid_until": "2026-12-18T17:57:32Z",
           "quote_as_of": "2026-12-18",
-          "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
-          "quote_timestamp_verified": true,
-          "rate": 0.2,
+          "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
+          "quote_timestamp_verified": false,
+          "rate": 0.21,
           "symbol": "ICEEUR:SA3M2027"
         }
       },
       "instrument": "Three Month SARON",
-      "note": "Indicative dated-futures quote levels only. TradingView Offer.priceValidUntil is not the quote observation timestamp; no freshness, synchronized curve, policy delta or repricing is certified. Never substitute this for OIS.",
+      "note": "Indicative dated-futures quote levels only. TradingView Offer.priceValidUntil is not the quote observation timestamp; no freshness, synchronized curve, policy delta or repricing is certified. Never substitute this for OIS. Same listed contract and quote day had conflicting source values; first observed version retained, later version quarantined. No policy-level, OIS or daily repricing inference.",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+      "source_conflict_keys": [
+        {
+          "contract": "SA3M2027",
+          "event_id": "50bf0520e45033fc732128fcd7fb45a9f6773eec5ff801ddd93ddd186c3f9aec",
+          "horizon": "6m",
+          "observation_date": "2026-12-18"
+        }
+      ],
+      "source_conflict_status": "UNRESOLVED_SECONDARY_SOURCE_SAME_DAY_CONFLICT",
       "source_quality": "SECONDARY_PUBLIC_LIVE_PROXY",
       "source_url": "https://www.tradingview.com/symbols/ICEEUR-SA31%21/contracts/",
-      "status": "LIVE_SECONDARY_READY"
+      "status": "LIVE_SECONDARY_CONFLICT_QUARANTINED"
     },
     "EUR": {
       "as_of": "2026-12-18",
       "confidence_grade": "B",
-      "freshness_status": "LIVE_OR_RECENT_SESSION",
+      "freshness_status": "SOURCE_CONFLICT_NOT_CERTIFIED",
       "horizons": {
         "12m": {
           "business_day_lag": 0,
@@ -83,13 +92,13 @@
           "contract": "FST3Z2026",
           "contract_description": "Dec 2026",
           "expiration": "2027-03-17",
-          "futures_price": 97.3,
+          "futures_price": 97.305,
           "mapping": "nearest dated listed contract expiry to today+90d; no interpolation",
-          "price_valid_until": "2026-12-18T09:32:47Z",
+          "price_valid_until": "2026-12-18T22:05:34Z",
           "quote_as_of": "2026-12-18",
-          "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
-          "quote_timestamp_verified": true,
-          "rate": 2.7,
+          "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
+          "quote_timestamp_verified": false,
+          "rate": 2.695,
           "symbol": "EUREX:FST3Z2026"
         },
         "6m": {
@@ -108,11 +117,20 @@
         }
       },
       "instrument": "Three-Month Euro STR Futures",
-      "note": "Indicative dated-futures quote levels only. TradingView Offer.priceValidUntil is not the quote observation timestamp; no freshness, synchronized curve, policy delta or repricing is certified. Never substitute this for OIS.",
+      "note": "Indicative dated-futures quote levels only. TradingView Offer.priceValidUntil is not the quote observation timestamp; no freshness, synchronized curve, policy delta or repricing is certified. Never substitute this for OIS. Same listed contract and quote day had conflicting source values; first observed version retained, later version quarantined. No policy-level, OIS or daily repricing inference.",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
+      "source_conflict_keys": [
+        {
+          "contract": "FST3Z2026",
+          "event_id": "bc5b33c37039d677417db79e71d4632703d117c40df5fcc334b396c0d9b07c90",
+          "horizon": "3m",
+          "observation_date": "2026-12-18"
+        }
+      ],
+      "source_conflict_status": "UNRESOLVED_SECONDARY_SOURCE_SAME_DAY_CONFLICT",
       "source_quality": "SECONDARY_PUBLIC_LIVE_PROXY",
       "source_url": "https://www.tradingview.com/symbols/EUREX-FST31%21/contracts/",
-      "status": "LIVE_SECONDARY_READY"
+      "status": "LIVE_SECONDARY_CONFLICT_QUARANTINED"
     },
     "USD": {
       "as_of": "2026-12-18",
@@ -124,13 +142,13 @@
           "contract": "ZQZ2027",
           "contract_description": "Dec 2027",
           "expiration": "2028-01-03",
-          "futures_price": 95.37,
+          "futures_price": 95.335,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
-          "price_valid_until": "2026-12-18T10:23:52Z",
+          "price_valid_until": "2026-12-18T21:55:36Z",
           "quote_as_of": "2026-12-18",
-          "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
-          "quote_timestamp_verified": true,
-          "rate": 4.63,
+          "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
+          "quote_timestamp_verified": false,
+          "rate": 4.665,
           "symbol": "CBOT:ZQZ2027"
         },
         "3m": {
@@ -138,13 +156,13 @@
           "contract": "ZQH2027",
           "contract_description": "Mar 2027",
           "expiration": "2027-04-01",
-          "futures_price": 95.565,
+          "futures_price": 95.57,
           "mapping": "nearest dated listed contract expiry to today+90d; no interpolation",
-          "price_valid_until": "2026-12-18T11:31:22Z",
+          "price_valid_until": "2026-12-18T21:59:59Z",
           "quote_as_of": "2026-12-18",
-          "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
-          "quote_timestamp_verified": true,
-          "rate": 4.435,
+          "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
+          "quote_timestamp_verified": false,
+          "rate": 4.43,
           "symbol": "CBOT:ZQH2027"
         },
         "6m": {
@@ -167,9 +185,21 @@
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
       "source_conflict_keys": [
         {
+          "contract": "ZQH2027",
+          "event_id": "ea59ecc761477099c9ed6a0329a5b668e96a4d4c9d9343debb0215a0931c68fa",
+          "horizon": "3m",
+          "observation_date": "2026-12-18"
+        },
+        {
           "contract": "ZQM2027",
           "event_id": "27c720cc8dc0273f5479097d4818f36aaf53a509f988125aaf6ef1db12224bc6",
           "horizon": "6m",
+          "observation_date": "2026-12-18"
+        },
+        {
+          "contract": "ZQZ2027",
+          "event_id": "31f999b128c15422cb3b1cfb137be20fb5f07b3de5b663197aec25621008641b",
+          "horizon": "12m",
           "observation_date": "2026-12-18"
         }
       ],
@@ -179,7 +209,7 @@
       "status": "LIVE_SECONDARY_CONFLICT_QUARANTINED"
     }
   },
-  "generated_at_utc": "2026-12-19T07:46:46.289791Z",
+  "generated_at_utc": "2026-12-19T13:20:08.413327Z",
   "governance": {
     "backtest_eligible_as_official_ois": false,
     "bias_effect": "NONE",
