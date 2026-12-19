@@ -48,8 +48,8 @@
           "contract": "FST3Z2026"
         },
         "6m": {
-          "rate": 2.8875,
-          "as_of": "2026-12-17",
+          "rate": 2.8775,
+          "as_of": "2026-12-18",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3H2027"
@@ -128,8 +128,8 @@
       "as_of": "2026-12-18",
       "horizons": {
         "3m": {
-          "rate": 0.085,
-          "as_of": "2026-12-17",
+          "rate": 0.075,
+          "as_of": "2026-12-18",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3H2027"

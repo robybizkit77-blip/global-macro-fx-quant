@@ -1520,6 +1520,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-18T06:29:48.024978Z"
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 2.8775,
+            "contract": "FST3H2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-19T07:46:46.289791Z"
           }
         ],
         "12m": [
@@ -3741,6 +3749,14 @@
             "source_class": "SECONDARY_SAME_CONTRACT",
             "derived": false,
             "captured_at_utc": "2026-12-18T06:29:48.024978Z"
+          },
+          {
+            "date": "2026-12-18",
+            "rate": 0.075,
+            "contract": "SA3H2027",
+            "source_class": "SECONDARY_SAME_CONTRACT",
+            "derived": false,
+            "captured_at_utc": "2026-12-19T07:46:46.289791Z"
           }
         ],
         "6m": [
@@ -5741,7 +5757,7 @@
         "current_rate": 3.76,
         "change_bp": 4.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261120ZFT.htm",
-        "source_sha256": "0a945b8609ee628774e3782cf7496a5d972df590e950055c48948483df03bfc9",
+        "source_sha256": "65a8b7ab3ac1b1e1b3b1dd3ee26daf20f1b66aa0858b7d1c53b8af1ba2ae1884",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
