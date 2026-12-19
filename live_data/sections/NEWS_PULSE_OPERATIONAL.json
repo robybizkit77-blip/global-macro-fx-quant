@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-18",
-  "generated_at_utc": "2026-12-18T22:51:46.034182Z",
+  "generated_at_utc": "2026-12-19T02:16:21.917339Z",
   "items": [
     {
       "as_of": "2026-12-18",
@@ -195,7 +195,7 @@
       "title": "Canada · CPI complessivo, anno su anno: +2,4%"
     }
   ],
-  "last_checked_at_utc": "2026-12-18T22:51:46.034182Z",
+  "last_checked_at_utc": "2026-12-19T02:16:21.917339Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -752,7 +752,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.605,
+            "6m_rate_pct": 4.665,
             "date": "2026-12-18",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
@@ -807,7 +807,7 @@
           },
           "market_reaction": "NOT_MEASURED",
           "ois_or_futures": {
-            "6m_rate_pct": 4.605,
+            "6m_rate_pct": 4.665,
             "date": "2026-12-18",
             "event_window_proof": false,
             "instrument": "FUTURES_IMPLIED",
@@ -1228,7 +1228,7 @@
         "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html"
       }
     ],
-    "last_attempt_day_rome": "2026-12-18",
+    "last_attempt_day_rome": "2026-12-19",
     "latest_published_at_utc": "2026-12-18T14:00:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -1273,10 +1273,10 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 17,
+        "accepted_items": 16,
         "ccy": "JPY",
         "entries_rejected": 28,
-        "feed_entries_seen": 45,
+        "feed_entries_seen": 44,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
