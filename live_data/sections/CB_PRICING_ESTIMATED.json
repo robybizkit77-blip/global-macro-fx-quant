@@ -106,20 +106,20 @@
       },
       "horizons": {
         "12m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "contract": "FST3U2027",
           "contract_description": "Sep 2027",
           "expiration": "2027-12-15",
-          "futures_price": 97.0175,
+          "futures_price": 97.055,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-17T22:09:42Z",
-          "quote_as_of": "2026-12-17",
+          "price_valid_until": "2026-12-18T22:05:45Z",
+          "quote_as_of": "2026-12-18",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 2.9825,
+          "rate": 2.945,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 48.2,
+          "raw_level_minus_spot_policy_bp": 44.5,
           "symbol": "EUREX:FST3U2027"
         },
         "3m": {
@@ -272,11 +272,11 @@
       "as_of": "2026-12-18",
       "change_1d_bp": null,
       "change_1w_bp": null,
-      "change_status": "DERIVED_ONLY_FROM_HOMOGENEOUS_SNAPSHOT_HISTORY",
-      "confidence_grade": "B",
+      "change_status": "CONFLICTED_SECONDARY_NO_REPRICING",
+      "confidence_grade": "C",
       "currency": "USD",
       "direction_vs_policy": "WITHHELD",
-      "freshness_status": "LIVE_OR_RECENT_SESSION",
+      "freshness_status": "SAME_DAY_SOURCE_CONFLICT_UNRESOLVED",
       "governance": {
         "backtest_eligible_as_official_ois": false,
         "bias_effect": "NONE",
@@ -300,7 +300,7 @@
           "quote_timestamp_verified": true,
           "rate": 4.63,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 75.5,
+          "raw_level_minus_spot_policy_bp": null,
           "symbol": "CBOT:ZQZ2027"
         },
         "3m": {
@@ -317,7 +317,7 @@
           "quote_timestamp_verified": true,
           "rate": 4.435,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 56.0,
+          "raw_level_minus_spot_policy_bp": null,
           "symbol": "CBOT:ZQH2027"
         },
         "6m": {
@@ -325,29 +325,38 @@
           "contract": "ZQM2027",
           "contract_description": "Jun 2027",
           "expiration": "2027-07-01",
-          "futures_price": 95.335,
+          "futures_price": 95.33,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-18T03:04:59Z",
+          "price_valid_until": "2026-12-18T21:59:59Z",
           "quote_as_of": "2026-12-18",
-          "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
-          "quote_timestamp_verified": true,
-          "rate": 4.665,
+          "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
+          "quote_timestamp_verified": false,
+          "rate": 4.67,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 79.0,
+          "raw_level_minus_spot_policy_bp": null,
           "symbol": "CBOT:ZQM2027"
         }
       },
-      "input_mode": "LIVE_SECONDARY_OVERLAY",
+      "input_mode": "LIVE_SECONDARY_CONFLICT_INDICATIVE",
       "instrument": "30 Day Federal Funds Futures",
       "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
-      "note": "Indicative dated-futures quote levels only. TradingView Offer.priceValidUntil is not the quote observation timestamp; no freshness, synchronized curve, policy delta or repricing is certified. Never substitute this for OIS.",
+      "note": "Indicative secondary futures quotes have unresolved same-contract/same-day source disagreement; first and later prints are preserved separately. Levels may be displayed as provisional estimates only. No official OIS, policy delta or 1D/1W repricing is certified.",
       "official_ois_status": "WITHHELD",
       "policy_rate": 3.875,
       "policy_repricing_inference_allowed": false,
       "raw_level_gap_scope": "DESCRIPTIVE_LEVEL_ARITHMETIC_NOT_EXPECTED_CB_RATE",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "source_quality": "SECONDARY_PUBLIC_LIVE_PROXY",
+      "source_conflict_keys": [
+        {
+          "contract": "ZQM2027",
+          "event_id": "27c720cc8dc0273f5479097d4818f36aaf53a509f988125aaf6ef1db12224bc6",
+          "horizon": "6m",
+          "observation_date": "2026-12-18"
+        }
+      ],
+      "source_conflict_status": "UNRESOLVED_SECONDARY_SOURCE_SAME_DAY_CONFLICT",
+      "source_quality": "SECONDARY_CONFLICTED_INDICATIVE_NOT_OIS",
       "source_url": "https://www.tradingview.com/symbols/CBOT-ZQ1%21/contracts/",
       "status": "ESTIMATED_ACTIVE"
     }
