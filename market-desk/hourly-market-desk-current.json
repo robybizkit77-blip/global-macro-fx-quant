@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-19T01:28:23.296587Z",
-  "edition_time_rome": "2026-12-19 02:28",
-  "material_digest": "2621461dfb7803e958382bb860b8ad99cb32c9b5190a1b0aee627d4477ede91c",
+  "generated_at_utc": "2026-12-19T02:17:13.610073Z",
+  "edition_time_rome": "2026-12-19 03:17",
+  "material_digest": "b923088b5f09f91bbd3fd4ea776ef0fcdfbf0d56b451e7dd43163d2dde17b451",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 17 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "lead": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è scesa alla chiusura del 18 dicembre.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -34,21 +34,19 @@
       "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
-      "headline": "Si riduce il premio sul debito più rischioso",
-      "analysis": "Alla chiusura del 17 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il quadro del rischio",
+      "analysis": "La volatilità azionaria è scesa alla chiusura del 18 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-17",
-      "event_date": "2026-12-17",
+      "published_date": "2026-12-18",
+      "event_date": "2026-12-18",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 17 dicembre, S&P 500 +3,19%, VIX −3,39 punti e spread high yield −18 pb."
+      "evidence": "Alla chiusura del 18 dicembre, VIX −2,99 punti."
     },
     {
-      "headline": "L’oro scende, il petrolio sale",
+      "headline": "Oro e petrolio in calo",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-18",
@@ -58,7 +56,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −1,64% al 18 dicembre. WTI +2,74% al 18 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −1,59% al 18 dicembre. WTI −0,56% al 18 dicembre."
     },
     {
       "headline": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
@@ -85,16 +83,14 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 17 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "desk_judgment": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è scesa alla chiusura del 18 dicembre.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
-  "what_changed": "Nei proxy futures del 18 dicembre l’oro scende e il WTI sale.",
+  "what_changed": "Nei proxy futures del 18 dicembre l’oro scende e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/",
@@ -105,7 +101,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-18",
-      "rss_checked_at_utc": "2026-12-19T01:28:23.296587Z",
+      "rss_checked_at_utc": "2026-12-19T02:17:13.610073Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -113,6 +109,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-19T01:28:23.296587Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "2621461dfb7803e958382bb860b8ad99cb32c9b5190a1b0aee627d4477ede91c"
+    },
     {
       "generated_at_utc": "2026-12-18T22:52:22.056032Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +228,6 @@
       "generated_at_utc": "2026-12-17T03:54:33.818985Z",
       "headline": "Dollaro misto",
       "material_digest": "87de7fad38162105be00e2c796001339bcbf9e7f59b911b194f2f729af54a92b"
-    },
-    {
-      "generated_at_utc": "2026-12-17T02:31:14.983486Z",
-      "headline": "Dollaro misto",
-      "material_digest": "2b07d50c95fa512d458e25e7a3e80df6fea5ae664cbd8a436e4ab1a0352bf45a"
     }
   ]
 }
