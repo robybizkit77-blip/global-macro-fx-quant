@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_NEXT_HOURLY_CHECK_V1",
   "status": "VERIFIED",
-  "checked_at_utc": "2026-12-20T13:28:56.941323Z",
+  "checked_at_utc": "2026-12-20T13:30:00.690825Z",
   "edition_generated_at_utc": "2026-12-19T18:31:16.821350Z",
   "material_digest": "432a57fb108356aed67460bad004bec125584ad26b053aa3bed0e836db563cfc",
   "edition_changed": false,
