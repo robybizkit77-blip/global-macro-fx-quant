@@ -14,13 +14,13 @@
   "verified_on_attempt": [
     "DJIA",
     "SX5E",
-    "IG_OAS",
+    "NASDAQCOM",
     "HY_OAS",
     "VIX"
   ],
   "source_errors": {
     "SP500": "HTTP Error 403: Forbidden",
-    "NASDAQCOM": "HTTP Error 403: Forbidden"
+    "IG_OAS": "HTTP Error 403: Forbidden"
   },
   "streams": {
     "SP500": {
@@ -855,7 +855,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 1,
+      "source_age_calendar_days": 2,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
