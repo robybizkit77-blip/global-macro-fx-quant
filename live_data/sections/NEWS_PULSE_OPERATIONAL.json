@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-18",
-  "generated_at_utc": "2026-12-20T12:12:14.443597Z",
+  "generated_at_utc": "2026-12-20T18:31:24.793012Z",
   "items": [
     {
       "as_of": "2026-12-18",
@@ -195,7 +195,7 @@
       "title": "Canada · CPI complessivo, anno su anno: +2,4%"
     }
   ],
-  "last_checked_at_utc": "2026-12-20T12:12:14.443597Z",
+  "last_checked_at_utc": "2026-12-20T18:31:24.793012Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1113,9 +1113,9 @@
     "source_failures": 0,
     "sources": [
       {
-        "accepted_items": 5,
+        "accepted_items": 4,
         "ccy": "USD",
-        "entries_rejected": 15,
+        "entries_rejected": 16,
         "feed_entries_seen": 20,
         "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "source": "Federal Reserve Board",
@@ -1163,9 +1163,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 9,
+        "accepted_items": 8,
         "ccy": "CAD",
-        "entries_rejected": 1,
+        "entries_rejected": 2,
         "feed_entries_seen": 10,
         "feed_url": "https://www.bankofcanada.ca/content_type/press/feed/",
         "source": "Bank of Canada",
