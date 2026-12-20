@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-18",
-  "generated_at_utc": "2026-12-19T22:14:24.147572Z",
+  "generated_at_utc": "2026-12-20T01:03:30.557684Z",
   "items": [
     {
       "as_of": "2026-12-18",
@@ -195,7 +195,7 @@
       "title": "Canada · CPI complessivo, anno su anno: +2,4%"
     }
   ],
-  "last_checked_at_utc": "2026-12-19T22:14:24.147572Z",
+  "last_checked_at_utc": "2026-12-20T01:03:30.557684Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1256,7 +1256,7 @@
         "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html"
       }
     ],
-    "last_attempt_day_rome": "2026-12-19",
+    "last_attempt_day_rome": "2026-12-20",
     "latest_published_at_utc": "2026-12-18T14:00:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -1301,9 +1301,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 15,
+        "accepted_items": 14,
         "ccy": "JPY",
-        "entries_rejected": 29,
+        "entries_rejected": 30,
         "feed_entries_seen": 44,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
