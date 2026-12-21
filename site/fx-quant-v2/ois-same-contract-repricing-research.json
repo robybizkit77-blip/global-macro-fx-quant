@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_FXV2_SAME_CONTRACT_FUTURES_MOVES_V1",
   "data_as_of": "2026-12-21",
-  "source_capture_at_utc": "2026-12-21T11:57:12.767362Z",
+  "source_capture_at_utc": "2026-12-21T12:22:11.313664Z",
   "source_description": "Secondary source daily futures bars · immutable same-listed-contract archive",
-  "source_archive_rows": 387,
+  "source_archive_rows": 388,
   "unresolved_source_conflict_events": 33,
   "source_conflict_lineage_verified": 33,
   "snapshot_research_only": true,
@@ -223,12 +223,12 @@
         "fx_signal": null
       },
       "6m": {
-        "status": "QUARANTINED_CURRENT_DAY",
+        "status": "VERIFIED_CONTRACT_NO_MATCHED_REFERENCE",
         "contract": "SA3M2027",
         "symbol": "ICEEUR:SA3M2027",
         "expiration": "2027-09-14",
-        "as_of": "2026-12-18",
-        "rate_pct": null,
+        "as_of": "2026-12-21",
+        "rate_pct": 0.235,
         "change_1d_bp": null,
         "change_1w_bp": null,
         "one_day": null,
