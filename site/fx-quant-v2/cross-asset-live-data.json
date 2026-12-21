@@ -12,15 +12,15 @@
     "VIX"
   ],
   "verified_on_attempt": [
-    "DJIA",
     "SX5E",
     "SP500",
+    "NASDAQCOM",
     "IG_OAS",
+    "HY_OAS",
     "VIX"
   ],
   "source_errors": {
-    "NASDAQCOM": "HTTP Error 403: Forbidden",
-    "HY_OAS": "HTTP Error 403: Forbidden"
+    "DJIA": "HTTP Error 403: Forbidden"
   },
   "streams": {
     "SP500": {
@@ -1278,16 +1278,12 @@
       "no_core_or_backtest_effect": true
     },
     "HY_OAS": {
-      "date": "2026-12-17",
-      "previous_date": "2026-12-16",
-      "value": 3.71,
-      "previous": 3.89,
-      "change_1d_pct": -4.6272,
+      "date": "2026-12-18",
+      "previous_date": "2026-12-17",
+      "value": 3.65,
+      "previous": 3.71,
+      "change_1d_pct": -1.6173,
       "history": [
-        [
-          "2026-07-31",
-          2.85
-        ],
         [
           "2026-08-03",
           2.78
@@ -1683,6 +1679,10 @@
         [
           "2026-12-17",
           3.71
+        ],
+        [
+          "2026-12-18",
+          3.65
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -1691,7 +1691,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 4,
+      "source_age_calendar_days": 3,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -2532,16 +2532,12 @@
       "no_core_or_backtest_effect": true
     },
     "SX5E": {
-      "date": "2026-12-18",
-      "previous_date": "2026-12-17",
-      "value": 6120.59,
-      "previous": 6051.28,
-      "change_1d_pct": 1.1454,
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
+      "value": 6160.26,
+      "previous": 6120.59,
+      "change_1d_pct": 0.6481,
       "history": [
-        [
-          "2026-09-21",
-          6318.2
-        ],
         [
           "2026-09-22",
           6324.72
@@ -2797,6 +2793,10 @@
         [
           "2026-12-18",
           6120.59
+        ],
+        [
+          "2026-12-21",
+          6160.26
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2805,7 +2805,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 3,
+      "source_age_calendar_days": 0,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     }
