@@ -149,15 +149,15 @@
           "symbol": "EUREX:FST3Z2026"
         },
         "6m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "contract": "FST3H2027",
           "contract_description": "Mar 2027",
           "expiration": "2027-06-16",
           "futures_price": 97.1225,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-18T22:05:33Z",
-          "quote_as_of": "2026-12-18",
+          "price_valid_until": "2026-12-21T07:48:24Z",
+          "quote_as_of": "2026-12-21",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
           "rate": 2.8775,
