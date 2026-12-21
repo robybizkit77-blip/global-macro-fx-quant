@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-21",
-  "blocked_currency_count": 2,
+  "blocked_currency_count": 4,
   "currencies": {
     "CAD": {
       "activation_requirement": "Acquisire e verificare una nuova osservazione ufficiale sulla stessa base.",
@@ -47,7 +47,7 @@
       "currency": "EUR",
       "dates_joinable": false,
       "indicative_quote_dates": {},
-      "obstacle": "Fonte indicativa: manca certificazione operativa.",
+      "obstacle": "Eurex FST3: settlement ufficiali non accessibili con il percorso privato richiesto; contratti secondari su date diverse, non curva OIS.",
       "operational_as_of": "2026-12-18",
       "price_or_curve_embedded": false,
       "research_context": {
@@ -65,7 +65,7 @@
       "source_reviewed_as_of": "2026-10-23",
       "source_title": "Eurex Three-Month Euro STR Futures, product FST3, daily exchange settlements",
       "source_url": "https://www.eurex.com/ex-en/markets/int/mon/3m-euro-str-futures/estr/Three-Month-Euro-STR-Futures-3402480",
-      "status": "GREEN_ESTIMATED",
+      "status": "WITHHELD",
       "usable_for_policy_pricing": false
     },
     "NZD": {
@@ -99,13 +99,13 @@
       "currency": "USD",
       "dates_joinable": false,
       "indicative_quote_dates": {},
-      "obstacle": "Fonte indicativa: manca certificazione operativa.",
+      "obstacle": "Settlement CME Fed Funds incompleti (manca una serie storica sincronizzata con diritti d'uso verificati).",
       "operational_as_of": "2026-12-18",
       "price_or_curve_embedded": false,
       "source_reviewed_as_of": "2026-10-23",
       "source_title": "CME/CBOT official 30-Day Federal Funds futures settlements (ZQ)",
       "source_url": "https://www.cmegroup.com/markets/interest-rates/stirs/30-day-federal-fund.settlements.html",
-      "status": "GREEN_ESTIMATED",
+      "status": "WITHHELD",
       "usable_for_policy_pricing": false
     }
   },
@@ -117,10 +117,10 @@
   "note": "Stato accesso alle fonti; non è una previsione, non certifica nuovi prezzi.",
   "operational_summary": {
     "g8_total": 8,
-    "green_estimated": 3,
+    "green_estimated": 1,
     "green_official": 3,
-    "operational_green": 6,
-    "operational_withheld": 2
+    "operational_green": 4,
+    "operational_withheld": 4
   },
   "prices_omitted": true,
   "schema": "GMFQ_OIS_SOURCE_READINESS_VIEW_V1",
