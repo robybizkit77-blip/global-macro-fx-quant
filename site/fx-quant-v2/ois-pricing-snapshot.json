@@ -13,7 +13,7 @@
       "horizons": {
         "3m": {
           "rate": 4.43,
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQH2027"
@@ -42,7 +42,7 @@
       "horizons": {
         "3m": {
           "rate": 2.695,
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-21",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3Z2026"
