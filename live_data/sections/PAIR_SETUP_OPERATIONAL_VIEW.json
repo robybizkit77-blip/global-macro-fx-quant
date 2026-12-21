@@ -2,19 +2,19 @@
   "schema": "GMFQ_PAIR_SETUP_OPERATIONAL_VIEW_V1",
   "status": "CURRENT_CANONICAL_ENGINE",
   "pair_count": 28,
-  "price_asof": "2026-12-18",
+  "price_asof": "2026-12-21",
   "macro_baseline_asof": "2026-09-25",
   "price_source": "ECB euro foreign exchange reference rates",
   "price_audit": {
     "status": "PASS",
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "source": "ECB euro foreign exchange reference rates",
     "current_row_source": "official history snapshot",
     "overlay_asof": "2026-12-18",
     "history_status": "CURRENT_OFFICIAL_HISTORY",
-    "history_asof": "2026-12-18",
-    "history_rows": 561,
-    "first_asof": "2024-10-09",
+    "history_asof": "2026-12-21",
+    "history_rows": 559,
+    "first_asof": "2024-10-14",
     "pair_count": 28,
     "complete_pair_count": 28,
     "complete_return_values": 140,
@@ -48,9 +48,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 5.009276437847866,
-          "move1m": -3.022259597319543,
-          "text": "Estensione non elevata · 1M -3.0% · P5 storico"
+          "pct": 5.95903165735568,
+          "move1m": -2.6583159805783074,
+          "text": "Estensione non elevata · 1M -2.7% · P6 storico"
         },
         "timing": {
           "state": "MIXED",
@@ -201,9 +201,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 25.41743970315399,
-          "move1m": -1.0022819795999838,
-          "text": "Estensione non elevata · 1M -1.0% · P25 storico"
+          "pct": 30.16759776536313,
+          "move1m": -0.6809680405315044,
+          "text": "Estensione non elevata · 1M -0.7% · P30 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -354,9 +354,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 13.729128014842301,
-          "move1m": -2.649946371381273,
-          "text": "Estensione non elevata · 1M -2.6% · P14 storico"
+          "pct": 16.01489757914339,
+          "move1m": -2.4148741503983273,
+          "text": "Estensione non elevata · 1M -2.4% · P16 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -506,9 +506,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 11.50278293135436,
-          "move1m": -1.3473855761699682,
-          "text": "Estensione non elevata · 1M -1.3% · P12 storico"
+          "pct": 23.277467411545622,
+          "move1m": -0.5274806677995625,
+          "text": "Estensione non elevata · 1M -0.5% · P23 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -774,13 +774,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +2.1% · P97 storico"
+          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +2.0% · P97 storico"
         },
         "extension": {
           "state": "EXTENDED",
-          "pct": 97.40259740259741,
-          "move1m": 2.0829291436694763,
-          "text": "Prezzo già molto avanzato · 1M +2.1% · P97 storico"
+          "pct": 96.8342644320298,
+          "move1m": 2.0313475773156897,
+          "text": "Prezzo già molto avanzato · 1M +2.0% · P97 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -1050,8 +1050,8 @@
         },
         "extension": {
           "state": "ADVANCED",
-          "pct": 84.9721706864564,
-          "move1m": 1.6643458301147551,
+          "pct": 85.1024208566108,
+          "move1m": 1.745794411864987,
           "text": "Prezzo già avanzato · 1M +1.7% · P85 storico"
         },
         "timing": {
@@ -1202,9 +1202,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 18.552875695732837,
-          "move1m": -1.558856020621091,
-          "text": "Estensione non elevata · 1M -1.6% · P19 storico"
+          "pct": 30.540037243947857,
+          "move1m": -0.8486994749053567,
+          "text": "Estensione non elevata · 1M -0.8% · P31 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -1469,9 +1469,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 67.16141001855287,
-          "move1m": 0.5409499080385238,
-          "text": "Estensione non elevata · 1M +0.5% · P67 storico"
+          "pct": 55.3072625698324,
+          "move1m": 0.16195206218958536,
+          "text": "Estensione non elevata · 1M +0.2% · P55 storico"
         },
         "timing": {
           "state": "UNCERTAIN",
@@ -1964,13 +1964,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma, ma è già avanzato · Prezzo già avanzato · 1M +2.4% · P88 storico"
+          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +2.6% · P91 storico"
         },
         "extension": {
-          "state": "ADVANCED",
-          "pct": 88.49721706864564,
-          "move1m": 2.4070021881838044,
-          "text": "Prezzo già avanzato · 1M +2.4% · P88 storico"
+          "state": "EXTENDED",
+          "pct": 90.68901303538175,
+          "move1m": 2.592794759825323,
+          "text": "Prezzo già molto avanzato · 1M +2.6% · P91 storico"
         },
         "timing": {
           "state": "PARTIAL",
@@ -2117,9 +2117,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 27.087198515769945,
-          "move1m": -1.1242004346491141,
-          "text": "Estensione non elevata · 1M -1.1% · P27 storico"
+          "pct": 35.567970204841714,
+          "move1m": -0.6536086695253962,
+          "text": "Estensione non elevata · 1M -0.7% · P36 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -2388,9 +2388,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 46.3821892393321,
-          "move1m": 0.11065079667806899,
-          "text": "Estensione non elevata · 1M +0.1% · P46 storico"
+          "pct": 42.27188081936685,
+          "move1m": -0.03181023715570497,
+          "text": "Estensione non elevata · 1M -0.0% · P42 storico"
         },
         "timing": {
           "state": "PARTIAL",
@@ -2773,13 +2773,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +2.8% · P94 storico"
+          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +2.8% · P93 storico"
         },
         "extension": {
           "state": "EXTENDED",
-          "pct": 93.69202226345084,
-          "move1m": 2.8246845382295938,
-          "text": "Prezzo già molto avanzato · 1M +2.8% · P94 storico"
+          "pct": 92.92364990689013,
+          "move1m": 2.7812280288616376,
+          "text": "Prezzo già molto avanzato · 1M +2.8% · P93 storico"
         },
         "timing": {
           "state": "MIXED",
@@ -3048,9 +3048,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 72.5417439703154,
-          "move1m": 0.3498169801028794,
-          "text": "Estensione non elevata · 1M +0.3% · P73 storico"
+          "pct": 60.33519553072626,
+          "move1m": -0.15430128216554762,
+          "text": "Estensione non elevata · 1M -0.2% · P60 storico"
         },
         "timing": {
           "state": "PARTIAL",
@@ -3316,13 +3316,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma"
+          "text": "Prezzo conferma, ma è già avanzato · Prezzo già avanzato · 1M +2.9% · P82 storico"
         },
         "extension": {
-          "state": "NORMAL",
-          "pct": 77.55102040816327,
-          "move1m": 2.5925309248314043,
-          "text": "Estensione non elevata · 1M +2.6% · P78 storico"
+          "state": "ADVANCED",
+          "pct": 82.12290502793296,
+          "move1m": 2.900350211643643,
+          "text": "Prezzo già avanzato · 1M +2.9% · P82 storico"
         },
         "timing": {
           "state": "MIXED",
@@ -3472,9 +3472,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 66.41929499072356,
-          "move1m": 0.9185965754657799,
-          "text": "Estensione non elevata · 1M +0.9% · P66 storico"
+          "pct": 64.24581005586592,
+          "move1m": 0.780863323722758,
+          "text": "Estensione non elevata · 1M +0.8% · P64 storico"
         },
         "timing": {
           "state": "ALIGNED",
@@ -3620,13 +3620,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +3.0% · P94 storico"
+          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +2.8% · P93 storico"
         },
         "extension": {
           "state": "EXTENDED",
-          "pct": 94.24860853432283,
-          "move1m": 3.0206594349183824,
-          "text": "Prezzo già molto avanzato · 1M +3.0% · P94 storico"
+          "pct": 92.5512104283054,
+          "move1m": 2.828072949247029,
+          "text": "Prezzo già molto avanzato · 1M +2.8% · P93 storico"
         },
         "timing": {
           "state": "PARTIAL",
@@ -3776,9 +3776,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 69.20222634508349,
-          "move1m": 1.3060393854565922,
-          "text": "Estensione non elevata · 1M +1.3% · P69 storico"
+          "pct": 60.707635009310984,
+          "move1m": 1.0329061978705978,
+          "text": "Estensione non elevata · 1M +1.0% · P61 storico"
         },
         "timing": {
           "state": "MIXED",
