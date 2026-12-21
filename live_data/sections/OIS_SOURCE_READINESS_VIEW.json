@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "blocked_currency_count": 2,
   "currencies": {
     "CAD": {
       "activation_requirement": "Acquisire e verificare una nuova osservazione ufficiale sulla stessa base.",
-      "age_calendar_days": 25,
+      "age_calendar_days": 26,
       "backtest_eligible_as_official": false,
       "currency": "CAD",
       "dates_joinable": false,
