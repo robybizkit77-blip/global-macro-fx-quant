@@ -31,7 +31,11 @@
         "paired_current": false,
         "separate_10y_snb_as_of": "2026-12-18"
       },
-      "indicative_quote_dates": {},
+      "indicative_quote_dates": {
+        "12m": "2026-12-18",
+        "3m": "2026-12-21",
+        "6m": "2026-12-21"
+      },
       "obstacle": "Settlement futures SARON ICE/Eurex non certificati in una stessa serie storica.",
       "operational_as_of": "2026-12-18",
       "price_or_curve_embedded": false,
