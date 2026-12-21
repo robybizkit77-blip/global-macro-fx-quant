@@ -12,28 +12,24 @@
     "VIX"
   ],
   "verified_on_attempt": [
+    "DJIA",
     "SX5E",
-    "NASDAQCOM",
+    "SP500",
+    "IG_OAS",
     "VIX"
   ],
   "source_errors": {
-    "DJIA": "HTTP Error 403: Forbidden",
-    "SP500": "HTTP Error 403: Forbidden",
-    "IG_OAS": "HTTP Error 403: Forbidden",
+    "NASDAQCOM": "HTTP Error 403: Forbidden",
     "HY_OAS": "HTTP Error 403: Forbidden"
   },
   "streams": {
     "SP500": {
-      "date": "2026-12-17",
-      "previous_date": "2026-12-16",
-      "value": 7196.6,
-      "previous": 6974.08,
-      "change_1d_pct": 3.1907,
+      "date": "2026-12-18",
+      "previous_date": "2026-12-17",
+      "value": 7301.33,
+      "previous": 7196.6,
+      "change_1d_pct": 1.4553,
       "history": [
-        [
-          "2026-07-29",
-          7316.15
-        ],
         [
           "2026-07-30",
           7437.63
@@ -429,6 +425,10 @@
         [
           "2026-12-17",
           7196.6
+        ],
+        [
+          "2026-12-18",
+          7301.33
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -437,7 +437,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 4,
+      "source_age_calendar_days": 3,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -860,16 +860,12 @@
       "no_core_or_backtest_effect": true
     },
     "IG_OAS": {
-      "date": "2026-12-17",
-      "previous_date": "2026-12-16",
-      "value": 0.99,
-      "previous": 1.03,
-      "change_1d_pct": -3.8835,
+      "date": "2026-12-18",
+      "previous_date": "2026-12-17",
+      "value": 0.97,
+      "previous": 0.99,
+      "change_1d_pct": -2.0202,
       "history": [
-        [
-          "2026-07-31",
-          0.79
-        ],
         [
           "2026-08-03",
           0.78
@@ -1265,6 +1261,10 @@
         [
           "2026-12-17",
           0.99
+        ],
+        [
+          "2026-12-18",
+          0.97
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -1273,7 +1273,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 4,
+      "source_age_calendar_days": 3,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
