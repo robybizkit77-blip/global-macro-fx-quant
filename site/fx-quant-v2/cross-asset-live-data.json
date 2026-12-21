@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_FXV2_CROSS_ASSET_SOURCE_OVERLAY_V1",
   "status": "PARTIAL_SOURCE_SUCCESS",
-  "collected_on": "2026-12-20",
+  "collected_on": "2026-12-21",
   "attempted_sources": [
     "DJIA",
     "SX5E",
@@ -13,14 +13,14 @@
   ],
   "verified_on_attempt": [
     "SX5E",
+    "IG_OAS",
+    "HY_OAS",
     "VIX"
   ],
   "source_errors": {
     "DJIA": "HTTP Error 403: Forbidden",
     "SP500": "HTTP Error 403: Forbidden",
-    "NASDAQCOM": "HTTP Error 403: Forbidden",
-    "IG_OAS": "HTTP Error 403: Forbidden",
-    "HY_OAS": "HTTP Error 403: Forbidden"
+    "NASDAQCOM": "HTTP Error 403: Forbidden"
   },
   "streams": {
     "SP500": {
@@ -1273,7 +1273,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 3,
+      "source_age_calendar_days": 4,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -1691,7 +1691,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 3,
+      "source_age_calendar_days": 4,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -2109,7 +2109,7 @@
       "kind": "VOLATILITY_INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 3,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -2805,7 +2805,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 3,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     }
