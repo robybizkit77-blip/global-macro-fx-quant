@@ -2956,6 +2956,13 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-21",
+            "rate": 1.48,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ],
         "6m": [
@@ -3214,6 +3221,13 @@
           {
             "date": "2026-12-18",
             "rate": 1.666,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
+          },
+          {
+            "date": "2026-12-21",
+            "rate": 1.673,
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
@@ -3478,11 +3492,18 @@
             "contract": null,
             "source_class": "OFFICIAL_TENOR",
             "derived": false
+          },
+          {
+            "date": "2026-12-21",
+            "rate": 1.862,
+            "contract": null,
+            "source_class": "OFFICIAL_TENOR",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-12-18",
-      "observed_dates": 37,
+      "latest_date": "2026-12-21",
+      "observed_dates": 38,
       "derived_reference_points": 0
     },
     "CHF": {
@@ -5831,7 +5852,7 @@
         "current_rate": 3.76,
         "change_bp": 4.0,
         "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261120ZFT.htm",
-        "source_sha256": "224e955b5ea401f387f86b2815f99ada228d63045abe397ee38bae0181a6d021",
+        "source_sha256": "b109ba6ad5618e399127ef7d72d7d3b2aba3b08f2c1e137c8a4a3bafbbdafc84",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },

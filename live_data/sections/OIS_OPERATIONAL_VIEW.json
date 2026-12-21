@@ -313,7 +313,7 @@
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive"
     },
     "JPY": {
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -321,22 +321,22 @@
       "direction_vs_policy": "UP",
       "horizons": {
         "12m": {
-          "change_1d_bp": 0.0,
-          "change_1w_bp": 1.1,
-          "policy_delta_bp": 58.0,
-          "rate": 1.83
+          "change_1d_bp": 3.2,
+          "change_1w_bp": 3.2,
+          "policy_delta_bp": 61.2,
+          "rate": 1.862
         },
         "3m": {
           "change_1d_bp": 0.0,
-          "change_1w_bp": 1.1,
+          "change_1w_bp": 0.0,
           "policy_delta_bp": 23.0,
           "rate": 1.48
         },
         "6m": {
-          "change_1d_bp": 0.0,
-          "change_1w_bp": 1.1,
-          "policy_delta_bp": 41.6,
-          "rate": 1.666
+          "change_1d_bp": 0.7,
+          "change_1w_bp": 0.7,
+          "policy_delta_bp": 42.3,
+          "rate": 1.673
         }
       },
       "official_status": "ACTIVE",
