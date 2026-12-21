@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-20T22:15:52Z",
-  "evaluation_date_europe_rome": "2026-12-20",
+  "generated_at_utc": "2026-12-21T01:58:09Z",
+  "evaluation_date_europe_rome": "2026-12-21",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -24,56 +24,14 @@
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "GBP": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-17",
-        "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive",
-        "policy_rate_pct": 4.0,
-        "horizons": {
-          "3m": {
-            "rate_pct": 4.2344,
-            "delta_vs_policy_bp": 23.4,
-            "change_1d_bp": -9.0,
-            "change_1w_bp": -16.2
-          },
-          "6m": {
-            "rate_pct": 4.4451,
-            "delta_vs_policy_bp": 44.5,
-            "change_1d_bp": -3.5,
-            "change_1w_bp": -20.9
-          },
-          "12m": {
-            "rate_pct": 4.6354,
-            "delta_vs_policy_bp": 63.5,
-            "change_1d_bp": 7.1,
-            "change_1w_bp": -18.6
-          }
-        }
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "JPY": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-17",
-        "source": "Tokyo Financial Exchange · Three-month TONA Futures",
-        "policy_rate_pct": 1.25,
-        "horizons": {
-          "3m": {
-            "rate_pct": 1.48,
-            "delta_vs_policy_bp": 23.0,
-            "change_1d_bp": 0.0,
-            "change_1w_bp": 1.1
-          },
-          "6m": {
-            "rate_pct": 1.666,
-            "delta_vs_policy_bp": 41.6,
-            "change_1d_bp": 0.0,
-            "change_1w_bp": 1.1
-          },
-          "12m": {
-            "rate_pct": 1.83,
-            "delta_vs_policy_bp": 58.0,
-            "change_1d_bp": 0.0,
-            "change_1w_bp": 1.1
-          }
-        }
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "UNAVAILABLE",
@@ -86,30 +44,9 @@
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "AUD": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-17",
-        "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
-        "policy_rate_pct": 4.85,
-        "horizons": {
-          "3m": {
-            "rate_pct": 4.845,
-            "delta_vs_policy_bp": -0.5,
-            "change_1d_bp": 0.0,
-            "change_1w_bp": 0.0
-          },
-          "6m": {
-            "rate_pct": 4.81,
-            "delta_vs_policy_bp": -4.0,
-            "change_1d_bp": 0.5,
-            "change_1w_bp": -1.5
-          },
-          "12m": {
-            "rate_pct": 4.475,
-            "delta_vs_policy_bp": -37.5,
-            "change_1d_bp": 3.5,
-            "change_1w_bp": -5.5
-          }
-        }
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -129,49 +66,34 @@
         "change_10y_bp": 10.0
       },
       "EUR": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-17",
-        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-17",
-        "government_2y_pct": 2.9694,
-        "government_10y_pct": 3.2139,
-        "10y_minus_2y_bp": 24.4,
-        "change_2y_bp": -0.5,
-        "change_10y_bp": 1.3
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "GBP": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-17",
-        "source": "Bank of England · UK nominal government zero-coupon spot curve · 2026-12-17",
-        "government_2y_pct": 4.4828,
-        "government_10y_pct": 5.0402,
-        "10y_minus_2y_bp": 55.7,
-        "change_2y_bp": -18.1,
-        "change_10y_bp": -5.4
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "JPY": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-17",
-        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-17",
-        "government_2y_pct": 1.865,
-        "government_10y_pct": 2.701,
-        "10y_minus_2y_bp": 83.6,
-        "change_2y_bp": 4.2,
-        "change_10y_bp": 2.0
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 81d exceeds the 3d alert limit."
+        "reason": "Age 82d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "STALE",
         "as_of": "2026-12-16",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-16",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
