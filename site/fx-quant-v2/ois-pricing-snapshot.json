@@ -26,8 +26,8 @@
           "contract": "ZQM2027"
         },
         "12m": {
-          "rate": 4.665,
-          "as_of": "2026-12-18",
+          "rate": 4.67,
+          "as_of": "2026-12-21",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQZ2027"
@@ -125,11 +125,11 @@
       "kind": "FUTURES SECONDARI",
       "quality": "STIMA INDICATIVA",
       "source": "TradingView public server-rendered contract pages · exchange-labelled dated futures",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "horizons": {
         "3m": {
-          "rate": 0.075,
-          "as_of": "2026-12-18",
+          "rate": 0.07,
+          "as_of": "2026-12-21",
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "SA3H2027"
