@@ -1,7 +1,7 @@
 {
   "currencies": {
     "AUD": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -9,10 +9,10 @@
       "direction_vs_policy": "DOWN",
       "horizons": {
         "12m": {
-          "change_1d_bp": 3.5,
-          "change_1w_bp": -5.5,
-          "policy_delta_bp": -37.5,
-          "rate": 4.475
+          "change_1d_bp": 2.0,
+          "change_1w_bp": -3.0,
+          "policy_delta_bp": -35.5,
+          "rate": 4.495
         },
         "3m": {
           "change_1d_bp": 0.0,
@@ -21,10 +21,10 @@
           "rate": 4.845
         },
         "6m": {
-          "change_1d_bp": 0.5,
-          "change_1w_bp": -1.5,
-          "policy_delta_bp": -4.0,
-          "rate": 4.81
+          "change_1d_bp": 1.0,
+          "change_1w_bp": 0.0,
+          "policy_delta_bp": -3.0,
+          "rate": 4.82
         }
       },
       "official_status": "ACTIVE",
@@ -177,23 +177,23 @@
       "change_1w_available": false,
       "confidence": "C",
       "conflicted_source_eligible_for_repricing": false,
-      "direction_vs_policy": "WITHHELD",
+      "direction_vs_policy": null,
       "horizons": {
         "12m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "FST3U2027",
           "contract_description": "Sep 2027",
           "expiration": "2027-12-15",
-          "futures_price": 97.055,
+          "futures_price": 97.0525,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-18T22:05:45Z",
-          "quote_as_of": "2026-12-18",
+          "price_valid_until": "2026-12-21T08:26:28Z",
+          "quote_as_of": "2026-12-21",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 2.945,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": null,
           "symbol": "EUREX:FST3U2027"
@@ -212,7 +212,7 @@
           "quote_as_of": "2026-12-18",
           "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
           "quote_timestamp_verified": false,
-          "rate": 2.695,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": null,
           "symbol": "EUREX:FST3Z2026"
@@ -231,7 +231,7 @@
           "quote_as_of": "2026-12-18",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 2.8775,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": null,
           "symbol": "EUREX:FST3H2027"
@@ -242,7 +242,7 @@
       "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
       "note": "Indicative secondary futures quotes have unresolved same-contract/same-day source disagreement; first and later prints are preserved separately. Levels may be displayed as provisional estimates only. No official OIS, policy delta or 1D/1W repricing is certified.",
       "official_status": "WITHHELD",
-      "operational_status": "GREEN_ESTIMATED",
+      "operational_status": "WITHHELD",
       "policy_rate": 2.5,
       "policy_repricing_inference_allowed": false,
       "quality": "ESTIMATED_INFORMATIONAL",
@@ -266,7 +266,8 @@
         }
       ],
       "source_conflict_status": "UNRESOLVED_SECONDARY_SOURCE_SAME_DAY_CONFLICT",
-      "source_quality": "SECONDARY_CONFLICTED_INDICATIVE_NOT_OIS"
+      "source_quality": "SECONDARY_CONFLICTED_INDICATIVE_NOT_OIS",
+      "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
     },
     "GBP": {
       "as_of": "2026-12-17",
@@ -305,7 +306,7 @@
       "source": "Bank of England · estimated sterling OIS yield curves · daily OIS archive"
     },
     "JPY": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "backtest_eligible_as_official": true,
       "change_1d_available": true,
       "change_1w_available": true,
@@ -445,7 +446,7 @@
       "change_1w_available": false,
       "confidence": "C",
       "conflicted_source_eligible_for_repricing": false,
-      "direction_vs_policy": "WITHHELD",
+      "direction_vs_policy": null,
       "horizons": {
         "12m": {
           "business_day_lag": 1,
@@ -461,7 +462,7 @@
           "quote_as_of": "2026-12-18",
           "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
           "quote_timestamp_verified": false,
-          "rate": 4.665,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": null,
           "symbol": "CBOT:ZQZ2027"
@@ -480,26 +481,26 @@
           "quote_as_of": "2026-12-18",
           "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
           "quote_timestamp_verified": false,
-          "rate": 4.43,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": null,
           "symbol": "CBOT:ZQH2027"
         },
         "6m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "change_1d_bp": null,
           "change_1w_bp": null,
           "contract": "ZQM2027",
           "contract_description": "Jun 2027",
           "expiration": "2027-07-01",
-          "futures_price": 95.33,
+          "futures_price": 95.335,
           "mapping": "nearest dated listed contract expiry to today+180d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-18T21:59:59Z",
-          "quote_as_of": "2026-12-18",
-          "quote_timestamp_source": "QUARANTINED_SAME_CONTRACT_SAME_DAY",
-          "quote_timestamp_verified": false,
-          "rate": 4.67,
+          "price_valid_until": "2026-12-21T02:39:42Z",
+          "quote_as_of": "2026-12-21",
+          "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
+          "quote_timestamp_verified": true,
+          "rate": null,
           "raw_level_gap_not_policy_repricing": true,
           "raw_level_minus_spot_policy_bp": null,
           "symbol": "CBOT:ZQM2027"
@@ -510,7 +511,7 @@
       "method_id": "TRADINGVIEW_DATED_FUTURES_SSR_V2",
       "note": "Indicative secondary futures quotes have unresolved same-contract/same-day source disagreement; first and later prints are preserved separately. Levels may be displayed as provisional estimates only. No official OIS, policy delta or 1D/1W repricing is certified.",
       "official_status": "WITHHELD",
-      "operational_status": "GREEN_ESTIMATED",
+      "operational_status": "WITHHELD",
       "policy_rate": 3.875,
       "policy_repricing_inference_allowed": false,
       "quality": "ESTIMATED_INFORMATIONAL",
@@ -533,12 +534,6 @@
           "observation_date": "2026-12-18"
         },
         {
-          "contract": "ZQM2027",
-          "event_id": "27c720cc8dc0273f5479097d4818f36aaf53a509f988125aaf6ef1db12224bc6",
-          "horizon": "6m",
-          "observation_date": "2026-12-18"
-        },
-        {
           "contract": "ZQZ2027",
           "event_id": "31f999b128c15422cb3b1cfb137be20fb5f07b3de5b663197aec25621008641b",
           "horizon": "12m",
@@ -546,7 +541,8 @@
         }
       ],
       "source_conflict_status": "UNRESOLVED_SECONDARY_SOURCE_SAME_DAY_CONFLICT",
-      "source_quality": "SECONDARY_CONFLICTED_INDICATIVE_NOT_OIS"
+      "source_quality": "SECONDARY_CONFLICTED_INDICATIVE_NOT_OIS",
+      "withheld_reason": "STALE_OR_INCOMPLETE_PRICING"
     }
   },
   "official_runtime_untouched": true,
@@ -554,9 +550,9 @@
   "status": "PARTIAL_WITHHELD",
   "summary": {
     "g8_total": 8,
-    "green_estimated": 3,
+    "green_estimated": 1,
     "green_official": 3,
-    "operational_green": 6,
-    "operational_withheld": 2
+    "operational_green": 4,
+    "operational_withheld": 4
   }
 }
