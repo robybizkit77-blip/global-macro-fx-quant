@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-21T19:06:51.902062Z",
-  "edition_time_rome": "2026-12-21 20:06",
-  "material_digest": "7aac1983c7d59b483a479f82a4b1f55c44d4cd2110304b39717664a3bd787f0b",
+  "generated_at_utc": "2026-12-21T19:08:15.065261Z",
+  "edition_time_rome": "2026-12-21 20:08",
+  "material_digest": "e08c1f90c954c9480f72b534ba9ee5e5222e8698e2d6aa9311058c7e02139453",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno.",
+  "lead": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -34,17 +34,18 @@
       "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
-      "headline": "Wall Street sale",
-      "analysis": "Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Si riduce il premio sul debito più rischioso",
+      "analysis": "Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-18",
       "event_date": "2026-12-18",
       "market_area": "RISCHIO",
       "sources": [
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       ],
-      "evidence": "Alla chiusura del 18 dicembre, S&P 500 +1,46% e VIX −2,99 punti."
+      "evidence": "Alla chiusura del 18 dicembre, S&P 500 +1,46%, VIX −2,99 punti e spread high yield −6 pb."
     },
     {
       "headline": "Oro e petrolio in calo",
@@ -84,7 +85,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno.",
+  "desk_judgment": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
   "what_changed": "Nei proxy futures del 18 dicembre l’oro scende e il WTI scende.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
@@ -92,6 +93,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
@@ -103,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-21",
-      "rss_checked_at_utc": "2026-12-21T19:06:51.902062Z",
+      "rss_checked_at_utc": "2026-12-21T19:08:15.065261Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -111,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-21T19:06:51.902062Z",
+      "headline": "Dollaro misto",
+      "material_digest": "7aac1983c7d59b483a479f82a4b1f55c44d4cd2110304b39717664a3bd787f0b"
+    },
     {
       "generated_at_utc": "2026-12-21T17:14:41.385531Z",
       "headline": "Dollaro misto",
@@ -225,11 +232,6 @@
       "generated_at_utc": "2026-12-18T03:12:14.965502Z",
       "headline": "Dollaro in calo",
       "material_digest": "d80c23f6ea833af587e866bfc83cad4a8a26b41b978f3bdd465c9a71947d4118"
-    },
-    {
-      "generated_at_utc": "2026-12-18T02:25:49.805251Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "318771bba404080bb37b05d4d86e2e94c66419571356985c0aac062317f1e5e8"
     }
   ]
 }
