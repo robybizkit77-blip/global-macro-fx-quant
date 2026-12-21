@@ -1,8 +1,47 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-20T18:30:53Z",
+  "generated_at_utc": "2026-12-21T02:13:49Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-fbaa249a46b382d0e828",
+      "observed_at_utc": "2026-12-21T01:06:03Z",
+      "headline": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+      "summary": "Reuters riporta: Two vessels struck by projectiles in Strait of Hormuz, UKMTO says. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-9d11b78476b1ab6b2293",
+      "observed_at_utc": "2026-12-21T00:51:27Z",
+      "headline": "Shares rise in Asia, inflation and Nvidia remain a risk",
+      "summary": "Reuters riporta: Shares rise in Asia, inflation and Nvidia remain a risk. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "MACRO",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-03eab4da001dbd992f6e",
+      "observed_at_utc": "2026-12-21T01:31:14Z",
+      "headline": "Oil prices rise on supply worries stoked by Middle East attacks",
+      "summary": "Reuters riporta: Oil prices rise on supply worries stoked by Middle East attacks. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-bb70a969610b1bb2dbdb",
       "observed_at_utc": "2026-12-20T15:02:52Z",
@@ -1378,47 +1417,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaG85SGlyZW9WZWpPSDJPb0pYc3VYV1g5LXhVMm5RaHRCdmxEcDkxY3FobW1zdW4yRGV4N1gwbVNScWctNFRPQ1M4eThuQ1ZhSGFjQUV5MjRmMVlUSEViUW9Sa2FybXVBM3dFa20tbjZ4T2VaX3RqTTBnOGVGd1NZcy1EaHdtN2VhajNOa2xLeVRBZldUdTN3R1Z2S1ZqZV9lblk3TmFSYnk3cktkOUtYemROaXU4QVdMQmc?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-765f5f8fd7fc336aad8e",
-      "observed_at_utc": "2026-12-05T16:00:00Z",
-      "headline": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
-      "summary": "AP News riporta: The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "AP News · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-901649ee0bdfc2295934",
-      "observed_at_utc": "2026-12-04T21:44:38Z",
-      "headline": "Stocks slip on Nvidia filing delay",
-      "summary": "Reuters riporta: Stocks slip on Nvidia filing delay. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "EQUITY",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-59a33e350d5b45fe4694",
-      "observed_at_utc": "2026-12-05T03:45:00Z",
-      "headline": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
-      "summary": "AP News riporta: F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "AP News · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
