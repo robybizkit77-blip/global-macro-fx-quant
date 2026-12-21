@@ -1,0 +1,138 @@
+{
+  "available_to_research_from_utc": "2026-12-21T18:58:23.675613+00:00",
+  "observations_in_this_edition": [
+    {
+      "period": "2024-11",
+      "value": 2.57903463519876
+    },
+    {
+      "period": "2024-12",
+      "value": 2.59629882383048
+    },
+    {
+      "period": "2025-01",
+      "value": 2.62231145588985
+    },
+    {
+      "period": "2025-02",
+      "value": 2.66614221836891
+    },
+    {
+      "period": "2025-03",
+      "value": 2.72466295176619
+    },
+    {
+      "period": "2025-04",
+      "value": 2.74184023861435
+    },
+    {
+      "period": "2025-05",
+      "value": 2.79564971444012
+    },
+    {
+      "period": "2025-06",
+      "value": 2.86885352688165
+    },
+    {
+      "period": "2025-07",
+      "value": 2.9055403451901
+    },
+    {
+      "period": "2025-08",
+      "value": 2.92406981608059
+    },
+    {
+      "period": "2025-09",
+      "value": 2.96103912931912
+    },
+    {
+      "period": "2025-10",
+      "value": 2.96605699431018
+    },
+    {
+      "period": "2025-11",
+      "value": 2.95701232720339
+    },
+    {
+      "period": "2025-12",
+      "value": 2.96967413948874
+    },
+    {
+      "period": "2026-01",
+      "value": 2.94198425239869
+    },
+    {
+      "period": "2026-02",
+      "value": 2.97453745033676
+    },
+    {
+      "period": "2026-03",
+      "value": 3.00648890664722
+    },
+    {
+      "period": "2026-04",
+      "value": 3.01225463455278
+    },
+    {
+      "period": "2026-05",
+      "value": 3.0652167404182
+    },
+    {
+      "period": "2026-06",
+      "value": 3.1142830835416
+    },
+    {
+      "period": "2026-07",
+      "value": 3.13261627632891
+    },
+    {
+      "period": "2026-08",
+      "value": 3.13238098971548
+    },
+    {
+      "period": "2026-09",
+      "value": 3.12153235249224
+    },
+    {
+      "period": "2026-10",
+      "value": 3.09308155053281
+    },
+    {
+      "period": "2026-11",
+      "value": 3.06732629295795
+    }
+  ],
+  "schema": "GMFQ_CHF_LABOUR_SNB_OBSERVED_EDITION_V1",
+  "snb_metadata_as_reported": {
+    "editionDate": "20261221_0900",
+    "publicSinceDate": "20261221_0900"
+  },
+  "source_capture": {
+    "authority": "SECO",
+    "cube": "amarbma",
+    "first_release_exact_value_certified": false,
+    "first_release_instant_utc": null,
+    "historical_vintages_certified": false,
+    "http_date_as_reported": "Mon, 21 Dec 2026 18:58:22 GMT",
+    "http_etag_as_reported": "\"02a7a06310f4ea7689de57a839d024d81dc64539292a09abc984e3ee0ca14a63c\"",
+    "http_last_modified_as_reported": null,
+    "identity": "CHF.labour",
+    "latest_period": "2026-11",
+    "latest_value": 3.06732629295795,
+    "live_data_written": false,
+    "observation_count": 683,
+    "observation_frequency": "M",
+    "official_transport": "Swiss National Bank data portal",
+    "provenance_status": "CONTEMPORANEOUS_CLIENT_CAPTURE_NOT_HISTORICAL_INITIAL_RELEASE",
+    "raw_payload_bytes": 259396,
+    "raw_payload_sha256": "21d75e6164c2122edbd613d02437c4b92cdf9d42f550caebcba438b4e2b8b430",
+    "retrieval_completed_utc": "2026-12-21T18:58:23.675613+00:00",
+    "retrieval_started_utc": "2026-12-21T18:58:22.429773+00:00",
+    "safe_to_publish_new_D": false,
+    "schema": "GMFQ_CHF_LABOUR_SNB_READONLY_CAPTURE_V1",
+    "series_label": "Jobless rate - Seasonally adjusted",
+    "source_url": "https://data.snb.ch/api/cube/amarbma/data/json/en",
+    "transformation": "level",
+    "unit": "percent"
+  }
+}
