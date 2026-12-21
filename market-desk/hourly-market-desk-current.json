@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-21T15:15:38.243440Z",
-  "edition_time_rome": "2026-12-21 16:15",
-  "material_digest": "c87e841442823420b3173db63693b4cd41a9bf66276bfbefc3bf4f512111de0a",
+  "generated_at_utc": "2026-12-21T17:14:41.385531Z",
+  "edition_time_rome": "2026-12-21 18:14",
+  "material_digest": "fa1e276f14a85bf8bbb4d35300990f2ba055de892480bca93efa306efc79eea4",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro in rialzo",
-  "lead": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 18 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "headline": "Dollaro misto",
+  "lead": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno.",
   "news": [
     {
-      "headline": "Dollaro in rialzo",
-      "analysis": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
+      "headline": "Dollaro misto",
+      "analysis": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-18",
-      "event_date": "2026-12-18",
+      "published_date": "2026-12-21",
+      "event_date": "2026-12-21",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 18 dicembre, EUR/USD ha segnato −0,07% e USD/JPY +0,19%."
+      "evidence": "Al fixing BCE del 21 dicembre, EUR/USD ha segnato +0,03% e USD/JPY +0,08%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi in Canada",
@@ -34,17 +34,17 @@
       "evidence": "Canada · CPI complessivo, anno su anno: +2,4%"
     },
     {
-      "headline": "Il Nasdaq Composite sale",
-      "analysis": "Alla chiusura del 18 dicembre, il Nasdaq Composite ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Wall Street sale",
+      "analysis": "Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-18",
       "event_date": "2026-12-18",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
         "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 18 dicembre, Nasdaq Composite +1,92% e VIX −2,99 punti."
+      "evidence": "Alla chiusura del 18 dicembre, S&P 500 +1,46% e VIX −2,99 punti."
     },
     {
       "headline": "Oro e petrolio in calo",
@@ -60,6 +60,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro −1,52% al 18 dicembre. WTI −0,56% al 18 dicembre."
     },
     {
+      "headline": "EU natural gas storage levels are the lowest since 2012",
+      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
+      "kind": "NEWS",
+      "published_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "market_area": "ENERGIA",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68645"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
       "kind": "FOLLOW_UP",
@@ -70,40 +82,28 @@
         "https://www.eia.gov/todayinenergy/detail.php?id=68644"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "Bank of Canada Media Interview – Global National News",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-18",
-      "event_date": "2026-12-18",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/"
-      ],
-      "evidence": ""
     }
   ],
-  "desk_judgment": "Il 18 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 18 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "desk_judgment": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 18 dicembre, Wall Street ha guadagnato terreno.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
   "what_changed": "Nei proxy futures del 18 dicembre l’oro scende e il WTI scende.",
-  "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
+  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-global-national-news/",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68645",
       "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-21",
-      "rss_checked_at_utc": "2026-12-21T15:15:38.243440Z",
+      "rss_checked_at_utc": "2026-12-21T17:14:41.385531Z",
       "commodities": "2026-12-18"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-21T15:15:38.243440Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "c87e841442823420b3173db63693b4cd41a9bf66276bfbefc3bf4f512111de0a"
+    },
     {
       "generated_at_utc": "2026-12-21T09:02:27.149271Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-18T01:37:10.276453Z",
       "headline": "Dollaro in calo",
       "material_digest": "c318d3cc4266b76b85446f9370f122dd378f7b01e4605bc6b7a5d43073288600"
-    },
-    {
-      "generated_at_utc": "2026-12-18T00:43:41.062922Z",
-      "headline": "Dollaro in calo",
-      "material_digest": "8323665bc83fc31f6fcdba31f45ce233fee8dba82dec4dcaa4d01cbc6300b0a0"
     }
   ]
 }
