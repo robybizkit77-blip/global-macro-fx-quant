@@ -106,20 +106,20 @@
       },
       "horizons": {
         "12m": {
-          "business_day_lag": 1,
+          "business_day_lag": 0,
           "contract": "FST3U2027",
           "contract_description": "Sep 2027",
           "expiration": "2027-12-15",
-          "futures_price": 97.0525,
+          "futures_price": 97.02,
           "mapping": "nearest dated listed contract expiry to today+365d; no interpolation",
           "policy_delta_bp": null,
-          "price_valid_until": "2026-12-21T08:26:28Z",
-          "quote_as_of": "2026-12-21",
+          "price_valid_until": "2026-12-22T08:35:49Z",
+          "quote_as_of": "2026-12-22",
           "quote_timestamp_source": "SSR_DAILY_BAR_DATA_UPDATE_TIME",
           "quote_timestamp_verified": true,
-          "rate": 2.9475,
+          "rate": 2.98,
           "raw_level_gap_not_policy_repricing": true,
-          "raw_level_minus_spot_policy_bp": 44.7,
+          "raw_level_minus_spot_policy_bp": 48.0,
           "symbol": "EUREX:FST3U2027"
         },
         "3m": {
