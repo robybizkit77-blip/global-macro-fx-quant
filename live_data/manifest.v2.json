@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "208c7c48e0771f6a26312ab80ecd63bfe95bec58110692f57df51c9deeb0c03d",
-  "runtime_bytes": 3609993,
+  "runtime_sha256": "6ad9cc6dfd8fb872d70774b794343980e38174705742667b15b1a9bd978d26a6",
+  "runtime_bytes": 3609991,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
