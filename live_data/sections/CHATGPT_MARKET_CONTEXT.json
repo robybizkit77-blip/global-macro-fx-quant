@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-21T18:51:31Z",
-  "evaluation_date_europe_rome": "2026-12-21",
+  "generated_at_utc": "2026-12-22T01:18:32Z",
+  "evaluation_date_europe_rome": "2026-12-22",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,7 +26,7 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
@@ -65,30 +65,9 @@
         "reason": "Only GBP, JPY, CAD and AUD have the certified OIS contract; estimated/proxy OIS is informational only, never alert-certified."
       },
       "AUD": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-18",
-        "source": "ASX Futures End of Day Data · 30 Day Interbank Cash Rate futures (IB)",
-        "policy_rate_pct": 4.85,
-        "horizons": {
-          "3m": {
-            "rate_pct": 4.845,
-            "delta_vs_policy_bp": -0.5,
-            "change_1d_bp": 0.0,
-            "change_1w_bp": 0.0
-          },
-          "6m": {
-            "rate_pct": 4.82,
-            "delta_vs_policy_bp": -3.0,
-            "change_1d_bp": 1.0,
-            "change_1w_bp": 0.0
-          },
-          "12m": {
-            "rate_pct": 4.495,
-            "delta_vs_policy_bp": -35.5,
-            "change_1d_bp": 2.0,
-            "change_1w_bp": -3.0
-          }
-        }
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -99,58 +78,43 @@
     "government_rates": {
       "USD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-18",
-        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-18",
-        "government_2y_pct": 4.81,
-        "government_10y_pct": 4.98,
-        "10y_minus_2y_bp": 17.0,
-        "change_2y_bp": 7.0,
-        "change_10y_bp": 10.0
+        "as_of": "2026-12-21",
+        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-21",
+        "government_2y_pct": 4.86,
+        "government_10y_pct": 5.02,
+        "10y_minus_2y_bp": 16.0,
+        "change_2y_bp": 14.0,
+        "change_10y_bp": 16.0
       },
       "EUR": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-18",
-        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-18",
-        "government_2y_pct": 2.9694,
-        "government_10y_pct": 3.2354,
-        "10y_minus_2y_bp": 26.6,
-        "change_2y_bp": 4.7,
-        "change_10y_bp": 6.9
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "JPY": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-18",
-        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-18",
-        "government_2y_pct": 1.87,
-        "government_10y_pct": 2.733,
-        "10y_minus_2y_bp": 86.3,
-        "change_2y_bp": 7.4,
-        "change_10y_bp": 14.7
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 82d exceeds the 3d alert limit."
+        "reason": "Age 83d exceeds the 3d alert limit."
       },
       "CAD": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-18",
-        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-18",
-        "government_2y_pct": 3.25,
-        "government_10y_pct": 3.69,
-        "10y_minus_2y_bp": 44.0,
-        "change_2y_bp": 10.0,
-        "change_10y_bp": 10.0
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-16",
-        "reason": "Age 5d exceeds the 3d alert limit."
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
