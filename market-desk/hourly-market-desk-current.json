@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-22T09:02:25.463689Z",
-  "edition_time_rome": "2026-12-22 10:02",
-  "material_digest": "aa01fb31a4aefb06fdb86871844221c7bb34dea49be39ea444a893cedc7afd62",
+  "generated_at_utc": "2026-12-22T16:52:43.651431Z",
+  "edition_time_rome": "2026-12-22 17:52",
+  "material_digest": "1f1597931285ea533673c6e8489a2c3672b51a3b4983e7468f05263bdb58da14",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro misto",
-  "lead": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 21 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "headline": "Dollaro in rialzo",
+  "lead": "Il 22 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 21 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "news": [
     {
-      "headline": "Dollaro misto",
-      "analysis": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
+      "headline": "Dollaro in rialzo",
+      "analysis": "Il 22 dicembre il dollaro ha guadagnato contro euro e yen. Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-21",
-      "event_date": "2026-12-21",
+      "published_date": "2026-12-22",
+      "event_date": "2026-12-22",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 21 dicembre, EUR/USD ha segnato +0,03% e USD/JPY +0,08%."
+      "evidence": "Al fixing BCE del 22 dicembre, EUR/USD ha segnato −0,16% e USD/JPY +0,04%."
     },
     {
       "headline": "Il Nasdaq Composite sale",
@@ -84,10 +84,10 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 21 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 21 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "desk_judgment": "Il 22 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 21 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
   "what_changed": "Nei proxy futures del 22 dicembre l’oro sale e il WTI scende.",
-  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
+  "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-21",
-      "rss_checked_at_utc": "2026-12-22T09:02:25.463689Z",
+      "rss_checked_at_utc": "2026-12-22T16:52:43.651431Z",
       "commodities": "2026-12-22"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-22T09:02:25.463689Z",
+      "headline": "Dollaro misto",
+      "material_digest": "aa01fb31a4aefb06fdb86871844221c7bb34dea49be39ea444a893cedc7afd62"
+    },
     {
       "generated_at_utc": "2026-12-22T06:55:27.798204Z",
       "headline": "Dollaro misto",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-18T14:26:17.609821Z",
       "headline": "Volatilità in calo, dollaro in calo",
       "material_digest": "1b0ed72952790ec37e7b518c56b15973167dbd9be84e748e265b8a9eb87b25aa"
-    },
-    {
-      "generated_at_utc": "2026-12-18T13:58:54.631380Z",
-      "headline": "Volatilità in calo, dollaro in calo",
-      "material_digest": "86c53931b0c01e5b44ecdc7da44eef1ed85bf6ed4dd15bde63b700fb92e7ee75"
     }
   ]
 }
