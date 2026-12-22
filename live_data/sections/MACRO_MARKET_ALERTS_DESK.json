@@ -1,8 +1,49 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-21T19:05:35Z",
+  "generated_at_utc": "2026-12-22T01:30:59Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-80b397ca5fc66d6195a5",
+      "observed_at_utc": "2026-12-21T21:36:03Z",
+      "headline": "Wall Street and oil gain as investors eye AI, inflation risks",
+      "summary": "Reuters riporta: Wall Street and oil gain as investors eye AI, inflation risks. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "MACRO",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-c0b8fc53aa04ed7c852a",
+      "observed_at_utc": "2026-12-21T15:09:08Z",
+      "headline": "Saudi crude oil exports hit eight-month high in October, data shows",
+      "summary": "Reuters riporta: Saudi crude oil exports hit eight-month high in October, data shows. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "COMMODITIES",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-cd55cd641c7134c511af",
+      "observed_at_utc": "2026-12-21T13:10:24Z",
+      "headline": "'A slow grind lower' for oil prices in 2027 | Market Talk",
+      "summary": "Reuters riporta: 'A slow grind lower' for oil prices in 2027 | Market Talk. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "COMMODITIES",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BaEd0TnZTeVFjdEhKOUJGLW1qMzFpeVJ0aTNNVE0xYzlmeWxzWW4teXYtVGI4a1hpajFreUJlVVJhTXR6QThKYXh3cGNLcXVkVDZ2SXQyVmd4MjRvMm54Qk1id1hLMmgxRTM2STE3NWp6WFU1NzJ1Zkpn?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-9777478aee8ece9c2a0a",
       "observed_at_utc": "2026-12-21T13:25:09Z",
@@ -1376,51 +1417,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0xWVWZTaENHSDRidGpsQzFkbHdzWkViay1neGxBRkhMb2RDWG45WjVtYXBMRXF4YU1fUWlvekpOcEY0eUp0UWhxeFlZaVh6TjIyYTNVQmc2NV96NTc3Q1lqc3ZZUVBNM05ETTluSnFJMVpXQmpHbm1KOWJxdVBhSkFTcWZtNDNxbUJGM19HeVdtT3ctMXFoeEY4d2hOSnZpdDg4b2pIbWRBakpHRzR1VUlpVzNPa28?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-3ddd2fb3edb08722e0d7",
-      "observed_at_utc": "2026-12-07T07:23:04Z",
-      "headline": "Australian cyber stocks extend rally as investors bet on advanced encryption demand",
-      "summary": "Reuters riporta: Australian cyber stocks extend rally as investors bet on advanced encryption demand. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "EQUITY",
-      "currencies": [
-        "AUD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOG9WVXNSeldlbm9lWHppbEpzaHhZc215Z0Q2bnVmN2VjYVM5YTNZcVdZTkE0ajNsT04ydVRuclRLZUQ0TXZKMDNtajhoU3Z2a1R1SlN0OWV6TWtpaExPdUtRUFpJV28tSy1NcmFlZ2ptZzBtZ19BYnFyaWFZVVU3aXNITXhIVTRJYjc0TXc0c0J2UWc2Nk9BT2JNRFpSdkJuemdDZUE0Vkx5OW0xclFmQk00V2M3UVVqQ1BqejlSY0c?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-33e8df505c4b098cb47b",
-      "observed_at_utc": "2026-12-06T21:40:04Z",
-      "headline": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-      "summary": "Reuters riporta: Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-eabd83662be0345df2df",
-      "observed_at_utc": "2026-12-05T18:10:19Z",
-      "headline": "WisdomTree Nasdaq 100 5X Daily Leveraged (QSL5.DE) | Stock Price & Latest News",
-      "summary": "Reuters riporta: WisdomTree Nasdaq 100 5X Daily Leveraged (QSL5.DE) | Stock Price & Latest News. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "EQUITY",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdm8xTWxVS0h3clVXRmlod0NtWWRPZm8za0FLZjBURkxCMldJRnhyek1RY210M0J3RGd5WTgydDNpQ0U5eENtWHdyM2xReGJPQmZSZlU4RDR1QQ?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
