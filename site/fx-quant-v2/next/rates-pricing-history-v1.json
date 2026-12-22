@@ -5598,6 +5598,14 @@
             "expiration": "2027-03-10",
             "source_class": "BANK_BILL_PROXY",
             "derived": false
+          },
+          {
+            "date": "2026-12-22",
+            "rate": 3.52,
+            "contract": "Mar 2027",
+            "expiration": "2027-03-10",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
           }
         ],
         "6m": [
@@ -5771,6 +5779,14 @@
           },
           {
             "date": "2026-12-21",
+            "rate": 3.76,
+            "contract": "Jun 2027",
+            "expiration": "2027-06-16",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
+          },
+          {
+            "date": "2026-12-22",
             "rate": 3.76,
             "contract": "Jun 2027",
             "expiration": "2027-06-16",
@@ -5954,22 +5970,30 @@
             "expiration": "2027-12-15",
             "source_class": "BANK_BILL_PROXY",
             "derived": false
+          },
+          {
+            "date": "2026-12-22",
+            "rate": 3.92,
+            "contract": "Dec 2027",
+            "expiration": "2027-12-15",
+            "source_class": "BANK_BILL_PROXY",
+            "derived": false
           }
         ]
       },
-      "latest_date": "2026-12-21",
-      "observed_dates": 22,
+      "latest_date": "2026-12-22",
+      "observed_dates": 23,
       "derived_reference_points": 0,
       "fixed_contract_20d": {
-        "from": "2026-11-23",
-        "to": "2026-12-21",
+        "from": "2026-11-24",
+        "to": "2026-12-22",
         "contract": "Jun 2027",
         "expiration": "2027-06-16",
-        "reference_rate": 3.7,
+        "reference_rate": 3.67,
         "current_rate": 3.76,
-        "change_bp": 6.0,
-        "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261123ZFT.htm",
-        "source_sha256": "10023a29108042987ed1c6facf4bf52131cac5922aa8c30618066377bb171053",
+        "change_bp": 9.0,
+        "source_url": "https://www.asx.com.au/data/futures/reports/EODWebMarketSummary261124ZFT.htm",
+        "source_sha256": "caf008408230f68b69b139d0808315f05a5d3a391202f939c820ba106aa33293",
         "basis": "EXACT_LISTED_ASX_BANK_BILL_CONTRACT_NOT_OIS"
       }
     },
