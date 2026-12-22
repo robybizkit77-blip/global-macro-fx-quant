@@ -415,7 +415,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 259.5,
+              "bp": 259.4,
               "material": true,
               "side": "AUD"
             }
@@ -445,7 +445,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 259.5,
+            "bp": 259.4,
             "material": true,
             "side": "AUD"
           }
@@ -960,7 +960,7 @@
               "side": "B"
             },
             "ratesGap": {
-              "bp": 138,
+              "bp": 137.9,
               "material": true,
               "side": "CAD"
             }
@@ -990,7 +990,7 @@
             "side": "B"
           },
           "ratesGap": {
-            "bp": 138,
+            "bp": 137.9,
             "material": true,
             "side": "CAD"
           }
@@ -1113,7 +1113,7 @@
               "side": "B"
             },
             "ratesGap": {
-              "bp": -158.3,
+              "bp": -158.4,
               "material": true,
               "side": "JPY"
             }
@@ -1143,7 +1143,7 @@
             "side": "B"
           },
           "ratesGap": {
-            "bp": -158.3,
+            "bp": -158.4,
             "material": true,
             "side": "JPY"
           }
@@ -1774,7 +1774,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 109.93741343,
+              "bp": 109.83741343000003,
               "material": true,
               "side": "EUR"
             }
@@ -1804,7 +1804,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 109.93741343,
+            "bp": 109.83741343000003,
             "material": true,
             "side": "EUR"
           }
@@ -2586,7 +2586,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 274.2482282704806,
+              "bp": 274.1482282704806,
               "material": true,
               "side": "GBP"
             }
@@ -2616,7 +2616,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 274.2482282704806,
+            "bp": 274.1482282704806,
             "material": true,
             "side": "GBP"
           }
@@ -3248,7 +3248,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 200,
+              "bp": 199.9,
               "material": true,
               "side": "NZD"
             }
@@ -3278,7 +3278,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 200,
+            "bp": 199.9,
             "material": true,
             "side": "NZD"
           }
@@ -3857,7 +3857,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 299,
+              "bp": 298.90000000000003,
               "material": true,
               "side": "USD"
             }
@@ -3887,7 +3887,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 299,
+            "bp": 298.90000000000003,
             "material": true,
             "side": "USD"
           }
