@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-23T02:40:36.393344Z",
-  "edition_time_rome": "2026-12-23 03:40",
-  "material_digest": "a0cc31e6f3f52d90a0e96ec74893cc74938340efcb37b18278122ce365b5b61d",
+  "generated_at_utc": "2026-12-23T04:00:41.347195Z",
+  "edition_time_rome": "2026-12-23 05:00",
+  "material_digest": "c52d2fa7c93d7c56e26dd4698cc2357235abde0ede773dfdc616cdbf18e6d1ab",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -34,17 +34,17 @@
       "evidence": "Alla chiusura del 22 dicembre, VIX +0,35 punti."
     },
     {
-      "headline": "Oro e petrolio in calo",
+      "headline": "L’oro sale, il petrolio scende",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-22",
-      "event_date": "2026-12-22",
+      "published_date": "2026-12-23",
+      "event_date": "2026-12-23",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −0,73% al 22 dicembre. WTI −0,57% al 22 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,49% al 23 dicembre. WTI −0,34% al 23 dicembre."
     },
     {
       "headline": "EU natural gas storage levels are the lowest since 2012",
@@ -85,7 +85,7 @@
   ],
   "desk_judgment": "Il 22 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è salita alla chiusura del 22 dicembre.",
   "fx_implications": "Il 23 dicembre alle 14:30 italiane è in programma GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income (USD). Da verificare la risposta dei tassi e di USD.",
-  "what_changed": "Nei proxy futures del 22 dicembre l’oro scende e il WTI scende.",
+  "what_changed": "Nei proxy futures del 23 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -101,14 +101,19 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-22",
-      "rss_checked_at_utc": "2026-12-23T02:40:36.393344Z",
-      "commodities": "2026-12-22"
+      "rss_checked_at_utc": "2026-12-23T04:00:41.347195Z",
+      "commodities": "2026-12-23"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-23T02:40:36.393344Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "a0cc31e6f3f52d90a0e96ec74893cc74938340efcb37b18278122ce365b5b61d"
+    },
     {
       "generated_at_utc": "2026-12-23T02:30:23.341824Z",
       "headline": "Dollaro in rialzo",
@@ -223,11 +228,6 @@
       "generated_at_utc": "2026-12-19T08:00:15.532951Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "f05df6124b98d14caa3e9547ca3d108b3c871dfb9c1cf9f2e4d82c79a2fb1b23"
-    },
-    {
-      "generated_at_utc": "2026-12-19T02:17:13.610073Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "b923088b5f09f91bbd3fd4ea776ef0fcdfbf0d56b451e7dd43163d2dde17b451"
     }
   ]
 }
