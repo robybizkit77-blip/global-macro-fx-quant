@@ -1695,16 +1695,12 @@
       "no_core_or_backtest_effect": true
     },
     "VIX": {
-      "date": "2026-12-21",
-      "previous_date": "2026-12-18",
-      "value": 17.0,
-      "previous": 17.39,
-      "change_1d_pct": -2.2427,
+      "date": "2026-12-22",
+      "previous_date": "2026-12-21",
+      "value": 17.35,
+      "previous": 17.0,
+      "change_1d_pct": 2.0588,
       "history": [
-        [
-          "2026-08-04",
-          16.5
-        ],
         [
           "2026-08-05",
           15.81
@@ -2100,6 +2096,10 @@
         [
           "2026-12-21",
           17.0
+        ],
+        [
+          "2026-12-22",
+          17.35
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2108,7 +2108,7 @@
       "kind": "VOLATILITY_INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 2,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
