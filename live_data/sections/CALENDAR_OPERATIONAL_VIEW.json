@@ -5,42 +5,10 @@
     "g8_total": 8,
     "macro_ccy_coverage": 5,
     "previous_only_events": 0,
-    "upcoming_macro_events": 58,
-    "upcoming_total_events": 58
+    "upcoming_macro_events": 56,
+    "upcoming_total_events": 56
   },
   "events": [
-    {
-      "ccy": "USD",
-      "consensus_status": "NOT_PRESENT",
-      "date": "2026-12-23",
-      "event_type": "GROWTH",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CALENDAR",
-      "reference_period": "3rd Quarter 2026",
-      "source_family": "BEA",
-      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
-      "source_url": "https://www.bea.gov/news/schedule?output=1",
-      "status": "UPCOMING",
-      "time_local": "08:30",
-      "timezone": "America/New_York",
-      "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income"
-    },
-    {
-      "ccy": "USD",
-      "consensus_status": "NOT_PRESENT",
-      "date": "2026-12-23",
-      "event_type": "INFLATION",
-      "importance": "HIGH",
-      "quality": "OFFICIAL_CALENDAR",
-      "reference_period": "November 2026",
-      "source_family": "BEA",
-      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
-      "source_url": "https://www.bea.gov/news/schedule?output=1",
-      "status": "UPCOMING",
-      "time_local": "08:30",
-      "timezone": "America/New_York",
-      "title": "Personal Income and Outlays"
-    },
     {
       "ccy": "CHF",
       "consensus_status": "NOT_PRESENT",
@@ -938,8 +906,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-19T02:16:21.851142Z",
-  "last_checked_at_utc": "2026-12-23T02:29:40.929200Z",
+  "generated_at_utc": "2026-12-23T23:05:55.880333Z",
+  "last_checked_at_utc": "2026-12-23T23:05:55.880333Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
