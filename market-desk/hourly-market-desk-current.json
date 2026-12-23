@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-23T13:46:11.057068Z",
-  "edition_time_rome": "2026-12-23 14:46",
-  "material_digest": "529f519940e5a62363e4adb5c1ec0fc563340d1652dc53234245781042915b67",
+  "generated_at_utc": "2026-12-23T17:25:07.691746Z",
+  "edition_time_rome": "2026-12-23 18:25",
+  "material_digest": "8ce7327a294354dd72b9677bb259e8b599ddc2fba53d54bf38c9336159e8ae22",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
-  "lead": "Sono usciti i dati sui prezzi negli Stati Uniti. Il 22 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno.",
+  "headline": "Dollaro in rialzo",
+  "lead": "Sono usciti i dati sui prezzi negli Stati Uniti. Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
-      "analysis": "Il 22 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "analysis": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-22",
-      "event_date": "2026-12-22",
+      "published_date": "2026-12-23",
+      "event_date": "2026-12-23",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 22 dicembre, EUR/USD ha segnato −0,16% e USD/JPY +0,04%."
+      "evidence": "Al fixing BCE del 23 dicembre, EUR/USD ha segnato −0,11% e USD/JPY +0,05%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
@@ -34,17 +34,18 @@
       "evidence": "PCE USA m/m: 0,1%"
     },
     {
-      "headline": "Wall Street scende",
-      "analysis": "Alla chiusura del 22 dicembre, Wall Street ha perso terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Azioni in calo e credito più cauto",
+      "analysis": "Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-22",
       "event_date": "2026-12-22",
       "market_area": "RISCHIO",
       "sources": [
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       ],
-      "evidence": "Alla chiusura del 22 dicembre, S&P 500 −0,42% e VIX +0,35 punti."
+      "evidence": "Alla chiusura del 22 dicembre, S&P 500 −0,42%, VIX +0,35 punti e spread high yield +1 pb."
     },
     {
       "headline": "L’oro sale, il petrolio scende",
@@ -84,7 +85,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Sono usciti i dati sui prezzi negli Stati Uniti. Il 22 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno.",
+  "desk_judgment": "Sono usciti i dati sui prezzi negli Stati Uniti. Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 23 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -92,6 +93,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
@@ -103,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-23",
-      "rss_checked_at_utc": "2026-12-23T13:46:11.057068Z",
+      "rss_checked_at_utc": "2026-12-23T17:25:07.691746Z",
       "commodities": "2026-12-23"
     },
     "no_paid_api": true,
@@ -111,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-23T13:46:11.057068Z",
+      "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
+      "material_digest": "529f519940e5a62363e4adb5c1ec0fc563340d1652dc53234245781042915b67"
+    },
     {
       "generated_at_utc": "2026-12-23T06:59:50.165061Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +232,6 @@
       "generated_at_utc": "2026-12-21T02:14:04.650664Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "e39415d228652832036366b585b9a9986ca75356f5b3edcd9efb9aafab3faaf7"
-    },
-    {
-      "generated_at_utc": "2026-12-19T18:31:16.821350Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "432a57fb108356aed67460bad004bec125584ad26b053aa3bed0e836db563cfc"
     }
   ]
 }
