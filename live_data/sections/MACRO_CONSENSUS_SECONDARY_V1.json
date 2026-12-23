@@ -1,6 +1,6 @@
 {
   "events": [],
-  "generated_at_utc": "2026-12-23T11:35:15.496621Z",
+  "generated_at_utc": "2026-12-23T13:45:35.860216Z",
   "metric_candidates_research_v8": [],
   "provider": "FOREX_FACTORY_FAIR_ECONOMY_WEEKLY",
   "provider_endpoint": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",

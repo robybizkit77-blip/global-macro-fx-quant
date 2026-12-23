@@ -1,7 +1,47 @@
 {
-  "content_as_of": "2026-12-22",
-  "generated_at_utc": "2026-12-23T06:59:11.542148Z",
+  "content_as_of": "2026-12-23",
+  "generated_at_utc": "2026-12-23T13:45:39.621637Z",
   "items": [
+    {
+      "as_of": "2026-12-23",
+      "category": "MACRO_OFFICIAL_ACTUAL",
+      "ccy": "USD",
+      "confidence": "A",
+      "detail": "PCE USA m/m: 0,1%; Core PCE USA m/m: 0,2%; PCE USA a/a: 3,8%; Core PCE USA a/a: 3,4%. Periodo: November 2026. Nessuna sorpresa senza consenso pre-evento; reazione FX non misurata.",
+      "event_key": "USD|2026-12-23|INFLATION|Personal Income and Outlays",
+      "event_type": "INFLATION",
+      "first_runner_observed_at_utc": "2026-12-23T13:45:39.814547Z",
+      "importance": "HIGH",
+      "issuer_html_sha256": "a5ce4feba770ce25ca354da1898b69a70229fb3727e1e2c01504cd41d5e29c0d",
+      "metrics": [
+        {
+          "id": "US_PCE_MOM",
+          "previous_period_percent": null,
+          "value_percent": 0.1
+        },
+        {
+          "id": "US_CORE_PCE_MOM",
+          "previous_period_percent": null,
+          "value_percent": 0.2
+        },
+        {
+          "id": "US_PCE_YOY",
+          "previous_period_percent": null,
+          "value_percent": 3.8
+        },
+        {
+          "id": "US_CORE_PCE_YOY",
+          "previous_period_percent": null,
+          "value_percent": 3.4
+        }
+      ],
+      "publication_stage": null,
+      "quality": "OFFICIAL_RECURRING_RELEASE_OBSERVED_NOT_EVENT_REACTION",
+      "reference_period": "November 2026",
+      "source": "BEA",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "title": "PCE USA m/m: 0,1%"
+    },
     {
       "as_of": "2026-12-22",
       "category": "MARKET_FX_ECB_FIXING",
@@ -179,7 +219,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-23T06:59:11.542148Z",
+  "last_checked_at_utc": "2026-12-23T13:45:39.621637Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -362,6 +402,54 @@
   "official_releases": {
     "core_effect": "NONE",
     "headlines": [
+      {
+        "category": "OFFICIAL_INSTITUTION_RELEASE",
+        "ccy": "CAD",
+        "desk_context": {
+          "analysis_basis": "SOURCE_HEADLINE_ONLY",
+          "market_direction": "NOT_DETERMINED",
+          "market_reaction": "NOT_MEASURED",
+          "operational_relevance": "CONTEXT",
+          "topic": "INSTITUTIONAL",
+          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
+          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
+        },
+        "id": "BOC_PRESS:https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/",
+        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
+        "published_at_utc": "2026-12-23T13:30:12Z",
+        "quality": "OFFICIAL_RSS_DATED_LINK",
+        "reaction_evidence": {
+          "causal_attribution": "NOT_ESTABLISHED",
+          "direction": "NOT_DETERMINED",
+          "fx": {
+            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
+            "status": "NO_CERTIFIED_EVENT_WINDOW"
+          },
+          "market_reaction": "NOT_MEASURED",
+          "ois_or_futures": {
+            "status": "NOT_VALIDATED_DAILY_CONTEXT"
+          },
+          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
+          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
+          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
+          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
+          "status": "NOT_VERIFIABLE_INTRADAY",
+          "valid_release_timestamp": true,
+          "yield_2y": {
+            "date": "2026-12-21",
+            "event_window_proof": false,
+            "quality": "FULL_CURRENT_OFFICIAL",
+            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-21",
+            "status": "DAILY_CONTEXT_ONLY",
+            "yield_2y_pct": 3.29
+          }
+        },
+        "source": "Bank of Canada",
+        "source_id": "BOC_PRESS",
+        "title": "Release of the Bank of Canada’s summary of deliberations",
+        "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/"
+      },
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
         "ccy": "JPY",
@@ -1025,58 +1113,10 @@
         "source_id": "SNB_POLICY",
         "title": "2026-12-16 - Quarterly Bulletin 4/2026",
         "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett"
-      },
-      {
-        "category": "OFFICIAL_INSTITUTION_RELEASE",
-        "ccy": "CAD",
-        "desk_context": {
-          "analysis_basis": "SOURCE_HEADLINE_ONLY",
-          "market_direction": "NOT_DETERMINED",
-          "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "REVIEW",
-          "topic": "CB_COMMUNICATION",
-          "verify_next": "Esaminare il testo integrale; identificare eventuali novità rispetto alla posizione precedente e verificare la reazione del mercato.",
-          "why_watch": "Intervento di una banca centrale: il solo titolo non permette di classificare il tono hawkish o dovish."
-        },
-        "id": "BOC_PRESS:https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/",
-        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-15T17:00:42Z",
-        "quality": "OFFICIAL_RSS_DATED_LINK",
-        "reaction_evidence": {
-          "causal_attribution": "NOT_ESTABLISHED",
-          "direction": "NOT_DETERMINED",
-          "fx": {
-            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
-            "status": "NO_CERTIFIED_EVENT_WINDOW"
-          },
-          "market_reaction": "NOT_MEASURED",
-          "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
-          },
-          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
-          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
-          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
-          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
-          "status": "NOT_VERIFIABLE_INTRADAY",
-          "valid_release_timestamp": true,
-          "yield_2y": {
-            "date": "2026-12-21",
-            "event_window_proof": false,
-            "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-21",
-            "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.29
-          }
-        },
-        "source": "Bank of Canada",
-        "source_id": "BOC_PRESS",
-        "title": "Bank of Canada Media Interview – The Globe and Mail",
-        "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-media-interview-the-globe-and-mail/"
       }
     ],
     "last_attempt_day_rome": "2026-12-23",
-    "latest_published_at_utc": "2026-12-22T23:50:00Z",
+    "latest_published_at_utc": "2026-12-23T13:30:12Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
       "method": "FAIL_CLOSED_NO_PRE_POST_INTRADAY_SNAPSHOTS",
@@ -1140,9 +1180,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 8,
+        "accepted_items": 9,
         "ccy": "CAD",
-        "entries_rejected": 2,
+        "entries_rejected": 1,
         "feed_entries_seen": 10,
         "feed_url": "https://www.bankofcanada.ca/content_type/press/feed/",
         "source": "Bank of Canada",
@@ -1277,6 +1317,46 @@
       "source": "BEA",
       "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
       "title": "PCE USA m/m: 0,3%"
+    },
+    {
+      "as_of": "2026-12-23",
+      "category": "MACRO_OFFICIAL_ACTUAL",
+      "ccy": "USD",
+      "confidence": "A",
+      "detail": "PCE USA m/m: 0,1%; Core PCE USA m/m: 0,2%; PCE USA a/a: 3,8%; Core PCE USA a/a: 3,4%. Periodo: November 2026. Nessuna sorpresa senza consenso pre-evento; reazione FX non misurata.",
+      "event_key": "USD|2026-12-23|INFLATION|Personal Income and Outlays",
+      "event_type": "INFLATION",
+      "first_runner_observed_at_utc": "2026-12-23T13:45:39.814547Z",
+      "importance": "HIGH",
+      "issuer_html_sha256": "a5ce4feba770ce25ca354da1898b69a70229fb3727e1e2c01504cd41d5e29c0d",
+      "metrics": [
+        {
+          "id": "US_PCE_MOM",
+          "previous_period_percent": null,
+          "value_percent": 0.1
+        },
+        {
+          "id": "US_CORE_PCE_MOM",
+          "previous_period_percent": null,
+          "value_percent": 0.2
+        },
+        {
+          "id": "US_PCE_YOY",
+          "previous_period_percent": null,
+          "value_percent": 3.8
+        },
+        {
+          "id": "US_CORE_PCE_YOY",
+          "previous_period_percent": null,
+          "value_percent": 3.4
+        }
+      ],
+      "publication_stage": null,
+      "quality": "OFFICIAL_RECURRING_RELEASE_OBSERVED_NOT_EVENT_REACTION",
+      "reference_period": "November 2026",
+      "source": "BEA",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "title": "PCE USA m/m: 0,1%"
     }
   ],
   "recurring_release_checks": [
@@ -1284,6 +1364,11 @@
       "event_key": "USD|2026-12-23|GROWTH|GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income",
       "reason": "'NoneType' object has no attribute 'groups'",
       "status": "SOURCE_UNVERIFIED"
+    },
+    {
+      "event_key": "USD|2026-12-23|INFLATION|Personal Income and Outlays",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "status": "VERIFIED"
     }
   ],
   "schema": "GMFQ_NEWS_PULSE_OPERATIONAL_V1",
