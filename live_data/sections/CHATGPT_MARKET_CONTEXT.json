@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-22T21:52:37Z",
-  "evaluation_date_europe_rome": "2026-12-22",
+  "generated_at_utc": "2026-12-23T02:08:43Z",
+  "evaluation_date_europe_rome": "2026-12-23",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,7 +26,7 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 5d exceeds the 3d alert limit."
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
@@ -99,48 +99,58 @@
     "government_rates": {
       "USD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-21",
-        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-21",
-        "government_2y_pct": 4.86,
+        "as_of": "2026-12-22",
+        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-22",
+        "government_2y_pct": 4.85,
         "government_10y_pct": 5.02,
-        "10y_minus_2y_bp": 16.0,
-        "change_2y_bp": 14.0,
-        "change_10y_bp": 16.0
+        "10y_minus_2y_bp": 17.0,
+        "change_2y_bp": 18.0,
+        "change_10y_bp": 18.0
       },
       "EUR": {
-        "state": "STALE",
-        "as_of": "2026-12-18",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "state": "AVAILABLE_CERTIFIED",
+        "as_of": "2026-12-21",
+        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-21",
+        "government_2y_pct": 2.9809,
+        "government_10y_pct": 3.2558,
+        "10y_minus_2y_bp": 27.5,
+        "change_2y_bp": 5.8,
+        "change_10y_bp": 9.0
       },
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 5d exceeds the 3d alert limit."
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-21",
-        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-21",
-        "government_2y_pct": 1.871,
-        "government_10y_pct": 2.744,
-        "10y_minus_2y_bp": 87.3,
-        "change_2y_bp": 8.0,
-        "change_10y_bp": 15.3
+        "as_of": "2026-12-22",
+        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-22",
+        "government_2y_pct": 1.872,
+        "government_10y_pct": 2.754,
+        "10y_minus_2y_bp": 88.2,
+        "change_2y_bp": 5.5,
+        "change_10y_bp": 13.3
       },
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 83d exceeds the 3d alert limit."
+        "reason": "Age 84d exceeds the 3d alert limit."
       },
       "CAD": {
-        "state": "STALE",
-        "as_of": "2026-12-18",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "state": "AVAILABLE_CERTIFIED",
+        "as_of": "2026-12-21",
+        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-21",
+        "government_2y_pct": 3.29,
+        "government_10y_pct": 3.74,
+        "10y_minus_2y_bp": 45.0,
+        "change_2y_bp": 14.0,
+        "change_10y_bp": 15.0
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-16",
-        "reason": "Age 6d exceeds the 3d alert limit."
+        "reason": "Age 7d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
