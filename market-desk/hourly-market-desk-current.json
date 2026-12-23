@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-23T17:25:07.691746Z",
-  "edition_time_rome": "2026-12-23 18:25",
-  "material_digest": "8ce7327a294354dd72b9677bb259e8b599ddc2fba53d54bf38c9336159e8ae22",
+  "generated_at_utc": "2026-12-23T21:19:15.387638Z",
+  "edition_time_rome": "2026-12-23 22:19",
+  "material_digest": "2f5f27889f81219905efa90627f45fd454ac5db7800e8ce6bbadbbfec5ff898d",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -58,7 +58,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,49% al 23 dicembre. WTI −0,34% al 23 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,41% al 23 dicembre. WTI −0,34% al 23 dicembre."
     },
     {
       "headline": "EU natural gas storage levels are the lowest since 2012",
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-23",
-      "rss_checked_at_utc": "2026-12-23T17:25:07.691746Z",
+      "rss_checked_at_utc": "2026-12-23T21:19:15.387638Z",
       "commodities": "2026-12-23"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-23T17:25:07.691746Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "8ce7327a294354dd72b9677bb259e8b599ddc2fba53d54bf38c9336159e8ae22"
+    },
     {
       "generated_at_utc": "2026-12-23T13:46:11.057068Z",
       "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-21T07:38:31.943768Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "6a5254896002c43c99636eab5a8c0a5cb98554debc8084dca22db09005481087"
-    },
-    {
-      "generated_at_utc": "2026-12-21T02:14:04.650664Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "e39415d228652832036366b585b9a9986ca75356f5b3edcd9efb9aafab3faaf7"
     }
   ]
 }
