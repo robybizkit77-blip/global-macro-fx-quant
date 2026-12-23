@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-23T21:19:15.387638Z",
-  "edition_time_rome": "2026-12-23 22:19",
-  "material_digest": "2f5f27889f81219905efa90627f45fd454ac5db7800e8ce6bbadbbfec5ff898d",
+  "generated_at_utc": "2026-12-23T23:04:40.434830Z",
+  "edition_time_rome": "2026-12-24 00:04",
+  "material_digest": "7b0f2178f1128871864a4a907db3dd0eade9c8f3cb2fee2bec6640e963d23b0b",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Sono usciti i dati sui prezzi negli Stati Uniti. Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "lead": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -85,7 +85,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Sono usciti i dati sui prezzi negli Stati Uniti. Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "desk_judgment": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 23 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-23",
-      "rss_checked_at_utc": "2026-12-23T21:19:15.387638Z",
+      "rss_checked_at_utc": "2026-12-23T23:04:40.434830Z",
       "commodities": "2026-12-23"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-23T21:19:15.387638Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "2f5f27889f81219905efa90627f45fd454ac5db7800e8ce6bbadbbfec5ff898d"
+    },
     {
       "generated_at_utc": "2026-12-23T17:25:07.691746Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-21T09:02:27.149271Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "0fe60b93c457954df7567e8c9771ee38b95c926b668a3850d919bb5db85aa8c4"
-    },
-    {
-      "generated_at_utc": "2026-12-21T07:38:31.943768Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "6a5254896002c43c99636eab5a8c0a5cb98554debc8084dca22db09005481087"
     }
   ]
 }
