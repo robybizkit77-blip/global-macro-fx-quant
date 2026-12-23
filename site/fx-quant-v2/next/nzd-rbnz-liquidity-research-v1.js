@@ -1,7 +1,7 @@
 window.FXQuantNZDRBNZLiquidity = {
-  "period": "2026-10",
-  "released": "2026-11-30",
-  "next": "2026-12-23",
+  "period": "2026-11",
+  "released": "2026-12-23",
+  "next": "2027-01-29",
   "history": {
     "2026-08": {
       "liquidity": 26460,
@@ -187,6 +187,11 @@ window.FXQuantNZDRBNZLiquidity = {
       "liquidity": 29622,
       "money": 461497,
       "credit": 633434
+    },
+    "2026-11": {
+      "liquidity": 30721,
+      "money": 467684,
+      "credit": 638675
     }
   },
   "history_backfill": {
