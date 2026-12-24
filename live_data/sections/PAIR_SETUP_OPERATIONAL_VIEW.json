@@ -686,7 +686,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -39.50000000000004,
+              "bp": -38.49999999999998,
               "material": false,
               "side": "—"
             }
@@ -716,7 +716,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -39.50000000000004,
+            "bp": -38.49999999999998,
             "material": false,
             "side": "—"
           }
@@ -2039,7 +2039,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -183.33350310000003,
+              "bp": -182.33350309999997,
               "material": true,
               "side": "USD"
             }
@@ -2069,7 +2069,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -183.33350310000003,
+            "bp": -182.33350309999997,
             "material": true,
             "side": "USD"
           }
@@ -2849,7 +2849,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -24.75177172951941,
+              "bp": -23.751771729519344,
               "material": false,
               "side": "—"
             }
@@ -2879,7 +2879,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -24.75177172951941,
+            "bp": -23.751771729519344,
             "material": false,
             "side": "—"
           }
@@ -3391,7 +3391,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -99.00000000000003,
+              "bp": -97.99999999999996,
               "material": true,
               "side": "USD"
             }
@@ -3421,7 +3421,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -99.00000000000003,
+            "bp": -97.99999999999996,
             "material": true,
             "side": "USD"
           }
@@ -3542,7 +3542,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 159.00000000000003,
+              "bp": 157.99999999999997,
               "material": true,
               "side": "USD"
             }
@@ -3572,7 +3572,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 159.00000000000003,
+            "bp": 157.99999999999997,
             "material": true,
             "side": "USD"
           }
@@ -3694,7 +3694,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 457.30000000000007,
+              "bp": 456.29999999999995,
               "material": true,
               "side": "USD"
             }
@@ -3724,7 +3724,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 457.30000000000007,
+            "bp": 456.29999999999995,
             "material": true,
             "side": "USD"
           }
@@ -3845,7 +3845,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 297.70000000000005,
+              "bp": 296.7,
               "material": true,
               "side": "USD"
             }
@@ -3875,7 +3875,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 297.70000000000005,
+            "bp": 296.7,
             "material": true,
             "side": "USD"
           }
