@@ -2113,16 +2113,12 @@
       "no_core_or_backtest_effect": true
     },
     "DJIA": {
-      "date": "2026-12-23",
-      "previous_date": "2026-12-22",
-      "value": 50106.46,
-      "previous": 49781.23,
-      "change_1d_pct": 0.6533,
+      "date": "2026-12-24",
+      "previous_date": "2026-12-23",
+      "value": 50539.15,
+      "previous": 50106.46,
+      "change_1d_pct": 0.8635,
       "history": [
-        [
-          "2026-08-04",
-          54085.88
-        ],
         [
           "2026-08-05",
           54349.12
@@ -2518,6 +2514,10 @@
         [
           "2026-12-23",
           50106.46
+        ],
+        [
+          "2026-12-24",
+          50539.15
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2526,7 +2526,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 1,
+      "source_age_calendar_days": 0,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
