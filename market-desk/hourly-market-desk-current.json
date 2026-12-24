@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-24T02:50:14.430784Z",
-  "edition_time_rome": "2026-12-24 03:50",
-  "material_digest": "534c9f8432e58b0e0dd66c65054a4d9452808b2f71501bea059c4bd9cb85cad5",
+  "generated_at_utc": "2026-12-24T03:21:58.760634Z",
+  "edition_time_rome": "2026-12-24 04:21",
+  "material_digest": "70cee6df935b48adab4f1305679b88b258a77a4d6eaee0803bd57e4277c2da91",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -50,14 +50,14 @@
       "headline": "L’oro sale, il petrolio scende",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-23",
-      "event_date": "2026-12-23",
+      "published_date": "2026-12-24",
+      "event_date": "2026-12-24",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,41% al 23 dicembre. WTI −0,34% al 23 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,66% al 24 dicembre. WTI −0,05% al 24 dicembre."
     },
     {
       "headline": "EU natural gas storage levels are the lowest since 2012",
@@ -86,7 +86,7 @@
   ],
   "desk_judgment": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 23 dicembre l’oro sale e il WTI scende.",
+  "what_changed": "Nei proxy futures del 24 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
@@ -103,14 +103,19 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-23",
-      "rss_checked_at_utc": "2026-12-24T02:50:14.430784Z",
-      "commodities": "2026-12-23"
+      "rss_checked_at_utc": "2026-12-24T03:21:58.760634Z",
+      "commodities": "2026-12-24"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-24T02:50:14.430784Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "534c9f8432e58b0e0dd66c65054a4d9452808b2f71501bea059c4bd9cb85cad5"
+    },
     {
       "generated_at_utc": "2026-12-23T23:07:05.038483Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-21T19:06:51.902062Z",
       "headline": "Dollaro misto",
       "material_digest": "7aac1983c7d59b483a479f82a4b1f55c44d4cd2110304b39717664a3bd787f0b"
-    },
-    {
-      "generated_at_utc": "2026-12-21T17:14:41.385531Z",
-      "headline": "Dollaro misto",
-      "material_digest": "fa1e276f14a85bf8bbb4d35300990f2ba055de892480bca93efa306efc79eea4"
     }
   ]
 }
