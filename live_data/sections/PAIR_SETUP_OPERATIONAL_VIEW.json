@@ -2,19 +2,19 @@
   "schema": "GMFQ_PAIR_SETUP_OPERATIONAL_VIEW_V1",
   "status": "CURRENT_CANONICAL_ENGINE",
   "pair_count": 28,
-  "price_asof": "2026-12-23",
+  "price_asof": "2026-12-24",
   "macro_baseline_asof": "2026-09-25",
   "price_source": "ECB euro foreign exchange reference rates",
   "price_audit": {
     "status": "PASS",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "source": "ECB euro foreign exchange reference rates",
     "current_row_source": "official history snapshot",
     "overlay_asof": "2026-12-23",
     "history_status": "CURRENT_OFFICIAL_HISTORY",
-    "history_asof": "2026-12-23",
+    "history_asof": "2026-12-24",
     "history_rows": 561,
-    "first_asof": "2024-10-14",
+    "first_asof": "2024-10-15",
     "pair_count": 28,
     "complete_pair_count": 28,
     "complete_return_values": 140,
@@ -48,9 +48,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 10.760667903525047,
-          "move1m": -1.6946584851996738,
-          "text": "Estensione non elevata · 1M -1.7% · P11 storico"
+          "pct": 12.059369202226344,
+          "move1m": -1.6303423304980358,
+          "text": "Estensione non elevata · 1M -1.6% · P12 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -108,7 +108,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 118.5,
+              "bp": 119.49999999999999,
               "material": true,
               "side": "AUD"
             }
@@ -138,7 +138,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 118.5,
+            "bp": 119.49999999999999,
             "material": true,
             "side": "AUD"
           }
@@ -202,9 +202,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 76.25231910946196,
-          "move1m": 1.2677544373352667,
-          "text": "Estensione non elevata · 1M +1.3% · P76 storico"
+          "pct": 76.62337662337663,
+          "move1m": 1.3017243898397757,
+          "text": "Estensione non elevata · 1M +1.3% · P77 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -355,9 +355,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 42.4860853432282,
-          "move1m": -0.16187700732517296,
-          "text": "Estensione non elevata · 1M -0.2% · P42 storico"
+          "pct": 44.15584415584416,
+          "move1m": -0.10171627526228688,
+          "text": "Estensione non elevata · 1M -0.1% · P44 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -506,9 +506,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 24.304267161410017,
-          "move1m": -0.46894010612207326,
-          "text": "Estensione non elevata · 1M -0.5% · P24 storico"
+          "pct": 27.64378478664193,
+          "move1m": -0.3397064344501377,
+          "text": "Estensione non elevata · 1M -0.3% · P28 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -777,8 +777,8 @@
         },
         "extension": {
           "state": "EXTENDED",
-          "pct": 99.44341372912801,
-          "move1m": 3.0134811363113245,
+          "pct": 99.25788497217069,
+          "move1m": 2.98066170992366,
           "text": "Prezzo già molto avanzato · 1M +3.0% · P99 storico"
         },
         "timing": {
@@ -837,7 +837,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 299.3,
+              "bp": 298.3,
               "material": true,
               "side": "CAD"
             }
@@ -867,7 +867,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 299.3,
+            "bp": 298.3,
             "material": true,
             "side": "CAD"
           }
@@ -958,7 +958,7 @@
               "side": "B"
             },
             "ratesGap": {
-              "bp": 139.7,
+              "bp": 138.7,
               "material": true,
               "side": "CAD"
             }
@@ -988,7 +988,7 @@
             "side": "B"
           },
           "ratesGap": {
-            "bp": 139.7,
+            "bp": 138.7,
             "material": true,
             "side": "CAD"
           }
@@ -1046,13 +1046,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma, ma è già avanzato · Prezzo già avanzato · 1M +1.4% · P82 storico"
+          "text": "Prezzo conferma, ma è già avanzato · Prezzo già avanzato · 1M +1.4% · P81 storico"
         },
         "extension": {
           "state": "ADVANCED",
-          "pct": 82.00371057513915,
-          "move1m": 1.411734122676822,
-          "text": "Prezzo già avanzato · 1M +1.4% · P82 storico"
+          "pct": 81.26159554730984,
+          "move1m": 1.385406490911445,
+          "text": "Prezzo già avanzato · 1M +1.4% · P81 storico"
         },
         "timing": {
           "state": "PARTIAL",
@@ -1202,7 +1202,7 @@
         "extension": {
           "state": "NORMAL",
           "pct": 61.224489795918366,
-          "move1m": 0.5746431163803578,
+          "move1m": 0.5755134185497113,
           "text": "Estensione non elevata · 1M +0.6% · P61 storico"
         },
         "timing": {
@@ -1261,7 +1261,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -146.47263208999996,
+              "bp": -143.83350309999997,
               "material": true,
               "side": "AUD"
             }
@@ -1291,7 +1291,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -146.47263208999996,
+            "bp": -143.83350309999997,
             "material": true,
             "side": "AUD"
           }
@@ -1380,7 +1380,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": -27.972632089999962,
+              "bp": -24.333503099999998,
               "material": false,
               "side": "—"
             }
@@ -1410,7 +1410,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": -27.972632089999962,
+            "bp": -24.333503099999998,
             "material": false,
             "side": "—"
           }
@@ -1473,9 +1473,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 74.02597402597402,
-          "move1m": 0.6858262573481433,
-          "text": "Estensione non elevata · 1M +0.7% · P74 storico"
+          "pct": 75.139146567718,
+          "move1m": 0.7187193727540064,
+          "text": "Estensione non elevata · 1M +0.7% · P75 storico"
         },
         "timing": {
           "state": "PARTIAL",
@@ -1533,7 +1533,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 271.32736791,
+              "bp": 273.96649690000004,
               "material": true,
               "side": "EUR"
             }
@@ -1563,7 +1563,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 271.32736791,
+            "bp": 273.96649690000004,
             "material": true,
             "side": "EUR"
           }
@@ -1634,7 +1634,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è -161 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è -159 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · GBP: RATES AVANTI",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1652,7 +1652,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -161.2208603604806,
+              "bp": -158.5817313704806,
               "material": true,
               "side": "GBP"
             }
@@ -1664,7 +1664,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è -161 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è -159 pb verso GBP. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · GBP: RATES AVANTI",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1682,7 +1682,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -161.2208603604806,
+            "bp": -158.5817313704806,
             "material": true,
             "side": "GBP"
           }
@@ -1752,7 +1752,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è +112 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è +114 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · JPY: NESSUN TURNING RECENTE",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1770,7 +1770,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 111.72736791000003,
+              "bp": 114.3664969,
               "material": true,
               "side": "EUR"
             }
@@ -1782,7 +1782,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è +112 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è +114 pb verso EUR. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · JPY: NESSUN TURNING RECENTE",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1800,7 +1800,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 111.72736791000003,
+            "bp": 114.3664969,
             "material": true,
             "side": "EUR"
           }
@@ -1869,7 +1869,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è -87 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è -84 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · NZD: RATES AVANTI",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1887,7 +1887,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -86.97263208999999,
+              "bp": -84.3335031,
               "material": true,
               "side": "NZD"
             }
@@ -1899,7 +1899,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è -87 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è -84 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · NZD: RATES AVANTI",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1917,7 +1917,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -86.97263208999999,
+            "bp": -84.3335031,
             "material": true,
             "side": "NZD"
           }
@@ -1975,13 +1975,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma, ma è già avanzato · Prezzo già avanzato · 1M +2.4% · P88 storico"
+          "text": "Prezzo conferma, ma è già avanzato · Prezzo già avanzato · 1M +2.4% · P89 storico"
         },
         "extension": {
           "state": "ADVANCED",
-          "pct": 88.31168831168831,
-          "move1m": 2.3859584971203995,
-          "text": "Prezzo già avanzato · 1M +2.4% · P88 storico"
+          "pct": 88.68274582560296,
+          "move1m": 2.444586335856991,
+          "text": "Prezzo già avanzato · 1M +2.4% · P89 storico"
         },
         "timing": {
           "state": "MIXED",
@@ -2039,7 +2039,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -185.97263209000002,
+              "bp": -183.33350310000003,
               "material": true,
               "side": "USD"
             }
@@ -2069,7 +2069,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -185.97263209000002,
+            "bp": -183.33350310000003,
             "material": true,
             "side": "USD"
           }
@@ -2129,9 +2129,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 63.265306122448976,
-          "move1m": 0.5710782057714026,
-          "text": "Estensione non elevata · 1M +0.6% · P63 storico"
+          "pct": 63.63636363636363,
+          "move1m": 0.5968904313601753,
+          "text": "Estensione non elevata · 1M +0.6% · P64 storico"
         },
         "timing": {
           "state": "ADVERSE",
@@ -2308,7 +2308,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 133.24822827048064,
+              "bp": 134.2482282704806,
               "material": true,
               "side": "GBP"
             }
@@ -2338,7 +2338,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 133.24822827048064,
+            "bp": 134.2482282704806,
             "material": true,
             "side": "GBP"
           }
@@ -2402,7 +2402,7 @@
         "extension": {
           "state": "NORMAL",
           "pct": 65.67717996289424,
-          "move1m": 0.6894363622695465,
+          "move1m": 0.6970640901539538,
           "text": "Estensione non elevata · 1M +0.7% · P66 storico"
         },
         "timing": {
@@ -2785,13 +2785,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma, ma è già avanzato · Prezzo già avanzato · 1M +2.4% · P88 storico"
+          "text": "Prezzo conferma, ma è già avanzato · Prezzo già avanzato · 1M +2.5% · P89 storico"
         },
         "extension": {
           "state": "ADVANCED",
-          "pct": 88.12615955473099,
-          "move1m": 2.3824585314874414,
-          "text": "Prezzo già avanzato · 1M +2.4% · P88 storico"
+          "pct": 89.23933209647495,
+          "move1m": 2.4655614839249607,
+          "text": "Prezzo già avanzato · 1M +2.5% · P89 storico"
         },
         "timing": {
           "state": "MIXED",
@@ -2966,7 +2966,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 59.00000000000003,
+              "bp": 60.00000000000001,
               "material": false,
               "side": "—"
             }
@@ -2996,7 +2996,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 59.00000000000003,
+            "bp": 60.00000000000001,
             "material": false,
             "side": "—"
           }
@@ -3060,9 +3060,9 @@
         },
         "extension": {
           "state": "EXTENDED",
-          "pct": 91.83673469387755,
-          "move1m": 1.7448769713786172,
-          "text": "Prezzo già molto avanzato · 1M +1.7% · P92 storico"
+          "pct": 90.53803339517626,
+          "move1m": 1.6470258771717372,
+          "text": "Prezzo già molto avanzato · 1M +1.6% · P91 storico"
         },
         "timing": {
           "state": "PARTIAL",
@@ -3331,9 +3331,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 64.00742115027829,
-          "move1m": 1.3592179498581047,
-          "text": "Estensione non elevata · 1M +1.4% · P64 storico"
+          "pct": 66.23376623376623,
+          "move1m": 1.5454354569580664,
+          "text": "Estensione non elevata · 1M +1.5% · P66 storico"
         },
         "timing": {
           "state": "MIXED",
@@ -3482,9 +3482,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 47.680890538033395,
-          "move1m": 0.12948458226473836,
-          "text": "Estensione non elevata · 1M +0.1% · P48 storico"
+          "pct": 50.83487940630798,
+          "move1m": 0.254330760713839,
+          "text": "Estensione non elevata · 1M +0.3% · P51 storico"
         },
         "timing": {
           "state": "MIXED",
@@ -3542,7 +3542,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 158.00000000000006,
+              "bp": 159.00000000000003,
               "material": true,
               "side": "USD"
             }
@@ -3572,7 +3572,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 158.00000000000006,
+            "bp": 159.00000000000003,
             "material": true,
             "side": "USD"
           }
@@ -3630,13 +3630,13 @@
         "qualityCode": "RISKY",
         "price": {
           "state": "GOOD",
-          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +3.1% · P95 storico"
+          "text": "Prezzo conferma, ma è già molto esteso · Prezzo già molto avanzato · 1M +3.2% · P95 storico"
         },
         "extension": {
           "state": "EXTENDED",
-          "pct": 94.99072356215213,
-          "move1m": 3.146867712037027,
-          "text": "Prezzo già molto avanzato · 1M +3.1% · P95 storico"
+          "pct": 95.36178107606679,
+          "move1m": 3.2425732102386418,
+          "text": "Prezzo già molto avanzato · 1M +3.2% · P95 storico"
         },
         "timing": {
           "state": "PARTIAL",
@@ -3785,9 +3785,9 @@
         },
         "extension": {
           "state": "NORMAL",
-          "pct": 77.55102040816327,
-          "move1m": 1.6907081840738636,
-          "text": "Estensione non elevata · 1M +1.7% · P78 storico"
+          "pct": 79.77736549165121,
+          "move1m": 1.8122438995999968,
+          "text": "Estensione non elevata · 1M +1.8% · P80 storico"
         },
         "timing": {
           "state": "MIXED",
