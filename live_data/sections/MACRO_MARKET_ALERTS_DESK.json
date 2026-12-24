@@ -1,8 +1,53 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-23T23:05:23Z",
+  "generated_at_utc": "2026-12-24T03:21:58Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-98c0ea0339317ba12fc9",
+      "observed_at_utc": "2026-12-23T23:39:48Z",
+      "headline": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+      "summary": "Reuters riporta: Gasoline tempers monthly US PCE inflation, but price pressures remain elevated. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "MACRO",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-caaa2f9316d349b01b10",
+      "observed_at_utc": "2026-12-23T22:00:38Z",
+      "headline": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "summary": "Reuters riporta: Sticky US inflation keeps Fed on track for 2027 rate hikes. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-662d882d56b15de45bc6",
+      "observed_at_utc": "2026-12-23T21:43:38Z",
+      "headline": "Wall Street gains, oil dips after US inflation report",
+      "summary": "Reuters riporta: Wall Street gains, oil dips after US inflation report. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "MACRO",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-780b963e8a47dcddf023",
       "observed_at_utc": "2026-12-23T18:49:10Z",
@@ -1371,51 +1416,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlpkLWJGTG8zUlAzSlRWRjM2MnpzX0VDSXpqWjEyQ1o4eW84dnlCV1NjTWk4Q3J0MVh2eWVxTW0ya3hqZDR6SldYYjNKZHY5YlZMbXh4dVJCRlNKSzQ4R1RCeWpEbTVhaktGRVp0SEl2cGZHVUtPWmhlTEJDaG5iblM5dklUSFB4QU5tOXA0TC1sLTdKd3FJNDlVSTVJWm44Um1hLXVFZw?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-ade9f6c84a3b45dc8737",
-      "observed_at_utc": "2026-12-11T11:19:18Z",
-      "headline": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
-      "summary": "Reuters riporta: Global equity funds see renewed outflows on AI concerns, Fed rate hike bets. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVJLREk3a0VPVlJPMWE2R29CckNfTjFEejVuaXE2U1A3NGRwcEVheW10NHhoNkV4c015N25IaUpHc1piUVJNZHRUNEk0LVRRZ1FIdUNDUjkyNzdOTmJLRUZZVVUwN25wSTVzdE5XdktfUlhPSGhfc24td0tPY0VMRzRR?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-518b345995dbd513e6d0",
-      "observed_at_utc": "2026-12-11T18:05:04Z",
-      "headline": "Fed policymakers express concerns about inflation path",
-      "summary": "Reuters riporta: Fed policymakers express concerns about inflation path. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-a56e46c42f2ea5cad157",
-      "observed_at_utc": "2026-12-11T17:02:04Z",
-      "headline": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
-      "summary": "Reuters riporta: Fed may need to get more aggressive if inflation worsens, Goolsbee says. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
