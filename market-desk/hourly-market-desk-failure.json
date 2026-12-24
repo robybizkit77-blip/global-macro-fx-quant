@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_NEXT_HOURLY_FAILURE_V1",
   "status": "FAILED",
-  "recorded_at_utc": "2026-12-22T14:03:32.180953Z",
+  "recorded_at_utc": "2026-12-24T13:55:51.460706Z",
   "phase": "BUILD_OR_PUBLICATION",
-  "run_url": "https://github.com/robybizkit77-blip/global-macro-fx-quant/actions/runs/51075862858",
+  "run_url": "https://github.com/robybizkit77-blip/global-macro-fx-quant/actions/runs/51598518591",
   "meaning": "A failure was recorded; the last successful source receipt is unchanged."
 }
