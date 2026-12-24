@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-24T07:14:13.162579Z",
-  "edition_time_rome": "2026-12-24 08:14",
-  "material_digest": "b3e58e2215806f47bea51d936525afdec5ee42c727ae5b2606ad9840de26a6bb",
+  "generated_at_utc": "2026-12-24T18:50:18.596107Z",
+  "edition_time_rome": "2026-12-24 19:50",
+  "material_digest": "7d3763d3fa35e88f2b9e23ad588f50857733002f1ef5814ff2a28932cc352835",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro in rialzo",
-  "lead": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno.",
+  "headline": "Dollaro misto",
+  "lead": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno.",
   "news": [
     {
-      "headline": "Dollaro in rialzo",
-      "analysis": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "headline": "Dollaro misto",
+      "analysis": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-23",
-      "event_date": "2026-12-23",
+      "published_date": "2026-12-24",
+      "event_date": "2026-12-24",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 23 dicembre, EUR/USD ha segnato −0,11% e USD/JPY +0,05%."
+      "evidence": "Al fixing BCE del 24 dicembre, EUR/USD ha segnato +0,16% e USD/JPY +0,12%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
@@ -62,7 +62,7 @@
     {
       "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-24",
       "event_date": "2026-12-24",
       "market_area": "BANCHE CENTRALI",
@@ -84,10 +84,10 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno.",
+  "desk_judgment": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 24 dicembre l’oro sale e il WTI scende.",
-  "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
+  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
@@ -103,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-23",
-      "rss_checked_at_utc": "2026-12-24T07:14:13.162579Z",
+      "rss_checked_at_utc": "2026-12-24T18:50:18.596107Z",
       "commodities": "2026-12-24"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-24T07:14:13.162579Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "b3e58e2215806f47bea51d936525afdec5ee42c727ae5b2606ad9840de26a6bb"
+    },
     {
       "generated_at_utc": "2026-12-24T04:06:13.517146Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-22T03:25:18.158207Z",
       "headline": "Dollaro misto",
       "material_digest": "4a4e76f4bed8f949560666be0026c290800166b22188da8238caa0d427e22eaa"
-    },
-    {
-      "generated_at_utc": "2026-12-22T01:32:20.706924Z",
-      "headline": "Dollaro misto",
-      "material_digest": "b72081cd45a6ae2e68e914ed6f8254b2073d1b594b04eb026e07dcd22b396ac4"
     }
   ]
 }
