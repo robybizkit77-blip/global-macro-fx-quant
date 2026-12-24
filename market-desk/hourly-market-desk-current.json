@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-24T04:06:13.517146Z",
-  "edition_time_rome": "2026-12-24 05:06",
-  "material_digest": "902794deb4cf5ab62e22ae656c3277cfce3a140ab2f610e1d3f1a013e9c25bbc",
+  "generated_at_utc": "2026-12-24T07:14:13.162579Z",
+  "edition_time_rome": "2026-12-24 08:14",
+  "material_digest": "b3e58e2215806f47bea51d936525afdec5ee42c727ae5b2606ad9840de26a6bb",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -60,26 +60,26 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +0,66% al 24 dicembre. WTI −0,05% al 24 dicembre."
     },
     {
-      "headline": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+      "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
       "kind": "NEWS",
       "published_date": "2026-12-24",
       "event_date": "2026-12-24",
       "market_area": "BANCHE CENTRALI",
       "sources": [
-        "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
       ],
       "evidence": ""
     },
     {
-      "headline": "EU natural gas storage levels are the lowest since 2012",
-      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
+      "headline": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-21",
-      "event_date": "2026-12-21",
-      "market_area": "ENERGIA",
+      "published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "market_area": "BANCHE CENTRALI",
       "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68645"
+        "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
       ],
       "evidence": ""
     }
@@ -97,13 +97,13 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-      "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68645"
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-23",
-      "rss_checked_at_utc": "2026-12-24T04:06:13.517146Z",
+      "rss_checked_at_utc": "2026-12-24T07:14:13.162579Z",
       "commodities": "2026-12-24"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-24T04:06:13.517146Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "902794deb4cf5ab62e22ae656c3277cfce3a140ab2f610e1d3f1a013e9c25bbc"
+    },
     {
       "generated_at_utc": "2026-12-24T03:23:23.115137Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-22T01:32:20.706924Z",
       "headline": "Dollaro misto",
       "material_digest": "b72081cd45a6ae2e68e914ed6f8254b2073d1b594b04eb026e07dcd22b396ac4"
-    },
-    {
-      "generated_at_utc": "2026-12-21T23:00:18.440656Z",
-      "headline": "Dollaro misto",
-      "material_digest": "bbbf21905ce860e3abb8d77fc6270c0ad8ba401b42c52d4c484a775fd51721d1"
     }
   ]
 }
