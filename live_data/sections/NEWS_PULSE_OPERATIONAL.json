@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-23",
-  "generated_at_utc": "2026-12-23T23:05:55.942253Z",
+  "generated_at_utc": "2026-12-24T03:22:32.439880Z",
   "items": [
     {
       "as_of": "2026-12-23",
@@ -70,6 +70,32 @@
     },
     {
       "as_of": "2026-12-23",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 7378.44; confronto con chiusura 2026-12-22. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-22",
+      "source": "S&P Dow Jones Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "title": "S&P 500: +0.82% nella chiusura del 2026-12-23"
+    },
+    {
+      "as_of": "2026-12-23",
+      "category": "MARKET_VOLATILITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 15.68; confronto con chiusura 2026-12-22. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-22",
+      "source": "Cboe Global Markets, VIX daily close",
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "title": "VIX: -1.67 punti nella chiusura del 2026-12-23"
+    },
+    {
+      "as_of": "2026-12-23",
       "category": "MARKET_FX_ECB_FIXING",
       "ccy": "EUR",
       "confidence": "A",
@@ -81,6 +107,18 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "EUR/USD: -0.11% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-23",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "JPY",
+      "confidence": "A",
+      "detail": "Fra 2026-12-22 e 2026-12-23; 2Y 1.883%, 10Y 2.774%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-22",
+      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-23",
+      "title": "JPY: governativo 2Y +1.1 pb, 10Y +2.0 pb"
     },
     {
       "as_of": "2026-12-23",
@@ -101,19 +139,6 @@
       "category": "MARKET_EQUITY_CLOSE",
       "ccy": "",
       "confidence": "B",
-      "detail": "Livello 7318.07; confronto con chiusura 2026-12-21. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-21",
-      "source": "S&P Dow Jones Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "title": "S&P 500: -0.42% nella chiusura del 2026-12-22"
-    },
-    {
-      "as_of": "2026-12-22",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
       "detail": "Livello 24745.98; confronto con chiusura 2026-12-21. Dato di mercato storico, non prova di un evento causale o di flussi.",
       "importance": "MEDIUM",
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -121,19 +146,6 @@
       "source": "Nasdaq, Inc. via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "title": "Nasdaq Composite: -1.08% nella chiusura del 2026-12-22"
-    },
-    {
-      "as_of": "2026-12-22",
-      "category": "MARKET_VOLATILITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 17.35; confronto con chiusura 2026-12-21. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-21",
-      "source": "Cboe Global Markets, VIX daily close",
-      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "title": "VIX: +0.35 punti nella chiusura del 2026-12-22"
     },
     {
       "as_of": "2026-12-22",
@@ -174,18 +186,6 @@
       "title": "EUR: governativo 2Y +1.9 pb, 10Y +2.4 pb"
     },
     {
-      "as_of": "2026-12-22",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "JPY",
-      "confidence": "A",
-      "detail": "Fra 2026-12-21 e 2026-12-22; 2Y 1.872%, 10Y 2.754%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-21",
-      "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-22",
-      "title": "JPY: governativo 2Y +0.1 pb, 10Y +1.0 pb"
-    },
-    {
       "as_of": "2026-12-21",
       "category": "FUTURES_IMPLIED_REPRICING",
       "ccy": "JPY",
@@ -219,7 +219,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-23T23:05:55.942253Z",
+  "last_checked_at_utc": "2026-12-24T03:22:32.439880Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -404,6 +404,61 @@
     "headlines": [
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
+        "ccy": "JPY",
+        "desk_context": {
+          "analysis_basis": "SOURCE_HEADLINE_ONLY",
+          "market_direction": "NOT_DETERMINED",
+          "market_reaction": "NOT_MEASURED",
+          "operational_relevance": "CONTEXT",
+          "topic": "INSTITUTIONAL",
+          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
+          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
+        },
+        "id": "BOJ_NEWS:https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
+        "published_at_utc": "2026-12-23T23:50:00Z",
+        "quality": "OFFICIAL_RSS_DATED_LINK",
+        "reaction_evidence": {
+          "causal_attribution": "NOT_ESTABLISHED",
+          "direction": "NOT_DETERMINED",
+          "fx": {
+            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
+            "status": "NO_CERTIFIED_EVENT_WINDOW"
+          },
+          "market_reaction": "NOT_MEASURED",
+          "ois_or_futures": {
+            "6m_rate_pct": 1.673,
+            "date": "2026-12-21",
+            "event_window_proof": false,
+            "instrument": "FUTURES_IMPLIED",
+            "quality": "OFFICIAL_CERTIFIED",
+            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
+            "source": "Tokyo Financial Exchange · Three-month TONA Futures",
+            "status": "DAILY_CONTEXT_ONLY"
+          },
+          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
+          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
+          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
+          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
+          "status": "NOT_VERIFIABLE_INTRADAY",
+          "valid_release_timestamp": true,
+          "yield_2y": {
+            "date": "2026-12-23",
+            "event_window_proof": false,
+            "quality": "FULL_CURRENT_OFFICIAL",
+            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-23",
+            "status": "DAILY_CONTEXT_ONLY",
+            "yield_2y_pct": 1.883
+          }
+        },
+        "source": "Bank of Japan",
+        "source_id": "BOJ_NEWS",
+        "title": "Services Producer Price Index (Nov.)",
+        "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf"
+      },
+      {
+        "category": "OFFICIAL_INSTITUTION_RELEASE",
         "ccy": "GBP",
         "desk_context": {
           "analysis_basis": "SOURCE_HEADLINE_ONLY",
@@ -546,74 +601,19 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-22",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-23",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.872
+            "yield_2y_pct": 1.883
           }
         },
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
         "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
         "url": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm"
-      },
-      {
-        "category": "OFFICIAL_INSTITUTION_RELEASE",
-        "ccy": "JPY",
-        "desk_context": {
-          "analysis_basis": "SOURCE_HEADLINE_ONLY",
-          "market_direction": "NOT_DETERMINED",
-          "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "CONTEXT",
-          "topic": "INSTITUTIONAL",
-          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
-          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
-        },
-        "id": "BOJ_NEWS:https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-22T23:50:00Z",
-        "quality": "OFFICIAL_RSS_DATED_LINK",
-        "reaction_evidence": {
-          "causal_attribution": "NOT_ESTABLISHED",
-          "direction": "NOT_DETERMINED",
-          "fx": {
-            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
-            "status": "NO_CERTIFIED_EVENT_WINDOW"
-          },
-          "market_reaction": "NOT_MEASURED",
-          "ois_or_futures": {
-            "6m_rate_pct": 1.673,
-            "date": "2026-12-21",
-            "event_window_proof": false,
-            "instrument": "FUTURES_IMPLIED",
-            "quality": "OFFICIAL_CERTIFIED",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Tokyo Financial Exchange · Three-month TONA Futures",
-            "status": "DAILY_CONTEXT_ONLY"
-          },
-          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
-          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
-          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
-          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
-          "status": "NOT_VERIFIABLE_INTRADAY",
-          "valid_release_timestamp": true,
-          "yield_2y": {
-            "date": "2026-12-22",
-            "event_window_proof": false,
-            "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-22",
-            "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 1.872
-          }
-        },
-        "source": "Bank of Japan",
-        "source_id": "BOJ_NEWS",
-        "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-        "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf"
       },
       {
         "category": "OFFICIAL_INSTITUTION_RELEASE",
@@ -1116,7 +1116,7 @@
       }
     ],
     "last_attempt_day_rome": "2026-12-24",
-    "latest_published_at_utc": "2026-12-23T14:00:00Z",
+    "latest_published_at_utc": "2026-12-23T23:50:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
       "method": "FAIL_CLOSED_NO_PRE_POST_INTRADAY_SNAPSHOTS",
@@ -1160,10 +1160,10 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 16,
+        "accepted_items": 15,
         "ccy": "JPY",
-        "entries_rejected": 31,
-        "feed_entries_seen": 47,
+        "entries_rejected": 33,
+        "feed_entries_seen": 48,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
