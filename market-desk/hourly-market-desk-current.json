@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-23T23:07:05.038483Z",
-  "edition_time_rome": "2026-12-24 00:07",
-  "material_digest": "d0131a3685cf4272bfa29ec3af8653b88ed1e91d7a6eaf5f22454cc81367fb31",
+  "generated_at_utc": "2026-12-24T02:50:14.430784Z",
+  "edition_time_rome": "2026-12-24 03:50",
+  "material_digest": "534c9f8432e58b0e0dd66c65054a4d9452808b2f71501bea059c4bd9cb85cad5",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "lead": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -34,18 +34,17 @@
       "evidence": "PCE USA m/m: 0,1%"
     },
     {
-      "headline": "Azioni in calo e credito più cauto",
-      "analysis": "Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Wall Street sale",
+      "analysis": "Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-22",
-      "event_date": "2026-12-22",
+      "published_date": "2026-12-23",
+      "event_date": "2026-12-23",
       "market_area": "RISCHIO",
       "sources": [
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 22 dicembre, S&P 500 −0,42%, VIX +0,35 punti e spread high yield +1 pb."
+      "evidence": "Alla chiusura del 23 dicembre, S&P 500 +0,82% e VIX −1,67 punti."
     },
     {
       "headline": "L’oro sale, il petrolio scende",
@@ -85,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 22 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "desk_judgment": "Il 23 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 23 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -93,7 +92,6 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
@@ -105,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-23",
-      "rss_checked_at_utc": "2026-12-23T23:07:05.038483Z",
+      "rss_checked_at_utc": "2026-12-24T02:50:14.430784Z",
       "commodities": "2026-12-23"
     },
     "no_paid_api": true,
@@ -113,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-23T23:07:05.038483Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "d0131a3685cf4272bfa29ec3af8653b88ed1e91d7a6eaf5f22454cc81367fb31"
+    },
     {
       "generated_at_utc": "2026-12-23T23:04:40.434830Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +230,6 @@
       "generated_at_utc": "2026-12-21T17:14:41.385531Z",
       "headline": "Dollaro misto",
       "material_digest": "fa1e276f14a85bf8bbb4d35300990f2ba055de892480bca93efa306efc79eea4"
-    },
-    {
-      "generated_at_utc": "2026-12-21T15:15:38.243440Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "c87e841442823420b3173db63693b4cd41a9bf66276bfbefc3bf4f512111de0a"
     }
   ]
 }
