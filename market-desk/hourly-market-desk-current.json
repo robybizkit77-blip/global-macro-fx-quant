@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-24T23:30:34.859632Z",
-  "edition_time_rome": "2026-12-25 00:30",
-  "material_digest": "28766ac6dfcee1b82015acba5c8278b976ea32c979da2144eca518ad19cf6e13",
+  "generated_at_utc": "2026-12-24T23:32:21.655778Z",
+  "edition_time_rome": "2026-12-25 00:32",
+  "material_digest": "d23fa6bdbb8f37729188b1edaf427353f74807f96f4356e6cb9ca2393c214e3e",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -85,9 +85,9 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Nella seduta del 23 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
+  "desk_judgment": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 23 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 24 dicembre l’oro sale e il WTI scende. Nella seduta del 23 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
+  "what_changed": "Nei proxy futures del 24 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-24",
-      "rss_checked_at_utc": "2026-12-24T23:30:34.859632Z",
+      "rss_checked_at_utc": "2026-12-24T23:32:21.655778Z",
       "commodities": "2026-12-24"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-24T23:30:34.859632Z",
+      "headline": "Dollaro misto",
+      "material_digest": "28766ac6dfcee1b82015acba5c8278b976ea32c979da2144eca518ad19cf6e13"
+    },
     {
       "generated_at_utc": "2026-12-24T21:17:18.370456Z",
       "headline": "Dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-22T16:52:43.651431Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "1f1597931285ea533673c6e8489a2c3672b51a3b4983e7468f05263bdb58da14"
-    },
-    {
-      "generated_at_utc": "2026-12-22T09:02:25.463689Z",
-      "headline": "Dollaro misto",
-      "material_digest": "aa01fb31a4aefb06fdb86871844221c7bb34dea49be39ea444a893cedc7afd62"
     }
   ]
 }
