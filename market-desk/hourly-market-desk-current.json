@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-25T02:41:07.642145Z",
-  "edition_time_rome": "2026-12-25 03:41",
-  "material_digest": "954f0196dcc6dfe510613e19e94ae76e0db57c7ae69d5fefcc1f78011c891569",
+  "generated_at_utc": "2026-12-25T03:52:35.036532Z",
+  "edition_time_rome": "2026-12-25 04:52",
+  "material_digest": "80ea84c35cdbc67de83aa9808ce3cada0fd07fcd1c98c448347667c3037fb727",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -56,7 +56,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,78% al 24 dicembre. WTI −0,05% al 24 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +0,78% al 24 dicembre. WTI −0,44% al 24 dicembre."
     },
     {
       "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -101,7 +101,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-24",
-      "rss_checked_at_utc": "2026-12-25T02:41:07.642145Z",
+      "rss_checked_at_utc": "2026-12-25T03:52:35.036532Z",
       "commodities": "2026-12-24"
     },
     "no_paid_api": true,
@@ -109,6 +109,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-25T02:41:07.642145Z",
+      "headline": "Dollaro misto",
+      "material_digest": "954f0196dcc6dfe510613e19e94ae76e0db57c7ae69d5fefcc1f78011c891569"
+    },
     {
       "generated_at_utc": "2026-12-24T23:32:21.655778Z",
       "headline": "Dollaro misto",
@@ -223,11 +228,6 @@
       "generated_at_utc": "2026-12-22T21:26:59.917249Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "960abc6f051ab015b5de3671fde22c5c55498e229095125f287c3298f4550e49"
-    },
-    {
-      "generated_at_utc": "2026-12-22T16:55:43.029019Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "f6c14d1f31f5adef89948bd92747ecd6837c32efafea32ec7d0e6da1660301b7"
     }
   ]
 }
