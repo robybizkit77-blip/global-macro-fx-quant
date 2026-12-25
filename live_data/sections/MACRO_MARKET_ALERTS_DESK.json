@@ -1,8 +1,21 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-25T13:56:50Z",
+  "generated_at_utc": "2026-12-25T19:54:42Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-fbe2670024dd250f5dfd",
+      "observed_at_utc": "2026-12-24T23:55:56Z",
+      "headline": "Scorpio Tankers Inc. (STNG.A) | Stock Price & Latest News",
+      "summary": "Reuters riporta: Scorpio Tankers Inc. (STNG.A) | Stock Price & Latest News. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ieXMzNjROV1VxRGRDNldBRzhPcGJOYlZkeDdMbVpULXpJeDl5TGpROURseXZlQjRBZ0dHT0lKd1VWN3o2SXdTYVZNWWVaNkxQM3ZzVEZFSVVtb1Rrc0FEaVYwaE4xM3hVRWlvdzln?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-cc4ea5ce3a9f75d13a60",
       "observed_at_utc": "2026-12-25T08:47:00Z",
@@ -1412,19 +1425,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-d97ea5e7d3ea6441c55d",
-      "observed_at_utc": "2026-12-16T20:07:02Z",
-      "headline": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
-      "summary": "Reuters riporta: Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
