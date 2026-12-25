@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_PUBLIC_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-25T19:43:26Z",
-  "as_of_evaluation_date": "2026-12-25",
+  "generated_at_utc": "2026-12-25T23:52:35Z",
+  "as_of_evaluation_date": "2026-12-26",
   "state": "WITHHELD",
   "withheld_reason": "Nessun evento certificato fornito.",
   "today": [],

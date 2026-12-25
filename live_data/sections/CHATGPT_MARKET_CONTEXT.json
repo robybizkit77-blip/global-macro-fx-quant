@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-25T19:43:26Z",
-  "evaluation_date_europe_rome": "2026-12-25",
+  "generated_at_utc": "2026-12-25T23:52:35Z",
+  "evaluation_date_europe_rome": "2026-12-26",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,12 +26,12 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 8d exceeds the 3d alert limit."
+        "reason": "Age 9d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-12-21",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "UNAVAILABLE",
@@ -46,7 +46,7 @@
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-21",
-        "reason": "Age 4d exceeds the 3d alert limit."
+        "reason": "Age 5d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -78,7 +78,7 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 8d exceeds the 3d alert limit."
+        "reason": "Age 9d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
@@ -93,22 +93,22 @@
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 86d exceeds the 3d alert limit."
+        "reason": "Age 87d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-23",
-        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-23",
-        "government_2y_pct": 3.27,
-        "government_10y_pct": 3.73,
+        "as_of": "2026-12-24",
+        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-24",
+        "government_2y_pct": 3.24,
+        "government_10y_pct": 3.7,
         "10y_minus_2y_bp": 46.0,
-        "change_2y_bp": 14.0,
-        "change_10y_bp": 15.0
+        "change_2y_bp": 11.0,
+        "change_10y_bp": 12.0
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-16",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "reason": "Age 10d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
