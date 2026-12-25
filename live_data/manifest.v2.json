@@ -1,8 +1,8 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "2951acb292f690e47fe7face647d84d30fe29710c97e253736651471098b802f",
-  "runtime_bytes": 3610456,
+  "runtime_sha256": "81831e37e541a9d9547ea3ca46c430f01c9aa4a6d518ed6b7142ec7f8c0ce639",
+  "runtime_bytes": 3610492,
   "part_count": 16,
   "direct_section_count": 12,
   "derived_section_count": 2,
@@ -51,8 +51,8 @@
       "key": "NATIVE_RATES_DATA",
       "file": "NATIVE_RATES_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 145740,
-      "sha256": "d05fbc4f9e6f6fc2c442ca21bb847a261acd417c7dc9d9c9dfe2d26f1dc416bc",
+      "bytes": 145776,
+      "sha256": "9ed1cc0e11fdf3712d4d18a9c2a7bab845784b320f6ae853ab1f2f21de68c107",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -142,7 +142,7 @@
       "file": "RATES_AUDIT_METADATA.json",
       "mode": "DERIVED_BUILDER_REQUIRED",
       "bytes": 3023,
-      "sha256": "128fae27eab8615127c4038d8197e551d6c522f7b74b3d5a48e9c49ed379b4dd",
+      "sha256": "fe5b4073eb9fe812731f380751ca0b7b127d8b969368e454d44742d17c4dfd00",
       "occurrences_in_payload": 0,
       "part": null,
       "direct_update_allowed": false
