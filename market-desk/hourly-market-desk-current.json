@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-25T03:52:35.036532Z",
-  "edition_time_rome": "2026-12-25 04:52",
-  "material_digest": "80ea84c35cdbc67de83aa9808ce3cada0fd07fcd1c98c448347667c3037fb727",
+  "generated_at_utc": "2026-12-25T06:15:28.470021Z",
+  "edition_time_rome": "2026-12-25 07:15",
+  "material_digest": "9e89ac314af68b257efea25da8ee1e6fb8559b3f0ce147320da52cbd953ed5b9",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
-  "lead": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. La volatilità azionaria è scesa alla chiusura del 24 dicembre.",
+  "lead": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "news": [
     {
       "headline": "Dollaro misto",
@@ -34,16 +34,17 @@
       "evidence": "PCE USA m/m: 0,1%"
     },
     {
-      "headline": "Il quadro del rischio",
-      "analysis": "La volatilità azionaria è scesa alla chiusura del 24 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il Nasdaq Composite sale",
+      "analysis": "Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-24",
       "event_date": "2026-12-24",
       "market_area": "RISCHIO",
       "sources": [
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
         "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 24 dicembre, VIX −0,86 punti."
+      "evidence": "Alla chiusura del 24 dicembre, Nasdaq Composite +0,63% e VIX −0,86 punti."
     },
     {
       "headline": "L’oro sale, il petrolio scende",
@@ -83,7 +84,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. La volatilità azionaria è scesa alla chiusura del 24 dicembre.",
+  "desk_judgment": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 24 dicembre l’oro sale e il WTI scende.",
   "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
@@ -91,6 +92,7 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
@@ -101,7 +103,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-24",
-      "rss_checked_at_utc": "2026-12-25T03:52:35.036532Z",
+      "rss_checked_at_utc": "2026-12-25T06:15:28.470021Z",
       "commodities": "2026-12-24"
     },
     "no_paid_api": true,
@@ -109,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-25T03:52:35.036532Z",
+      "headline": "Dollaro misto",
+      "material_digest": "80ea84c35cdbc67de83aa9808ce3cada0fd07fcd1c98c448347667c3037fb727"
+    },
     {
       "generated_at_utc": "2026-12-25T02:41:07.642145Z",
       "headline": "Dollaro misto",
@@ -223,11 +230,6 @@
       "generated_at_utc": "2026-12-22T22:05:17.517720Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "50531dc92784de23ce9beb3565653e41adb45ed1c0ef719b8553a3052e86cfa2"
-    },
-    {
-      "generated_at_utc": "2026-12-22T21:26:59.917249Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "960abc6f051ab015b5de3671fde22c5c55498e229095125f287c3298f4550e49"
     }
   ]
 }
