@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-24T23:25:11Z",
+  "generated_at_utc": "2026-12-25T05:45:15Z",
   "evaluation_date_europe_rome": "2026-12-25",
   "reference_only": true,
   "policy": {
@@ -82,13 +82,13 @@
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-23",
-        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-23",
-        "government_2y_pct": 1.883,
+        "as_of": "2026-12-24",
+        "source": "Japan Ministry of Finance · JGB Interest Rate · 2026-12-24",
+        "government_2y_pct": 1.892,
         "government_10y_pct": 2.774,
-        "10y_minus_2y_bp": 89.1,
-        "change_2y_bp": 6.1,
-        "change_10y_bp": 16.0
+        "10y_minus_2y_bp": 88.2,
+        "change_2y_bp": 2.7,
+        "change_10y_bp": 7.3
       },
       "CHF": {
         "state": "STALE",
