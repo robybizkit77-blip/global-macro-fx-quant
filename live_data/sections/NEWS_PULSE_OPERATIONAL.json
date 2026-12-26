@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-24",
-  "generated_at_utc": "2026-12-25T19:55:22.545479Z",
+  "generated_at_utc": "2026-12-26T00:08:56.546125Z",
   "items": [
     {
       "as_of": "2026-12-24",
@@ -219,7 +219,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-25T19:55:22.545479Z",
+  "last_checked_at_utc": "2026-12-26T00:08:56.546125Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1115,7 +1115,7 @@
         "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett"
       }
     ],
-    "last_attempt_day_rome": "2026-12-25",
+    "last_attempt_day_rome": "2026-12-26",
     "latest_published_at_utc": "2026-12-25T08:00:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
