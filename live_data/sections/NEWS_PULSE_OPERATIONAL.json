@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-24",
-  "generated_at_utc": "2026-12-26T12:59:35.018830Z",
+  "generated_at_utc": "2026-12-26T18:09:53.774496Z",
   "items": [
     {
       "as_of": "2026-12-24",
@@ -219,7 +219,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-26T12:59:35.018830Z",
+  "last_checked_at_utc": "2026-12-26T18:09:53.774496Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1065,54 +1065,6 @@
         "source_id": "RBNZ_NEWS",
         "title": "First Deposit Takers Act enforcement action reinforces importance of DCS disclosure",
         "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/first-deposit-takers-act-enforcement-action"
-      },
-      {
-        "category": "OFFICIAL_INSTITUTION_RELEASE",
-        "ccy": "CHF",
-        "desk_context": {
-          "analysis_basis": "SOURCE_HEADLINE_ONLY",
-          "market_direction": "NOT_DETERMINED",
-          "market_reaction": "NOT_MEASURED",
-          "operational_relevance": "CONTEXT",
-          "topic": "INSTITUTIONAL",
-          "verify_next": "Consultare la fonte per chiarire la rilevanza; non dedurre un movimento di mercato.",
-          "why_watch": "Comunicazione ufficiale non classificabile come catalizzatore macro/FX usando soltanto il titolo."
-        },
-        "id": "SNB_POLICY:https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett",
-        "interpretation": "NON_VERIFIED_NO_MARKET_IMPACT_CLAIM",
-        "published_at_utc": "2026-12-16T14:00:00Z",
-        "quality": "OFFICIAL_RSS_DATED_LINK",
-        "reaction_evidence": {
-          "causal_attribution": "NOT_ESTABLISHED",
-          "direction": "NOT_DETERMINED",
-          "fx": {
-            "reason": "Assenti prezzi FX pre/post su finestra intraday verificata.",
-            "status": "NO_CERTIFIED_EVENT_WINDOW"
-          },
-          "market_reaction": "NOT_MEASURED",
-          "ois_or_futures": {
-            "status": "NOT_VALIDATED_DAILY_CONTEXT"
-          },
-          "reason": "OIS/futures e 2Y disponibili al più come chiusure giornaliere; mancano prezzi FX e confronti allineati prima/dopo la notizia.",
-          "required_proof": "TIMESTAMPED_SAME_INSTRUMENT_PRE_AND_POST_RELEASE",
-          "schema": "GMFQ_NEWS_REACTION_PROOF_GATE_V1",
-          "scope": "INFORMATION_ONLY_NO_SCORE_OR_TRADING_SIGNAL",
-          "status": "NOT_VERIFIABLE_INTRADAY",
-          "valid_release_timestamp": true,
-          "yield_2y": {
-            "date": "2026-09-30",
-            "event_window_proof": false,
-            "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "PRIOR_CALENDAR_DATE",
-            "source": "Swiss National Bank · spot interest rates on Swiss Confederation bonds · rendeiduebd",
-            "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 0.287
-          }
-        },
-        "source": "Swiss National Bank",
-        "source_id": "SNB_POLICY",
-        "title": "2026-12-16 - Quarterly Bulletin 4/2026",
-        "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett"
       }
     ],
     "last_attempt_day_rome": "2026-12-26",
@@ -1150,9 +1102,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 9,
+        "accepted_items": 8,
         "ccy": "GBP",
-        "entries_rejected": 41,
+        "entries_rejected": 42,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
@@ -1170,14 +1122,14 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 1,
+        "accepted_items": 0,
         "ccy": "CHF",
-        "entries_rejected": 16,
+        "entries_rejected": 17,
         "feed_entries_seen": 17,
         "feed_url": "https://www.snb.ch/public/rss/en/mopo",
         "source": "Swiss National Bank",
         "source_id": "SNB_POLICY",
-        "status": "OK_RECENT_ITEMS"
+        "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
         "accepted_items": 2,
