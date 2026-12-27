@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-24",
-  "generated_at_utc": "2026-12-27T01:37:51.071407Z",
+  "generated_at_utc": "2026-12-27T08:56:24.606705Z",
   "items": [
     {
       "as_of": "2026-12-24",
@@ -219,7 +219,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-27T01:37:51.071407Z",
+  "last_checked_at_utc": "2026-12-27T08:56:24.606705Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1112,10 +1112,10 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 15,
+        "accepted_items": 14,
         "ccy": "JPY",
         "entries_rejected": 34,
-        "feed_entries_seen": 49,
+        "feed_entries_seen": 48,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
         "source_id": "BOJ_NEWS",
