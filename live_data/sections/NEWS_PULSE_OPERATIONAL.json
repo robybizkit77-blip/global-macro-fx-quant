@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-24",
-  "generated_at_utc": "2026-12-27T13:16:34.502882Z",
+  "generated_at_utc": "2026-12-27T16:18:11.722693Z",
   "items": [
     {
       "as_of": "2026-12-24",
@@ -219,7 +219,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-27T13:16:34.502882Z",
+  "last_checked_at_utc": "2026-12-27T16:18:11.722693Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -1034,9 +1034,9 @@
     "source_failures": 0,
     "sources": [
       {
-        "accepted_items": 4,
+        "accepted_items": 2,
         "ccy": "USD",
-        "entries_rejected": 16,
+        "entries_rejected": 18,
         "feed_entries_seen": 20,
         "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "source": "Federal Reserve Board",
@@ -1044,9 +1044,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 7,
+        "accepted_items": 6,
         "ccy": "EUR",
-        "entries_rejected": 8,
+        "entries_rejected": 9,
         "feed_entries_seen": 15,
         "feed_url": "https://www.ecb.europa.eu/rss/press.html",
         "source": "Banca centrale europea",
@@ -1054,9 +1054,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 5,
+        "accepted_items": 4,
         "ccy": "GBP",
-        "entries_rejected": 45,
+        "entries_rejected": 46,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
@@ -1114,9 +1114,9 @@
         "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
-        "accepted_items": 3,
+        "accepted_items": 2,
         "ccy": "ENERGY",
-        "entries_rejected": 18,
+        "entries_rejected": 19,
         "feed_entries_seen": 21,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
