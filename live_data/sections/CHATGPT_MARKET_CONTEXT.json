@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-26T21:40:20Z",
-  "evaluation_date_europe_rome": "2026-12-26",
+  "generated_at_utc": "2026-12-27T01:22:33Z",
+  "evaluation_date_europe_rome": "2026-12-27",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,12 +26,12 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "reason": "Age 10d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-12-21",
-        "reason": "Age 5d exceeds the 3d alert limit."
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "UNAVAILABLE",
@@ -46,7 +46,7 @@
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-21",
-        "reason": "Age 5d exceeds the 3d alert limit."
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -66,19 +66,14 @@
         "change_10y_bp": 5.0
       },
       "EUR": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-23",
-        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-23",
-        "government_2y_pct": 3.0267,
-        "government_10y_pct": 3.2953,
-        "10y_minus_2y_bp": 26.9,
-        "change_2y_bp": 16.0,
-        "change_10y_bp": 14.3
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "reason": "Age 10d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "AVAILABLE_CERTIFIED",
@@ -93,7 +88,7 @@
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 87d exceeds the 3d alert limit."
+        "reason": "Age 88d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "AVAILABLE_CERTIFIED",
@@ -108,7 +103,7 @@
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-16",
-        "reason": "Age 10d exceeds the 3d alert limit."
+        "reason": "Age 11d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
