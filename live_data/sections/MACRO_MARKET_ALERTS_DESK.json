@@ -1,8 +1,23 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-26T13:16:56Z",
+  "generated_at_utc": "2026-12-27T01:37:21Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-0e3c47366f5290560523",
+      "observed_at_utc": "2026-12-26T10:13:59Z",
+      "headline": "Wayfinder Dynamic US Interest Rate ETF (CMBO.OQ) | Stock Price & Latest News",
+      "summary": "Reuters riporta: Wayfinder Dynamic US Interest Rate ETF (CMBO.OQ) | Stock Price & Latest News. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MZTNRYjl3cW5DSEUzYVZibE9uMDJnLXFYUHFjX0tnT0Voa1otNEhMbG1pblltZGNfRk1LaTVJVHAtd0p6b2ludXZMZ1NGdnFDaXRiUGlVeGJITXpWSGpF?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-020ad78e9c2c371acb46",
       "observed_at_utc": "2026-12-26T09:00:00Z",
@@ -1414,21 +1429,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-52a73057efd62a1ab2b0",
-      "observed_at_utc": "2026-12-16T14:49:12Z",
-      "headline": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced",
-      "summary": "Reuters riporta: COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1RjaHk4OEEyZjFVYzhYcUl1enU5NGs3UmVsV1JTcHlwcEVGMXhSc3RvT3prUlcxYTRqRFJFZjJDLWtXbGt0aUpfWlRCSENGa2tzTUkwOEotalFfV1RoS2xoUGJJOWtETjJ5b3VyR1BpLXhyNVBxWlhoZVBKdUhXbUY5N2x0WDc2UFhPaGh4TnU1a0JsX2p1VXRpZTBtQUpkR0duRm9ZN2ZNU1FuVmhNUG5aQnU1al9ibUN5a0cxdDRmSWNW?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
