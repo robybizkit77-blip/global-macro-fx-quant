@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-28T08:16:01.932639Z",
-  "edition_time_rome": "2026-12-28 09:16",
-  "material_digest": "012f94bff3b29dc3eacf1d4f33b0601b6202564dbcd1a05e3df23bc6c73fe3f8",
+  "generated_at_utc": "2026-12-28T16:36:32.160237Z",
+  "edition_time_rome": "2026-12-28 17:36",
+  "material_digest": "8690780dfc8c1ba6bd40d59ad19c2f516357c59928a9dabb1f8693fe096af43f",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro misto",
-  "lead": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "headline": "Dollaro in rialzo",
+  "lead": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "news": [
     {
-      "headline": "Dollaro misto",
-      "analysis": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "headline": "Dollaro in rialzo",
+      "analysis": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-24",
-      "event_date": "2026-12-24",
+      "published_date": "2026-12-28",
+      "event_date": "2026-12-28",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 24 dicembre, EUR/USD ha segnato +0,16% e USD/JPY +0,12%."
+      "evidence": "Al fixing BCE del 28 dicembre, EUR/USD ha segnato −0,17% e USD/JPY +0,38%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
@@ -34,17 +34,18 @@
       "evidence": "PCE USA m/m: 0,1%"
     },
     {
-      "headline": "Il Nasdaq Composite sale",
-      "analysis": "Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Si riduce il premio sul debito più rischioso",
+      "analysis": "Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-24",
       "event_date": "2026-12-24",
       "market_area": "RISCHIO",
       "sources": [
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       ],
-      "evidence": "Alla chiusura del 24 dicembre, Nasdaq Composite +0,63% e VIX −0,86 punti."
+      "evidence": "Alla chiusura del 24 dicembre, Nasdaq Composite +0,63%, VIX −0,86 punti e spread high yield −2 pb."
     },
     {
       "headline": "L’oro sale, il petrolio scende",
@@ -84,14 +85,15 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 24 dicembre il dollaro ha ceduto contro l’euro e guadagnato contro lo yen. Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno.",
+  "desk_judgment": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
   "what_changed": "Nei proxy futures del 24 dicembre l’oro sale e il WTI scende.",
-  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
+  "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
@@ -102,8 +104,8 @@
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-25",
-      "rss_checked_at_utc": "2026-12-28T08:16:01.932639Z",
+      "news": "2026-12-28",
+      "rss_checked_at_utc": "2026-12-28T16:36:32.160237Z",
       "commodities": "2026-12-24"
     },
     "no_paid_api": true,
@@ -111,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-28T08:16:01.932639Z",
+      "headline": "Dollaro misto",
+      "material_digest": "012f94bff3b29dc3eacf1d4f33b0601b6202564dbcd1a05e3df23bc6c73fe3f8"
+    },
     {
       "generated_at_utc": "2026-12-26T02:28:50.123315Z",
       "headline": "Dollaro misto",
@@ -225,11 +232,6 @@
       "generated_at_utc": "2026-12-23T06:59:50.165061Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "9777b7c40e2e9f7a795002dca7a5033c8e3b19f815409e1261d35f798da49874"
-    },
-    {
-      "generated_at_utc": "2026-12-23T06:23:23.822135Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "359e1840b0a17aad9d30d6de4775c48bfac9e01298226ece248250ae8f792a99"
     }
   ]
 }
