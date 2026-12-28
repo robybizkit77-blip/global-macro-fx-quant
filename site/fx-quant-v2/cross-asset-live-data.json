@@ -2531,20 +2531,12 @@
       "no_core_or_backtest_effect": true
     },
     "SX5E": {
-      "date": "2026-12-24",
-      "previous_date": "2026-12-23",
-      "value": 6257.19,
-      "previous": 6241.5,
-      "change_1d_pct": 0.2514,
+      "date": "2026-12-28",
+      "previous_date": "2026-12-24",
+      "value": 6290.64,
+      "previous": 6257.19,
+      "change_1d_pct": 0.5346,
       "history": [
-        [
-          "2026-09-25",
-          6302.82
-        ],
-        [
-          "2026-09-28",
-          6301.28
-        ],
         [
           "2026-09-29",
           6320.26
@@ -2796,6 +2788,10 @@
         [
           "2026-12-24",
           6257.19
+        ],
+        [
+          "2026-12-28",
+          6290.64
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2804,7 +2800,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 4,
+      "source_age_calendar_days": 0,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     }
