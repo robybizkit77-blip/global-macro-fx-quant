@@ -1258,7 +1258,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -143.83350309999997,
+              "bp": -144.29854541,
               "material": true,
               "side": "AUD"
             }
@@ -1288,7 +1288,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -143.83350309999997,
+            "bp": -144.29854541,
             "material": true,
             "side": "AUD"
           }
@@ -1307,12 +1307,11 @@
         "A": {
           "positive": 2,
           "negative": 0,
-          "turns": 2,
+          "turns": 1,
           "details": [
             "Crescita: migliora",
             "Crescita: turning point",
-            "Rates: migliora",
-            "Rates: turning point"
+            "Rates: migliora"
           ],
           "withheld": false
         },
@@ -1377,7 +1376,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": -21.333503100000016,
+              "bp": -21.798545410000038,
               "material": false,
               "side": "—"
             }
@@ -1407,7 +1406,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": -21.333503100000016,
+            "bp": -21.798545410000038,
             "material": false,
             "side": "—"
           }
@@ -1426,12 +1425,11 @@
         "A": {
           "positive": 2,
           "negative": 0,
-          "turns": 2,
+          "turns": 1,
           "details": [
             "Crescita: migliora",
             "Crescita: turning point",
-            "Rates: migliora",
-            "Rates: turning point"
+            "Rates: migliora"
           ],
           "withheld": false
         },
@@ -1529,7 +1527,7 @@
               "side": "A"
             },
             "ratesGap": {
-              "bp": 273.96649690000004,
+              "bp": 273.50145459,
               "material": true,
               "side": "EUR"
             }
@@ -1559,7 +1557,7 @@
             "side": "A"
           },
           "ratesGap": {
-            "bp": 273.96649690000004,
+            "bp": 273.50145459,
             "material": true,
             "side": "EUR"
           }
@@ -1578,12 +1576,11 @@
         "A": {
           "positive": 2,
           "negative": 0,
-          "turns": 2,
+          "turns": 1,
           "details": [
             "Crescita: migliora",
             "Crescita: turning point",
-            "Rates: migliora",
-            "Rates: turning point"
+            "Rates: migliora"
           ],
           "withheld": false
         },
@@ -1648,7 +1645,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -158.5817313704806,
+              "bp": -159.04677368048064,
               "material": true,
               "side": "GBP"
             }
@@ -1678,7 +1675,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -158.5817313704806,
+            "bp": -159.04677368048064,
             "material": true,
             "side": "GBP"
           }
@@ -1697,12 +1694,11 @@
         "A": {
           "positive": 2,
           "negative": 0,
-          "turns": 2,
+          "turns": 1,
           "details": [
             "Crescita: migliora",
             "Crescita: turning point",
-            "Rates: migliora",
-            "Rates: turning point"
+            "Rates: migliora"
           ],
           "withheld": false
         },
@@ -1766,7 +1762,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": 113.46649690000001,
+              "bp": 113.00145459,
               "material": true,
               "side": "EUR"
             }
@@ -1796,7 +1792,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": 113.46649690000001,
+            "bp": 113.00145459,
             "material": true,
             "side": "EUR"
           }
@@ -1815,12 +1811,11 @@
         "A": {
           "positive": 2,
           "negative": 0,
-          "turns": 2,
+          "turns": 1,
           "details": [
             "Crescita: migliora",
             "Crescita: turning point",
-            "Rates: migliora",
-            "Rates: turning point"
+            "Rates: migliora"
           ],
           "withheld": false
         },
@@ -1865,7 +1860,7 @@
         "structural": {
           "fav": "—",
           "quality": "SEPARAZIONE RATES MATERIALE",
-          "relation": "Il differenziale 2Y osservato è -84 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+          "relation": "Il differenziale 2Y osservato è -85 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
           "timing": "EUR: TURNING RECENTE · NZD: RATES AVANTI",
           "priceReading": "PREZZO NON RISOLUTIVO",
           "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1883,7 +1878,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -84.3335031,
+              "bp": -84.79854541000003,
               "material": true,
               "side": "NZD"
             }
@@ -1895,7 +1890,7 @@
       "decision_frame": {
         "fav": "—",
         "quality": "SEPARAZIONE RATES MATERIALE",
-        "relation": "Il differenziale 2Y osservato è -84 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
+        "relation": "Il differenziale 2Y osservato è -85 pb verso NZD. È contesto di livello sui Rates, ma Macro e Tassi/CB canonici non assegnano un vantaggio direzionale.",
         "timing": "EUR: TURNING RECENTE · NZD: RATES AVANTI",
         "priceReading": "PREZZO NON RISOLUTIVO",
         "priceNote": "Il Prezzo non aggiunge una lettura relativa abbastanza chiara.",
@@ -1913,7 +1908,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -84.3335031,
+            "bp": -84.79854541000003,
             "material": true,
             "side": "NZD"
           }
@@ -1932,12 +1927,11 @@
         "A": {
           "positive": 2,
           "negative": 0,
-          "turns": 2,
+          "turns": 1,
           "details": [
             "Crescita: migliora",
             "Crescita: turning point",
-            "Rates: migliora",
-            "Rates: turning point"
+            "Rates: migliora"
           ],
           "withheld": false
         },
@@ -2035,7 +2029,7 @@
               "side": "TIE"
             },
             "ratesGap": {
-              "bp": -182.33350309999997,
+              "bp": -182.79854540999997,
               "material": true,
               "side": "USD"
             }
@@ -2065,7 +2059,7 @@
             "side": "TIE"
           },
           "ratesGap": {
-            "bp": -182.33350309999997,
+            "bp": -182.79854540999997,
             "material": true,
             "side": "USD"
           }
@@ -2084,12 +2078,11 @@
         "A": {
           "positive": 2,
           "negative": 0,
-          "turns": 2,
+          "turns": 1,
           "details": [
             "Crescita: migliora",
             "Crescita: turning point",
-            "Rates: migliora",
-            "Rates: turning point"
+            "Rates: migliora"
           ],
           "withheld": false
         },
