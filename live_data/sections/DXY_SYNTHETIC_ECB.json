@@ -4,9 +4,9 @@
   "index_name": "DXY sintetico ECB (ICE-formula proxy)",
   "not_official_ice": true,
   "not_intraday": true,
-  "as_of": "2026-12-28",
-  "value": 106.3612,
-  "previous_value": 106.2112,
+  "as_of": "2026-12-29",
+  "value": 106.5047,
+  "previous_value": 106.3612,
   "history": [
     {
       "date": "2026-10-01",
@@ -255,6 +255,10 @@
     {
       "date": "2026-12-28",
       "value": 106.3612
+    },
+    {
+      "date": "2026-12-29",
+      "value": 106.5047
     }
   ],
   "method": "ICE six-currency geometric weights/constant, ECB matched-date reference FX incl SEK",
