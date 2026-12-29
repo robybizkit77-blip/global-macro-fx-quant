@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-29T14:59:34.683827Z",
-  "edition_time_rome": "2026-12-29 15:59",
-  "material_digest": "32ebf1ee84b8c5f9a571cd233ba4e5ecb853e1631d5113dcb4d9d0f665d9c9f6",
+  "generated_at_utc": "2026-12-29T18:55:24.782110Z",
+  "edition_time_rome": "2026-12-29 19:55",
+  "material_digest": "4305202bdc855b2ce316dbc9d89df2c13f9b03006235e33629c9b588f805bc02",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 28 dicembre, il Nasdaq Composite ha perso terreno.",
+  "lead": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 28 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
-      "analysis": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "analysis": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-28",
-      "event_date": "2026-12-28",
+      "published_date": "2026-12-29",
+      "event_date": "2026-12-29",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 28 dicembre, EUR/USD ha segnato −0,17% e USD/JPY +0,38%."
+      "evidence": "Al fixing BCE del 29 dicembre, EUR/USD ha segnato −0,14% e USD/JPY +0,13%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
@@ -34,17 +34,18 @@
       "evidence": "PCE USA m/m: 0,1%"
     },
     {
-      "headline": "Il Nasdaq Composite scende",
-      "analysis": "Alla chiusura del 28 dicembre, il Nasdaq Composite ha perso terreno. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Si riduce il premio sul debito più rischioso",
+      "analysis": "Alla chiusura del 28 dicembre, il premio richiesto sul debito più rischioso è diminuito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-28",
       "event_date": "2026-12-28",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       ],
-      "evidence": "Alla chiusura del 28 dicembre, Nasdaq Composite −0,38% e VIX +0,61 punti."
+      "evidence": "Alla chiusura del 28 dicembre, S&P 500 −0,16%, VIX +0,61 punti e spread high yield −1 pb."
     },
     {
       "headline": "Oro e petrolio in rialzo",
@@ -62,7 +63,7 @@
     {
       "headline": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
-      "kind": "NEWS",
+      "kind": "FOLLOW_UP",
       "published_date": "2026-12-29",
       "event_date": "2026-12-29",
       "market_area": "ENERGIA",
@@ -84,15 +85,16 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 28 dicembre, il Nasdaq Composite ha perso terreno.",
+  "desk_judgment": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 28 dicembre, il premio richiesto sul debito più rischioso è diminuito. Nella seduta del 28 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 29 dicembre l’oro sale e il WTI sale.",
+  "what_changed": "Nei proxy futures del 29 dicembre l’oro sale e il WTI sale. Nella seduta del 28 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
@@ -102,8 +104,8 @@
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-28",
-      "rss_checked_at_utc": "2026-12-29T14:59:34.683827Z",
+      "news": "2026-12-29",
+      "rss_checked_at_utc": "2026-12-29T18:55:24.782110Z",
       "commodities": "2026-12-29"
     },
     "no_paid_api": true,
@@ -111,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-29T14:59:34.683827Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "32ebf1ee84b8c5f9a571cd233ba4e5ecb853e1631d5113dcb4d9d0f665d9c9f6"
+    },
     {
       "generated_at_utc": "2026-12-29T07:32:37.158488Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +232,6 @@
       "generated_at_utc": "2026-12-24T03:23:23.115137Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "16cb6da3530e987b94d0f6b7e634cbbf73d69eed084970b0ecd798e56f21ffbd"
-    },
-    {
-      "generated_at_utc": "2026-12-24T03:21:58.760634Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "70cee6df935b48adab4f1305679b88b258a77a4d6eaee0803bd57e4277c2da91"
     }
   ]
 }
