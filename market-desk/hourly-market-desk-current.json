@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-28T19:10:27.697574Z",
-  "edition_time_rome": "2026-12-28 20:10",
-  "material_digest": "87dd00966d09cdcb3e4a0e8115c21056d48e587722928401e669e903524a3c70",
+  "generated_at_utc": "2026-12-29T00:37:36.451773Z",
+  "edition_time_rome": "2026-12-29 01:37",
+  "material_digest": "01a8003c781a0f43040dbd98bda064c6a61c59371f591be2115e1c8d7c338d32",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
+  "lead": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 24 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -35,30 +35,17 @@
     },
     {
       "headline": "Si riduce il premio sul debito più rischioso",
-      "analysis": "Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "analysis": "Alla chiusura del 24 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-24",
       "event_date": "2026-12-24",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
         "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       ],
-      "evidence": "Alla chiusura del 24 dicembre, Nasdaq Composite +0,63%, VIX −0,86 punti e spread high yield −2 pb."
-    },
-    {
-      "headline": "L’oro sale, il petrolio scende",
-      "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-24",
-      "event_date": "2026-12-24",
-      "market_area": "COMMODITIES",
-      "sources": [
-        "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-        "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
-      ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,78% al 24 dicembre. WTI −0,44% al 24 dicembre."
+      "evidence": "Alla chiusura del 24 dicembre, S&P 500 +0,71%, VIX −0,86 punti e spread high yield −2 pb."
     },
     {
       "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -71,48 +58,38 @@
         "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "EU natural gas storage levels are the lowest since 2012",
-      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-21",
-      "event_date": "2026-12-21",
-      "market_area": "ENERGIA",
-      "sources": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=68645"
-      ],
-      "evidence": ""
     }
   ],
-  "desk_judgment": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 24 dicembre, il Nasdaq Composite ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Nella seduta del 24 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
+  "desk_judgment": "Il 28 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 24 dicembre, Wall Street ha guadagnato terreno e il premio sul debito più rischioso si è ridotto. Nella seduta del 24 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 24 dicembre l’oro sale e il WTI scende. Nella seduta del 24 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
+  "what_changed": "Nella seduta del 24 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore dell’area euro.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
-      "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
+      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68645"
+      "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-28",
-      "rss_checked_at_utc": "2026-12-28T19:10:27.697574Z",
-      "commodities": "2026-12-24"
+      "rss_checked_at_utc": "2026-12-29T00:37:36.451773Z",
+      "commodities": "2026-12-28"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-28T19:10:27.697574Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "87dd00966d09cdcb3e4a0e8115c21056d48e587722928401e669e903524a3c70"
+    },
     {
       "generated_at_utc": "2026-12-28T16:36:32.160237Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +204,6 @@
       "generated_at_utc": "2026-12-23T17:25:07.691746Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "8ce7327a294354dd72b9677bb259e8b599ddc2fba53d54bf38c9336159e8ae22"
-    },
-    {
-      "generated_at_utc": "2026-12-23T13:46:11.057068Z",
-      "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
-      "material_digest": "529f519940e5a62363e4adb5c1ec0fc563340d1652dc53234245781042915b67"
     }
   ]
 }
