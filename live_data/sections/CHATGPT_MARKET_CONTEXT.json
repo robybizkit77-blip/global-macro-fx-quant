@@ -1,6 +1,6 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-29T02:18:55Z",
+  "generated_at_utc": "2026-12-29T10:45:04Z",
   "evaluation_date_europe_rome": "2026-12-29",
   "reference_only": true,
   "policy": {
@@ -92,8 +92,8 @@
       },
       "AUD": {
         "state": "STALE",
-        "as_of": "2026-12-16",
-        "reason": "Age 13d exceeds the 3d alert limit."
+        "as_of": "2026-12-23",
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
