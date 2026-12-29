@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-29T07:32:37.158488Z",
-  "edition_time_rome": "2026-12-29 08:32",
-  "material_digest": "3463f1a48e5be14e4dcba6d3370341d39dcc114d3b80437e97ca6b5e3c25c81a",
+  "generated_at_utc": "2026-12-29T14:59:34.683827Z",
+  "edition_time_rome": "2026-12-29 15:59",
+  "material_digest": "32ebf1ee84b8c5f9a571cd233ba4e5ecb853e1631d5113dcb4d9d0f665d9c9f6",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -60,6 +60,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro +0,61% al 29 dicembre. WTI +1,30% al 29 dicembre."
     },
     {
+      "headline": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
+      "kind": "NEWS",
+      "published_date": "2026-12-29",
+      "event_date": "2026-12-29",
+      "market_area": "ENERGIA",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68664"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
       "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
       "kind": "FOLLOW_UP",
@@ -85,12 +97,13 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
+      "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68664"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-28",
-      "rss_checked_at_utc": "2026-12-29T07:32:37.158488Z",
+      "rss_checked_at_utc": "2026-12-29T14:59:34.683827Z",
       "commodities": "2026-12-29"
     },
     "no_paid_api": true,
@@ -98,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-29T07:32:37.158488Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "3463f1a48e5be14e4dcba6d3370341d39dcc114d3b80437e97ca6b5e3c25c81a"
+    },
     {
       "generated_at_utc": "2026-12-29T05:17:41.445020Z",
       "headline": "Dollaro in rialzo",
@@ -212,11 +230,6 @@
       "generated_at_utc": "2026-12-24T03:21:58.760634Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "70cee6df935b48adab4f1305679b88b258a77a4d6eaee0803bd57e4277c2da91"
-    },
-    {
-      "generated_at_utc": "2026-12-24T02:50:14.430784Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "534c9f8432e58b0e0dd66c65054a4d9452808b2f71501bea059c4bd9cb85cad5"
     }
   ]
 }
