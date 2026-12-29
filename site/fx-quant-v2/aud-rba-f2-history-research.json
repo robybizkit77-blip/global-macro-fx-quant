@@ -5,35 +5,10 @@
   "source_url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
   "series_2Y": "FCMYGBAG2D",
   "series_10Y": "FCMYGBAG10D",
-  "publication_date": "2026-12-18",
-  "last_observation_date": "2026-12-16",
-  "source_response_sha256": "e1a5df6b6a0d7ae3568aad96fd74fc42afb9e8134e058ce20b929d885470b499",
+  "publication_date": "2026-12-29",
+  "last_observation_date": "2026-12-23",
+  "source_response_sha256": "58d9caeb5c6da85e35e5e15d553c8960eb906357121d597fc6c50164bddca114",
   "observations": [
-    {
-      "date": "2026-05-19",
-      "2Y": 4.693,
-      "10Y": 5.064
-    },
-    {
-      "date": "2026-05-20",
-      "2Y": 4.706,
-      "10Y": 5.074
-    },
-    {
-      "date": "2026-05-21",
-      "2Y": 4.618,
-      "10Y": 4.971
-    },
-    {
-      "date": "2026-05-22",
-      "2Y": 4.579,
-      "10Y": 4.93
-    },
-    {
-      "date": "2026-05-25",
-      "2Y": 4.563,
-      "10Y": 4.887
-    },
     {
       "date": "2026-05-26",
       "2Y": 4.588,
@@ -758,6 +733,31 @@
       "date": "2026-12-16",
       "2Y": 4.465,
       "10Y": 4.668
+    },
+    {
+      "date": "2026-12-17",
+      "2Y": 4.503,
+      "10Y": 4.731
+    },
+    {
+      "date": "2026-12-18",
+      "2Y": 4.523,
+      "10Y": 4.768
+    },
+    {
+      "date": "2026-12-21",
+      "2Y": 4.53,
+      "10Y": 4.769
+    },
+    {
+      "date": "2026-12-22",
+      "2Y": 4.549,
+      "10Y": 4.793
+    },
+    {
+      "date": "2026-12-23",
+      "2Y": 4.583,
+      "10Y": 4.823
     }
   ],
   "research_only": true,
