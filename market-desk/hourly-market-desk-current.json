@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-29T18:55:24.782110Z",
-  "edition_time_rome": "2026-12-29 19:55",
-  "material_digest": "4305202bdc855b2ce316dbc9d89df2c13f9b03006235e33629c9b588f805bc02",
+  "generated_at_utc": "2026-12-29T20:49:14.229781Z",
+  "edition_time_rome": "2026-12-29 21:49",
+  "material_digest": "0d10c445df193794f840652f8742ef77b4bf61f2118e59950275bd7fb11b5242",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -48,7 +48,7 @@
       "evidence": "Alla chiusura del 28 dicembre, S&P 500 −0,16%, VIX +0,61 punti e spread high yield −1 pb."
     },
     {
-      "headline": "Oro e petrolio in rialzo",
+      "headline": "L’oro scende, il petrolio sale",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
       "published_date": "2026-12-29",
@@ -58,7 +58,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +0,61% al 29 dicembre. WTI +1,30% al 29 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −1,33% al 29 dicembre. WTI +1,30% al 29 dicembre."
     },
     {
       "headline": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
@@ -87,7 +87,7 @@
   ],
   "desk_judgment": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 28 dicembre, il premio richiesto sul debito più rischioso è diminuito. Nella seduta del 28 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "fx_implications": "Da seguire se euro e yen si muovono nella stessa direzione contro il dollaro.",
-  "what_changed": "Nei proxy futures del 29 dicembre l’oro sale e il WTI sale. Nella seduta del 28 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
+  "what_changed": "Nei proxy futures del 29 dicembre l’oro scende e il WTI sale. Nella seduta del 28 dicembre, il confronto tra i rendimenti governativi a breve si è mosso a favore degli Stati Uniti.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Nella prossima seduta, guarda se il movimento del dollaro si estende oltre le coppie che lo hanno guidato.",
   "provenance": {
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-29",
-      "rss_checked_at_utc": "2026-12-29T18:55:24.782110Z",
+      "rss_checked_at_utc": "2026-12-29T20:49:14.229781Z",
       "commodities": "2026-12-29"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-29T18:55:24.782110Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "4305202bdc855b2ce316dbc9d89df2c13f9b03006235e33629c9b588f805bc02"
+    },
     {
       "generated_at_utc": "2026-12-29T14:59:34.683827Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-24T04:06:13.517146Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "902794deb4cf5ab62e22ae656c3277cfce3a140ab2f610e1d3f1a013e9c25bbc"
-    },
-    {
-      "generated_at_utc": "2026-12-24T03:23:23.115137Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "16cb6da3530e987b94d0f6b7e634cbbf73d69eed084970b0ecd798e56f21ffbd"
     }
   ]
 }
