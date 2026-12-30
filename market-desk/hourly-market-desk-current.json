@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-30T22:13:09.158433Z",
-  "edition_time_rome": "2026-12-30 23:13",
-  "material_digest": "c245291efef13617517aa9a3701e36ca55c7ae604b9e13c6d2625adc1aa76670",
+  "generated_at_utc": "2026-12-30T23:41:22.629231Z",
+  "edition_time_rome": "2026-12-31 00:41",
+  "material_digest": "95e9e388ba9f81ecceccadd5974c177b14e98c7893ceeff9d3118c1231fb63d6",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro misto",
@@ -20,18 +20,6 @@
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
       "evidence": "Al fixing BCE del 30 dicembre, EUR/USD ha segnato −0,61% e USD/JPY −0,16%."
-    },
-    {
-      "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
-      "analysis": "Il punto da seguire è se cambiano le attese sui tassi negli Stati Uniti.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-23",
-      "event_date": "2026-12-23",
-      "market_area": "MACRO",
-      "sources": [
-        "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-      ],
-      "evidence": "PCE USA m/m: 0,1%"
     },
     {
       "headline": "Si riduce il premio sul debito più rischioso",
@@ -83,6 +71,18 @@
         "https://www.eia.gov/todayinenergy/detail.php?id=68664"
       ],
       "evidence": ""
+    },
+    {
+      "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
+      "kind": "FOLLOW_UP",
+      "published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "market_area": "BANCHE CENTRALI",
+      "sources": [
+        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+      ],
+      "evidence": ""
     }
   ],
   "desk_judgment": "Il 30 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 29 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
@@ -97,7 +97,7 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www.eia.gov/todayinenergy/detail.php?id=68664",
       "https://www.eia.gov/todayinenergy/detail.php?id=68684"
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-30",
-      "rss_checked_at_utc": "2026-12-30T22:13:09.158433Z",
+      "rss_checked_at_utc": "2026-12-30T23:41:22.629231Z",
       "commodities": "2026-12-30"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-30T22:13:09.158433Z",
+      "headline": "Dollaro misto",
+      "material_digest": "c245291efef13617517aa9a3701e36ca55c7ae604b9e13c6d2625adc1aa76670"
+    },
     {
       "generated_at_utc": "2026-12-30T22:03:46.001646Z",
       "headline": "Dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-25T07:32:25.344181Z",
       "headline": "Dollaro misto",
       "material_digest": "a4830e394bc9ab9358b366ecf146c5f1bdcf38a0bdeba928280db9f6b34b8886"
-    },
-    {
-      "generated_at_utc": "2026-12-25T06:42:48.845695Z",
-      "headline": "Dollaro misto",
-      "material_digest": "19eac30d0f156a97cf57b29041604035e0587c55fad1aec03c5664805ca2ed47"
     }
   ]
 }
