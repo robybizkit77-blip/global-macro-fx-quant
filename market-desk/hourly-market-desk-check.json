@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_HOURLY_CHECK_V1",
   "status": "VERIFIED",
-  "checked_at_utc": "2026-12-30T04:08:52.794716Z",
+  "checked_at_utc": "2026-12-30T04:10:10.222444Z",
   "edition_generated_at_utc": "2026-12-30T04:08:52.794716Z",
   "material_digest": "a8c9f8b865651ab571b3f29de58c091675a76260cb95e2e936e915f2b9e6eb8b",
-  "edition_changed": true,
+  "edition_changed": false,
   "meaning": "Successful source-build verification; not a claim that every source published new data"
 }
