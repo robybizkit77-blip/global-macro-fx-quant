@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-30T07:46:33.717136Z",
-  "edition_time_rome": "2026-12-30 08:46",
-  "material_digest": "143034c967e9a9fe24fb427eb2324c88c22a47b22d07ade57bc92c73b84531ae",
+  "generated_at_utc": "2026-12-30T14:17:52.930663Z",
+  "edition_time_rome": "2026-12-30 15:17",
+  "material_digest": "fb618203596dfedd47e858b8cb9efafc82b56ea0eb48143cefadecfa536cb3c5",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -60,6 +60,18 @@
       "evidence": "Proxy futures da fonte secondaria. Oro −0,04% al 30 dicembre. WTI −0,73% al 30 dicembre."
     },
     {
+      "headline": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "analysis": "Per il petrolio, il passaggio da seguire è se cambiano le scorte o le forniture.",
+      "kind": "NEWS",
+      "published_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "market_area": "ENERGIA",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+      ],
+      "evidence": ""
+    },
+    {
       "headline": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
       "analysis": "Questo approfondimento aiuta a leggere come cambia l’offerta di energia.",
       "kind": "FOLLOW_UP",
@@ -68,18 +80,6 @@
       "market_area": "ENERGIA",
       "sources": [
         "https://www.eia.gov/todayinenergy/detail.php?id=68664"
-      ],
-      "evidence": ""
-    },
-    {
-      "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-24",
-      "event_date": "2026-12-24",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
       ],
       "evidence": ""
     }
@@ -96,14 +96,14 @@
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "https://www.eia.gov/todayinenergy/detail.php?id=68664"
+      "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+      "https://www.eia.gov/todayinenergy/detail.php?id=68684"
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-29",
-      "rss_checked_at_utc": "2026-12-30T07:46:33.717136Z",
+      "rss_checked_at_utc": "2026-12-30T14:17:52.930663Z",
       "commodities": "2026-12-30"
     },
     "no_paid_api": true,
@@ -111,6 +111,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-30T07:46:33.717136Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "143034c967e9a9fe24fb427eb2324c88c22a47b22d07ade57bc92c73b84531ae"
+    },
     {
       "generated_at_utc": "2026-12-30T06:58:38.670323Z",
       "headline": "Dollaro in rialzo",
@@ -225,11 +230,6 @@
       "generated_at_utc": "2026-12-24T23:32:21.655778Z",
       "headline": "Dollaro misto",
       "material_digest": "d23fa6bdbb8f37729188b1edaf427353f74807f96f4356e6cb9ca2393c214e3e"
-    },
-    {
-      "generated_at_utc": "2026-12-24T23:30:34.859632Z",
-      "headline": "Dollaro misto",
-      "material_digest": "28766ac6dfcee1b82015acba5c8278b976ea32c979da2144eca518ad19cf6e13"
     }
   ]
 }
