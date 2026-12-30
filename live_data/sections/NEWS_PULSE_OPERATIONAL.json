@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-29",
-  "generated_at_utc": "2026-12-30T04:08:10.615706Z",
+  "generated_at_utc": "2026-12-30T07:46:03.842618Z",
   "items": [
     {
       "as_of": "2026-12-29",
@@ -27,6 +27,32 @@
       "reference_previous_date": "2026-12-28",
       "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-29",
       "title": "USD: governativo 2Y +0.0 pb, 10Y +3.0 pb"
+    },
+    {
+      "as_of": "2026-12-29",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 7393.40; confronto con chiusura 2026-12-28. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-28",
+      "source": "S&P Dow Jones Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "title": "S&P 500: -0.34% nella chiusura del 2026-12-29"
+    },
+    {
+      "as_of": "2026-12-29",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 24936.33; confronto con chiusura 2026-12-28. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-28",
+      "source": "Nasdaq, Inc. via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "title": "Nasdaq Composite: -0.61% nella chiusura del 2026-12-29"
     },
     {
       "as_of": "2026-12-29",
@@ -68,32 +94,6 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "AUD/CAD: +0.34% fra due fixing BCE"
-    },
-    {
-      "as_of": "2026-12-28",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 7418.97; confronto con chiusura 2026-12-24. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-24",
-      "source": "S&P Dow Jones Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "title": "S&P 500: -0.16% nella chiusura del 2026-12-28"
-    },
-    {
-      "as_of": "2026-12-28",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 25090.63; confronto con chiusura 2026-12-24. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-24",
-      "source": "Nasdaq, Inc. via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "title": "Nasdaq Composite: -0.38% nella chiusura del 2026-12-28"
     },
     {
       "as_of": "2026-12-28",
@@ -219,7 +219,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-30T04:08:10.615706Z",
+  "last_checked_at_utc": "2026-12-30T07:46:03.842618Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
