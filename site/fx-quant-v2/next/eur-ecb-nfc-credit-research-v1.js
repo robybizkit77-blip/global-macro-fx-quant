@@ -18,9 +18,9 @@
  "eligible_for_fx_core": false,
  "eligible_for_backtest": false,
  "observation_is_not_publication_date": true,
- "last_checked_rome": "2026-12-29",
- "latest_observation": "2026-10",
- "anchor_revision_pct": -0.0079,
+ "last_checked_rome": "2026-12-30",
+ "latest_observation": "2026-11",
+ "anchor_revision_pct": -0.0077,
  "dates": [
   "2024-01",
   "2024-02",
@@ -55,7 +55,8 @@
   "2026-07",
   "2026-08",
   "2026-09",
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ],
  "values": [
   5097093.0578,
@@ -82,16 +83,17 @@
   5258125.2898,
   5277722.6493,
   5278316.9424,
-  5294228.4799,
-  5323049.6271,
-  5355016.0652,
+  5294306.4799,
+  5323036.6271,
+  5355019.0652,
   5385706.6461,
-  5409772.1267,
-  5441023.8362,
-  5480652.1705,
+  5409782.1267,
+  5441066.8362,
+  5480662.1705,
   5463287.5944,
-  5472903.888,
-  5506504.0535
+  5473121.692,
+  5505915.1219,
+  5574298.1973
  ],
  "inference": "Stock prestiti MFI alle imprese non finanziarie, non nuove erogazioni, non credit impulse corretto per cessioni; ricerca separata.",
  "excess_liquidity": {
@@ -100,7 +102,6 @@
   "frequency": "D",
   "unit": "milioni EUR",
   "dates": [
-   "2026-10-10",
    "2026-10-11",
    "2026-10-12",
    "2026-10-13",
@@ -179,10 +180,10 @@
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-29"
   ],
   "values": [
-   2110143.0,
    2110143.0,
    2106668.0,
    2109110.0,
@@ -261,9 +262,10 @@
    2055952.0,
    2055952.0,
    2055952.0,
-   2060275.0
+   2060275.0,
+   2065258.0
   ],
-  "latest_observation": "2026-12-28",
+  "latest_observation": "2026-12-29",
   "first_release_pit_verified": false,
   "eligible_for_fx_core": false,
   "eligible_for_backtest": false
