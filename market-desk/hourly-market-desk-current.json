@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-30T00:47:04.918662Z",
-  "edition_time_rome": "2026-12-30 01:47",
-  "material_digest": "f230605f1b54abb0ab959e5231f010d1919d03bc747ef3efaea1b7df9aaf0f28",
+  "generated_at_utc": "2026-12-30T02:52:08.394029Z",
+  "edition_time_rome": "2026-12-30 03:52",
+  "material_digest": "7fce0d73ea8b963396ea1cfe69ca8820f9a89e891a0a0b019656fe359fb90c37",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 28 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
+  "lead": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è salita alla chiusura del 29 dicembre.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -34,18 +34,16 @@
       "evidence": "PCE USA m/m: 0,1%"
     },
     {
-      "headline": "Si riduce il premio sul debito più rischioso",
-      "analysis": "Alla chiusura del 28 dicembre, il premio richiesto sul debito più rischioso è diminuito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il quadro del rischio",
+      "analysis": "La volatilità azionaria è salita alla chiusura del 29 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-28",
-      "event_date": "2026-12-28",
+      "published_date": "2026-12-29",
+      "event_date": "2026-12-29",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 28 dicembre, S&P 500 −0,16%, VIX +0,61 punti e spread high yield −1 pb."
+      "evidence": "Alla chiusura del 29 dicembre, VIX +0,12 punti."
     },
     {
       "headline": "L’oro scende, il petrolio sale",
@@ -85,7 +83,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 28 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
+  "desk_judgment": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è salita alla chiusura del 29 dicembre.",
   "fx_implications": "Il 5 gennaio alle 08:30 italiane escono i prezzi al consumo in Svizzera. Per CHF conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 29 dicembre l’oro scende e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -93,8 +91,6 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
@@ -105,7 +101,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-29",
-      "rss_checked_at_utc": "2026-12-30T00:47:04.918662Z",
+      "rss_checked_at_utc": "2026-12-30T02:52:08.394029Z",
       "commodities": "2026-12-29"
     },
     "no_paid_api": true,
@@ -113,6 +109,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-30T00:47:04.918662Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "f230605f1b54abb0ab959e5231f010d1919d03bc747ef3efaea1b7df9aaf0f28"
+    },
     {
       "generated_at_utc": "2026-12-29T20:49:14.229781Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +228,6 @@
       "generated_at_utc": "2026-12-24T18:50:18.596107Z",
       "headline": "Dollaro misto",
       "material_digest": "7d3763d3fa35e88f2b9e23ad588f50857733002f1ef5814ff2a28932cc352835"
-    },
-    {
-      "generated_at_utc": "2026-12-24T07:14:13.162579Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "b3e58e2215806f47bea51d936525afdec5ee42c727ae5b2606ad9840de26a6bb"
     }
   ]
 }
