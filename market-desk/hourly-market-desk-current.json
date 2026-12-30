@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-30T02:52:08.394029Z",
-  "edition_time_rome": "2026-12-30 03:52",
-  "material_digest": "7fce0d73ea8b963396ea1cfe69ca8820f9a89e891a0a0b019656fe359fb90c37",
+  "generated_at_utc": "2026-12-30T04:08:52.794716Z",
+  "edition_time_rome": "2026-12-30 05:08",
+  "material_digest": "a8c9f8b865651ab571b3f29de58c091675a76260cb95e2e936e915f2b9e6eb8b",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -46,17 +46,17 @@
       "evidence": "Alla chiusura del 29 dicembre, VIX +0,12 punti."
     },
     {
-      "headline": "L’oro scende, il petrolio sale",
+      "headline": "Oro e petrolio in calo",
       "analysis": "Se il movimento del petrolio prosegue, guarda come reagisce il dollaro canadese.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-29",
-      "event_date": "2026-12-29",
+      "published_date": "2026-12-30",
+      "event_date": "2026-12-30",
       "market_area": "COMMODITIES",
       "sources": [
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −1,33% al 29 dicembre. WTI +1,30% al 29 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −0,04% al 30 dicembre. WTI −0,73% al 30 dicembre."
     },
     {
       "headline": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
@@ -85,7 +85,7 @@
   ],
   "desk_judgment": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è salita alla chiusura del 29 dicembre.",
   "fx_implications": "Il 5 gennaio alle 08:30 italiane escono i prezzi al consumo in Svizzera. Per CHF conta come il dato modifica le attese sui tassi.",
-  "what_changed": "Nei proxy futures del 29 dicembre l’oro scende e il WTI sale.",
+  "what_changed": "Nei proxy futures del 30 dicembre l’oro scende e il WTI scende.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
@@ -101,14 +101,19 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-29",
-      "rss_checked_at_utc": "2026-12-30T02:52:08.394029Z",
-      "commodities": "2026-12-29"
+      "rss_checked_at_utc": "2026-12-30T04:08:52.794716Z",
+      "commodities": "2026-12-30"
     },
     "no_paid_api": true,
     "no_ai_model": true,
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-30T02:52:08.394029Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "7fce0d73ea8b963396ea1cfe69ca8820f9a89e891a0a0b019656fe359fb90c37"
+    },
     {
       "generated_at_utc": "2026-12-30T00:47:04.918662Z",
       "headline": "Dollaro in rialzo",
@@ -223,11 +228,6 @@
       "generated_at_utc": "2026-12-24T18:51:55.933016Z",
       "headline": "Dollaro misto",
       "material_digest": "4de441cd51341d4c376c4e9097afbf0e8be75ebea1ad2f7c8e055b12c1ecc54c"
-    },
-    {
-      "generated_at_utc": "2026-12-24T18:50:18.596107Z",
-      "headline": "Dollaro misto",
-      "material_digest": "7d3763d3fa35e88f2b9e23ad588f50857733002f1ef5814ff2a28932cc352835"
     }
   ]
 }
