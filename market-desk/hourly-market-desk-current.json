@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-30T16:14:59.246879Z",
-  "edition_time_rome": "2026-12-30 17:14",
-  "material_digest": "a2d72013a5defb5c3fc890851b75f14d7fa584195a573f977d412dad93d0c461",
+  "generated_at_utc": "2026-12-30T22:03:46.001646Z",
+  "edition_time_rome": "2026-12-30 23:03",
+  "material_digest": "6938548b1b6efb176cd1d9ea56a3bf78eb6ac2c2e6682c2e3ac48fa8c99319c7",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro in rialzo",
-  "lead": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 29 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
+  "headline": "Dollaro misto",
+  "lead": "Il 30 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 29 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
   "news": [
     {
-      "headline": "Dollaro in rialzo",
-      "analysis": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "headline": "Dollaro misto",
+      "analysis": "Il 30 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-29",
-      "event_date": "2026-12-29",
+      "published_date": "2026-12-30",
+      "event_date": "2026-12-30",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 29 dicembre, EUR/USD ha segnato −0,14% e USD/JPY +0,13%."
+      "evidence": "Al fixing BCE del 30 dicembre, EUR/USD ha segnato −0,61% e USD/JPY −0,16%."
     },
     {
       "headline": "Sono usciti i dati sui prezzi negli Stati Uniti",
@@ -58,7 +58,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro −0,04% al 30 dicembre. WTI −0,73% al 30 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro −0,68% al 30 dicembre. WTI −0,73% al 30 dicembre."
     },
     {
       "headline": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
@@ -85,10 +85,10 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 29 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 29 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
+  "desk_judgment": "Il 30 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 29 dicembre, il premio richiesto sul debito più rischioso è diminuito.",
   "fx_implications": "Il 5 gennaio alle 08:30 italiane escono i prezzi al consumo in Svizzera. Per CHF conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 30 dicembre l’oro scende e il WTI scende.",
-  "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
+  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
@@ -105,7 +105,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-29",
-      "rss_checked_at_utc": "2026-12-30T16:14:59.246879Z",
+      "rss_checked_at_utc": "2026-12-30T22:03:46.001646Z",
       "commodities": "2026-12-30"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-30T16:14:59.246879Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "a2d72013a5defb5c3fc890851b75f14d7fa584195a573f977d412dad93d0c461"
+    },
     {
       "generated_at_utc": "2026-12-30T15:35:23.223060Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-25T06:15:28.470021Z",
       "headline": "Dollaro misto",
       "material_digest": "9e89ac314af68b257efea25da8ee1e6fb8559b3f0ce147320da52cbd953ed5b9"
-    },
-    {
-      "generated_at_utc": "2026-12-25T03:52:35.036532Z",
-      "headline": "Dollaro misto",
-      "material_digest": "80ea84c35cdbc67de83aa9808ce3cada0fd07fcd1c98c448347667c3037fb727"
     }
   ]
 }
