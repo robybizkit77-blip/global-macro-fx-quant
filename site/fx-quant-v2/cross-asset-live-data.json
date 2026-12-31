@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_FXV2_CROSS_ASSET_SOURCE_OVERLAY_V1",
   "status": "SEVEN_STREAMS_VERIFIED",
-  "collected_on": "2026-12-30",
+  "collected_on": "2026-12-31",
   "attempted_sources": [
     "DJIA",
     "SX5E",
@@ -23,16 +23,12 @@
   "source_errors": {},
   "streams": {
     "SP500": {
-      "date": "2026-12-29",
-      "previous_date": "2026-12-28",
-      "value": 7393.4,
-      "previous": 7418.97,
-      "change_1d_pct": -0.3447,
+      "date": "2026-12-30",
+      "previous_date": "2026-12-29",
+      "value": 7331.44,
+      "previous": 7393.4,
+      "change_1d_pct": -0.838,
       "history": [
-        [
-          "2026-08-07",
-          7757.64
-        ],
         [
           "2026-08-10",
           7753.11
@@ -428,6 +424,10 @@
         [
           "2026-12-29",
           7393.4
+        ],
+        [
+          "2026-12-30",
+          7331.44
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -854,7 +854,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 1,
+      "source_age_calendar_days": 2,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -1272,7 +1272,7 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 1,
+      "source_age_calendar_days": 2,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
@@ -1690,21 +1690,17 @@
       "kind": "CREDIT_OAS",
       "unit": "percent",
       "max_source_age_days": 7,
-      "source_age_calendar_days": 1,
+      "source_age_calendar_days": 2,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     },
     "VIX": {
-      "date": "2026-12-29",
-      "previous_date": "2026-12-28",
-      "value": 15.55,
-      "previous": 15.43,
-      "change_1d_pct": 0.7777,
+      "date": "2026-12-30",
+      "previous_date": "2026-12-29",
+      "value": 16.82,
+      "previous": 15.55,
+      "change_1d_pct": 8.1672,
       "history": [
-        [
-          "2026-08-11",
-          15.28
-        ],
         [
           "2026-08-12",
           14.55
@@ -2100,6 +2096,10 @@
         [
           "2026-12-29",
           15.55
+        ],
+        [
+          "2026-12-30",
+          16.82
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2113,16 +2113,12 @@
       "no_core_or_backtest_effect": true
     },
     "DJIA": {
-      "date": "2026-12-29",
-      "previous_date": "2026-12-28",
-      "value": 50455.94,
-      "previous": 50481.92,
-      "change_1d_pct": -0.0515,
+      "date": "2026-12-30",
+      "previous_date": "2026-12-29",
+      "value": 49962.51,
+      "previous": 50455.94,
+      "change_1d_pct": -0.9779,
       "history": [
-        [
-          "2026-08-07",
-          54036.93
-        ],
         [
           "2026-08-10",
           53975.98
@@ -2518,6 +2514,10 @@
         [
           "2026-12-29",
           50455.94
+        ],
+        [
+          "2026-12-30",
+          49962.51
         ]
       ],
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -2800,7 +2800,7 @@
       "kind": "INDEX",
       "unit": "index",
       "max_source_age_days": 6,
-      "source_age_calendar_days": 0,
+      "source_age_calendar_days": 1,
       "not_intraday": true,
       "no_core_or_backtest_effect": true
     }
