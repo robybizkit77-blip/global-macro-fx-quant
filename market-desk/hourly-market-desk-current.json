@@ -1,25 +1,25 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-31T15:46:48.810267Z",
-  "edition_time_rome": "2026-12-31 16:46",
-  "material_digest": "2c73bab1e9b7bb44b721369c2755989c1fda9cab8ffb34bee6931a07bccf38b6",
+  "generated_at_utc": "2026-12-31T18:52:07.093816Z",
+  "edition_time_rome": "2026-12-31 19:52",
+  "material_digest": "c6542deab9665543311eccf24c09ed7d4cffe4559ef92dcd6f0b0d9fd518c9d3",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
-  "headline": "Dollaro misto",
-  "lead": "Il 30 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 30 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "headline": "Dollaro in rialzo",
+  "lead": "Il 31 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 30 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "news": [
     {
-      "headline": "Dollaro misto",
-      "analysis": "Il 30 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
+      "headline": "Dollaro in rialzo",
+      "analysis": "Il 31 dicembre il dollaro ha guadagnato contro euro e yen. La prossima verifica è capire se il movimento si estende agli altri cambi.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-30",
-      "event_date": "2026-12-30",
+      "published_date": "2026-12-31",
+      "event_date": "2026-12-31",
       "market_area": "FOREX",
       "sources": [
         "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
       ],
-      "evidence": "Al fixing BCE del 30 dicembre, EUR/USD ha segnato −0,61% e USD/JPY −0,16%."
+      "evidence": "Al fixing BCE del 31 dicembre, EUR/USD ha segnato −0,11% e USD/JPY +0,04%."
     },
     {
       "headline": "Azioni in calo e credito più cauto",
@@ -85,10 +85,10 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 30 dicembre il dollaro ha guadagnato contro l’euro e ceduto contro lo yen. Alla chiusura del 30 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "desk_judgment": "Il 31 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 30 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
   "fx_implications": "Il 5 gennaio alle 08:30 italiane escono i prezzi al consumo in Svizzera. Per CHF conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 31 dicembre l’oro sale e il WTI sale.",
-  "contrary_evidence": "Un movimento esteso del dollaro richiederebbe conferma sia contro euro sia contro yen.",
+  "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
   "watch": "Dopo il dato, guarda se il cambio segue lo spostamento delle attese sui tassi.",
   "provenance": {
     "web_source_urls": [
@@ -104,8 +104,8 @@
     ],
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
-      "news": "2026-12-30",
-      "rss_checked_at_utc": "2026-12-31T15:46:48.810267Z",
+      "news": "2026-12-31",
+      "rss_checked_at_utc": "2026-12-31T18:52:07.093816Z",
       "commodities": "2026-12-31"
     },
     "no_paid_api": true,
@@ -113,6 +113,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-31T15:46:48.810267Z",
+      "headline": "Dollaro misto",
+      "material_digest": "2c73bab1e9b7bb44b721369c2755989c1fda9cab8ffb34bee6931a07bccf38b6"
+    },
     {
       "generated_at_utc": "2026-12-31T07:49:02.147776Z",
       "headline": "Dollaro misto",
@@ -227,11 +232,6 @@
       "generated_at_utc": "2026-12-28T19:10:27.697574Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "87dd00966d09cdcb3e4a0e8115c21056d48e587722928401e669e903524a3c70"
-    },
-    {
-      "generated_at_utc": "2026-12-28T16:36:32.160237Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "8690780dfc8c1ba6bd40d59ad19c2f516357c59928a9dabb1f8693fe096af43f"
     }
   ]
 }
