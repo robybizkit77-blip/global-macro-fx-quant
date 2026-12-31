@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-30",
-  "generated_at_utc": "2026-12-31T04:19:11.807693Z",
+  "generated_at_utc": "2026-12-31T07:48:27.024994Z",
   "items": [
     {
       "as_of": "2026-12-30",
@@ -43,6 +43,19 @@
     },
     {
       "as_of": "2026-12-30",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 24729.82; confronto con chiusura 2026-12-29. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-29",
+      "source": "Nasdaq, Inc. via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+      "title": "Nasdaq Composite: -0.83% nella chiusura del 2026-12-30"
+    },
+    {
+      "as_of": "2026-12-30",
       "category": "MARKET_VOLATILITY_CLOSE",
       "ccy": "",
       "confidence": "B",
@@ -81,19 +94,6 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "AUD/CAD: -0.12% fra due fixing BCE"
-    },
-    {
-      "as_of": "2026-12-29",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 24936.33; confronto con chiusura 2026-12-28. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-28",
-      "source": "Nasdaq, Inc. via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
-      "title": "Nasdaq Composite: -0.61% nella chiusura del 2026-12-29"
     },
     {
       "as_of": "2026-12-29",
@@ -179,7 +179,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-31T04:19:11.807693Z",
+  "last_checked_at_utc": "2026-12-31T07:48:27.024994Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
