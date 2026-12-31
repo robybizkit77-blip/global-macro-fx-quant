@@ -567,17 +567,17 @@
     "WTI.market_proxy": {
       "status": "MARKET_PROXY_ACTIVE_SECONDARY",
       "confidence": "B_FOR_DIRECTION_ONLY",
-      "proxy_as_of": "2026-12-30",
-      "value": 78.35,
-      "change_1d_pct": -0.7348,
-      "change_1w_pct": -7.1022,
+      "proxy_as_of": "2026-12-31",
+      "value": 78.49,
+      "change_1d_pct": 2.7894,
+      "change_1w_pct": -3.4445,
       "source": "Yahoo Finance public chart JSON · WTI Crude Oil Last Day Financial Futures (CL=F)",
       "source_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "vendor_symbol": "CL=F",
       "currency": "USD",
       "exchange_name": "NYM",
       "instrument_type": "FUTURE",
-      "fetched_at_utc": "2026-12-30T02:57:53.891052Z",
+      "fetched_at_utc": "2026-12-31T02:59:33.081597Z",
       "official_canonical_untouched": true,
       "same_date_source_vintages": [
         {
