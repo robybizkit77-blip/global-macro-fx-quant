@@ -1,20 +1,48 @@
 {
-  "content_as_of": "2026-12-30",
-  "generated_at_utc": "2026-12-31T14:29:49.907217Z",
+  "content_as_of": "2026-12-31",
+  "generated_at_utc": "2026-12-31T18:51:31.483895Z",
   "items": [
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "category": "MARKET_FX_ECB_FIXING",
       "ccy": "USD",
       "confidence": "A",
-      "detail": "1 USD = 162.52713 JPY al fixing 2026-12-30; variazione vs 2026-12-29. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "detail": "1 USD = 162.59802 JPY al fixing 2026-12-31; variazione vs 2026-12-30. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
       "importance": "MEDIUM",
       "pair": "USDJPY",
       "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
-      "reference_previous_date": "2026-12-29",
+      "reference_previous_date": "2026-12-30",
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "USD/JPY: -0.16% fra due fixing BCE"
+      "title": "USD/JPY: +0.04% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-31",
+      "category": "MARKET_FX_ECB_FIXING",
+      "ccy": "EUR",
+      "confidence": "A",
+      "detail": "1 EUR = 1.05850 USD al fixing 2026-12-31; variazione vs 2026-12-30. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "importance": "MEDIUM",
+      "pair": "EURUSD",
+      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "reference_previous_date": "2026-12-30",
+      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
+      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "title": "EUR/USD: -0.11% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-31",
+      "category": "MARKET_FX_ECB_FIXING",
+      "ccy": "AUD",
+      "confidence": "A",
+      "detail": "1 AUD = 0.93558 CAD al fixing 2026-12-31; variazione vs 2026-12-30. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "importance": "MEDIUM",
+      "pair": "AUDCAD",
+      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "reference_previous_date": "2026-12-30",
+      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
+      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
+      "title": "AUD/CAD: +0.08% fra due fixing BCE"
     },
     {
       "as_of": "2026-12-30",
@@ -69,57 +97,29 @@
     },
     {
       "as_of": "2026-12-30",
-      "category": "MARKET_FX_ECB_FIXING",
-      "ccy": "EUR",
-      "confidence": "A",
-      "detail": "1 EUR = 1.05970 USD al fixing 2026-12-30; variazione vs 2026-12-29. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "category": "MARKET_CREDIT_OAS",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 3.56%; confronto con chiusura 2026-12-29. Dato di mercato storico, non prova di un evento causale o di flussi.",
       "importance": "MEDIUM",
-      "pair": "EURUSD",
-      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
       "reference_previous_date": "2026-12-29",
-      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
-      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "EUR/USD: -0.61% fra due fixing BCE"
+      "source": "ICE Data Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "title": "Credito HY OAS: +5.0 pb nella chiusura del 2026-12-30"
     },
     {
       "as_of": "2026-12-30",
-      "category": "MARKET_FX_ECB_FIXING",
-      "ccy": "AUD",
-      "confidence": "A",
-      "detail": "1 AUD = 0.93482 CAD al fixing 2026-12-30; variazione vs 2026-12-29. Non è una quotazione intraday e non prova quale economia o flusso abbia causato il movimento.",
+      "category": "MARKET_CREDIT_OAS",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 0.96%; confronto con chiusura 2026-12-29. Dato di mercato storico, non prova di un evento causale o di flussi.",
       "importance": "MEDIUM",
-      "pair": "AUDCAD",
-      "quality": "OFFICIAL_ECB_REFERENCE_FIXING",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
       "reference_previous_date": "2026-12-29",
-      "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
-      "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
-      "title": "AUD/CAD: -0.12% fra due fixing BCE"
-    },
-    {
-      "as_of": "2026-12-29",
-      "category": "MARKET_CREDIT_OAS",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 3.51%; confronto con chiusura 2026-12-28. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-28",
-      "source": "ICE Data Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "title": "Credito HY OAS: -1.0 pb nella chiusura del 2026-12-29"
-    },
-    {
-      "as_of": "2026-12-29",
-      "category": "MARKET_CREDIT_OAS",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 0.96%; confronto con chiusura 2026-12-28. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-28",
       "source": "ICE Data Indices via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
-      "title": "Credito IG OAS: +0.0 pb nella chiusura del 2026-12-29"
+      "title": "Credito IG OAS: +0.0 pb nella chiusura del 2026-12-30"
     },
     {
       "as_of": "2026-12-29",
@@ -179,7 +179,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-31T14:29:49.907217Z",
+  "last_checked_at_utc": "2026-12-31T18:51:31.483895Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -861,13 +861,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-29",
+            "date": "2026-12-30",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-29",
+            "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-30",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 3.27
+            "yield_2y_pct": 3.23
           }
         },
         "source": "Bank of Canada",
