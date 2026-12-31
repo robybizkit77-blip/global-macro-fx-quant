@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2026-12-30T21:58:49Z",
-  "evaluation_date_europe_rome": "2026-12-30",
+  "generated_at_utc": "2026-12-31T02:28:24Z",
+  "evaluation_date_europe_rome": "2026-12-31",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,12 +26,12 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 13d exceeds the 3d alert limit."
+        "reason": "Age 14d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-12-21",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "reason": "Age 10d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "UNAVAILABLE",
@@ -46,7 +46,7 @@
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-21",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "reason": "Age 10d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -57,48 +57,53 @@
     "government_rates": {
       "USD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-29",
-        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-29",
-        "government_2y_pct": 4.85,
-        "government_10y_pct": 5.07,
-        "10y_minus_2y_bp": 22.0,
-        "change_2y_bp": 0.0,
-        "change_10y_bp": 5.0
+        "as_of": "2026-12-30",
+        "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-30",
+        "government_2y_pct": 4.83,
+        "government_10y_pct": 5.06,
+        "10y_minus_2y_bp": 23.0,
+        "change_2y_bp": -3.0,
+        "change_10y_bp": 3.0
       },
       "EUR": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-28",
-        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-28",
-        "government_2y_pct": 3.005,
-        "government_10y_pct": 3.3094,
-        "10y_minus_2y_bp": 30.4,
-        "change_2y_bp": 2.4,
-        "change_10y_bp": 5.4
+        "as_of": "2026-12-29",
+        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-29",
+        "government_2y_pct": 3.026,
+        "government_10y_pct": 3.338,
+        "10y_minus_2y_bp": 31.2,
+        "change_2y_bp": 2.6,
+        "change_10y_bp": 5.8
       },
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 13d exceeds the 3d alert limit."
+        "reason": "Age 14d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-12-25",
-        "reason": "Age 5d exceeds the 3d alert limit."
+        "reason": "Age 6d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 91d exceeds the 3d alert limit."
+        "reason": "Age 92d exceeds the 3d alert limit."
       },
       "CAD": {
-        "state": "STALE",
-        "as_of": "2026-12-24",
-        "reason": "Age 6d exceeds the 3d alert limit."
+        "state": "AVAILABLE_CERTIFIED",
+        "as_of": "2026-12-29",
+        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-29",
+        "government_2y_pct": 3.27,
+        "government_10y_pct": 3.74,
+        "10y_minus_2y_bp": 47.0,
+        "change_2y_bp": -1.0,
+        "change_10y_bp": 1.0
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-23",
-        "reason": "Age 7d exceeds the 3d alert limit."
+        "reason": "Age 8d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
