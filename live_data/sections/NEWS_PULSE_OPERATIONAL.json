@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-30",
-  "generated_at_utc": "2026-12-31T11:09:06.732498Z",
+  "generated_at_utc": "2026-12-31T14:29:49.907217Z",
   "items": [
     {
       "as_of": "2026-12-30",
@@ -179,7 +179,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-31T11:09:06.732498Z",
+  "last_checked_at_utc": "2026-12-31T14:29:49.907217Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -911,9 +911,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 4,
+        "accepted_items": 3,
         "ccy": "GBP",
-        "entries_rejected": 46,
+        "entries_rejected": 47,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
@@ -971,9 +971,9 @@
         "status": "NO_VERIFIED_RECENT_ITEMS"
       },
       {
-        "accepted_items": 3,
+        "accepted_items": 2,
         "ccy": "ENERGY",
-        "entries_rejected": 20,
+        "entries_rejected": 21,
         "feed_entries_seen": 23,
         "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
         "source": "U.S. Energy Information Administration",
