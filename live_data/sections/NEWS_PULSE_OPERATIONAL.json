@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-30",
-  "generated_at_utc": "2026-12-31T02:48:29.410337Z",
+  "generated_at_utc": "2026-12-31T04:19:11.807693Z",
   "items": [
     {
       "as_of": "2026-12-30",
@@ -27,6 +27,32 @@
       "reference_previous_date": "2026-12-29",
       "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-30",
       "title": "USD: governativo 2Y -2.0 pb, 10Y -1.0 pb"
+    },
+    {
+      "as_of": "2026-12-30",
+      "category": "MARKET_EQUITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 7331.44; confronto con chiusura 2026-12-29. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-29",
+      "source": "S&P Dow Jones Indices via FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+      "title": "S&P 500: -0.84% nella chiusura del 2026-12-30"
+    },
+    {
+      "as_of": "2026-12-30",
+      "category": "MARKET_VOLATILITY_CLOSE",
+      "ccy": "",
+      "confidence": "B",
+      "detail": "Livello 16.82; confronto con chiusura 2026-12-29. Dato di mercato storico, non prova di un evento causale o di flussi.",
+      "importance": "MEDIUM",
+      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
+      "reference_previous_date": "2026-12-29",
+      "source": "Cboe Global Markets, VIX daily close",
+      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+      "title": "VIX: +1.27 punti nella chiusura del 2026-12-30"
     },
     {
       "as_of": "2026-12-30",
@@ -61,19 +87,6 @@
       "category": "MARKET_EQUITY_CLOSE",
       "ccy": "",
       "confidence": "B",
-      "detail": "Livello 7393.40; confronto con chiusura 2026-12-28. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-28",
-      "source": "S&P Dow Jones Indices via FRED",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-      "title": "S&P 500: -0.34% nella chiusura del 2026-12-29"
-    },
-    {
-      "as_of": "2026-12-29",
-      "category": "MARKET_EQUITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
       "detail": "Livello 24936.33; confronto con chiusura 2026-12-28. Dato di mercato storico, non prova di un evento causale o di flussi.",
       "importance": "MEDIUM",
       "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
@@ -81,19 +94,6 @@
       "source": "Nasdaq, Inc. via FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
       "title": "Nasdaq Composite: -0.61% nella chiusura del 2026-12-29"
-    },
-    {
-      "as_of": "2026-12-29",
-      "category": "MARKET_VOLATILITY_CLOSE",
-      "ccy": "",
-      "confidence": "B",
-      "detail": "Livello 15.55; confronto con chiusura 2026-12-28. Dato di mercato storico, non prova di un evento causale o di flussi.",
-      "importance": "MEDIUM",
-      "quality": "PUBLISHED_SOURCE_RESEARCH_ONLY",
-      "reference_previous_date": "2026-12-28",
-      "source": "Cboe Global Markets, VIX daily close",
-      "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "title": "VIX: +0.12 punti nella chiusura del 2026-12-29"
     },
     {
       "as_of": "2026-12-29",
@@ -179,7 +179,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-31T02:48:29.410337Z",
+  "last_checked_at_utc": "2026-12-31T04:19:11.807693Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
