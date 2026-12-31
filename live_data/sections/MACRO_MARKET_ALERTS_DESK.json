@@ -1,8 +1,49 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-30T22:11:33Z",
+  "generated_at_utc": "2026-12-31T02:47:56Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-be4772150981851b6765",
+      "observed_at_utc": "2026-12-31T00:20:00Z",
+      "headline": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+      "summary": "Reuters riporta: Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "AUD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-6bde9ad4cad5c1edc370",
+      "observed_at_utc": "2026-12-31T02:05:23Z",
+      "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+      "summary": "Reuters riporta: Oil prices rise more than 2% after fresh Houthi strikes on Riyadh. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "COMMODITIES",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-b4c509c6008b9168588a",
+      "observed_at_utc": "2026-12-31T00:05:19Z",
+      "headline": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+      "summary": "Reuters riporta: Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-c09da900a2d6395752d9",
       "observed_at_utc": "2026-12-30T20:50:41Z",
@@ -1376,49 +1417,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-21641861589d7f299acb",
-      "observed_at_utc": "2026-12-19T09:17:43Z",
-      "headline": "US Treasury lifts sanctions on six companies and nine tankers",
-      "summary": "Reuters riporta: US Treasury lifts sanctions on six companies and nine tankers. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-c20acf39d109fb123da4",
-      "observed_at_utc": "2026-12-18T10:48:21Z",
-      "headline": "ECB policymakers put further rate hike on the table",
-      "summary": "Reuters riporta: ECB policymakers put further rate hike on the table. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "CENTRAL_BANK",
-      "currencies": [
-        "EUR"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObkYtTjJ5Qnl5eUtWSE0weXBCNzZmazI0TW5scXF4bnZfT3lyM1hsWGZoaXhOSHFaYUF3alpfb01oUDNIazhuSjlOX0xXZkRiWGppcENNU1gtWjNCaGRWak42VnF4bTNCeEFxM0xUbEVtNWc2VXpSQlBlNkJMbVl5LXcxSU9iVGNTaHVFSWNvbDNGRS1obWVXdnZTVTQ4Zw?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-ddf65a04347a96f52c30",
-      "observed_at_utc": "2026-12-19T09:00:00Z",
-      "headline": "Inflation and how consumers feel about the economy remain the big focus this week",
-      "summary": "AP News riporta: Inflation and how consumers feel about the economy remain the big focus this week. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "MACRO",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "AP News · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWREajBHZFdHS3ExWFdKZndmV0lZb0JHa0Z5cThXWmhaYzg3b2Y5aFpQczlYaHZDQ0dsYWhWRVh2VG5EUXJRLUZXNnZUeDdKanpRbWtuMmtoMHJneUxadElfemRkNVd3bVBSZ1RmeDdoUFBRV0xpU1pJY2hVcTRFUndlNkRJN3VKbndqQXRzOUhHQnl2RVJtQ0VWSDhxeGNWbldn?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
