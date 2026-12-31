@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-30",
-  "generated_at_utc": "2026-12-30T22:12:19.174769Z",
+  "generated_at_utc": "2026-12-31T02:48:29.410337Z",
   "items": [
     {
       "as_of": "2026-12-30",
@@ -146,46 +146,6 @@
       "title": "JPY: governativo 2Y +0.0 pb, 10Y -0.9 pb"
     },
     {
-      "as_of": "2026-12-23",
-      "category": "MACRO_OFFICIAL_ACTUAL",
-      "ccy": "USD",
-      "confidence": "A",
-      "detail": "PCE USA m/m: 0,1%; Core PCE USA m/m: 0,2%; PCE USA a/a: 3,8%; Core PCE USA a/a: 3,4%. Periodo: November 2026. Nessuna sorpresa senza consenso pre-evento; reazione FX non misurata.",
-      "event_key": "USD|2026-12-23|INFLATION|Personal Income and Outlays",
-      "event_type": "INFLATION",
-      "first_runner_observed_at_utc": "2026-12-23T13:45:39.814547Z",
-      "importance": "HIGH",
-      "issuer_html_sha256": "a5ce4feba770ce25ca354da1898b69a70229fb3727e1e2c01504cd41d5e29c0d",
-      "metrics": [
-        {
-          "id": "US_PCE_MOM",
-          "previous_period_percent": null,
-          "value_percent": 0.1
-        },
-        {
-          "id": "US_CORE_PCE_MOM",
-          "previous_period_percent": null,
-          "value_percent": 0.2
-        },
-        {
-          "id": "US_PCE_YOY",
-          "previous_period_percent": null,
-          "value_percent": 3.8
-        },
-        {
-          "id": "US_CORE_PCE_YOY",
-          "previous_period_percent": null,
-          "value_percent": 3.4
-        }
-      ],
-      "publication_stage": null,
-      "quality": "OFFICIAL_RECURRING_RELEASE_OBSERVED_NOT_EVENT_REACTION",
-      "reference_period": "November 2026",
-      "source": "BEA",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "title": "PCE USA m/m: 0,1%"
-    },
-    {
       "as_of": "2026-12-21",
       "category": "FUTURES_IMPLIED_REPRICING",
       "ccy": "JPY",
@@ -219,7 +179,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-30T22:12:19.174769Z",
+  "last_checked_at_utc": "2026-12-31T02:48:29.410337Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -971,7 +931,7 @@
         "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
       }
     ],
-    "last_attempt_day_rome": "2026-12-30",
+    "last_attempt_day_rome": "2026-12-31",
     "latest_published_at_utc": "2026-12-30T19:00:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -996,9 +956,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 4,
+        "accepted_items": 3,
         "ccy": "EUR",
-        "entries_rejected": 11,
+        "entries_rejected": 12,
         "feed_entries_seen": 15,
         "feed_url": "https://www.ecb.europa.eu/rss/press.html",
         "source": "Banca centrale europea",
@@ -1016,9 +976,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 15,
+        "accepted_items": 12,
         "ccy": "JPY",
-        "entries_rejected": 34,
+        "entries_rejected": 37,
         "feed_entries_seen": 49,
         "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "source": "Bank of Japan",
@@ -1215,18 +1175,7 @@
       "title": "PCE USA m/m: 0,1%"
     }
   ],
-  "recurring_release_checks": [
-    {
-      "event_key": "USD|2026-12-23|GROWTH|GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income",
-      "reason": "'NoneType' object has no attribute 'groups'",
-      "status": "SOURCE_UNVERIFIED"
-    },
-    {
-      "event_key": "USD|2026-12-23|INFLATION|Personal Income and Outlays",
-      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "status": "VERIFIED"
-    }
-  ],
+  "recurring_release_checks": [],
   "schema": "GMFQ_NEWS_PULSE_OPERATIONAL_V1",
   "scope": {
     "claim": "LATEST_VALIDATED_SIGNALS_NOT_GENERIC_HEADLINES",
