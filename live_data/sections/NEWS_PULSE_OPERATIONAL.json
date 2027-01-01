@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-31",
-  "generated_at_utc": "2026-12-31T18:51:31.483895Z",
+  "generated_at_utc": "2027-01-01T00:45:29.783056Z",
   "items": [
     {
       "as_of": "2026-12-31",
@@ -15,6 +15,18 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "USD/JPY: +0.04% fra due fixing BCE"
+    },
+    {
+      "as_of": "2026-12-31",
+      "category": "MARKET_GOVERNMENT_RATES",
+      "ccy": "USD",
+      "confidence": "A",
+      "detail": "Fra 2026-12-30 e 2026-12-31; 2Y 4.980%, 10Y 5.210%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
+      "importance": "MEDIUM",
+      "quality": "FULL_CURRENT_OFFICIAL",
+      "reference_previous_date": "2026-12-30",
+      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-31",
+      "title": "USD: governativo 2Y +15.0 pb, 10Y +15.0 pb"
     },
     {
       "as_of": "2026-12-31",
@@ -43,18 +55,6 @@
       "source": "BCE · cambi di riferimento euro (cross derivato da due fixing)",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "title": "AUD/CAD: +0.08% fra due fixing BCE"
-    },
-    {
-      "as_of": "2026-12-30",
-      "category": "MARKET_GOVERNMENT_RATES",
-      "ccy": "USD",
-      "confidence": "A",
-      "detail": "Fra 2026-12-29 e 2026-12-30; 2Y 4.830%, 10Y 5.060%. Rendimenti governativi: non è una curva OIS e non prova di per sé un repricing della banca centrale.",
-      "importance": "MEDIUM",
-      "quality": "FULL_CURRENT_OFFICIAL",
-      "reference_previous_date": "2026-12-29",
-      "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-30",
-      "title": "USD: governativo 2Y -2.0 pb, 10Y -1.0 pb"
     },
     {
       "as_of": "2026-12-30",
@@ -179,7 +179,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2026-12-31T18:51:31.483895Z",
+  "last_checked_at_utc": "2027-01-01T00:45:29.783056Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -403,13 +403,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
-            "relative_to_release_day": "SAME_CALENDAR_DATE_DAILY_ONLY",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-30",
+            "relative_to_release_day": "LATER_CALENDAR_DATE",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-31",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.83
+            "yield_2y_pct": 4.98
           }
         },
         "source": "Federal Reserve Board",
@@ -553,13 +553,13 @@
           "status": "NOT_VERIFIABLE_INTRADAY",
           "valid_release_timestamp": true,
           "yield_2y": {
-            "date": "2026-12-30",
+            "date": "2026-12-31",
             "event_window_proof": false,
             "quality": "FULL_CURRENT_OFFICIAL",
             "relative_to_release_day": "LATER_CALENDAR_DATE",
-            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-30",
+            "source": "U.S. Department of the Treasury · Daily Par Yield Curve · 2026-12-31",
             "status": "DAILY_CONTEXT_ONLY",
-            "yield_2y_pct": 4.83
+            "yield_2y_pct": 4.98
           }
         },
         "source": "Federal Reserve Board",
@@ -876,7 +876,7 @@
         "url": "https://www.bankofcanada.ca/2026/12/release-bank-canada-summary-deliberations-2026-12-23/"
       }
     ],
-    "last_attempt_day_rome": "2026-12-31",
+    "last_attempt_day_rome": "2027-01-01",
     "latest_published_at_utc": "2026-12-30T19:00:00Z",
     "reaction_proof_contract": {
       "daily_rates_are_not_event_window_proof": true,
@@ -891,9 +891,9 @@
     "source_failures": 0,
     "sources": [
       {
-        "accepted_items": 3,
+        "accepted_items": 2,
         "ccy": "USD",
-        "entries_rejected": 17,
+        "entries_rejected": 18,
         "feed_entries_seen": 20,
         "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
         "source": "Federal Reserve Board",
@@ -933,8 +933,8 @@
       {
         "accepted_items": 0,
         "ccy": "CHF",
-        "entries_rejected": 17,
-        "feed_entries_seen": 17,
+        "entries_rejected": 8,
+        "feed_entries_seen": 8,
         "feed_url": "https://www.snb.ch/public/rss/en/mopo",
         "source": "Swiss National Bank",
         "source_id": "SNB_POLICY",

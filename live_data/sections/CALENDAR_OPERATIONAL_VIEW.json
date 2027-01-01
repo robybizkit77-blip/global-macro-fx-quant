@@ -5,8 +5,8 @@
     "g8_total": 8,
     "macro_ccy_coverage": 5,
     "previous_only_events": 0,
-    "upcoming_macro_events": 56,
-    "upcoming_total_events": 56
+    "upcoming_macro_events": 57,
+    "upcoming_total_events": 57
   },
   "events": [
     {
@@ -280,6 +280,22 @@
       "time_local": "08:30",
       "timezone": "Asia/Tokyo",
       "title": "Japan Consumer Price Index"
+    },
+    {
+      "ccy": "GBP",
+      "consensus_status": "NOT_PRESENT",
+      "date": "2027-03-24",
+      "event_type": "INFLATION",
+      "importance": "HIGH",
+      "quality": "OFFICIAL_CALENDAR",
+      "reference_period": "February 2027",
+      "source_family": "ONS",
+      "source_layer": "MACRO_RELEASE_OFFICIAL_SEED_V1",
+      "source_url": "https://www.ons.gov.uk/releases/consumerpriceinflationukfebruary2027",
+      "status": "UPCOMING",
+      "time_local": "07:00",
+      "timezone": "Europe/London",
+      "title": "Consumer price inflation, UK"
     },
     {
       "ccy": "AUD",
@@ -906,8 +922,8 @@
       "title": "Swiss Consumer Price Index"
     }
   ],
-  "generated_at_utc": "2026-12-23T23:05:55.880333Z",
-  "last_checked_at_utc": "2026-12-31T02:48:29.340116Z",
+  "generated_at_utc": "2027-01-01T00:45:29.725208Z",
+  "last_checked_at_utc": "2027-01-01T00:45:29.725208Z",
   "schema": "GMFQ_CALENDAR_OPERATIONAL_VIEW_V3",
   "scope": {
     "central_bank_schedule": "ACTIVE_OFFICIAL",
