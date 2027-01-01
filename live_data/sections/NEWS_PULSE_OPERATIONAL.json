@@ -1,6 +1,6 @@
 {
   "content_as_of": "2026-12-31",
-  "generated_at_utc": "2027-01-01T08:29:12.572831Z",
+  "generated_at_utc": "2027-01-01T12:54:55.363015Z",
   "items": [
     {
       "as_of": "2026-12-31",
@@ -179,7 +179,7 @@
       "title": "GBP: repricing OIS più dovish (-9.0 bp 3M in 1D)"
     }
   ],
-  "last_checked_at_utc": "2027-01-01T08:29:12.572831Z",
+  "last_checked_at_utc": "2027-01-01T12:54:55.363015Z",
   "macro_event_market_context": {
     "does_not_write_D_or_change_28_pairs": true,
     "events": [
@@ -911,9 +911,9 @@
         "status": "OK_RECENT_ITEMS"
       },
       {
-        "accepted_items": 3,
+        "accepted_items": 2,
         "ccy": "GBP",
-        "entries_rejected": 47,
+        "entries_rejected": 48,
         "feed_entries_seen": 50,
         "feed_url": "https://www.bankofengland.co.uk/rss/news",
         "source": "Bank of England",
