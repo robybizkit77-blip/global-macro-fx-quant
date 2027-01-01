@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2026-12-31T21:51:58.962290Z",
-  "edition_time_rome": "2026-12-31 22:51",
-  "material_digest": "fa143ff9a2f80488d9e9b1d48a93cbc2d617ab61edc3607da5c2129c20dbe64a",
+  "generated_at_utc": "2027-01-01T00:46:04.600371Z",
+  "edition_time_rome": "2027-01-01 01:46",
+  "material_digest": "05859d8a2e11a62bbccaaf4631b1426b044b4b6b89ba735e75ff5c9c2d89d0c3",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -71,18 +71,6 @@
         "https://www.eia.gov/todayinenergy/detail.php?id=68664"
       ],
       "evidence": ""
-    },
-    {
-      "headline": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "analysis": "Conta se dalle parole emerge un cambiamento di posizione sui tassi.",
-      "kind": "FOLLOW_UP",
-      "published_date": "2026-12-24",
-      "event_date": "2026-12-24",
-      "market_area": "BANCHE CENTRALI",
-      "sources": [
-        "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
-      ],
-      "evidence": ""
     }
   ],
   "desk_judgment": "Il 31 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 30 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
@@ -97,7 +85,6 @@
       "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
-      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
       "https://www.eia.gov/todayinenergy/detail.php?id=68664",
       "https://www.eia.gov/todayinenergy/detail.php?id=68684"
@@ -105,7 +92,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-31",
-      "rss_checked_at_utc": "2026-12-31T21:51:58.962290Z",
+      "rss_checked_at_utc": "2027-01-01T00:46:04.600371Z",
       "commodities": "2026-12-31"
     },
     "no_paid_api": true,
@@ -113,6 +100,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2026-12-31T21:51:58.962290Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "fa143ff9a2f80488d9e9b1d48a93cbc2d617ab61edc3607da5c2129c20dbe64a"
+    },
     {
       "generated_at_utc": "2026-12-31T18:52:07.093816Z",
       "headline": "Dollaro in rialzo",
@@ -227,11 +219,6 @@
       "generated_at_utc": "2026-12-29T02:29:58.235219Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "4de8ab25499c87b54be86f5d23b8a2ac430bb928433e5159bdf51789e019f2b4"
-    },
-    {
-      "generated_at_utc": "2026-12-29T00:37:36.451773Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "01a8003c781a0f43040dbd98bda064c6a61c59371f591be2115e1c8d7c338d32"
     }
   ]
 }
