@@ -1,13 +1,13 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2027-01-01T00:46:04.600371Z",
-  "edition_time_rome": "2027-01-01 01:46",
-  "material_digest": "05859d8a2e11a62bbccaaf4631b1426b044b4b6b89ba735e75ff5c9c2d89d0c3",
+  "generated_at_utc": "2027-01-01T02:59:16.835824Z",
+  "edition_time_rome": "2027-01-01 03:59",
+  "material_digest": "591a3884f6628ac9c7957d1cf3ed3857e910da589982b6baf1d7209cc3572963",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
-  "lead": "Il 31 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 30 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "lead": "Il 31 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è salita alla chiusura del 31 dicembre.",
   "news": [
     {
       "headline": "Dollaro in rialzo",
@@ -22,18 +22,16 @@
       "evidence": "Al fixing BCE del 31 dicembre, EUR/USD ha segnato −0,11% e USD/JPY +0,04%."
     },
     {
-      "headline": "Azioni in calo e credito più cauto",
-      "analysis": "Alla chiusura del 30 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito. Da seguire se il movimento prosegue anche alla prossima chiusura.",
+      "headline": "Il quadro del rischio",
+      "analysis": "La volatilità azionaria è salita alla chiusura del 31 dicembre. Da seguire se il movimento prosegue anche alla prossima chiusura.",
       "kind": "FOLLOW_UP",
-      "published_date": "2026-12-30",
-      "event_date": "2026-12-30",
+      "published_date": "2026-12-31",
+      "event_date": "2026-12-31",
       "market_area": "RISCHIO",
       "sources": [
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
-        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-        "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
+        "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
       ],
-      "evidence": "Alla chiusura del 30 dicembre, S&P 500 −0,84%, VIX +1,27 punti e spread high yield +5 pb."
+      "evidence": "Alla chiusura del 31 dicembre, VIX +0,87 punti."
     },
     {
       "headline": "Oro e petrolio in rialzo",
@@ -73,7 +71,7 @@
       "evidence": ""
     }
   ],
-  "desk_judgment": "Il 31 dicembre il dollaro ha guadagnato contro euro e yen. Alla chiusura del 30 dicembre, Wall Street ha perso terreno e il premio sul debito più rischioso è salito.",
+  "desk_judgment": "Il 31 dicembre il dollaro ha guadagnato contro euro e yen. La volatilità azionaria è salita alla chiusura del 31 dicembre.",
   "fx_implications": "Il 5 gennaio alle 08:30 italiane escono i prezzi al consumo in Svizzera. Per CHF conta come il dato modifica le attese sui tassi.",
   "what_changed": "Nei proxy futures del 31 dicembre l’oro sale e il WTI sale.",
   "contrary_evidence": "La tenuta del movimento dipende anche dal sostegno dei tassi a breve.",
@@ -81,8 +79,6 @@
   "provenance": {
     "web_source_urls": [
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
-      "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
       "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml",
@@ -92,7 +88,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-31",
-      "rss_checked_at_utc": "2027-01-01T00:46:04.600371Z",
+      "rss_checked_at_utc": "2027-01-01T02:59:16.835824Z",
       "commodities": "2026-12-31"
     },
     "no_paid_api": true,
@@ -100,6 +96,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2027-01-01T00:46:04.600371Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "05859d8a2e11a62bbccaaf4631b1426b044b4b6b89ba735e75ff5c9c2d89d0c3"
+    },
     {
       "generated_at_utc": "2026-12-31T21:51:58.962290Z",
       "headline": "Dollaro in rialzo",
@@ -214,11 +215,6 @@
       "generated_at_utc": "2026-12-29T04:18:26.282358Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "6cefa81de65c8e8df8f436e908d1e216945860c3c2d7874b7a24c5cbf5a5c612"
-    },
-    {
-      "generated_at_utc": "2026-12-29T02:29:58.235219Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "4de8ab25499c87b54be86f5d23b8a2ac430bb928433e5159bdf51789e019f2b4"
     }
   ]
 }
