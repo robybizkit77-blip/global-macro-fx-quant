@@ -1,9 +1,9 @@
 {
   "schema": "GMFQ_NEXT_FREE_HOURLY_DESK_V1",
   "status": "ACTIVE",
-  "generated_at_utc": "2027-01-01T02:59:16.835824Z",
-  "edition_time_rome": "2027-01-01 03:59",
-  "material_digest": "591a3884f6628ac9c7957d1cf3ed3857e910da589982b6baf1d7209cc3572963",
+  "generated_at_utc": "2027-01-01T04:38:26.986752Z",
+  "edition_time_rome": "2027-01-01 05:38",
+  "material_digest": "03b1483b8177d63dc181352e73720ed01aaa1f3d329aa1c90d5585feb70a6b53",
   "editorial_contract": "V3_SOURCE_DATED_SESSION_READING",
   "engine": "FREE_DETERMINISTIC_CROSS_ASSET_RESEARCH",
   "headline": "Dollaro in rialzo",
@@ -44,7 +44,7 @@
         "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
         "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
       ],
-      "evidence": "Proxy futures da fonte secondaria. Oro +1,53% al 31 dicembre. WTI +2,79% al 31 dicembre."
+      "evidence": "Proxy futures da fonte secondaria. Oro +1,56% al 31 dicembre. WTI +5,61% al 31 dicembre."
     },
     {
       "headline": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
@@ -88,7 +88,7 @@
     "method": "FREE_OFFICIAL_RSS_AND_SOURCE_DATED_MARKET_DATA",
     "source_vintages": {
       "news": "2026-12-31",
-      "rss_checked_at_utc": "2027-01-01T02:59:16.835824Z",
+      "rss_checked_at_utc": "2027-01-01T04:38:26.986752Z",
       "commodities": "2026-12-31"
     },
     "no_paid_api": true,
@@ -96,6 +96,11 @@
     "chatgpt_automation_unchanged": true
   },
   "history": [
+    {
+      "generated_at_utc": "2027-01-01T02:59:16.835824Z",
+      "headline": "Dollaro in rialzo",
+      "material_digest": "591a3884f6628ac9c7957d1cf3ed3857e910da589982b6baf1d7209cc3572963"
+    },
     {
       "generated_at_utc": "2027-01-01T00:46:04.600371Z",
       "headline": "Dollaro in rialzo",
@@ -210,11 +215,6 @@
       "generated_at_utc": "2026-12-29T05:17:41.445020Z",
       "headline": "Dollaro in rialzo",
       "material_digest": "2702b42d09466767889ed1e6333a3d9631f3833d58be008c18fc158a55aab954"
-    },
-    {
-      "generated_at_utc": "2026-12-29T04:18:26.282358Z",
-      "headline": "Dollaro in rialzo",
-      "material_digest": "6cefa81de65c8e8df8f436e908d1e216945860c3c2d7874b7a24c5cbf5a5c612"
     }
   ]
 }
