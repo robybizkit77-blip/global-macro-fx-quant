@@ -1,8 +1,51 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2026-12-31T18:50:50Z",
+  "generated_at_utc": "2027-01-01T00:45:02Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-17120b903918b2d390c3",
+      "observed_at_utc": "2026-12-31T19:20:48Z",
+      "headline": "Traders expect three Fed rate hikes by June as inflation risks rise",
+      "summary": "Reuters riporta: Traders expect three Fed rate hikes by June as inflation risks rise. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-c2b20ca6303bc0cadf3f",
+      "observed_at_utc": "2026-12-31T12:23:24Z",
+      "headline": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+      "summary": "Reuters riporta: Indian bonds suffer worst year since 2022 on oil shock, rate hikes. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-02ee486a5ee13304107f",
+      "observed_at_utc": "2026-12-31T21:55:20Z",
+      "headline": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+      "summary": "Reuters riporta: Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "EQUITY",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-82a628b4a03df268544a",
       "observed_at_utc": "2026-12-31T17:14:43Z",
@@ -1372,45 +1415,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-c1614911271cece42af6",
-      "observed_at_utc": "2026-12-20T13:26:09Z",
-      "headline": "Most Gulf stocks close higher, Saudi shares extend rebound",
-      "summary": "Reuters riporta: Most Gulf stocks close higher, Saudi shares extend rebound. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "EQUITY",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOV90NFBfMTIzak9XcGJnLVREaXgwUXNWajhVZTBRbGVzMmhMcGQ3cml1S1M4VmdEblVnckVhOTRBRENWZVdMRVlsb0JERHVKMkZ1UGxYbUpwUFNocFVGcTRldnM4aWx1Z3lpVUJZQkVLVl9DWEI5S2E5SkxkWVRfWkRZWHZUd3pxRVJ6R2JVb01HSmFUNXdsNENVVWFNMDhWY0Y4UUVoOFRKemthcy1abw?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-7b5ddd99d563da205b7a",
-      "observed_at_utc": "2026-12-20T14:00:00Z",
-      "headline": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
-      "summary": "AP News riporta: Brutal job market hits Black women hardest, with long-term unemployment soaring. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "MACRO",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "AP News · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXo5a0Z3dEZCbGxLQjR5QmtCQzhtVUpKemhsOUxWelk3UkZ6RFF0TDBSZTAzVG56U1Etay1aanlRMG1iSVk2ZTdwVHBqb0tzNHdTcmVMNmFDbEZwMW8wcXd3RURlMlo4Mk9fVlhfOGJmXzBpMzRMUzRydzd3aTduOUwydy1vUGUwT1lCUEJNTTJQQ3lzYzJuQUN5bWZUQVZYZ1loX2dnTTRQUXEtRmc?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-b0726aad6bd1ea1aaedc",
-      "observed_at_utc": "2026-12-19T23:33:16Z",
-      "headline": "Petrolimex Joint Stock Tanker Co (PJT.HM) | Stock Price & Latest News",
-      "summary": "Reuters riporta: Petrolimex Joint Stock Tanker Co (PJT.HM) | Stock Price & Latest News. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sLTZzSzdzajh0WEtkTjd0TS02MUdoVnZHcU9aZFJFbmpXaVZraUtmOGtwUXJic2s3NUIyNXhOc0xkdG5qM2M5c2FKUklHQi1rM2kzbGRpTUxfdXVLWEREOXNkcXZlR2k5czY0?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
