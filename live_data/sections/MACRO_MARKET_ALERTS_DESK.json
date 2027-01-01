@@ -1,8 +1,49 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2027-01-01T08:28:33Z",
+  "generated_at_utc": "2027-01-01T17:30:40Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-fc94459cf93a824d5ce7",
+      "observed_at_utc": "2026-12-31T15:18:46Z",
+      "headline": "Pyxis Tankers Inc (PXS.N) | Stock Price & Latest News",
+      "summary": "Reuters riporta: Pyxis Tankers Inc (PXS.N) | Stock Price & Latest News. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYcDNQU0REWUo5NmFzM1lTNzRUTlhQWnhTeGJmdDVGVzFNYUJlZWVRRUQyakNNRnZZYl9ZbkNTM0dMM0pTdUdVSkQycVBoMUZndWZHVnljQWFBbk81dXA4bEFHVXlZY1dqNEg5eA?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-d53be367755875b4fa7c",
+      "observed_at_utc": "2027-01-01T03:03:44Z",
+      "headline": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India",
+      "summary": "Reuters riporta: Growth sacrifice from rate hikes low, India cenbank chief tells Times of India. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHlwYkJCNkkxZVVpVklMc193N3hCc2gyclhPd1A4T24yLTJQRkNYNVJVZFVLdzBhMTlWeFMwdjZJVEtHTHo0WldkV1czQ2JHeTh3Zk13Mk9LeTJEV1dnNm9rbWEyX3pRZ3JlUENDMHo1bTFVaG1nQUNYTmYyR2xrbjU3N2M5YlY2Q1poQUotTVRrWUxYUGlpWEc3aGJzMHlKRjUxMTZ0UjZYY2dWV3BRckpwMlVSSzl6?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
+    {
+      "event_id": "SRC-422f1bcebd81dfba988c",
+      "observed_at_utc": "2027-01-01T10:28:34Z",
+      "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+      "summary": "Reuters riporta: Indian shares end the week little changed; oil, Fed dent risk appetite. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "CENTRAL_BANK",
+      "currencies": [
+        "USD"
+      ],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-d56fed7234daee6525d0",
       "observed_at_utc": "2027-01-01T00:46:57Z",
@@ -1382,45 +1423,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-b68857375e4ce3646f02",
-      "observed_at_utc": "2026-12-21T05:14:24Z",
-      "headline": "Shares climb in Asia, traders wary on Nvidia, inflation",
-      "summary": "Reuters riporta: Shares climb in Asia, traders wary on Nvidia, inflation. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-6118d07f9933d48e2993",
-      "observed_at_utc": "2026-12-21T07:25:51Z",
-      "headline": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
-      "summary": "Reuters riporta: COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "COMMODITIES",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-fbaa249a46b382d0e828",
-      "observed_at_utc": "2026-12-21T01:06:03Z",
-      "headline": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-      "summary": "Reuters riporta: Two vessels struck by projectiles in Strait of Hormuz, UKMTO says. È una dichiarazione o segnalazione attribuita alla fonte: il fatto sottostante non è confermato indipendentemente da questo feed. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "GEOPOLITICS",
-      "currencies": [],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
