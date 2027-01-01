@@ -19,8 +19,8 @@
  "eligible_for_fx_core": false,
  "eligible_for_backtest": false,
  "observation_is_not_publication_date": true,
- "last_checked_rome": "2026-12-29",
- "latest_observation": "2026-12-16",
+ "last_checked_rome": "2027-01-01",
+ "latest_observation": "2026-12-23",
  "reference_week_revision_pct": 0.2536,
  "dates": [
   "2026-06-03",
@@ -51,7 +51,8 @@
   "2026-11-25",
   "2026-12-02",
   "2026-12-09",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-23"
  ],
  "values": [
   19588.9966,
@@ -71,18 +72,19 @@
   19917.0351,
   19933.8299,
   19916.5847,
-  19928.7872,
-  19968.4094,
-  20009.4367,
-  20035.1524,
-  20040.2055,
-  20091.408,
-  20155.6692,
-  20169.659,
-  20220.7459,
-  20211.7889,
-  20260.4197,
-  20255.3999
+  19928.7781,
+  19968.4024,
+  20009.4196,
+  20035.1322,
+  20040.1654,
+  20091.3546,
+  20155.6253,
+  20169.6141,
+  20220.6732,
+  20211.7567,
+  20260.5889,
+  20255.3247,
+  20258.8426
  ],
  "inference": "Stock Fed H.8 rivisto via FRED; non nuovi prestiti, prestiti originati o easing automatico. Ricerca separata dalla serie canonica.",
  "lending_standards": {
