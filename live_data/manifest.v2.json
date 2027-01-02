@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_LIVE_DATA_MANIFEST_V2",
   "generated_from_current_payload": true,
-  "runtime_sha256": "00bd95b1cd10df0ebec9b84ab61d530296da7fd385387ecdabbd0cc4973280a3",
+  "runtime_sha256": "c55ae56f496d46ba4370154744e10cafdf231883c9616bd1a0665a01726bb57f",
   "runtime_bytes": 3611168,
   "part_count": 16,
   "direct_section_count": 12,
@@ -101,8 +101,8 @@
       "key": "V250_COT_CHART_DATA",
       "file": "V250_COT_CHART_DATA.json",
       "mode": "DIRECT_SINGLE_PART",
-      "bytes": 41271,
-      "sha256": "db108d0be55343af9b27d4fbeb265436fd2065f315df99c4872bbeee55eceab4",
+      "bytes": 41277,
+      "sha256": "a6674fb130675858d9a53fd1217f250bf3a4ee014d366587cd1748cd32d23b84",
       "occurrences_in_payload": 1,
       "part": 0,
       "direct_update_allowed": true
@@ -111,8 +111,8 @@
       "key": "V247_COT_STORIES",
       "file": "V247_COT_STORIES.json",
       "mode": "DERIVED_BUILDER_REQUIRED",
-      "bytes": 5140,
-      "sha256": "b3a9d42020cfab9e2af5561590d87951b2d79cee92504d6545d7f94c7821459d",
+      "bytes": 5134,
+      "sha256": "ea083e51885b690a1d7fb55d0e0c63b322ddbe059f2c374b6315304450b410cc",
       "occurrences_in_payload": 0,
       "part": null,
       "direct_update_allowed": false
