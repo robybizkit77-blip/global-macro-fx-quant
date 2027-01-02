@@ -1,8 +1,21 @@
 {
   "schema": "GMFQ_DESK_MACRO_MARKET_ALERTS_V1",
-  "generated_at_utc": "2027-01-01T23:46:51Z",
+  "generated_at_utc": "2027-01-02T06:34:53Z",
   "state": "ACTIVE",
   "history": [
+    {
+      "event_id": "SRC-bbdc0abe5dc8ec0064f8",
+      "observed_at_utc": "2027-01-02T04:39:56Z",
+      "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "summary": "Reuters riporta: Renewed attacks on Iran put fresh upward pressure on oil prices. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
+      "category": "GEOPOLITICS",
+      "currencies": [],
+      "related_pairs": [],
+      "source_label": "Reuters · notizia attribuita",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
+      "independently_confirmed": false
+    },
     {
       "event_id": "SRC-765d1c17411a07c710e3",
       "observed_at_utc": "2026-12-31T22:44:00Z",
@@ -1408,21 +1421,6 @@
       "related_pairs": [],
       "source_label": "Reuters · notizia attribuita",
       "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-      "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
-      "independently_confirmed": false
-    },
-    {
-      "event_id": "SRC-650d4c4c5ef7c57f689b",
-      "observed_at_utc": "2026-12-21T14:46:56Z",
-      "headline": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-      "summary": "Reuters riporta: Gold falls as yields climb on rate-hike bets; US inflation data awaited. È una notizia attribuita alla testata, non una verifica autonoma dell'evento. Non sono disponibili da questo feed conferme di reazione OIS, 2Y o FX; nessun setup operativo viene dedotto dal titolo.",
-      "category": "MACRO",
-      "currencies": [
-        "USD"
-      ],
-      "related_pairs": [],
-      "source_label": "Reuters · notizia attribuita",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
       "verification_level": "PUBLISHER_ATTRIBUTED_ONLY",
       "independently_confirmed": false
     }
