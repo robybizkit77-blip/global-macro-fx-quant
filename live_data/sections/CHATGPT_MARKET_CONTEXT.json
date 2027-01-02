@@ -1,7 +1,7 @@
 {
   "schema": "GMFQ_CHATGPT_MARKET_CONTEXT_V1",
-  "generated_at_utc": "2027-01-01T22:39:18Z",
-  "evaluation_date_europe_rome": "2027-01-01",
+  "generated_at_utc": "2027-01-02T03:19:06Z",
+  "evaluation_date_europe_rome": "2027-01-02",
   "reference_only": true,
   "policy": {
     "fail_closed": true,
@@ -26,12 +26,12 @@
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 15d exceeds the 3d alert limit."
+        "reason": "Age 16d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-12-21",
-        "reason": "Age 11d exceeds the 3d alert limit."
+        "reason": "Age 12d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "UNAVAILABLE",
@@ -46,7 +46,7 @@
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-21",
-        "reason": "Age 11d exceeds the 3d alert limit."
+        "reason": "Age 12d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -66,44 +66,39 @@
         "change_10y_bp": 17.0
       },
       "EUR": {
-        "state": "AVAILABLE_CERTIFIED",
+        "state": "STALE",
         "as_of": "2026-12-29",
-        "source": "European Central Bank · AAA Svensson spot curve · 2026-12-29",
-        "government_2y_pct": 3.026,
-        "government_10y_pct": 3.338,
-        "10y_minus_2y_bp": 31.2,
-        "change_2y_bp": 2.6,
-        "change_10y_bp": 5.8
+        "reason": "Age 4d exceeds the 3d alert limit."
       },
       "GBP": {
         "state": "STALE",
         "as_of": "2026-12-17",
-        "reason": "Age 15d exceeds the 3d alert limit."
+        "reason": "Age 16d exceeds the 3d alert limit."
       },
       "JPY": {
         "state": "STALE",
         "as_of": "2026-12-25",
-        "reason": "Age 7d exceeds the 3d alert limit."
+        "reason": "Age 8d exceeds the 3d alert limit."
       },
       "CHF": {
         "state": "STALE",
         "as_of": "2026-09-30",
-        "reason": "Age 93d exceeds the 3d alert limit."
+        "reason": "Age 94d exceeds the 3d alert limit."
       },
       "CAD": {
         "state": "AVAILABLE_CERTIFIED",
-        "as_of": "2026-12-30",
-        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-30",
-        "government_2y_pct": 3.23,
-        "government_10y_pct": 3.72,
-        "10y_minus_2y_bp": 49.0,
-        "change_2y_bp": -4.0,
-        "change_10y_bp": -1.0
+        "as_of": "2026-12-31",
+        "source": "Bank of Canada · benchmark Government of Canada bond yields · 2026-12-31",
+        "government_2y_pct": 3.33,
+        "government_10y_pct": 3.83,
+        "10y_minus_2y_bp": 50.0,
+        "change_2y_bp": 9.0,
+        "change_10y_bp": 13.0
       },
       "AUD": {
         "state": "STALE",
         "as_of": "2026-12-23",
-        "reason": "Age 9d exceeds the 3d alert limit."
+        "reason": "Age 10d exceeds the 3d alert limit."
       },
       "NZD": {
         "state": "UNAVAILABLE",
@@ -112,9 +107,93 @@
       }
     },
     "cot_weekly": {
-      "state": "STALE",
-      "as_of": "2026-12-21",
-      "reason": "Age 11d exceeds the 10d alert limit."
+      "state": "AVAILABLE_CERTIFIED",
+      "as_of": "2026-12-28",
+      "source": "CFTC Legacy Commitments of Traders (weekly, Tuesday position date)",
+      "percentile_rule": "Display rounded integer; classify on rounded percentile: >=80 extreme long, <=20 extreme short.",
+      "net_oi_rule": "Display one decimal; alert inclusive if abs(displayed Net/OI)>=30.0%",
+      "currencies": {
+        "USD": {
+          "net_noncommercial": 17927,
+          "delta_net_1w": -444,
+          "long": 31381,
+          "short": 13454,
+          "net_oi_pct": 36.2,
+          "net_oi_alert_abs_ge_30pct": true,
+          "percentile_104w_rounded": 95,
+          "signal": "EXTREME_LONG"
+        },
+        "EUR": {
+          "net_noncommercial": -85679,
+          "delta_net_1w": -2600,
+          "long": 223148,
+          "short": 308827,
+          "net_oi_pct": -10.0,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 10,
+          "signal": "EXTREME_SHORT"
+        },
+        "GBP": {
+          "net_noncommercial": -8437,
+          "delta_net_1w": 12501,
+          "long": 92428,
+          "short": 100865,
+          "net_oi_pct": -3.4,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 71,
+          "signal": "NEUTRAL"
+        },
+        "JPY": {
+          "net_noncommercial": 466,
+          "delta_net_1w": -17046,
+          "long": 154940,
+          "short": 154474,
+          "net_oi_pct": 0.1,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 37,
+          "signal": "NEUTRAL"
+        },
+        "CHF": {
+          "net_noncommercial": -20361,
+          "delta_net_1w": 1217,
+          "long": 10560,
+          "short": 30921,
+          "net_oi_pct": -20.7,
+          "net_oi_alert_abs_ge_30pct": false,
+          "percentile_104w_rounded": 91,
+          "signal": "EXTREME_LONG"
+        },
+        "CAD": {
+          "net_noncommercial": -141473,
+          "delta_net_1w": -2789,
+          "long": 40798,
+          "short": 182271,
+          "net_oi_pct": -44.0,
+          "net_oi_alert_abs_ge_30pct": true,
+          "percentile_104w_rounded": 25,
+          "signal": "NEUTRAL"
+        },
+        "AUD": {
+          "net_noncommercial": -99802,
+          "delta_net_1w": -275,
+          "long": 60810,
+          "short": 160612,
+          "net_oi_pct": -33.7,
+          "net_oi_alert_abs_ge_30pct": true,
+          "percentile_104w_rounded": 10,
+          "signal": "EXTREME_SHORT"
+        },
+        "NZD": {
+          "net_noncommercial": -43524,
+          "delta_net_1w": 1497,
+          "long": 28477,
+          "short": 72001,
+          "net_oi_pct": -32.4,
+          "net_oi_alert_abs_ge_30pct": true,
+          "percentile_104w_rounded": 41,
+          "signal": "NEUTRAL"
+        }
+      }
     },
     "fx_ecb_fixing": {
       "state": "AVAILABLE_CERTIFIED",
